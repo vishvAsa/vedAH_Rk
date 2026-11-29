@@ -81,7 +81,7 @@ yajñásya ← yajñá- (nominal stem)
 अग्रे॑ । य॒ज्ञस्य॑ । शोच॑तः ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/10 व्यत्यस्त-स्वराः)</summary>
 
 (Non-differing pada-s from the almost identical RV-7.15.5)
 
@@ -90,7 +90,7 @@ yajñásya ← yajñá- (nominal stem)
 - श्रि᳓यः
 - दृशे᳓
 - रयिः᳓
-- वी᳓र-वतः (मूल-पाठः)
+- वी᳓र-वतः → **वीर᳓-वतः** (*RV*-5/20, *TS*-5/15)
 - यथा
 - अ᳓ग्ने (*MS*-180/193, *TS*-157, *RV*-265, *TB*-44/45, *TK*-3, *AV*-59, *SB-M*-87/88, *SB-K*-80, *VS-M*-93, *VS-K*-105/107)
 - यज्ञ᳓स्य

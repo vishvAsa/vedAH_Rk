@@ -138,7 +138,7 @@ vr̥trám ← vr̥trá- (nominal stem)
 - ह᳓नः
 - वृत्र᳓म्
 - ज᳓या (*MS*-3/5, *TS*-4/13, *RV*-1/7, *TB*-1/4, *TK*-0/1, *AV*-0/1, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-0/1, *VS-K*-0/1)
-- स्वृः (मूल-पाठः)
+- स्वः᳙ (*RV*-50, *TS*-80, काठके स्वृः लिपिदोषः)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

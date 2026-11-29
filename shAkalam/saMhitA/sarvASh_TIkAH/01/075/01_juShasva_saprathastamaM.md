@@ -79,20 +79,6 @@ júhvānaḥ ← √hu- (root)
 ह॒व्या । जुह्वा॑नः । आ॒सनि॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-1.75.1)
-
-- जुष᳓स्व
-- सप्र᳓थस्तमम् (*MS*-3, *TS*-1/2, *RV*-4, *TB*-1, *SB-M*-2, *SB-K*-2, *VS-M*-1, *VS-K*-1)
-- व᳓चः
-- देव᳓-प्सरस् (*RV*-0/1, *TB*-1, *MS*-1)
-- तमम् (*TS*-2, *TB*-3, *MS*-7)
-- हव्या᳓
-- जु᳓व्हानः (मूल-पाठः)
-- आस᳓नि
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *juṣasva* ← *juṣ*

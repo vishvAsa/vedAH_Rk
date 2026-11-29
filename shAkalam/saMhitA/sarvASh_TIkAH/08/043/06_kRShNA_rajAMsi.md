@@ -78,21 +78,6 @@ yát ← yá- (pronoun)
 अ॒ग्निः । यत् । रोध॑ति । क्षमि॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-8.43.6)
-
-- कृष्णा᳓
-- र᳓जांसि
-- पत्सुतःम् (मूल-पाठः)
-- प्रयांणे (मूल-पाठः)
-- जात᳓-वेदसः
-- अग्निः᳓
-- यत् (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-48, *TS*-2, *TB*-9, *AV*-1, *SB-M*-10, *SB-K*-6)
-- रो᳓धति
-- क्ष᳓मि
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *kṛṣṇā* ← *kṛṣṇa*

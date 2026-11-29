@@ -135,8 +135,7 @@ yát ← yá- (pronoun)
 
 (Non-differing pada-s from the almost identical TS)
 
-- ईर्मा᳓न्ता (*MW*)
-- सः (समानान्तर-पाठः (TS), *MS*-16, *TB*-8, *SB-K*-3, *VS-K*-3)
+- ईर्म-अ᳓न्तासः (*RV*-1, *TS*-1, *VS-M*-1)
 - सि᳓लिकमध्यमास् (*MW*, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1)
 - स᳓म्
 - शू᳓रणासः

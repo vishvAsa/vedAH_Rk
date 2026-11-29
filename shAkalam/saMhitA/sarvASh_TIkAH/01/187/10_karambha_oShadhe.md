@@ -81,22 +81,6 @@ vā́tāpe ← vātāpi- (nominal stem)
 वाता॑पे । पीवः॑ । इत् । भ॒व॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-1.187.10)
-
-- करम्भः᳓
-- आषधे (मूल-पाठः)
-- भव
-- पी᳓वः
-- वृक्कः᳓
-- उदारथिः᳓
-- वा᳓तापे
-- पी᳓वः
-- इ᳓त्
-- भव
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *karambha* ← *karambhaḥ* ← *karambha*

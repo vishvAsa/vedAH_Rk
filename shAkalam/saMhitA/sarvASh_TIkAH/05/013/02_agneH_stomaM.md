@@ -75,20 +75,6 @@ draviṇasyávaḥ ← draviṇasyú- (nominal stem)
 दे॒वस्य॑ । द्र॒वि॒ण॒स्यवः॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-5.13.2)
-
-- अग्नेः᳓
-- स्तो᳓मम्
-- मनामहे
-- सिध्र᳓म्
-- अद्य᳓
-- दि᳓वस्पृशः (अनाम्नातम् (अनुमानम्))
-- देव᳓स्य
-- द्रविणस्य᳓वः
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *agne* ← *agni*

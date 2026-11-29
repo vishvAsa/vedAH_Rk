@@ -100,22 +100,6 @@ yajñávāhase ← yajñavāhas- (nominal stem)
 सुऽमि॑ती । मी॒यमा॑नः । वर्चः॑ । धाः॒ । य॒ज्ञऽवा॑हसे ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-3.8.3)
-
-- उ᳓ञ्श्रयस्व (मूल-पाठः)
-- वनस्पते
-- व᳓र्ष्मन्
-- पृथिव्याः᳓
-- अ᳓धि
-- सु᳓-मिती (*RV*-1)
-- मीय᳓मानः
-- व᳓र्चः
-- धाः
-- यज्ञ᳓-वाहसे
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *uc* ← *ud*

@@ -81,22 +81,6 @@ sū́ryam ← sū́rya- (nominal stem)
 ज्योक् । च॒ । सूर्य॑म् । दृ॒शे ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
-
-(Non-differing pada-s from the almost identical RV-10.9.7)
-
-- आ᳓पः
-- पृणीत᳓
-- भेषज᳓म्
-- व᳓रूथम्
-- तन्वे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- म᳓म
-- ज्यो᳓क्
-- च
-- सू᳓र्य (*MS*-6, *TS*-1, *RV*-1, *TB*-1, *TK*-7, *AV*-10, *SB-M*-1, *SB-K*-2, *VS-M*-22, *VS-K*-1)
-- हशे᳓ (मूल-पाठः)
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *āpaḥ* ← *ap*
