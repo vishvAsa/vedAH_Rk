@@ -82,11 +82,6 @@ tarema ← √tr̥̄- 1 (root)
 अति॑ । द्वेषां॑सि । त॒रे॒म॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-अ᳓ग्ने । शके᳓म । ते । वय᳓म् । य᳓मम् । देव᳓स्य । वाजि᳓नः । अ᳓ति । द्वे᳓षांसि । तरेम ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *agne* ← *agni*

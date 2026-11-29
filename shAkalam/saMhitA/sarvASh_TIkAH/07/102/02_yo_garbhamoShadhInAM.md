@@ -76,11 +76,6 @@ puruṣī́ṇām ← puruṣī́- (nominal stem)
 प॒र्जन्यः॑ । पु॒रु॒षीणा॑म् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-यः᳓ । ग᳓र्भम् । ओ᳓षधीनाम् । ग᳓वाम् । कृणो᳓ति । अ᳓र्वताम् । पर्ज᳓न्यः । पुरुषी᳓णाम् ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *yo* ← *yaḥ* ← *yad*

@@ -82,11 +82,6 @@ yát ← yá- (pronoun)
 यत् । सी॒म् । उ॒प॒ऽह्व॒रे । वि॒दत् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-इ᳓न्द्राय । गा᳓वः । आ-शि᳓रम् । दुदुह्रे᳓ । वज्रि᳓णे । म᳓धु । य᳓त् । सीमुपह्वरे᳓ । विद᳓त् ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *indrāya* ← *indra*

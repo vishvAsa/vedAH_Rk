@@ -76,11 +76,6 @@ tám ← sá- ~ tá- (pronoun)
 शो॒चिःऽके॑शः । तम् । ई॒म॒हे॒ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-सम्-इध्य᳓मानः । अध्वरे᳓ । अग्निः᳓ । पावकः᳓ । ई᳓ड्यः । शोचिः᳓-केशः । त᳓म् । ईमहे ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *samidhyamāno* ← *samidhyamānaḥ* ← *samindh* ← *√indh*

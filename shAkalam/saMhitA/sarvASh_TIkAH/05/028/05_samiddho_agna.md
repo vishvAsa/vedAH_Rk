@@ -82,11 +82,6 @@ tvám ← tvám (pronoun)
 त्वम् । हि । ह॒व्य॒ऽवाट् । असि॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-स᳓म्-इद्धः । अग्ने । आ-हुत । देवा᳓न् । यक्षि । स्वध्वर । त्व᳓म् । हि᳓ । हव्य-वा᳓ट् । अ᳓सि ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *samiddho* ← *samiddhaḥ* ← *samindh* ← *√indh*
