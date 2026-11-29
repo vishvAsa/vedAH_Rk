@@ -91,7 +91,7 @@ várdha ← √vr̥dh- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-2.6.11)
 
 - अन्य᳓म्
 - अस्म᳓त्

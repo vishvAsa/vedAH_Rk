@@ -133,7 +133,7 @@ yát ← yá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.7)
 
 - ईर्म-अ᳓न्तासः (*RV*-1, *TS*-1, *VS-M*-1)
 - सि᳓लिकमध्यमास् (*MW*, *TS*-0/1, *RV*-0/1, *VS-M*-0/1, *VS-K*-0/1)

@@ -142,7 +142,7 @@ dyā́m ← dyú- ~ div- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-12.24)
 
 - उशि᳓क्
 - पावकः᳓

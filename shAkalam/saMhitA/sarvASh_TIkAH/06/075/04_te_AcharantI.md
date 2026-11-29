@@ -156,7 +156,7 @@ viṣphurántī ← √sphr̥̄- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.6)
 
 - ते᳓ (*TS*-451/4763, *RV*-282/3136, *TB*-196/2709, *TK*-12/363, *AV*-224/3165, *SB-M*-1028/20457, *SB-K*-914/20018, *VS-M*-118/768, *VS-K*-88/624, *KS*-91/1225)
 - आ-च᳓रन्ती
@@ -180,7 +180,7 @@ viṣphurántī ← √sphr̥̄- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.6)
 
 - ते᳓ (*TS*-451/4765, *RV*-282/3136, *TB*-190/2598, *TK*-12/357, *AV*-224/3165, *SB-M*-1028/20461, *SB-K*-946/20301, *VS-M*-118/780, *VS-K*-91/650, *KS*-75/996, *MS*-357/5417)
 - आ-च᳓रन्ती

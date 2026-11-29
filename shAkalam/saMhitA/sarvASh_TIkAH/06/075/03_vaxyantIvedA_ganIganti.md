@@ -159,7 +159,7 @@ sámane ← sámana- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.6.6)
 
 - वक्ष्य᳓न्ती
 - इव

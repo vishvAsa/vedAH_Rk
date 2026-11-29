@@ -131,7 +131,7 @@ rákṣa ← √rakṣⁱ- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.47)
 
 - ब्रा᳓ह्मणासः
 - पि᳓तरः

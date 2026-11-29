@@ -136,7 +136,7 @@ vāmájātāḥ ← vāmájāta- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-12.108)
 
 - ऊ᳓र्जः
 - नपात्
@@ -156,7 +156,7 @@ vāmájātāḥ ← vāmájāta- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-12.108)
 
 - ऊ᳓र्जः
 - नपात्

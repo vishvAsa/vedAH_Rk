@@ -138,7 +138,7 @@ sá ← sá- ~ tá- (pronoun)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical TS)
+(Non-differing pada-s from the almost identical TS-4.2.6)
 
 - अव-प᳓तन्तीः (*TS*-1, *RV*-1, *VS-M*-1, *KS*-1)
 - अवदन्

@@ -142,7 +142,7 @@ tváṣṭā ← tváṣṭar- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-25.26)
 
 - एषः᳓
 - च्छा᳓गः

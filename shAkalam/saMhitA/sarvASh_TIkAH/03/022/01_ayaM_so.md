@@ -134,7 +134,7 @@ stūyase ← √stu- (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-12.47)
 
 - अय᳓म्
 - सः᳓

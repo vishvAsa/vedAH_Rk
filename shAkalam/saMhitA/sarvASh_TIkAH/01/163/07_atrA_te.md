@@ -151,7 +151,7 @@ grásiṣṭhaḥ ← grásiṣṭha- (nominal stem)
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
 
-(Non-differing pada-s from the almost identical VS-M)
+(Non-differing pada-s from the almost identical VS-M-29.18)
 
 - अ᳓त्रा (*MS*-1/61, *TS*-3/23, *RV*-0/121, *TB*-0/48, *TK*-0/12, *AV*-0/57, *SB-M*-1/500, *SB-K*-4/444, *VS-M*-0/18, *VS-K*-1/18)
 - ते
