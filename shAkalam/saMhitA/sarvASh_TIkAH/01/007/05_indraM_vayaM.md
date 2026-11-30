@@ -216,6 +216,13 @@ In mighty battle we invoke Indra, Indra in lesser fight,
 Indra rufen wir im großen Kampf, Indra im kleinen zum Bundesgenossen in der Feindeschlacht den Keulenträger.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra in the great contest,  
+Indra in the small do we invoke,  
+as an ally against the foes, the wielder of the vajra.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Im grossen Kampfe rufen wir den Indra und im kleinen auch, den Freund, der auf die Feinde blitzt.

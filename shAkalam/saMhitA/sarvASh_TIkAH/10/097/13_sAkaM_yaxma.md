@@ -89,6 +89,12 @@ sākám ← sākám (invariable)
 साक वा᳓तस्य ध्रा᳓ज्या साकं᳓ नश्य निहा᳓कया
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+सा॒कय्ँय॑क्ष्म॒ प्र प॑त श्ये॒नेन॑ किकिदी॒विना॑ ।  
+सा॒कव्ँवात॑स्य॒ ध्राज्या॑ सा॒कन्न॑श्य नि॒हाक॑या ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सा॒कम् । य॒क्ष्म॒ । प्र । प॒त॒ । चाषे॑ण । कि॒कि॒दी॒विना॑ ।  
@@ -121,6 +127,11 @@ sākám ← sākám (invariable)
 - साक᳓म्
 - नश्य
 - नि-हा᳓कया
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+सा॒कम् । य॒क्ष्म॒ । प्रेति॑ । प॒त॒ । श्ये॒नेन॑ । कि॒कि॒दी॒विना॑ ॥ सा॒कम् । वात॑स्य । ध्राज्या॑ । सा॒कम् । न॒श्य॒ । नि॒हाक॒येति॑ नि-हाक॑या ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -274,6 +285,14 @@ _________
 - **[234_8]** D साकत्रास्य
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+श्लेष्मावरुद्धकण्ठजन्यध्वनेरनुकरणार्थोऽयं किकिशब्दस्तेन किकिना ध्वनिविशेषेण दीव्यति व्यवहरतीति रोगविशेषः किकिदीविः ।   
+स च श्लेष्म-जन्यः श्येनवत् तीव्रतरत्वात् पित्तजान्यो रोगः श्येनः ।   
+हे यक्ष्म राजयक्ष्मादिरोग त्वं पित्त-जन्येन श्लेष्मजन्येन च रोगेण साकं प्रपत प्रकर्षेज नष्टो भव ।   
+तथा यया पीडया निह-तोऽस्मि हा कष्टमिति शब्दं करोमि सा निहाका तया सह नष्टो भव ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 कैसे-कैसे रोगों को नष्ट करें, इस विषय का उपदेश अगले मन्त्र में किया है ॥
@@ -343,6 +362,14 @@ Together with the rush of the wind, perish together with the whirlwind!
 <details><summary>Geldner</summary>
 
 Fliege fort, Schwindsucht, zugleich mit dem Holzhäher, dem Holzschreier; mit des Windes Sausen verschwinde, zusammen mit dem Regenschauer!
+</details>
+
+<details><summary>Keith</summary>
+
+O disease, do thou fly forth  
+With the eagle, the blue jay (kikidivi)  
+With the rush of the wind,  
+With the whirlwind do thou disappear.
 </details>
 
 <details><summary>Grassmann</summary>

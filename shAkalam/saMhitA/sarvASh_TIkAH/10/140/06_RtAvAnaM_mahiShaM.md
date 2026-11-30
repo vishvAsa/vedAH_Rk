@@ -98,6 +98,12 @@ yugā́ ← yugá- (nominal stem)
 श्रु᳓त्कर्णँ सप्र᳓थस्तमं त्वा गिरा᳓ दै᳓वं मा᳓नुषा युजा᳓
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+ऋ॒तावा॑नम्महि॒षव्ँवि॒श्वच॑र्षणिम॒ग्निँ सु॒म्नाय॑ दधिरे पु॒रो जनाः॑ ।  
+श्रुत्क॑र्णँ स॒प्रथ॑स्तमन्त्वा गि॒रा दैव्य॒म्मानु॑षा यु॒गा ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 ऋ॒तऽवा॑नम् । म॒हि॒षम् । वि॒श्वऽद॑र्शतम् । अ॒ग्निम् । सु॒म्नाय॑ । द॒धि॒रे॒ । पु॒रः । जनाः॑ ।  
@@ -133,6 +139,11 @@ yugā́ ← yugá- (nominal stem)
 - दै᳓वम् (*AV*-1/5, *SB-M*-30/57, *SB-K*-27/50, *VS-M*-1/2, *VS-K*-1/2)
 - मा᳓नुषा
 - युजा᳓ (*TS*-2/3, *RV*-33/38, *TB*-1/2, *AV*-13/17, *SB-M*-0/2, *VS-M*-1/2, *VS-K*-1/2, *KS*-4)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+ऋ॒तावा॑न॒मित्यृ॒त-वा॒न॒म् । म॒हि॒षम् । वि॒श्वच॑र्षणि॒मिति॑ वि॒श्व-च॒र्ष॒णि॒म् । अ॒ग्निम् । सु॒म्नाय॑ । द॒धि॒रे॒ । पु॒रः । जनाः॑ ॥ श्रुत्क॑र्ण॒मिति॒ श्रुत्-क॒र्ण॒म् । स॒प्रथ॑स्तम॒मिति॑ स॒प्रथः॑-त॒म॒म् । त्वा॒ । गि॒रा । दैव्य॑म् । मानु॑षा । यु॒गा ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -312,6 +323,11 @@ _________
 'सप्रथस्तमम् । प्रथ प्रख्यापने । प्रथनं प्रथः, तेन सह वर्तमानः सप्रथाः । तेषु श्रेष्ठः सप्रथस्तमः । तं सप्रथस्तमं सर्वतः पृथुत्तमं तिर्यग् ऊर्ध्वम् अधश् चानवच्छिन्न-गति-विज्ञानं 'दैव्यम् । स्वार्थे ण्यत् । देवं त्वां गिरा स्तुति-लक्षणया । वाचा वाक्येन मानुषा युगा मनुष्य-मान-परिमितैः मानुषैः युगा युगैः कालावयवैः निमित्त-भूतैः सायं-प्रातर् [[दर्श-पूर्णाम् आसादिभिः|दर्श-पूर्णमासादिभिः]] त्वाम् आह्वयामीति शेषः ॥ १० ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+मानुषा जना मुष्यजातियुक्ता जन्तव ऋत्विग्यजमानाः पुरः पूर्वस्मिन्काले युगा गिरा योग्यया स्तुतिरूपया वाचा सुम्राय सुखार्थमग्निमत्र दधिरे स्था-पितवन्तः ।   कीदृशमग्निम ।   ऋतावानं सत्यवन्तं, महिषं महान्तं, विश्व(श्वे)चर्पणयो मनुष्याः परिचारकत्वेन यस्य सन्ति सोऽयं विश्वचर्षणिः (तं), श्रुत्कर्णं शृण्वत्कर्णं, यद्विज्ञाप्यते तत्सद्य एव कर्णेन श्रुत्वा संपादयतीत्यर्थः ।   सप्रथस्तममतिशयेन प्रथासहितं कीर्तिमन्तम् ।   तादृशं त्वामग्निं दैव्यं देवेभ्यो हितं दधिर इत्यन्वयः अथ
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 मनुष्यों को किनका अनुकरण करना चाहिये, यह विषय अगले मन्त्र में कहा है ॥
@@ -376,6 +392,13 @@ listening with his ears, most far-reaching, to you, the divine, mortals [call] w
 <details><summary>Geldner</summary>
 
 Den gesetzestreuen allsichtbaren Büffel, den Agni haben die Leute an die Spitze gestellt, um seine Gunst zu gewinnen, dich mit den hörenden Ohren, den Verbreitetsten, Göttlichen die menschlichen Geschlechter unter Lobesrede.
+</details>
+
+<details><summary>Keith</summary>
+
+The righteous, the bull, common to all men,  
+Agni, men place before them for favour,  
+Thee with their speech, that art ready to hear and most extending, The divine, the generations of men.
 </details>
 
 <details><summary>Grassmann</summary>

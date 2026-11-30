@@ -327,6 +327,15 @@ praised, urge (*cud*) hitherward bestowal (*rā́dhas*).
 ### Notes
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra is king of the moving world, of the peoples,  
+of whatever of varied form is upon the earth.  
+From that let him give riches to the worshiper;  
+praised, let him impel treasure toward us.  
+Praise him, whose might is overpowering,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der Menschen, des Lebend'gen Fürst ist Indra, des vielgestalt'gen auf der Erde Boden; Von dort her schenke Güter er dem Frommen und schaffe Reichthum her, der hochgelobte.

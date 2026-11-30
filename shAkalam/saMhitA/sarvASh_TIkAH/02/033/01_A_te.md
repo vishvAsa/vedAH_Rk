@@ -301,6 +301,12 @@ Let thy goodwill, O father of the Maruts, Light on us: part us not from Sūrya's
 Deine Huld soll kommen, du Vater der Marut, verwehr uns nicht den Anblick der Sonne ! Es möge unser Kriegsmann zu Roß verschont bleiben. Wir möchten uns durch deine Kinder fortpflanzen, o Rudra.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May your favor come, O father of the Maruts!  
+Do not separate us from the sight of the sun!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Es nahe deine Huld, o Marut-Vater, nicht halte fern uns von der Sonne Anblick; Der Held sei huldreich unsern schnellen Rossen, lass fort uns leben, Rudra, in den Kindern.

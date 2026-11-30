@@ -269,6 +269,16 @@ Whoso with oil and poured oblation honours, with God-devoted heart, Agni and Som
 Wer Agni und Soma mit Opfer ehrt, wer mit gottgerichtetem Denken, wer mit Schmalz, dessen Dienst nehmet beide in Obhut; schützet ihn vor Not, gewähret dem Clane, dem Volk euren mächtigen Schutz!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni and Soma, whoever would serve with oblation,  
+with mind turned toward the gods, who \[serves\] with clarified butter,  
+protect his ordinance, protect \[him\] from distress!
+
+Grant great protection to the settlement, to the people!  
+O Agni and Soma, whoever \[offers\] an oblation,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wer euch mit Trank, o Agni-Soma, ehret, mit gottergebnem Herzen, wer mit Butter, Ja, dessen Werk beschirmt ihr, schützt ihn vor Gefahr, dem Haus, den Leuten reichet grossen Schutz ihr dar.

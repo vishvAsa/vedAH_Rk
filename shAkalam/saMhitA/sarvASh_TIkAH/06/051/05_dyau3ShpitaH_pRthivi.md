@@ -280,6 +280,16 @@ O Heaven our Father, Earth our guileless Mother, O Brother Agni, and ye Vasus, b
 Vater Himmel, truglose Mutter Erde, Bruder Agni, ihr Götter, seid uns gnädig! Ihr Aditya´s alle und Aditi im Bunde, gewähret uns ausgedehnten Schutz!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Father Heaven, O Mother Earth, who do not deceive,  
+O brother Agni, O Vasus, be gracious to us!  
+All you Ādityas, harmonious with Aditi,  
+extend abundant protection to us!  
+O all-gods, hear this call of mine,  
+you who are in the midspace and you who abide in heaven,
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Vater Himmel, treue Mutter Erde, o Bruder Agni, seid uns hold, ihr guten, Aditja's ihr und Aditi vereinigt, o reichet alle ausgedehnten Schutz uns.

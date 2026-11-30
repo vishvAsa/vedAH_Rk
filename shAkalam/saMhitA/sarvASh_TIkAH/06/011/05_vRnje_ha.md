@@ -291,6 +291,14 @@ When I with reverence clip the grass for Agni, when the trimmed ladle, fullof oi
 Sobald das Barhis unter Verneigung um Agni gelegt wird, ward ihm der schmalzhaltige Löffel und das Loblied dargeboten. Sein Sitz ist auf dem Boden der Erde angebracht, das Opfer beruht auf ihm wie das Augenlicht auf der Sonne.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+I prepare the oblation with reverence, the sacrificial grass for Agni;  
+the ladle containing clarified butter, well fashioned, has been extended;  
+the seat has been fixed firmly on the seat of the earth;  
+the sacrifice has been set up, like the eye in the sun.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Da Streu dem Agni demuthsvoll geschmückt ist, gereicht der reine buttervolle Löffel, So funkelt hell sein Sitz am Platz der Erde; es zielt sein Opfer wie das Aug' zur Sonne.

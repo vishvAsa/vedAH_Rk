@@ -101,6 +101,14 @@ vásudhitim ← vásudhiti- (nominal stem)
 अध॑ वा॒युं नि॒युतः॑ सश्चत॒ स्वा उ॒त श्वे॒तं वसु॑धितिं निरे॒के ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+रा॒येऽनु यञ्ज॒ज्ञतू॒ रोद॑सी उ॒भे ।  
+रा॒ये दे॒वी धि॒षणा॑ धाति दे॒वम् ।   
+अधा॑ वा॒युन्नि॒युत॑स्सश्चत॒ स्वाः ।  
+उ॒त श्वे॒तव्ँवसु॑धितिन्निरे॒के ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 रा॒ये । नु । यम् । ज॒ज्ञतुः॑ । रोद॑सी॒ इति॑ । इ॒मे इति॑ । रा॒ये । दे॒वी । धि॒षणा॑ । धा॒ति॒ । दे॒वम् ।  
@@ -115,6 +123,11 @@ vásudhitim ← vásudhiti- (nominal stem)
 <details><summary>पदपाठः - काण्वः</summary>
 
 रा॒ये। नु। यम्। ज॒ज्ञतुः॑। रोद॑सी॒ इति॒ रोद॑सी। इ॒मे इती॒मे। रा॒ये। दे॒वी। धि॒षणा॑। धा॒ति॒। दे॒वम्। अध॑। वा॒युम्। नि॒युत॒ इति॑ नि॒ऽयुतः॑। स॒श्च॒त॒। स्वाः। उ॒त। श्वे॒तम्। वसु॑धिति॒मिति॒ वसु॑ऽधितिम्। नि॒रे॒के। २।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+राये᳓ । अनु᳓ । य᳓म् । जज्ञ᳓तू । रो᳓दसी । उभे᳓ । राये᳓ । देवी᳓ । धिष᳓णा । धाति । देव᳓म् । अ᳓धाः । वायु᳓म् । नि । यु᳓तः । सश्चत । स्वाः᳓ । उत᳓ । श्वेत᳓म् । व᳓सु-धितिम् । निरेके᳓ ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -357,6 +370,11 @@ _________
 मेघादि-द्वारा धनस्य धारयितारम् ॥२॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+रोदसी द्यावापृथिव्यावुभे रायेऽनु धनार्थमेव यं वायुं जज्ञतुः उत्पादितवत्यौ । यजमानानां धिषणा बुद्धिः देवी विद्योतमाना सती वायुं देवं धाति धारयति निरन्तरं ध्यायतीत्यर्थः । अधा आरब्धयागे तं वायुं स्वा नियुतः स्वकीया वडवाः सश्चत सेवन्ते । उत अपिच रेको रिक्तत्वं तद्रहितं कर्म निरेकं, तादृशे सर्वसाधनसंपूर्णे कर्मणि वसुधितिं हविर्लक्षणस्य वसुनो धारकं श्वेतं पशुमपि निभृतः सश्चतेत्वन्वयः ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 फिर मनुष्यों को क्या करना चाहिये, इस विषय को अगले मन्त्र में कहा है ॥
@@ -434,6 +452,15 @@ The God whom both these worlds brought forth for riches, whom heavenly Dhisana f
 <details><summary>Geldner</summary>
 
 Den diese beiden Welten zum Reichtum erzeugt haben, diesen Gott bestimmt die Göttin Dhisana zum Reichtum. Darum begleiten den Vayu seine Niyut-Gespanne, seine Gaben, und zwar ausschließlich, den weißen Schatzhalter.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+for wealth the divine Dhiṣaṇā establishes the god;  
+then his own teams attend upon Vāyu,  
+and upon the white vessel of treasures in seclusion.  
+\[The hymns\] "O Vāyu, \[come\] hither", "Forward with those \[teams\]",  
+and "Forward toward Vāyu the lofty prayer..."
 </details>
 
 <details><summary>Grassmann</summary>

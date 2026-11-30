@@ -308,6 +308,11 @@ So brown-hued, mighty Rudra, widely famous, Here to our invocations be attentive
 So sei es, du rotbrauner, staunenerregender Bulle, daß du weder zürnest noch tötest, o Gott. Sei hier, o Rudra, ein Ruferhörer ! Wir möchten das große Wort führen als die Meister in der weisen Rede.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May our hero hold his own upon his steed!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als solcher dich, o brauner Stier, erweisend, der nicht, o Gott, du zürnest, noch vertilgest, Sei unsres Rufs Erhörer hier, o Rudra; lasst laut im Chore bei dem Fest uns singen.

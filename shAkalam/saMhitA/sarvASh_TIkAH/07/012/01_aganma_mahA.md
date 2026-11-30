@@ -89,10 +89,47 @@ viśvátas ← viśvátas (invariable)
 चि॒त्रभा॑नुं॒ रोद॑सी अ॒न्तरु॒र्वी स्वा॑हुतं वि॒श्वतः॑ प्र॒त्यञ्च॑म् ॥
 </details>
 
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+अ᳓गन्म महा᳓ न᳓मसा य᳓विष्ठँ यो᳓ दीदा᳓य स᳓मिद्धः स्वे᳓ दुरोणे᳓  
+चित्र᳓भानुँ रो᳓दसी अन्त᳓र् उर्वी᳓ स्वा᳙हुतँ विश्व᳓तः प्रत्य᳓ञ्चम्  
+अय᳓म् इह᳓
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+अ᳓गन्म महो᳓ न᳓मसा य᳓विष्ठं यो᳓ दीदा᳓य स᳓मिद्धस्स्वे᳓ दुरोणे᳓।  
+चित्र᳓भानुं रो᳓दसी अन्त᳓रुर्वी᳓ स्वा᳙हुतं विश्व᳓तः प्रत्य᳓ञ्चम्
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अग॑न्म । म॒हा । नम॑सा । यवि॑ष्ठम् । यः । दी॒दाय॑ । सम्ऽइ॑द्धः । स्वे । दु॒रो॒णे ।  
 चि॒त्रऽभा॑नुम् । रोद॑सी॒ इति॑ । अ॒न्तः । उ॒र्वी इति॑ । सुऽआ॑हुतम् । वि॒श्वतः॑ । प्र॒त्यञ्च॑म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-7.12.1)
+
+- अ᳓गन्म
+- महा᳓
+- न᳓मसा
+- य᳓विष्ठम्
+- यः᳓
+- दीदा᳓य
+- स᳓म्-इद्धः
+- स्वे᳓
+- दुरोणे᳓
+- चित्र᳓-भानुम्
+- रो᳓दसी (*TS*-14/18, *RV*-186/207, *TB*-6, *TK*-1, *AV*-28, *SB-M*-8/9, *SB-K*-8/9, *VS-M*-13/15, *VS-K*-13/16, *KS*-11/12)
+- अन्तः᳓
+- उर्वी᳓ (*TS*-3, *RV*-28/42, *TB*-3/4, *TK*-1, *AV*-6/19, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1, *KS*-2/3)
+- स्वा᳙हुतम् (*TK*-1, *KS*-1)
+- विश्व᳓तः
+- प्रत्य᳓ञ्चम्
+- अय᳓म् (*TS*-92/965, *RV*-238/1247, *TB*-55/567, *TK*-6/57, *AV*-184/1259, *SB-M*-961/5239, *SB-K*-990/5549, *VS-M*-74/313, *VS-K*-65/289, *KS*-45/319)
+- इह᳓ (*TS*-100, *RV*-277, *TB*-57, *TK*-1, *AV*-262, *SB-M*-168, *SB-K*-166, *VS-M*-89, *VS-K*-83, *KS*-43)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -223,6 +260,19 @@ _________
 **यः** अग्निः **स्वे** **दुरोणे** स्वे स्थान आहवनीये **समिद्धः** काष्ठैः समिद्धः सन् **दीदाय** दीप्यते तमिमं **यविष्ठं** युवतमम् **उर्वी** विस्तीर्णयोः **रोदसी** रोदस्योः द्यावापृथिव्योः **अन्तः** मध्ये अन्तरिक्षे **चित्रभानुं** चित्रज्वालं **स्वाहुतं** सुष्ठु आहुतिभिर्हुतं सन्तं **विश्वतः** सर्वतः **प्रत्यञ्च** प्रतिगच्छन्तमग्निं **महा** महता **नमसा** नमस्कारेण **अगन्म** वयमुपगच्छाम ॥
 </details>
 
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[595_6]** So die Mss.; dagegen RV 7, 12, 1 महा᳓; desgl. MS 2, 13, 5; TBr. 3, 11, 6, 3. (Thus the mss.; on the other hand RV 7, 12, 1 महा᳓; likewise MS 2, 13, 5; TBr. 3, 11, 6, 3.)
+
+- **[595_7]** So T1; in Ch यविष्ठ; Brl य᳓विष्ठ्यं (Thus T1; in Ch यविष्ठ; Brl य᳓विष्ठ्यं)
+
+- **[595_8]** Ch चित्रं भानुँ
+
+- **[595_9]** Brl fol. 126 अन्त᳓रोर्वो᳓
+
+- **[595_10]** Accent in diesem Worte ergänzt; T1 und Brl स्वाहुतं ohne Accent. (Accent supplied in this word; T1 and Brl read स्वाहुतं without accent.)
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -246,6 +296,19 @@ WE with great reverence have approached The Youngest who hath shone forth well-k
 <details><summary>Geldner</summary>
 
 Wir sind mit großer Verbeugung zu dem Jüngsten getreten, der im eigenen Hause entzündet aufgeleuchtet ist; der zwischen den weiten Welthälften prächtig erglänzt, der nach allen Seiten sein Gesicht zukehrt, wenn er tüchtig mit Schmalz begossen ist.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+We have approached with great reverence the youngest [god], who has shone, kindled in his own house,  
+of wondrous light between the two broad worlds, well-sacrificed, facing every direction.  
+This [Agni] here [...].
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+We have approached with great reverence the youngest [god], who has shone brightly, kindled in his own home,  
+shining brightly between the broad heaven and earth, well-offered, turned toward all sides.
 </details>
 
 <details><summary>Grassmann</summary>

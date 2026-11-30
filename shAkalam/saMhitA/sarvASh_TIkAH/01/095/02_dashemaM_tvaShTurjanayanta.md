@@ -272,6 +272,14 @@ The ten unwearied 1 young women 2 have brought forth this widely-spread germ of 
 Zehn Finger erzeugten diesen Sprössling des Tvastri, die unermüdlichen Jungfrauen das Tragekind. Ihn, der ein scharfes Angesicht hat, bei den Menschen von selbst Ansehen genießt, den strahlenden führen sie herum.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+a foster-child;  
+sharp-faced, self-renowned among people,  
+shining brightly, they lead him round.  
+Becoming manifest, lovely among them, he grows,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zehn Jungfraun, nie ermattend, zeugten diesen, des Tvaschtar Spross, der weithin sich verbreitet; Sie führen ihn, dess Schneide scharf ist, rings um, ihn, der bei Menschen strahlt in eignem Glanze.

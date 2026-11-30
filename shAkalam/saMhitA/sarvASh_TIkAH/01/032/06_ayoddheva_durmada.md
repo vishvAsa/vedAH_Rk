@@ -300,6 +300,16 @@ He like a drunken coward challenged Indra, The headlong, many-crushing, mighty h
 Denn er hatte wie ein des Kämpfens Unkundiger in trunkenem Übermut den großen Helden, den Starkbedrängenden, Trestersomatrinkenden herausgefordert. Er hat den Anprall seiner Waffen nicht ausgehalten; der Nasenbrecher wurde zerschmettert, als er in Indra seinen Meister fand.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+For, intoxicated, he challenged \[Indra\] as if unable to fight,  
+to the great hero, the conqueror, the drinker of soma dregs.
+
+You did not survive the clash of his weapons;  
+shattering,  
+Indra's enemy was crushed.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Denn wie ein trunkner Feigling hatt' den Helden den tilgenden, gewalt'gen er gefordert, Er hielt nicht aus den Andrang seiner Hiebe, im Sturz zerbrach der Indrafeind die Klüfte.

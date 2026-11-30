@@ -322,6 +322,13 @@ O INDRA, for the strength that slays Vrtra and conquers in the fight,
 Indra! Wir bringen dich her zur Übermacht, die die Feinde erschlägt, und zum Sieg im Kampf.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+For might in Vṛtra-slaying,  
+and for conquering in battle,  
+we turn you hither, O Indra!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir wenden, Indra dich herbei zur Stärke, die den Vritra schlägt, Und zu der Feindbewältigung.

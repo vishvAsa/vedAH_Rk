@@ -290,6 +290,16 @@ Him who brake down the walls with deadly weapons, and gave the Mornings to anobl
 Der die Mauern weichen machte durch seine Waffen, der den Usas´ ihren rechtmäßigen Gatten gab, Agni, der Jüngste, machte durch seine Übermacht die Stämme des Nahus tributpflichtig, nachdem er sie niedergehalten hatte.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, near to you and from afar.  
+Attend to the favor of the best praiser;  
+lofty and great is your auspicious protection, O Agni.  
+He who subdued the ramparts with weapon-strokes,  
+who made the dawns the wives of the noble,  
+that young Agni, having confined the Nahuṣas,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Er, der mit Keulen niederschlug die Wälle, sich fest vermählte mit den Morgenröthen, Der niederhielt mit Kraft die Nachbarvölker und sie durch Siege zinsbar machte, Agni.

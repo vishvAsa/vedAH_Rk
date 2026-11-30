@@ -275,6 +275,15 @@ May this God Savitar, the Strong and Mighty, the Lord of precious wealth, vouchs
 Dieser mächtige Gott Savitri, der Güterherr, möge uns Güter anweisen. Sein Bildnis weithin entfaltend möge er uns nun die Menschenzehrung gönnen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May that god Savitṛ, the lord of goods,  
+impel wealth for us at his impelling.
+
+Spreading out broad brilliance,  
+he now bestows sustenance upon mortals.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Es schaffe nun Gott Savitar, der starke, uns Schätze her, der reiche Herr der Schätze, Der rings verbreitet seinen weiten Schimmer; er schenket jetzt uns was die Menschen nähret.

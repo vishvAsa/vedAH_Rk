@@ -300,6 +300,14 @@ O Brahmanaspati, be thou controller of this our hymn and prosper thou our childr
 O Brahmanaspati, sei du der Lenker dieses Liedes und erwecke Nachkommenschaft! Alles das ist löblich, was die Götter begünstigen. - Wir möchten das große Wort führen als Meister in weiser Rede.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Brahmaṇaspati, be the driver of this  
+well-spoken hymn, and quicken our lineage!  
+All that is auspicious which the gods favor:  
+may we, possessing good heroes, speak loudly at the assembly!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Gebetes Herr, sei dieses Liedes Lenker, und Kindeskinder mögest du uns schaffen; voll Heil ist alles, was die Götter segnen; lasst laut im Chore bei dem Fest uns singen.

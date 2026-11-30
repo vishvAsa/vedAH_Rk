@@ -214,6 +214,15 @@ _________
 42उदगादिति ॥ अयं आदित्यः विश्वेन सहसा बलेन सह उदगात् उदेति । किं कुर्वन्? मम द्विषन्तं शत्रुं रन्धयन् हिंसन् उदेति । रध हिंसायां, 'रधिजभोरचि' इति नुम् । यस्मात् अयं एवं कुर्वन् उदेति तस्मात् अस्य प्रसादात् अहं मो मैव द्विषतः रधं द्वेषम् । निग्रहक्लेशानुभवो नातःपरं मे भवितेति । उकारोऽवधारणे । रधेः पुषादित्वादङ् ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ पञ्चमम् आह —  
+उदगादयम् आदित्यः । विश्वेन सहसा सह । द्विषन्तं मम रन्धन् । मो अहं द्विषतो रवम्, इति ।  
+अयम् आदित्यो विश्वेन सहसा सर्वेणापि बलेन सहोदगाद्-उदयं प्राप्तवान् ।  
+किं कुर्वन् मम द्विषन्तं शत्रुं रन्धयन्-हिंसयन् ।  
+यस्मादयम् एवम् कुर्वन्-उदेति तस्मादस्य प्रसादाद्-अहं द्विषतः सकाशान्-मो रथम् मा एव हिंसां मामवानि ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -239,6 +248,14 @@ With all his conquering vigour this Aditya hath gone up on high,
 <details><summary>Geldner</summary>
 
 Dieser Aditya ist mit voller Macht aufgegangen und unterwirft mir den Feind; nicht möge ich dem Feind unterliegen.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Up has risen this Āditya  
+together with all victorious power,  
+subduing my hater;  
+may I not yield to the hater.
 </details>
 
 <details><summary>Grassmann</summary>

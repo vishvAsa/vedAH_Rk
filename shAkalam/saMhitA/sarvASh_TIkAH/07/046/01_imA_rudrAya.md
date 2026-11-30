@@ -269,6 +269,12 @@ To Rudra bring these songs, whose bow is firm and strong, the self-dependent God
 Dem Rudra mit festem Bogen und schnellem Pfeile bringet diese Lobrede dar, dem eigenmächtigen Gotte, dem unbezwungenen Bezwinger, dem Meister mit der spitzen Waffe: er soll uns erhören!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+These songs to Rudra of the firm bow,  
+of swift arrows, the self-ruling god,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dem Gott mit starkem Bogen, schnellen Pfeilen bringt, dem unumschränkten Herrscher Rudra dieses Lied, Dem unbesiegten Führer, der den Sieg gewinnt, und scharfe Waffen führt; er höre uns.

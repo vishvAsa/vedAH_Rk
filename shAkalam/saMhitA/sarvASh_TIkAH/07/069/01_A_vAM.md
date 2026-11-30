@@ -255,6 +255,15 @@ MAY your gold chariot, drawn by vigorous horses, come to us, blocking up the ear
 Euer Wagen, der beide Welten beengt, der goldene soll kommen mit den bullenhaften Rossen, schmalzspurig, glänzend durch die Radreifen, als Bringer der Labsale, reich an Siegesgewinn wie ein Fürst.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May your chariot, pressing on the two world-halves,
+
+golden, come with bull-strong horses,  
+whose path is clarified butter, shining with rims,  
+bearer of refreshments, lord of men, rich in prize-horses;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Mit starken Hengsten nahe euer Wagen, der goldne, der an Erd' und Himmel anstösst, Dess Schienen glänzen, dessen Spur von Fett trieft, der Labung fährt, an Speisen reich, o Fürsten.

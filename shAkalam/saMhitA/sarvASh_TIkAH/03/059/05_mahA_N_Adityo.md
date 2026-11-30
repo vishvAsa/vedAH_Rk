@@ -267,6 +267,14 @@ The great Āditya to be served with homage, Who stirs mankind, to singers most p
 Dem großen Aditisohn soll man mit Verneigung nahen. Er eint die Menschen, ist dem Sänger freundlich. Diesem hochgeschätzten Mitra opfert diese erwünschte Spende ins Feuer!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The great Āditya is to be approached with reverence,  
+who sets peoples in order, very gracious to the singer;  
+for him, most praiseworthy, offer into the fire  
+an agreeable oblation to Mitra!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ja, gross ist Mitra, demuthsvoll zu ehren, die Menschen eint er und ist hold dem Sänger; So giesst denn diesem herrlichsten Aditja das angenehme Opfer in das Feuer.

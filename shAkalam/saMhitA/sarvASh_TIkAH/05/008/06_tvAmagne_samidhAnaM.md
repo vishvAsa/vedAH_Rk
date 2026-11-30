@@ -246,6 +246,17 @@ _________
 हे अग्ने! त्वां समिधानं संदीप्यमानम् । 'बहुलं छन्दसि'इति शपो लुक् । हे 'यविष्ठ! युवतम! मिश्रयितृतम! वा हविषां देवैः । देवा द्युलोकनिवासिनः ऋत्विजो वा दूतं कार्याणां निर्वोढारं हव्यवाहं हविषो वोढारं चक्रिरे । उरुज्रयसं उरूणां महतामप्यभिभवितारं उरूणि वा ज्रयांसि अभिभवनानि यस्य । जृ अभिभवे, 'परादिश्छन्दसि' इत्युत्तरपदाद्युदात्तत्वम् । घृतयोनिं घृतयोनिकं उदकस्य कारणं वा त्वेषं दीप्यमानं, कदा आहुतं आहुत्याराधितं ईदृशं त्वां चक्षुर्दधिरे देवाः चक्षुस्स्थानीयं कृतवन्तः, क्व चोदयन्वति चोदकः विधिः तद्वति चोदिते कर्मणि । चोदयद्वतीति वक्तव्ये नकारश्छान्दसः, लुप्तायामपि वा विभक्तौ 'उगिदचाम्'इति सुप् प्रवर्तते । यद्वा - चोदयतेरौणादिकेऽप्रत्यये चोदयशब्दान्मतुपि नलोपे 'अनो नुट्'इति नुट् । यद्बा - पचाद्यजन्ताच्चोदयशब्दात् मतुपि नकारोपजनः । यद्वा - देवास्त्वां दूतं चक्रिरे चक्षुस्स्थानीयं दधिरे च, क्व उदयन्वति उदयवति फलवति कर्मणि । पर्वूवन्नकारोपजनः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+– यदुक्तं ब्राह्मणे — "जगतीभिर्वैश्यस्य" इति, तत्र प्रथममाह—  
+त्वामग्ने समिधानं यविष्ठ ।  
+देवा दूतं चक्रिरे हव्यवाहम् ।  
+उरुज्रयसं घृतयोनिमाहुतम् ।  
+त्वेषं चक्षुर्दधिरे चोदयन्वति, इति ।  
+हे यविष्ठ युवतमा समिध्यमानं सम्यक्प्रकाशमानं त्वां देवाः सर्वे हव्यवाहं हविषां वोढारं दूतं चक्रिरे ।  
+अत एवान्यत्राऽम्नातम् — "अग्निर्देवानां दूत आसीत्" इति ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -274,6 +285,13 @@ Thee, O Agni, when kindled, O youngest one, the gods have made their messenger a
 <details><summary>Geldner</summary>
 
 Dich, den Entzündeten, du jüngster Agni, haben die Götter zu ihrem Boten und Opferfahrer gemacht. Den Breitbahnigen, Schmalzgebetteten, mit Schmalz Begossenen haben sie zum funkelnden Auge, das die Gedanken weckt, gemacht.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Thee, Agni, offered unto with clarified butter from of old,  
+desiring favor, with good fuel they kindled;  
+he, grown great, sprinkled by the plants,
 </details>
 
 <details><summary>Grassmann</summary>

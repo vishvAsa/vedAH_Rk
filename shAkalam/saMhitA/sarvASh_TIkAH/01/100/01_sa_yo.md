@@ -276,6 +276,14 @@ MAY he who hath his home with strength, the Mighty, the King supreme of earth an
 Der Bulle, der mit Bullenkräften gepaart der Allkönig über den großen Himmel und die Erde ist, dem die Soldaten treu sind, der in den Schlachten zu rufende.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+He who is the bull, sharing a common dwelling with bull-like powers,  
+sovereign of great heaven and earth,  
+of true nature, to be invoked in battles—  
+may Indra, accompanied by the Maruts, be present for our aid.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Er, der ein Stier ist, reich an Stiereskräften des grossen Himmels und der Erde Allherr, Der wahrhaft tapfre, anzuflehn in Schlachten, er mög' uns helfen, Indra mit den Maruts.

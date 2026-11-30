@@ -302,6 +302,12 @@ When the bright ones 1 had done service 2 to thee, the bright one, Agni, with Gh
 Da dich, den Reinen, o Agni, die Reinen drei Herbste lang mit Schmalz ehrten, haben sie sich selbst den opferwürdigen Namen erworben und ihre Leiber vervollkommnet, ihr Edelgeborenen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the pure ones served you, the pure one, with clarified butter,  
+they took for themselves sacrificial names;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als Agni dich, den reinen, dann die reinen drei Herbste durch mit Opferbutter ehrten, Erlangten sie auch opferwerthe Namen, die edlen machten herrlich ihre Leiber.

@@ -241,6 +241,14 @@ Never does Araṇyānī hurt, Unless one goes too near to her; When she has eate
 Die Frau des Waldes tötet ja nicht, wenn nicht ein anderer nahe kommt. Man ißt süße Frucht und legt sich nach Wunsch nieder.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indeed the goddess of the forest does not slay,  
+unless someone else approaches \[to attack\];  
+having eaten of sweet fruit,  
+one lies down where one desires.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die Waldesfrau verletzet nie, wenn nicht ein andrer sie beschleicht; Wenn sie von süsser Frucht gezehrt, geht sie zur Ruh, wie ihr's beliebt.

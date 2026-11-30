@@ -263,6 +263,15 @@ NE'ER doth the man repent, who, seeking profit, bringeth his gift to the far-str
 Gewiß wird der auf Gewinn hoffende Sterbliche belohnt, der dem weitschreitenden Vishnu Opfer spendet, der ihn mit gesammeltem Geiste anbeten und einen solchen Mannhaften gewinnen möchte.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Now the mortal who will give  
+makes distribution to wide-striding Viṣṇu.
+
+Who shall sacrifice with devoted mind,  
+and seeks to win such a manly one:
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der Mann, der Gut begehrt, bereut es nimmer, wenn Vischnu, dem weitschreitenden, er huldigt, Und ihn verehrt mit achtendem Gemüthe, für sich gewinnend einen so gewalt'gen.

@@ -92,10 +92,21 @@ vīrā́n ← vīrá- (nominal stem)
 श॒तं व॒र्चिनः॑ स॒हस्रं॑ च सा॒कं ह॒थो अ॑प्र॒त्यसु॑रस्य वी॒रान् ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+इन्द्रा॑विष्णू दृँहि॒ताश्शम्ब॑रस्य॒ नव॒ पुरो॑ नव॒तिञ्च॑ श्ञथिष्टम् ।   
+श॒तव्ँव॒र्चिन॑स्स॒हस्र॑ञ्च सा॒कँ ह॒थो अ॑प्र॒त्यसु॑रस्य वी॒रान् ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑विष्णू॒ इति॑ । दृं॒हि॒ताः । शम्ब॑रस्य । नव॑ । पुरः॑ । न॒व॒तिम् । च॒ । श्न॒थि॒ष्ट॒म् ।  
 श॒तम् । व॒र्चिनः॑ । स॒हस्र॑म् । च॒ । सा॒कम् । ह॒थः । अ॒प्र॒ति । असु॑रस्य । वी॒रान् ॥
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+इन्द्रा॑विष्णू॒ इतीन्द्रा॑-वि॒ष्णू॒ । दृँ॒हि॒ताः । शम्ब॑रस्य । नव॑ । पुरः॑ । न॒व॒तिम् । च॒ । श्ञ॒थि॒ष्ट॒म्॒ ॥ श॒तम् । व॒र्चिनः॑ । स॒हस्र॑म् । च॒ । सा॒कम् । ह॒थः । अ॒प्र॒ति । असु॑रस्य । वी॒रान् ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -212,6 +223,11 @@ _________
 हे **इन्द्राविष्णू** **दृंहिताः** दृढीकृताः **नव** **नवतिं** **च** नवोत्तरनवतिसंख्याकाः **पुरः** पुराणि **शम्बरस्य** स्वभूतानि **श्नथिष्टम्** अहिंसिष्टम्। 'श्नथ हिंसायाम्। अपि च **शतं** **सहस्रं** **च** **वर्चिनः** **असुरस्य** **वीरान्** **अप्रति** प्रतिद्वन्द्विनो यथा न भवन्ति तथा **साकं** सह संघश एव **हथः** अहिंसिष्टम् । 'यो वर्चिनः शतमिन्द्रः सहस्रम् '। (ऋ. सं. २. १४. ६) इति हि निगमान्तरम् ॥
 </details>
 
+<details><summary>भट्टभास्कर-टीका</summary>
+
+हे इन्द्राविष्णू युवां शम्बरस्य असुरस्य नव नवतिं च पुरः नगरीः दृंहिताः दृढाः श्नथिष्टं नाशितवन्तौ । श्नथ हिंसायां, लुङि 'बहुलं छन्दसि' इत्यडभावः । किञ्च - तासु वर्चिनः दीप्तिशीलान् शतं सहस्रं च असुरस्य शम्बरस्य वीरान् प्रधानभूतान् साकं एकेन प्रहारेण हथः नाशितवन्तौ युवाम्, अप्रति अप्रतिपक्षौ यथा भवति तथा । 'नञ्सुभ्याम् इत्युत्तरपदान्तोदात्तत्वम् । एवं महाप्रभावौ युवां अस्मदभिप्रेतं साधयतमिति ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -247,6 +263,14 @@ Ye have destroyed, thou, Indra, and thou Visnu, Sambara's nine-and-ninety fenced
 <details><summary>Geldner</summary>
 
 Indra und Vishnu, ihr habt die neunundneunzig Burgen des Sambara eingestoßen. Die hundert und tausend Mannen des Zwingherren Varcin erschlaget ihr ohne Widerstand auf einmal.
+</details>
+
+<details><summary>Keith</summary>
+
+O Indra and Visnu, ye overthrew  
+The nine and ninety strong forts of Śambara;  
+Of Varcin, the Asura, a hundred and a thousand heroes  
+Do ye slay irresistibly.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -305,6 +305,14 @@ Worship at dawn and instigate the Asvins:nor is the worshipper at eve rejected.
 Opfert am Morgen, treibt die Asvin zur Eile - zur Abendzeit gelangt das Opfer nicht zu den Göttern, weil es da unwillkommen ist. Auch opfert ein anderer außer uns, wenn es Morgen geworden ist. Je früher der Opfernde daran ist, desto mehr gewinnt er.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Urge on the Aśvins!  
+In the evening there is no ungracious path to the gods;  
+and another beside us sacrifices, distinguished;  
+the earlier sacrificer is more winning.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Verehret früh, verherrlicht früh die Ritter; nicht opfert Abends man, das ist beliebt nicht; Auch ausser uns verehrt und spendet mancher; der früher opfert, der ist stets der lieb're.

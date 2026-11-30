@@ -241,6 +241,13 @@ May this same fire of mine surpass all others, this fire where offspring, vigoro
 Dieser Agni soll die anderen Agni´s übertreffen, bei dem ein sieghafter leiblicher Sohn mit starker Hand und die tausendfache Nahrung bringende Rede sich vereinigen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That Agni surpasses other fires,  
+where the swift offspring with strong hands,  
+the imperishable one of a thousand paths, unites.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die andern Feuer übertreff das Feuer, wo gabenreich der Stamm mit starken Händen Auf tausend Pfaden ew'ges Gut erreichet.

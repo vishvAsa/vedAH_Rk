@@ -252,6 +252,13 @@ Soma and Pusan, urge your chariot hither, the seven-wheeIed car that measures ou
 Soma und Pusan, den den Raum durchmessenden Wagen mit sieben Rädern, der nicht jeden befördert, der nach verschiedenen Richtungen fährt, mit dem bloßen Gedanken geschirrt wird, den treibet ihr Bullen an, der fünf Zügel hat.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Soma and Pūṣan, the measurers of space,  
+\[they drive\] the seven-wheeled chariot, not urged by all,  
+turning in all directions, harnessed by the mind;
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Soma, Puschan treibet her den Wagen, der siebenrädrig durch die Lüfte eilet, Und alldurchdringend rollt nach vielen Seiten, Gebet-geschirrt fünf Stränge hat, o Stiere.

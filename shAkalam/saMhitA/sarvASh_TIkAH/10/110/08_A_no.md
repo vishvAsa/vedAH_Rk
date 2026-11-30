@@ -252,6 +252,18 @@ _________
 9आ नो यज्ञमिति ॥ नः अस्माकं यज्ञं भारती आदित्यप्रभाभिमानिनी देवी तूयं क्षिप्रं एतु आगच्छतु । इडा च अग्निप्रभाभिमानिनी देवी तूयं क्षिप्रं एत्वित्येव । कीदृशी? इह अस्मित् यज्ञे मनुष्वत् मनुष्यवत् चेतयन्ती इदं मयाऽस्योपकर्तव्यमिति निपुणो मनुष्य इव जानाना । सरस्वती च देवी एत्वित्येव । एवं एताः तिस्रो देव्यः इदं स्योनं सुखं बर्हिः आस्तीर्णं आसादयन्तु आसीदन्तु । लोटि शपो लुक् । स्वपसः शोभनकर्माणः । 'सोर्मनसी' इत्युत्तरपदान्तोदात्तत्वम् ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+इडा॑ मनु॒ष्वदिह चेतय॑न्ती ।  
+तिस्रो दे॒वीर्बर्हिरेदं नन् ।  
+सर॑स्वती॒ स्व॒प॑सः सद॒न्तु स्यो॒नम्  
+इति ।  
+भारत्याख्या देवी नोऽस्मदीयं यज्ञं तूयं क्षिप्रमेत्वागच्छतु ।  
+इहास्मिन्कर्मणि मनुष्वच्चेतयन्ती यथा मनुष्यो मयाऽस्योपकर्तव्यमिति जानाति तद्वज्जानती इडाख्या देवी चाऽऽगच्छतु ।  
+तथा सरस्वती चाऽऽगच्छतु ।  
+एवमेतास्तिस्रो देव्यः स्वपसः शोभनकर्माणः स्योनं सुखकरमिदं बर्हिरिमं यज्ञमासदन्तु प्राप्नुवन्तु ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -275,6 +287,14 @@ Let Bharati come quickly to our worship, and Ila showing like a human being.
 <details><summary>Geldner</summary>
 
 Zu unserem Opfer soll eilig die Bharati kommen, Ila wie bei Manu hier belehrend; sie und Sarasvati, die drei kunstfertigen Göttinnen sollen sich auf dieses bequeme Barhis setzen!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+let Bhāratī come swiftly to our sacrifice,  
+\[and\] Iḍā making \[it\] conscious here in the manner of Manu;  
+let the three goddesses, the Sarasvatīs skilled in work,  
+sit upon this pleasant sacrificial grass.
 </details>
 
 <details><summary>Grassmann</summary>

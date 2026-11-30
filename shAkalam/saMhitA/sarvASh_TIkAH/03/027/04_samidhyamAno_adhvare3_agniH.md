@@ -189,6 +189,13 @@ Agni, inflamed at the sacrifice, the purifier who should be magnified, whose hai
 Bei der Opferhandlung entzündet ist der lautere Agni mit den Flammenhaaren anzurufen - an ihn wenden wir uns.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Being kindled at the sacrificial rite,  
+Agni, the purifier, worthy of worship,  
+with hair of flame, him we beseech.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der helle Agni wird entflammt, beim Opferfest des Preises werth, Den flammenhaar'gen flehn wir an.

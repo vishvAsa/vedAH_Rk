@@ -282,6 +282,15 @@ O Brahmanaspati, may we be evermore masters of wealth well-guided, full of vital
 O Brahmanaspati, wir wollen allezeit die Lenker eines leicht zu regierenden Besitzes sein. Häufe du uns Söhne auf Söhne, wenn du, durch Zauberwort mächtig, meinem Rufe nachkommst!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+whomever Brahmaṇaspati makes his ally.  
+O Brahmaṇaspati, may we always \[be masters\] of easy-to-control \[wealth\]—
+
+may we be the charioteers of the wealth of Vivasvant!  
+Unite us, as heroes among heroes,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Brihaspati, wir seien Wagenlenker stets des schöngelenkten Schatzes, der an Labung reich; O führe Helden uns auf Helden reichlich zu, wenn durch Gebet gebietend meinem Ruf du nahst.

@@ -307,6 +307,13 @@ Imploring favour from thee, O Agni, the worshipful (gods) have won glory in the 
 Indem sie von dir, Agni, sich die Gunst ausbitten, haben die Opferwürdigen im Himmel Ruhm erworben. Sie haben Nacht und Morgen, die ungleichen, geschaffen, die dunkle und die rötliche Farbe aneinander gefügt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the worshipful ones have established renown in heaven,  
+and have made Night and Dawn of different forms,  
+and have set together the black and the ruddy color.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von dir, o Agni, holden Sinn erbittend, erlangten Ruhm im Himmel die verehrten; Sie machten ungleichfarbig Nacht und Morgen, die rothe Farbe an die schwarze fügend.

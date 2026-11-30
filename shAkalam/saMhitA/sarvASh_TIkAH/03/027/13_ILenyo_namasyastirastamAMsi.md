@@ -235,6 +235,13 @@ He who should be magnified and adored, who is visible through the darkness, Agni
 Anzurufen, zu verehren, durch das Dunkel sichtbar, wird Agni, der Bulle entzündet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+great, heroic power, O Agni.  
+Worthy of worship, to be reverenced, shining  
+through the darknesses, lovely to behold.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der preisenswerth, verehrungswerth, hin durch das Dunkel sichtbar ist, Agni, der Stier, wird hell entflammt.

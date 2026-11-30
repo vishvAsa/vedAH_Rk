@@ -286,6 +286,14 @@ GLORIFY him whose might is all-surpassing, Indra the much-invoked who fights uni
 Ihn preise, der von überlegener Stärke, der unbesiegte Sieger, der der vielgerufene Indra ist. Den Unbezwungenen, Gewaltigen, Bezwingenden erbaue mit diesen Lobreden, den Bullen der Völker!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+who wins without being assailed, Indra, the much-invoked!  
+With these songs exalt the unconquerable, the fierce, the conquering bull of the peoples!  
+He who rules over solid, great wealth,  
+that Indra let us praise in the assemblies!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Indra preise, der von hoher Kraft ist, und ungefährdet siegreich, vielgerufen, Den unbesiegten Sieger, den gewalt'gen, mit diesen Liedern stärk den Herrn der Menschen.

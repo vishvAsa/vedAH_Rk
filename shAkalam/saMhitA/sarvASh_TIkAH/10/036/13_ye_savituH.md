@@ -271,6 +271,14 @@ All ye, the Gods whom Savitar the Father of truth, and Varuna and Mitra govern,
 Alle Götter, soweit sie unter dem Gebot des Savitri, dessen Anweisung erfüllt wird, unter dem Gebote von Mitra und Varuna stehen, bringet ihr uns das glückliche Los, das in Söhnen besteht, Lohn in Rindern und blinkendem Reichtum!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Those all-gods who are in the ordinance of Savitṛ of true impulsion,  
+of Mitra, and of Varuṇa,  
+do you place in us good fortune, possessions rich in heroes and cattle,  
+and diverse wealth!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihr Götter alle, die ihr in dem Gesetz des wahrhaft belebenden Savitar und des Mitra und Varuna wandert, gebt uns heldenreiches Glück, Besitz an Rindern und mannichfachen Reichthum.

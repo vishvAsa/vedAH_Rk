@@ -320,6 +320,12 @@ The Sun has yoked the seven bright daughters of the chariot;
 with them, self-yoked, he goes.
 </details>
 
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+cause heaven, ruddy and spotlessly clean, to rain!  
+He has yoked the seven gleaming \[mares\],
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die Sonn' hat sieben glänzende, des Wagens Töchter sich geschirrt, Mit selbst geschirrten fähret er.

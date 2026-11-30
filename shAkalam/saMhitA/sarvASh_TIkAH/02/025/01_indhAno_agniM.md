@@ -312,6 +312,15 @@ HE lighting up the flame shall conquer enemies: strong shall he be who offers pr
 Wer das Opferfeuer entzündet, wird die Neider überwinden. Wer den Göttern Erbauung schafft und Opfer spendet, wird die Übermacht haben. Der überdauert den Sohn von seinem Sohne, wen immer Brahmanaspati zu seinem Verbündeten macht.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+for heaven.  
+Like a great stream, he rushed apart with power;  
+kindling the fire, he will conquer those who attack;  
+having performed the sacred rite, he has prospered, he whose oblation is offered.  
+What is born leaps beyond what is born, he advances beyond:
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wer Agni zeugt, wird über Feinde siegreich sein, gedeihen, wer Gebete spricht und Opfer bringt; Und dessen Stamm wächst über andern Stamm hinaus, wen der Gebets Herr je sich zum Genossen macht.

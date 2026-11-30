@@ -269,6 +269,15 @@ FIRST worship those who come at early morning: let the Twain drink before the gi
 Opfert den Frühkommenden zuerst; sie sollen vor dem mißgünstigen Geier trinken, denn am Morgen empfangen die Asvin ihr Opfer. Die Seher preisen die Götter, denen der erste Opferanteil gebührt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Sacrifice ye first to the two that travel at dawn;  
+drink ye before the greedy ungenerous one;  
+for at dawn the Aśvins establish the sacrifice;  
+the poets, the early sharers, praise them.  
+Sacrifice at dawn!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Verehrt die ersten, die am Morgen kommen; sie mögen trinken vor dem gier'gen Dämon; Denn früh empfing das Ritterpaar das Opfer, und früh vertheilend singen Lob die Weisen.

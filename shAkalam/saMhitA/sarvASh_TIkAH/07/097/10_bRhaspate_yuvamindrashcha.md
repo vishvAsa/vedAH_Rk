@@ -324,6 +324,15 @@ Ye Twain are Lords of wealth in earth and heaven, thou, O Brhaspati, and thou, O
 Brihaspati und Indra, ihr beide gebietet über himmlisches und irdisches Gut. Bringet Reichtum dem Sänger, auch dem geringen!-Behütet ihr uns immerdar mit eurem Segen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Bṛhaspati, and you, Indra,  
+you two rule over wealth, celestial and terrestrial;  
+grant wealth to the praising singer!
+
+Do you always protect us with your blessings!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihr beide ja, Brihaspati und Indra, besitzt das Gut des Himmels und der Erde; dem Dichter, der euch preist, verleihet Reichthum. Ihr Götter, schützt uns stets mit eurem Segen.

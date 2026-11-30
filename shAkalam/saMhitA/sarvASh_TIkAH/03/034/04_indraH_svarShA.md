@@ -302,6 +302,15 @@ Indra, light-winner, days' Creator, conquered, victorious, hostile bands with th
 Indra, der Sonnengewinner, der die Tage schuf, der Überlegene gewann mit den Usij die Schlachten. Er ließ für Manu das Wahrzeichen der Tage aufleuchten; er fand das Licht zu großer Freude.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+placing vigorous strength in us, O Indra.  
+Indra, winning the sun, begetting the days,  
+conquered the battles with the zealous ones, being clad in glory.
+
+They caused the banner of days to shine forth for Manu;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die Tage zeugend und das Licht, besiegte die Feinde Indra hülfreich mit den Frommen, Entzündete dem Menschen Tageshellen und fand das Licht zu reichlichem Ergötzen.

@@ -239,6 +239,16 @@ _________
 हे ऽङ्गिरो ऽग्ने तं त्वा तादृशं देवानाम् आह्वातारं त्वां समिद्भिर् घृतेन च वर्धयामः। हे यविष्ठ्य युवतम बृहज्ज्वालाधिक्यं यथा भवति तथा शोच दीप्यस्व।
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अथ तृतीयमाह—  
+तं त्वा॑ समिद्भिरङ्गिरः ।  
+घृ॒तेन॑ वर्धयामसि ।  
+बृहच्छोंचा यविष्ठ्य, इति ।  
+हेऽङ्गिरोऽङ्गसौष्ठवयुक्त वह्ने तं तादृशं सर्वकर्मसु प्रसिद्धं त्वां समिद्भिर्घृतेन च वर्धयामसि वयं वर्धयामः ।  
+हे यविष्ठ्य युवतमाने बृहच्छांचा महत्त्रं यथा भवति तथा दीप्यस्व ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 मनुष्यों को उक्त अग्नि की नित्य वृद्धि करनी चाहिये, इस विषय का उपदेश अगले मन्त्र में किया है ॥
@@ -301,6 +311,21 @@ Thee, such, O Angiras, with brands and sacred oil we magnify, O very brilliant, 
 <details><summary>Geldner</summary>
 
 Wir machen dich groß, o Angiras, mit Brennhölzern, mit Schmalz. Flamme hoch, du Jüngster!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+enjoy my fuel-sticks.  
+Thee, Agni, with fuel, o Aṅgiras,  
+with clarified butter we magnify,  
+shine brightly, youngest one.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+sit down as Hotṛ upon the strew.  
+As such, O Aṅgiras, with firesticks  
+and with ghee we magnify you;
 </details>
 
 <details><summary>Grassmann</summary>

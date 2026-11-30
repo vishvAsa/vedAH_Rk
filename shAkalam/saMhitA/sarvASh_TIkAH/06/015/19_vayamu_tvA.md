@@ -281,6 +281,13 @@ O Agni, Lord and Master of men's homesteads, with kindled fuel we have made thee
 Wir haben dich, du Hausherr der Menschen, Agni, mach uns scharf mit schneidiger Kraft!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+have made you great with kindling wood;  
+unflagging may our household fires be;  
+sharpen us with sharp fiery energy!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir haben dich, o Agni, Hausherr der Menschen, gross gemacht durch Brennholz; vielspannig sei auch unsre Hausherrschaft, o schärfe uns mit heisser Flammenschärfe.

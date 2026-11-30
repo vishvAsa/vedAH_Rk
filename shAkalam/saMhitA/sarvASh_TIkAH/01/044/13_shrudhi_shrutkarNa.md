@@ -335,6 +335,15 @@ Agni with thy attentive ears, hear me, together with the gods driven (on their c
 Höre hörenden Ohres mit den zu Wagen fahrenden Göttern, den Mitkommenden, o Agni ! Auf das Barhis soll sie sich setzen, Mitra, Aryaman, am Morgen zum Opfer kommend.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Listen, O keen-eared one, along with the conveyers,  
+the gods, Agni, who travel with you!  
+Let them sit on the sacrificial grass:  
+Mitra, Varuṇa, Aryaman,  
+who go early in the morning to the sacrificial rite.
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Agni hör, erhörender, begleitet von dem Götterzug; Lass auf die Streu sich setzen Mitra, Arjaman, die früh erscheinen zu dem Fest.

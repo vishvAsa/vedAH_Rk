@@ -211,6 +211,16 @@ _________
 agni, like a car-warrior, goes around 3 times in our sacrifice, distributing amongst the devas the sacrificial offerings.
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ द्वितीयामृचमाह—  
+परि त्रिविष्टच्अध्व॒रम् ।  
+यात्यग्नी रथीरिव ।  
+आ दे॒वेषु प्रयो॒ दध॑त् इति ।  
+रथीरिव रथवानिवायं पर्यनिकरणार्थ उल्मुकरूपोऽग्निरध्वरं यागसाधनं पशुं त्रिविष्टं वेष्टनत्रयं यथा भवति तथा परियाति ।  
+किमर्थम्, प्रयः प्रापणीयं हविर्देवेष्वादधदादधात्वित्येवमर्थम् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________

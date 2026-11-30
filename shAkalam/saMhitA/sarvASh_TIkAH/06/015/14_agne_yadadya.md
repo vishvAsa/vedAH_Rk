@@ -319,6 +319,16 @@ _________
 इति तैत्तिरीयब्राह्मणे तृतीये पञ्चमे सप्तमोऽनुवाकः ॥
 </details>
 
+<details><summary>सायण-टीका (ब्राह्मणी)</summary>
+
+अग्ने॑ यद॒द्य वि॒शो अ॑ध्व- रस्य होतः ।  
+पार्वक शोचे वेष्व‍ हि.  
+यज्वा ।  
+ऋता य॑जासि महिना वि यद्भूः ।  
+ह॒व्या व॑ह यविष्ठ या ते॑ अ॒द्य ( २ ), इति ॥  
+धामानि भूरेकं च ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -362,6 +372,21 @@ O Agni, whatever to-day, O offering Hotr of the people, O pure [4] and radiant o
 <details><summary>Geldner</summary>
 
 Agni! Da du heute der Opferpriester des Stammes zu sein begehrst, du Hotri des Gottesdienstes, du Reinflammiger - denn du bist der Opfernde - so mögest du die rechten Opfer vollziehen, wenn du dich in voller Größe entfaltest. Fahre die Opferspenden, du Jüngster, die dir heute geopfert werden!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, Hotṛ of the settlement, Hotṛ of the sacrificial rite today,  
+of purifying flame, enjoy \[it\], for you are the sacrificer.  
+Sacrifice with truth, since you have become wide through greatness!  
+Bear the oblations today, O youngest one, which are yours!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+you of purifying glow proceed—for you are the sacrificer—  
+sacrifice according to truth, since in your greatness you expand;  
+carry the oblations today, O youngest one, which are yours.
 </details>
 
 <details><summary>Grassmann</summary>

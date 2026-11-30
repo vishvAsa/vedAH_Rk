@@ -310,6 +310,14 @@ Great is your protection.
 Lasset den beiden Erstgeborenen, den Eltern, den beiden Sitzen der Wahrheit mit euren neuesten Lobreden den Vortritt! Kommet zu uns, Himmel und Erde, mit dem göttlichen Volke! Groß ist euer beider Schutz.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+as an axle for men, with far-extended courses,  
+bring forward the two primeval parents  
+with newest songs in the seat of truth!  
+Come to us, O heaven and earth, with the divine
+</details>
+
 <details><summary>Grassmann</summary>
 
 Macht, Sänger, euch geneigt durch neue Lieder, im heil'gen Sitz die urgebornen Aeltern, O Erd' und Himmel mit dem Stamm der Götter kommt her zu uns; denn gross ist eure Schutzwehr.

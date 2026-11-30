@@ -365,6 +365,14 @@ indrādayaḥ; abhiṣā́cas, yajñam abhitaḥ samavayanto devāḥ;* and
 belonging to the *viśve devāḥ*. Ppp. reads at the end *āpyāḥ*.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may Sarasvatī together with prayers bring peace.
+
+Peace from those who attend \[us\], peace from the bestowers of gifts!  
+Peace to us from the heavenly, the earthly, and the watery!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Uns sein zum Heil der Götterallheit Götter, Sarasvati mit Göttinnen der Andacht, Zum Heil die Spender und die Spenderinnen im Himmel und auf Erden und in Wassern.

@@ -284,6 +284,14 @@ The Maruts yoke their easy car for victory, O Mitra-Varuna, as a hero in the war
 Die Marut schirren ihren leichten Wagen zur Prunkfahrt an wie ein Held auf den Beutezügen nach Rindern, o Mitra und Varuna. Grelle Donner durchziehen die Lüfte. Ihr beiden Allherrscher, netzet uns mit der Milch des Himmels!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+you grant resourcefulness that he may live!  
+For splendor the Maruts yoke the easy-running chariot, like the Sun in quests for cattle, O Mitra and Varuṇa!
+
+The thunderings traverse the wondrous spaces of the air;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den raschen Wagen schirrn die Maruts an zum Prunk, wie in den Schlachten, Mitra-Varuna, der Held; Die Luft durchwandern sie, die lauten Donnerer, benetzt uns mit des Himmels Milch, o Könige.

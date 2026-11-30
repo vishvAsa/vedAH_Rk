@@ -229,6 +229,15 @@ Bhujyu, abandoned in the midst of ocean, ye raised from out the water with your 
 Ihr holtet den ins Meer gestoßenen Bhujyu aus der Flut mit euren Flügelrossen, den nie fehlgehenden, unermüdlichen, nie sich verirrenden, ihn durch eure Künste errettend, o Asvin.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+You two \[saved\] Bhujyu cast into the ocean;
+
+you brought him up from the surging wave with unfailing,  
+winged, unwearied, untroubled \[steeds\],  
+with wondrous deeds, O Aśvins, may they bring across!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Bhudschju fuhrt ihr, den ins Meer gestossnen, aus Flut empor mit euren Flügelrossen, Die fehl nicht gehn, nicht wanken, noch ermüden, ihn übersetzend wunderbar, o Ritter.

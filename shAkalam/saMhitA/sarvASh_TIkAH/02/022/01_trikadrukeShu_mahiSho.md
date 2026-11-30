@@ -440,6 +440,13 @@ Bei den Trikadruka´s trank der vielmutige Büffel sich an dem gerstegemischten 
 From the three jars the Great and Strong hath drunk drink blent with meal. With Vishnu hath he quaffed the flowing Soma juice, all that he would. That hath so heightened him the Great, the Vast, to do his mighty work. So may the God attend the God, true Indu Indra who is true.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may the wielder of the vajra make all paths smooth for our wealth.  
+At the Trikadrukas the buffalo, fiercely powerful, satisfying himself,  
+drank the barley-mixed Soma pressed by Viṣṇu as he willed;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Aus den Drei-Eimern trank der Büffel, reich an Kraft, den Somasaft, den gerstgemischten trank mit Vischnu er nach Lust, so viel er wollt'; Der hat berauscht ihn, zu vollbringen grosses Werk, (ihn gross und weit); es folge ihm, dem Gott, der Gott, dem echten Indra Indu echt.

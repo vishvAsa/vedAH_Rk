@@ -290,6 +290,14 @@ Fierce on his enemies fell Indra's weapon: with. his sharp bull he rent their fo
 Erfolgreich ging er auf seine Feinde los, mit dem spitzhörnigen Bullen zerbrach er die Burgen. Indra ließ den Vritra seine Keule fühlen. In seinem Selbstvertrauen steigerte er die hohe Meinung von sich.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The swift one advanced against his enemies;  
+with his sharp bull he burst the strongholds.  
+Indra joined battle with Vṛtra with his vajra;  
+displaying his might, he advanced his own resolve.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Auf seine Feinde ging er graden Laufes, zerschmetterte mit scharfem Blitz die Burgen, Den Vritra traf er mit dem Donnerkeile; siegreich vollführte seinen Willen Indra.

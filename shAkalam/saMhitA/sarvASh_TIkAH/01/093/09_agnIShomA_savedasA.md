@@ -214,6 +214,12 @@ O Agni and Soma, united, With common offering, accept our prayers, Ye were born 
 Agni und Soma, die ihr Besitz und Anrufung gemeinsam habt, nehmet die Lobrede gut auf! An göttlichem Rang stehet ihr gleich.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+he covered the sky, the intermediate space, and the light of heaven;  
+he became all existences, he came into being.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zugleich gerufen, gleich an Gut seid, Agni-Soma, hold dem Lied, Zugleich seid bei den Göttern ihr.

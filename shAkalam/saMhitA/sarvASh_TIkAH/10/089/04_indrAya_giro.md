@@ -268,6 +268,15 @@ I will send forth my songs in flow unceasing, like water from the ocean's depth,
 Zu Indra treibe ich die Loblieder, die wie Gewässer in rastlosem Strome aus der Tiefe des Ozeans fließen, der mit Kunst Himmel und Erde wie die Räder durch die Achse auseinandergestemmt hat.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Unchecked streams of praise to Indra  
+sped the waters from the bottom of the sea;  
+who, as with an axle two wheels, by his powers  
+propped apart earth and heaven.  
+With his might Indra shook the earth, its foundation,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dem Indra will ich Lieder nun ergiessen in stetem Strom, wie Wasser aus dem Meergrund; Der Erd' und Himmel kräftig, wie zwei Räder zu beiden Seiten durch die Achse, festhielt.

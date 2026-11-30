@@ -89,6 +89,12 @@ ubhé ← ubhá- (pronoun)
 पुत्रः पितरा विचरन्नुपावसि पृणक्षि रोदसी उभे
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+पा॒व॒कव॑र्चाश्शु॒क्रव॑र्चा॒ अनू॑नवर्चा॒ उदि॑यर्षि भा॒नुना॑ ।  
+पु॒त्रᳶ पि॒तरा॑ वि॒चर॒न्नुपा॑वस्यु॒भे पृ॑णक्षि॒ रोद॑सी ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 पा॒व॒कऽव॑र्चाः । शु॒क्रऽव॑र्चाः । अनू॑नऽवर्चाः । उत् । इ॒य॒र्षि॒ । भा॒नुना॑ ।  
@@ -124,6 +130,11 @@ ubhé ← ubhá- (pronoun)
 - पृणक्षि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-2, *AV*-2)
 - रो᳓दसी
 - उभे᳓ (*MS*-18/70, *TS*-9/71, *RV*-82/137, *TB*-12/50, *TK*-1, *AV*-39/82, *SB-M*-61/161, *SB-K*-69/151, *VS-M*-8/28, *VS-K*-10/34)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+पा॒व॒कव॑र्चा॒ इति॑ पाव॒क-व॒र्चाः॒ । शु॒क्रव॑र्चा॒ इति॑ शु॒क्र-व॒र्चाः॒ । अनू॑नवर्चा॒ इत्यनू॑न-व॒र्चाः॒ । उदिति॑ । इ॒य॒र्षि॒ । भा॒नुना॑ ॥ पु॒त्रः । पि॒तरा॑ । वि॒चर॒न्निति॑ वि-चर॑न् । उपेति॑ । अ॒व॒सि॒ । उ॒भे इति॑ । पृ॒ण॒क्षि॒ । रोद॑सी॒ इति॑ ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -296,6 +307,11 @@ _________
 - **[235_4]** D न्नुपावसि
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+पावकवर्चाः शोधकदीप्तिः शुक्रवर्चा निर्मलदीप्तिः ।   अन्नवर्चाः संपूर्णदीप्तिः ।   ईदृशस्त्वं भानुना भासोदियर्षि उत्कर्षं गच्छसि ।   उभे रोदसी द्यावापृथिव्यौ विचरन्नुपावसि समीपमागत्य रक्षति, पृणक्षि च तयोः संपूर्तिमपि करोषि।   परिचरणे दृष्ठान्तः – पुत्रः पितरा यथा लोके शास्त्रीयमार्गेणानुशिष्टः पुत्रः पितरौ परिचर-ति तद्वत् ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 माता-पिता सन्तानों के प्रति क्या-क्या करें, यह विषय अगले मन्त्र में कहा है ॥
@@ -365,6 +381,13 @@ wandering between, a son, you help the two parents; you unite both worlds.
 <details><summary>Geldner</summary>
 
 Von reinem Glanze, von hellem Glanze, von vollkommenem Glanze, richtest du dich mit deinem Lichtschein auf. Als Sohn die beiden Mütter durchwandernd kommst du beiden zugute; du durchdringst beide Welten.
+</details>
+
+<details><summary>Keith</summary>
+
+With pure radiance, with bright radiance,  
+With undiminished radiance, thou comest forth with thy light; Visiting thy parents thou aidest them;  
+Thou fillest both worlds.
 </details>
 
 <details><summary>Grassmann</summary>

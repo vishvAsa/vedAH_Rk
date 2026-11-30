@@ -278,6 +278,14 @@ Go on thy message to the Gods, and fail not, O Agni, with their band who pray an
 Agni! Geh deinen Botengang - versieh dich nicht! - zu den Göttern von der erbauenden Sängerschar gesandt! Opfere der Sarasvati, den Marut, den Asvin, den Gewässern, allen Göttern, daß sie Belohnung spenden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni, go as an envoy, you who are worthy to be chosen,  
+toward the gods with the host that performs the brahman!  
+Worship Sarasvatī, the Maruts, the Aśvins, the Waters,  
+and all the gods, for the bestowing of treasures!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Geh aus auf Botschaft, Agni, säume nimmer, hin zu den Göttern mit der Schar der Beter; Sarasvati, die Maruts, Ritter, Wasser, die Götter alle ehr, dass Gut sie schenken.

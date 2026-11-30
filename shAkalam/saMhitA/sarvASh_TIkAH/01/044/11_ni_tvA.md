@@ -242,6 +242,14 @@ O Agni, let us put thee down (on the altar) as Manus did, O god, to be the perfo
 Wir setzen dich ein, Agni, als Ausrichter des Opfers, als Hotri-Priester, o Gott, wie man getan hat, dich den Klugen, den flinken Boten, den unsterblichen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+We install you, the accomplisher of sacrifice,  
+Agni, the Hotṛ, the ṛtvij priest,  
+zealously, O god, we set you, the wise,  
+the swift messenger, the immortal!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wie Manus setzen wir, o Gott, dich als den Opferfördrer ein, Als Priester, Agni, und als rechten Opferer, als schnellen, ew'gen Boten dich.

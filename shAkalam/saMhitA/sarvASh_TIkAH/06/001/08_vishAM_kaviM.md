@@ -89,6 +89,14 @@ yajatám ← yajatá- (nominal stem)
 प्रे᳓तीषणिमिष᳓यन्तं पावकं᳓ रा᳓जन्तमग्निं᳓ यजतं᳓ रयीणा᳓म्
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+वि॒शाङ्क॒विव्ँ वि॒श्पतिँ॒ शश्व॑तीनाम् ।   
+नि॒तोश॑नव्ँ वृष॒भञ्च॑र्षणी॒नाम् ॥24॥  
+प्रेती॑षणि मि॒षय॑न्तम्पाव॒कम् ।   
+राज॑न्तम॒ग्निय्ँय॑ज॒तँ र॑यी॒णाम् ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 वि॒शाम् । क॒विम् । वि॒श्पति॑म् । शश्व॑तीनाम् । नि॒ऽतोश॑नम् । वृ॒ष॒भम् । च॒र्ष॒णी॒नाम् ।  
@@ -198,6 +206,32 @@ _________
 - **[278_1]** Ch and D यजतँ
 </details>
 
+<details><summary>भट्टभास्कर-टीका</summary>
+
+8विशां कविमिति ॥ विशां मनुष्याणां शश्वतीनां नित्यप्रवृत्तानां अविच्छिन्नसन्ततीनां विश्वपतिं नित्यस्वामिनम् । व्यासेन बहुत्वं प्रतिपाद्यते, समासेन नित्यसम्बन्धादि । कविं क्रान्तदर्शनं नितोशनं हन्तारममित्राणाम् । वृषभं वर्षितारं कामानाम् । चर्षणीनां मनुष्याणाम् । प्रकृष्टा इतिः गतिः प्रेतिः तस्याः सनितारं दातारम् । 'छन्दसि वनमन' इति इन्प्रत्ययः, सुषामादित्वात् षत्वम्, पूर्वपदप्रकृतिस्वरत्वं छान्दसम् । इषयन्तं अन्नं कुर्वाणम् । 'तत्करोति' हति णिच्, 'प्रकृत्यैकाच्' इति प्रकृतिभावः । पावकं शोधकं राजन्तं दीप्यमानं अग्निं अङ्गनादिगुणं यजतं सङ्गमयितारं रयीणां धनानां तं त्वां ईमहे इति प्रकृतेनान्वयिते ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथाष्टमीमृचमाह विशां कविं विश्पतिः शश्व॑तीनाम् ।  
+नितो- शेनं वृषभं च॑र्षणीनाम् (३) ।  
+प्रेति॑ष॒णिमिषय॑न्तं पाव॒कम् ।  
+राज॑न्तम॒ग्निं य॑जत‍ रयीणाम् , इति ।  
+ईमह इत्यनुवर्तते ।  
+अग्निमीमहे प्रामः ।  
+कीदृशं शश्वतीनां निरन्तरम् वृत्तीनां विशां प्रजानां पालकमित्यध्याहारः ।  
+अत एव विश्पति प्रजास्वामिनम् ।  
+कविं विद्वांसम् ।  
+नितोशनं शत्रूणां नितरां हन्तारम् ।  
+चर्षणीनां मनुष्याणां वृषभं कामाभिवर्षकम् ।  
+प्रेतीषणिं प्रकृष्टाया इतेर्गतेः सनितारं दातारम् ।  
+इषयन्तमेनं कुर्वन्तम् ।  
+पावकं शोधकम् ।  
+राजन्तं दीप्यमानम् ।  
+यजतं यजनीयम् ।  
+रयीणां धनानां दातारमिति शेषः  ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -233,6 +267,17 @@ swiftly speeding, invigorating, purifying, Agni ruling, worshipful with riches.
 <details><summary>Geldner</summary>
 
 Den weisen Herrn aller Clane, den mit Gaben überschüttenden Bullen der Völker, der das Auftreten des Opferpriesters wünscht, den Opfer genießenden, lauteren, über Reichtümer gebietenden, opferwürdigen Agni.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+O Agni, through the great luminous sphere of heaven,  
+the poet of the clans, the lord of perpetual clans,  
+the conqueror, the bull of peoples.
+
+The impetuous, refreshing, purifying,  
+radiant, worshipful Agni of riches—  
+that mortal has sacrificed and striven, O Agni,
 </details>
 
 <details><summary>Grassmann</summary>

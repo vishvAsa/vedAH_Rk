@@ -262,6 +262,13 @@ This Mitra, worshipped and most propitious, Is born to wield fair sway, a king, 
 Dieser verehrungswürdige, freundliche Mitra ist als gutregierender König geboren, als Meister. An dieses Opferwürdigen Gunst, an seinem glückbringenden Wohlwollen möchten wir teilnehmen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+this Mitra is worthy of worship, very gracious,  
+the king with good regal power, the ordainer, has been born.  
+In the benevolence of that worshipful one, even in his auspicious favor may we be,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Sehr lieb ist dieser Mitra, hoch zu ehren, als holder Fürst geboren, wohlregierend; In seiner Gunst, des hehren, seien stets wir theilhaftig hohen, segensreichen Glückes.

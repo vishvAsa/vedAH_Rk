@@ -297,6 +297,12 @@ Sacrifice for us to Mitra and Varuna. Sacrifice to the gods, (a sacrifice confor
 Verehre für uns Mitra und Varuna, verehre die Götter, das hohe Gesetz! Agni, verehre dein eigenes Haus!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+dwelling in the woods, like winds, like soma draughts.  
+Sacrifice for us to Mitra and Varuṇa,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Verehr' uns, Mitra-Varuna, die Götter und das hehre Recht, O Agni, ehr' dein eignes Haus.

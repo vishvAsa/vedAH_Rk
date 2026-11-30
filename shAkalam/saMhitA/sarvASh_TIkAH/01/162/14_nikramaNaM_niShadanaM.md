@@ -119,6 +119,12 @@ te ← tvám (pronoun)
 यच्च पपौ यच्च घासिं जघास सर्वा ता ते अपि देवेष्वस्तु
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+नि॒क्रम॑णन्नि॒षद॑नव्ँवि॒वर्त॑नय्ँ॒यच्च॒ पड्बी॑श॒मर्व॑तः ।  
+यच्च॑ प॒पौ यच्च॑ घा॒सिम् [43]  ज॒घास॒ सर्वा॒ ता ते॒ अपि॑ दे॒वेष्व॑स्तु ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 नि॒ऽक्रम॑णम् । नि॒ऽसद॑नम् । वि॒ऽवर्त॑नम् । यत् । च॒ । पड्बी॑शम् । अर्व॑तः ।  
@@ -133,6 +139,11 @@ te ← tvám (pronoun)
 <details><summary>पदपाठः - काण्वः</summary>
 
 नि॒क्रम॑ण॒मिति॑ नि॒ऽक्रम॑णम्। नि॒षद॑नम्। नि॒सद॑नमिति॑ नि॒ऽसद॑नम्। वि॒वर्त्त॑न॒मिति॑ वि॒ऽवर्त्त॑नम्। यत्। च॒। पड्वी॑शम्। अर्व॑तः। यत्। च॒। प॒पौ। यत्। च॒। घा॒सिम्। ज॒घास॑। सर्वा॑। ता। ते॒। अपि॑। दे॒वेषु॑। अ॒स्तु॒। ७।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+नि॒क्रम॑ण॒मिति॑ नि-क्रम॑णम् । नि॒षद॑न॒मिति॑ नि-सद॑नम् । वि॒वर्त॑न॒मिति॑ वि-वर्त॑नम् । यत् । च॒ । पड्बी॑शम् । अर्व॑तः ॥ यत् । च॒ । प॒पौ । यत् । च॒ । घा॒सिम् । ज॒घास॑ । सर्वा॑ । ता । ते॒ । अपीति॑ । दे॒वेषु॑ । अ॒स्तु॒ ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -378,6 +389,11 @@ _________
 - **[642_5]** So corr. Ch यश्व पापी यश्च; vgl. RV 1, 162, 14; MS3, 16, 1; TS 4, 6, 9, 1; VS 25, 38. (Thus emended; Ch reads यश्व पापी यश्च; cf. RV 1, 162, 14; MS3, 16, 1; TS 4, 6, 9, 1; VS 25, 38)
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+निष्क्रमणमश्वस्य पादप्रक्षेपस्थानं निषदनं निवासस्थानं विवर्तनं परिवर्तनस्थानं च यदस्ति, यदप्यर्वतोऽश्वस्य पड्बीशं पादबन्धनस्थानं पादक्षुण्णरजो वाऽस्ति, यदप्युदकं पपौ, यच्च घासिं तृणादिकं जघास भक्षितवान्, ते त्वदीयं सर्वा ता तत्सर्वं देवेष्यप्यस्तु देवेष्वेव समर्पितं भवतु ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  हे विद्वान् ! जो (ते) तेरे (अर्वतः) घोड़े का (निक्रमणम्) निकलना (निषदनम्) बैठना (विवर्त्तनम्) विशेष कर वर्त्ताव वर्त्तना (च) और (यत्) जो (पड्वीशम्) पछाड़ी (यत्, च) और जो यह (पपौ) पीता (यत्, च) और जो (घासिम्) घास (जघास) खाता (ता) वे (सर्वा) सब काम युक्ति के साथ हों और यह सब (देवेषु) दिव्य उत्तम गुणवालों में (अपि) भी (अस्तु) होवे ॥३८ ॥
@@ -442,6 +458,14 @@ and what he drank, and what grass he ate—may all that of yours be among the go
 <details><summary>Geldner</summary>
 
 Worauf es schreitet, sich niederläßt, sich wälzt, und die Fußfessel des Rennpferdes, was es getrunken und an Futter gefressen hat, all das soll von dir bei den Göttern sein.
+</details>
+
+<details><summary>Keith</summary>
+
+The starting-place, the sitting down, the turning,  
+The hobbles of the steed,  
+What it hath drunk, what it hath eaten as fodder [1],  
+May all these of thine be with the gods.
 </details>
 
 <details><summary>Grassmann</summary>

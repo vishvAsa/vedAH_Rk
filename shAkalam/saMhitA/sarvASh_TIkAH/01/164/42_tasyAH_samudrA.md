@@ -253,6 +253,15 @@ From her descend in streams the seas of water; thereby the world's four regions 
 Von ihr strömen Meere aus, davon leben die vier Weltgegenden. Davon strömt das Unvergängliche aus, von dem zehrt alles.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+From her the oceans flow forth;  
+by that the four directions live;
+
+from that flows the imperishable \[syllable\];  
+upon that the universe subsists.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von ihr strömen die Meere aus, davon leben die vier Erdräume; von dort ergiesst sich das unversiegbare Wasser, davon lebt alles

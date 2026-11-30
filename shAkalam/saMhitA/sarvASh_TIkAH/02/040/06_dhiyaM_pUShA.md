@@ -268,6 +268,12 @@ May Pusan stir our thought, the all-impelling, may Soma Lord of riches grant us 
 Pusan soll die Dichtung beleben, der Allbewegende; Soma, der Herr des Reichtums, soll Reichtum bringen. Die Göttin Aditi, die Unvergleichliche, soll günstig sein. - Wir möchten das große Wort führen als Meister der Rede.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the other on earth and in the intermediate space;  
+may they two untie for us, rich in variety and rich in cattle,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die Bitte fördre Puschan alldurchdringend, und Schatz verleih der Herr des Schatzes, Soma; Und Aditi sei hold, die starke Göttin; im Männerchor lasst heut beim Fest uns singen.

@@ -215,6 +215,15 @@ Guarded by Vayu, Gods and men who sacrifice draw near to Faith.
 Den Glauben ehren die opfernden Götter unter Vayu´s Hut, den Glauben mit herzlichem Vorsatz; durch den Glauben gewinnt man Gut.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so among the generous sacrificers  
+make our \[wish\] fulfilled!  
+The gods who sacrifice, guarded by Vāyu,  
+revere Faith.  
+Faith with the intention of the heart,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube wird durch Herzens Trieb, durch Glauben wird das Gut erlangt.

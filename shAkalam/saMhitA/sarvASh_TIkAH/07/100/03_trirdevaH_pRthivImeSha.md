@@ -288,6 +288,14 @@ Three times strode forth this God in all his grandeur over this earth bright wit
 Dreimal hat dieser Gott diese Erde, die hundert Sänger hat, in ganzer Größe ausgeschritten. Vishnu soll den Vorrang haben, der stärker als stark ist, denn furchtgebietend ist sein, des Standfesten, Name.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three times this god strode out across this earth  
+of a hundred splendors in his greatness;  
+let Viṣṇu be more powerful than the strong,  
+for dreadful is the name of this aged one.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dreimal schritt aus der Gott mit seiner Grösse, durch diese Erd' die hundertfach erglänzet; Voran sei Vischnu, stärker als der stärkste; denn herrlich ist des allgewalt'gen Name.

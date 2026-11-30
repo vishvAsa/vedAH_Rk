@@ -370,6 +370,17 @@ _________
 - **[241_9]** D देवानानाथ
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथैकादशमाह—  
+उपाव॑सृजत्मन्य समञ्जन् ।  
+देवानां पार्थ ऋतुथा हवींषि ।  
+वनस्पतिः शमिता दे॒वो अ॒ग्निः ।  
+स्वद॑न्तु हव्यं मधु॑ना मधु॑ना घृ॒तेनं, इति ।  
+वनस्पतिर्देवो यूपो त्मन्यात्मनैव  परनिरपेक्षयैवर्तुथा | त्मन्याऽऽत्मनैव परनिरपेक्षयैवर्तुथा तत्तदृतौ देवानां पाथः पशुलक्षणमन्नमन्यानि च हवींषि समञ्जन् सम्यक् प्रकाशयन् उपाव- सृजद्-देवेभ्यः प्रयच्छतु ।  
+किंच योऽयं वनस्पतिर्युपदेवो यश्च शमिता शमिता देवो योऽप्य-निर्देव एते सर्वे मधुना मधुरेण घृतेन हव्यं स्वदन्तु स्वादू कुर्वन्तु ।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 ऋतु-ऋतु में होम करना चाहिए, इस विषय को अगले मन्त्र में कहा है ॥
@@ -457,6 +468,13 @@ later, Oldenberg, ZDMG. liv. 602.⌋
 
 Send down, anointing of yourself, the path of the gods, the oblations in due season;  
 let the tree, the quietener, the god Agni, relish the oblation with honey and ghee!
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+Let loose \[the victim\], anointing \[it\] personally  
+into the domain of the gods, the offerings in due season;  
+let the divine tree, the slaughterer, divine Agni,
 </details>
 
 <details><summary>Grassmann</summary>

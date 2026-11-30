@@ -289,6 +289,14 @@ He, having found great, splendid, rich dominion, sent life and motion to his fri
 Er gewann ein großes Land, viel Gold und stellte den Freunden den beweglichen Besitz wieder her. Indra, von den Männern entflammt, erzeugte miteinander Sonne, Morgenröte, den Gang des Himmels, das Feuer.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+straightway he sped the chariot onward for his companions;  
+Indra, shining forth, generated with the men all at once  
+the sun, the dawn, a path, and Agni.  
+Knowing \[the way\], you guide us to a broad world,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Einen grossen, sehr glänzenden Grundbesitz ertheilend, beförderte er den Freunden recht den Fortgang; Indra erzeugte mit den Männern strahlend zugleich die Sonne, die Morgenröthe, Wohlfahrt, Feuer.

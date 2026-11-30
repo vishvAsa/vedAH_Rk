@@ -289,6 +289,14 @@ We call on thee to come to us, desirous of goods and spoil, of cattle, and of ho
 Rosse, Rinder, Siegerpreise begehrend rufen wir dich an, herbeizukommen. Auf deine neue Gnade wartend möchten wir dich, Indra, mit Erfolg anrufen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Desiring horses, desiring cattle, desiring booty,  
+we call you, and \[they\] have approached;  
+honoring you in fresh goodwill,  
+may we invoke you, O Indra, for prosperity.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir rufen dich, damit du zu uns kommest, und wünschen Rosse, Rinder uns und Speise; Gewärtig deiner neuen Huld und Güte, o Indra, wollen wir zum Heil dich rufen.

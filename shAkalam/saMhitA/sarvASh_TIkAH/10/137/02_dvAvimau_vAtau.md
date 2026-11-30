@@ -333,6 +333,13 @@ ablatives with *a* might properly be rendered coordinately, and either
 sense.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+may the one blow skill to me,  
+may the other blow away whatever is ailment.  
+Whatever treasure of immortality
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zwei Winde sind es hier, die wehn, vom Meere und vom fernen Land; Der eine wehe Kraft dir zu, der andre dein Gebrechen fort.

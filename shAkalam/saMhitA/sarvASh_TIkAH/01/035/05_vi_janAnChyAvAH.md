@@ -264,6 +264,14 @@ Drawing the gold-yoked car his Bays, white-footed, have manifested light to all 
 Die weißfüßigen Rappen haben alle Menschen beschaut, während sie seinen Wagen mit der goldenen Deichsel ziehen. Allezeit ruhen die Menschenstämme, alle Welten im Schoß des göttlichen Savitri.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The dark, white-footed steeds have looked out upon the peoples,  
+drawing the chariot with its golden pole.  
+Continually all realms have stood within the lap  
+of the divine Savitṛ, according to the quarters.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Weissfüss'ge Braune, die den Wagen ziehen, dess Deichsel golden, bringen Licht den Leuten, In Savitar's, des Gottes, Schoosse stehen die Menschen immer und die Wesen alle.

@@ -285,6 +285,13 @@ This, Mitra-Varuna, is your special greatness: floods that stood there they with
 Das ist fein eure Macht, Mitra und Varuna: Still haltend haben sie alle Tage Milch gegeben. Ihr machet alle Milchbrüste von der Frühweide strotzend. Nach eurem Willen rollt die eine Radschiene herbei.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That, O Mitra and Varuṇa, is your greatness:  
+the cows that stood still have been milked through the days;  
+you swell all the milch cows of the pasture; one felly of yours turns along.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Varuna-Mitra, diese eure Grösse, die nutzten täglich aus, die euch zur Hand stehn; Des Stalles Kühe alle liesst ihr strotzen; euch rollte nach die eine Wagenschiene.

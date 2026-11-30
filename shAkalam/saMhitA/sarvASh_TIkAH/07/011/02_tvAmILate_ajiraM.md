@@ -245,6 +245,15 @@ _________
 4त्वामीडत इति त्रिष्टुम् ॥ हे अग्ने! त्वां अजिरं अजरकुशलं गमनागमनसमर्थं ईडते स्तुवन्ति याचन्ते वा सर्वे मानुषासः मानुषा अपि हविष्मन्तस्सन्तः सदमित् सदैव दूत्याय दुतकर्मणे भवत्ययं देवाह्वाता । 'दूतवणिग्भ्यां' इति यः । अभीष्टोऽर्थः तर्ह्युच्यतामिति चेत्? श्रूयताम् - हे अग्ने! यस्य यजमानस्य बर्हिः यज्ञं देवैस्सह त्वं आसदः आसीदसि अधितिष्ठसि । छान्दसे लुङि ऌदितादङ् । अस्मै यजमानाय अहानि दिनानि सुदिना शोभनदिनानि सुप्रातस्त्ववन्ति सम्यक् निर्वर्तितयागानि भवन्तु ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+ह॒विष्म॑न्त॒ः सद॒मिन्मानु॑षासः ।  
+यस्य॑ दे॒वैरास॑दो ब॒र्हि र॑ग्ने॒ ।  
+अहा॑न्यस्मै॑ सु॒दिना॑ भवन्तु, इति ।  
+हविष्मन्तो हविर्युक्ता मानुषासो मनुष्या यजमानाः तदमित्सर्वदैव दूत्याय देवान्प्रत्याह्नानादिदूतकर्मार्थमनेऽजरं गमनागमनसमर्थ त्वामीडते स्तुवन्ति ।  
+त्वं देवैः सह यस्य यजमानस्य बहिर्यज्ञमासद आसीदस्यधितिष्ठसि अस्मै यजमानायादानि सर्वाणि सुदिना सुदिनानि भवन्तु ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -268,6 +277,14 @@ Men with oblations evermore entreat thee, the swift, to undertake an envoy's dut
 <details><summary>Geldner</summary>
 
 Dich Flinken berufen stets die opfernden Menschen zum Botenamt. Dem werden glückliche Tage zuteil, auf dessen Barhis du, Agni, dich mit den Göttern niedergelassen hast.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+To you, the swift one, they pray for messengership,  
+mortals always possessing oblations.  
+On whose sacrificial grass you have sat down with the gods, O Agni,  
+may the days be fair days for him.
 </details>
 
 <details><summary>Grassmann</summary>

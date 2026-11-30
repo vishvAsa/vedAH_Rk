@@ -324,6 +324,13 @@ The wrath of Brahmanaspati according to his will had full effect when he would d
 Des Brahmanaspati Eifer ging ganz nach Wunsch in Erfüllung, wenn er ein großes Werk vollbringen wollte, der die Kühe heraustrieb, und er teilte sie der Himmelswelt aus. Mächtig wie ein großer Strom lief die Herde auseinander.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+it became according to the desire of Brahmaṇaspati.  
+True was the wrath of him who was about to do a great deed;  
+he who drove out the cows divided them
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihm, dem Gebets Herrn, ward nach Wunsch der Zorn zur That als er zu thun das grosse Werk sich rüstete; Die Kühe trieb er aus und gab dem Himmel sie, der grosse Strom ergoss sich da ringsum mit Kraft.

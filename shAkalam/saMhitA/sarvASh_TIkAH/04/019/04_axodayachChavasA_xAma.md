@@ -253,6 +253,14 @@ Indra with might shook earth and her foundation as the wind stirs the water with
 Indra zerstäube mit Kraft den Erdboden wie der Wind das Wasser durch seine Stärke. Er zwang die Festen, seine Kraft aufbietend, er schnitt die Flügel der Berge ab.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+like a wind-stirred wave, with his powers.
+
+Yearning for splendorous might, he battered the strongholds,  
+he split open the ridges of the mountains.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Erdengrund erregte Indra kräftig, gleichwie der Wind mit Ungestüm das Wasser; Das Feste bog er, Kraft erweisend, nieder und schlug herab die Gipfel der Gebirge.

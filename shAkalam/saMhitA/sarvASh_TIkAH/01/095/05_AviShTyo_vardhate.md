@@ -303,6 +303,14 @@ Visible, fair, he grows in native brightness uplifted in the lap of waving water
 Sichtbar geworden wächst der Liebling in ihnen, aufrecht stehend im Schoße der Querliegenden, der von uns selbst zu ansehen kommt. Beide Welten haben Furcht vor dem Sproß des Tvastri. Dem Löwen sich zuwendend kommen beide ihm freundlich entgegen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+standing erect, self-renowned, in the lap of the crooked \[fire-sticks\].
+
+Both \[worlds\] feared Tvaṣṭṛ's \[child\] as he was being born;  
+facing him, they welcome the lion.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der schöne wächst in ihnen sich enthüllend, selbstherrlich aufrecht in dem Schooss der schrägen, Vor dem gebornen bebt des Tvaschtar Weltpaar, und schmeichelnd wenden beide sich zum Löwen.

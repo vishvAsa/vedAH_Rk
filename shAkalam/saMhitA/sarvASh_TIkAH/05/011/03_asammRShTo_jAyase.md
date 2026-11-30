@@ -312,6 +312,14 @@ Though not cleansed, thou art born bright from thy two mothers 1. Thou hast aris
 Obwohl nicht gesäubert wirst du von den Müttern doch rein geboren; als der wohlredende Seher des Vivasvat erstandest du. Mit Schmalz zogen sie dich groß, du mit Schmalz begossener Agni. Dein Rauch ward das Banner, das sich gen Himmel reckt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Unwiped you are born pure from both mothers;  
+a delightful poet, you arose from Vivasvat;  
+they magnified you with clarified butter, O Agni, when offered;  
+your smoke became a banner fixed in the sky.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Hell, ohne Schmuck entspringst du aus der Aeltern Schooss, erhobst als muntrer Sänger des Vivasvat dich; Mit Butter nährten dich, besalbter Agni, sie; der Rauch, dein Banner, stieg bis an den Himmel auf.

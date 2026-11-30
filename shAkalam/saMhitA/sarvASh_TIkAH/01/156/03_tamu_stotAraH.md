@@ -326,6 +326,16 @@ Him have ye satisfied, singers, as well as ye know, primeval gem of Order even f
 Ihn heget, ihr Sänger, der, wie ihr wisset, der Geburt nach der allererste Sproß des Gesetzes ist! Sprechet kundig seinen Namen aus! Wir wollen, o Vishnu, deines, des Großen, Wohlwollens teilhaftig werden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+fill the embryo of truth with oblation;  
+knowing his name, declare it!  
+We partake of thy lofty favor, O Viṣṇu.
+
+These parched grains dripping with ghee  
+let the two bay steeds convey hither,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Und ihn, o Sänger, der von Alters her besteht, den Spross des Rechts beschenket nun nach seiner Art; Die ihr ihn kennt, verkündet seinen Namen auch, uns wird zu Theil, o grosser Vischnu, deine Gunst.

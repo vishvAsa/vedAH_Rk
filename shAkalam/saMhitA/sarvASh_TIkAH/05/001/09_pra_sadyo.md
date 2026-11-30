@@ -267,6 +267,16 @@ O Agni! Thou overtakest all other (beings) in one moment (for the sake of him) t
 Du, Agni, hast alsbald den Vorrang vor den anderen Göttern, bei jedem, dem du sehr willkommen erschienen bist, als zu ladender, stattlicher, erstrahlender, lieber Gast der menschlichen Stämme.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+made the settlements payers of tribute through his powers.
+
+Straightway, O Agni, you surpass others,  
+to whomever you have appeared more lovely.  
+The other is praised, handsome, radiant,  
+dear guest of mortal folk.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Voran gehst, Agni, schnell du allen andern zu ihm, dem du als theuerster dich zeigtest, Als preisenswerther, heller, wunderschöner, als lieber Gastfreund in der Menschen Häusern.

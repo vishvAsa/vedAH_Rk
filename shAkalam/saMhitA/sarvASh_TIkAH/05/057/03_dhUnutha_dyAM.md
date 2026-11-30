@@ -291,6 +291,14 @@ From hills and heaven ye shake wealth for the worshipper: in terror at your comi
 Ihr schüttelt vom Himmel, von den Bergen das Gut für den Opferspender. Aus Furcht vor eurer Fahrt ducken sich die Wälder. Ihr bringt die Erde in Aufruhr, ihr Söhne der Prisni, wenn ihr Gewaltige zur Prunkfahrt die Schecken angeschirrt habt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Ye shake heaven and mountains, \[bringing\] wealth for the worshipper;  
+the woods yield before your march in fear;  
+ye make the earth tremble, O sons of Pṛśni,  
+when fierce ye have yoked your spotted deer for battle.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von Berg und Himmel schüttelt ihr dem Frommen Gut; aus Furcht vor eurem Gange bücken Wälder sich; Ihr Priçnisöhne regt die weite Erde auf, wenn ihr zum Schmuck die mächt'gen Hirsche angeschirrt.

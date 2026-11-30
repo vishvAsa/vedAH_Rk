@@ -258,6 +258,14 @@ Refreshing is your voice, O Mitra-Varuna: Parjanya sendeth out a wondrous mighty
 Parjanya läßt fein seine erquickende, grelle, schreckhafte Stimme ertönen, o Mitra und Varuna. Die Marut kleiden sich fein mit Zauberkunst in Wolken; ihr beide lasset den rötlichen makellosen Himmel regnen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+sovereign rulers of heaven, sprinkle us with milk!  
+Speak, O Mitra and Varuṇa, speech rich in refreshment;  
+Parjanya speaks speech wondrous and flashing.  
+Clothe the clouds with good wondrous skill, O Maruts;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Sein lautes Lied, das labende, erschütternde, stimmt an Pardschanja schon, o Mitra-Varuna; In Wolken hüllten sich die Maruts, zaubervoll, den reinen rothen Himmel liessen regnen sie.

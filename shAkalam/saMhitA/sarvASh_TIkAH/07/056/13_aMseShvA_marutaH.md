@@ -274,6 +274,15 @@ Your rings, O Maruts, rest upon your shoulders, and chains of gold are twined up
 Auf euren Schultern, ihr Marut, sind Spangen, an eurer Brust ist Goldschmuck angesteckt. Sie glänzen wie Blitze im Regen, mit den Waffen ihrer Eigenart entsprechend.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+On your shoulders, O Maruts, are the rings;
+
+on your chests are golden breastplates resting,  
+gleaming like lightnings through the downpours of rain,  
+striving according to their custom with weapons!
+</details>
+
 <details><summary>Grassmann</summary>
 
 An euren Schultern, Maruts, glänzen Spangen, mit Goldschmuck habt ihr eure Brust bekleidet, Wie helle Blitze unter Regen funkelnd, nach eigner Weise eure Waffen schwingend.

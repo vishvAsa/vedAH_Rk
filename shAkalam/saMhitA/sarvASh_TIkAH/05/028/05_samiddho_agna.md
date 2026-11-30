@@ -213,6 +213,13 @@ Being kindled, Agni into whom offerings are poured, sacrifice to the gods, best 
 Entflammt, o Agni, mit Schmalz begossen sollst du die Götter verehren, du Wohlopfernder, denn du bist der Opferfahrer.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Kindled, O Agni, invoked with oblation,  
+sacrifice to the gods, O you of noble rite;  
+for you are the bearer of oblations.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Entflammt, o Agni, opferreich, die Götter ehr beopferter; Du bist's ja, der die Opfer fährt.

@@ -107,6 +107,12 @@ vanatām ← √vanⁱ- (root)
 अनागास्त्वं नो अदितिः कृणोतु क्षत्रं नो अश्वो वनते हविष्मान्
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+सु॒गव्य॑न्नो वा॒जी स्वश्वि॑यम्पुँ॒सᳶ पु॒त्राँ उ॒त वि॑श्वा॒पुषँ॑ र॒यिम् ।  
+अ॒ना॒गा॒स्त्वन्नो॒ अदि॑तिᳵ कृणोतु क्ष॒त्रन्नो॒ अश्वो॑ वनताँ ह॒विष्मा॑न् ॥ [46]
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सु॒ऽगव्य॑म् । नः॒ । वा॒जी । सु॒ऽअश्व्य॑म् । पुं॒सः । पु॒त्रान् । उ॒त । वि॒श्व॒ऽपुष॑म् । र॒यिम् ।  
@@ -140,6 +146,11 @@ vanatām ← √vanⁱ- (root)
 - अ᳓श्वः
 - व᳓नते (*Whitney*, *TS*-1, *RV*-4/6, *TB*-1)
 - हवि᳓ष्मान्
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+सु॒गव्य॒मिति॑ सु-गव्य॑म् । नः॒ । वा॒जी । स्वश्वि॑य॒मिति॑ सु-अश्वि॑यम् । पुँ॒सः । पु॒त्रान् । उ॒त । वि॒श्वा॒पुष॒मिति॑ विश्व-पुष॑म् । र॒यिम् ॥ अ॒ना॒गा॒स्त्वमित्य॑नागाः-त्वम् । नः॒ । अदि॑तिः । कृ॒णो॒तु॒ । क्ष॒त्रम् । नः॒ । अश्वः॑ । व॒न॒ता॒म् । ह॒विष्मान्॑ ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -331,6 +342,16 @@ _________
 - **[643_3]** So Ch; dagegen वनतां RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45. (Thus Ch; on the other hand वनतां RV 1, 162, 22; TS 4, 6, 9, 4; VS 25, 45.)
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अयं वाजी नोऽस्माकं सुगव्यं कल्याणगोसमूहं स्वश्वियं कल्याणाश्वसमूहं पुंसः पुत्रान्पुंस्त्वलक्षणसंपन्नान्पुत्रान्, उतापि च विश्वाषुषं विश्वं पोषयितुं रयिं धनं कृणोतु ।  
+अदितिरियं भूमिर्नोऽस्माकमनागास्त्वमपराधराहित्यं करोतु ।  
+हविष्मान्हविःस्वरूपेण निष्पन्नोऽयमश्वो नोऽस्माकं क्षत्त्रं बलं वनतां संपादयतु।  
+तदेवमेतेषु त्रिष्वनुवाकेषु अश्वस्तोत्रप्रतिपादकत्वेनाश्वस्तोमीया मन्त्राः पञ्चत्रिंशदाम्नाताः ।  
+अवशिष्टा तु पञ्चमकाण्डे समाम्नास्यते ।  
+तथा च सूत्रकार आह– “क्रमैरत्यक्रमीदित्येतां षट्त्रिंशीम्” इति।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 किन से राज्य की उन्नति होवे, इस विषय को अगले मन्त्र में कहा है ॥
@@ -402,6 +423,14 @@ may Aditi grant us sinlessness; the horse with the oblation gains rule for us.
 <details><summary>Geldner</summary>
 
 Schöne Rinder und schöne Rosse, männliche Kinder und allnährenden Besitz soll uns das siegesgewohnte Roß bringen. Schuldlosigkeit soll uns Aditi erwirken. Die Herrschaft soll uns das von Opfergaben begleitete Roß erringen!
+</details>
+
+<details><summary>Keith</summary>
+
+Wealth of kine for us, may the strong one (grant), wealth in horses,  
+Men and sons, and every form of prosperity;  
+May Aditi confer on us sinlessness;  
+Kingship for us may the horse rich in offering gain.
 </details>
 
 <details><summary>Grassmann</summary>

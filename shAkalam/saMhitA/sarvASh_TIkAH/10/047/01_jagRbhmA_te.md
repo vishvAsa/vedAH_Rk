@@ -300,6 +300,14 @@ THY right hand have we grasped in ours, O Indra, longing for treasure, Treasure-
 Wir haben deine rechte Hand erfaßt, Indra, nach Gut begehrend, du Herr der Güter, denn wir kennen dich als Herrn der Rinder, o Tapferer. - Gib uns den ansehnlichen bullenhaften Schatz;
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+seeking goods, O lord of goods of all goods!  
+For we know you, O hero, as lord of cattle of cows;  
+give us wondrous, fecund wealth!  
+Yours is all this around that has cattle,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wir haben deine rechte Hand ergriffen, nach Schätzen lüstern, Indra, Herr der Schätze. Wir kennen dich, o Held, als Herrn der Heerden; drum gib uns Reichthum, mannichfachen, starken.

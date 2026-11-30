@@ -193,6 +193,13 @@ _________
 40उद्यन्निति ॥ हे सूर्य! मित्रमहः! उत्तरां दिवं दिवो मध्यं आरोहन् अद्यैव मे हृद्रोगं मानसीं पीडां हरिमाणं हरिततां शोकप्रभवं वैवर्ण्यं कामिलादीन्वा व्याधीन् नाशय ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ तृतीयम् आह —  
+उद्यन्नद्य मित्रमहः । आरोहन्नुत्तरां दिवम् । हृद्रोगं मर्म सूर्य । हरिमाणं च नाशय, इति ।  
+मित्रमहो ऽनुकूलतेजोयुक्त हे सूर्याद्यास्मिन्दिन उद्यन्नुदयं गच्छन्नुत्तरामतिशयेनोत्कृष्टां दिवम् आरोहन् मम हृद्रोगं मानसीं पीडां हरिमाणं च हरितताशोकप्रभवं वैवर्ण्यं व्याधिप्रभवं विरूपत्वं च नाशय ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -223,6 +230,14 @@ Rising this day, O rich in friends, ascending to the loftier heaven,
 <details><summary>Geldner</summary>
 
 Wenn Du heute aufgehst, du als Freund Geehrter, und am Himmel höher steigst, so vertreibe, o Surya, meine Herzkrankheit und Gelbsucht!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Rising today, O Mitra of vast might,  
+mounting the higher heaven,  
+my heart disease, O Sūrya,  
+and the jaundice make vanish.
 </details>
 
 <details><summary>Grassmann</summary>

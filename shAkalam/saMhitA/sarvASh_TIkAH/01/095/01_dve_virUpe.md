@@ -448,6 +448,14 @@ Two (sisters) of different shapes wander along, pursuing a good aim. The one and
 Zwei ungleiche Kühe wandeln, einem schönen Ziele folgend; eine um die andere säugen sie ihr Kalb. Während es bei der einen goldgelb ist, seinem eigenen Triebe folgend, erscheint es bei der anderen hell in schönem Glanze.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Two of different forms wander with a single purpose;  
+each in turn suckles the calf.  
+The tawny one is in the one, possessing the customary offering;  
+the clear, bright-lustered one is seen in the other.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zwei ungleichfarb'ge gehn zu schönem Ziele, ihr Junges säugend, eine um die andre; Selbstherrlich golden glänzt es bei der einen, mit weisser Flamme strahlt es bei der andern.

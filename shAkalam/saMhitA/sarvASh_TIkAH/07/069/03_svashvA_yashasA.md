@@ -268,6 +268,15 @@ Renowned, with noble horses, come ye hither: drink, Wondrous Pair, the cup that 
 Wohlberitten, angesehen kommt heran; ihr Meister sollt die süße Auftischung trinken! Euer Wagen, der von der jungen Frau begleitet wird, drängt durch beide Radspuren die Enden des Himmels auseinander.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+with good horses, come hither with fame!  
+O wonder-workers, you shall drink the sweet store;  
+your chariot, parting \[the darkness\], accompanied by the bride,
+
+presses upon the ends of heaven with its rims.
+</details>
+
 <details><summary>Grassmann</summary>
 
 O kommt herbei auf schönen Rossen herrlich, geniesst das süsse Mahl, ihr wunderthät'gen; Der Wagen, der mit eurer Gattin hinfährt, berührt des Himmels Enden mit den Rädern.

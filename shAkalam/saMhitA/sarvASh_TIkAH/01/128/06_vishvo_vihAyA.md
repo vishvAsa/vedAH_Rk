@@ -414,6 +414,18 @@ The far-reaching 1 steward 2 has taken all goods 3 in his right hand, and strong
 Ganz bei voller Kraft wird er der Wagenlenker, hält der Gott die Güter in seiner rechten Hand. Ausdauernd lässt er nicht locker, aus Ehrgeiz Opfer zu den Göttern gefahren. Jedem Frommen erfüllt er den Wunsch, öffnet Agni die Tore.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The all-pervading, the dispenser,  
+the Vasu, has placed \[it\] in his right hand.  
+The swift one has not slackened;  
+through desire for fame he has not slackened.  
+To you, indeed, one turns for all \[needs\];  
+to the gods you have carried the oblation.  
+For every performer of good deeds they open the gate;  
+Agni opens wide the doors.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der grosse, gute Weltenopfrer ist gesetzt; nicht lass er los mit seiner Rechten, wenn er siegt, nicht lass er los voll Beutelust; Du fährst das Opfer götterwärts für jeden eifrig strebenden, Ja, jedem Frommen schliesst er schöne Schätze auf, die Thüren schliesset Agni auf.

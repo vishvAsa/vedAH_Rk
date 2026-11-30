@@ -280,6 +280,14 @@ Over this earth with mighty step strode Visnu, ready to give it for a home to Ma
 Dieser Vishnu hat diese Erde ausgeschritten zum Landbesitz für Manu, um ihm gefällig zu sein. Ansässig wurden dessen besitzlose Leute. Er, der gute Geburt gibt, schuf weite Wohnstatt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+this Viṣṇu strode out across this earth,  
+to give land to humanity, granting bounties;  
+firm are his praise-offering folk;  
+of noble birth, he made wide dwelling-space.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Hinschreitend ging durch diese Erde Vischnu, der Gott dem Menschen sie zur Wohnung schenkend; Gesichert stehn die Männer, die ihn preisen; der gutes wirkt, er schaffte weiten Wohnsitz.

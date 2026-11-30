@@ -317,6 +317,14 @@ When thou hadst slain the first-born of the serpents, And thwarted all the wiles
 Als du, Indra, den Erstgeborenen der Drachen erschlugst und da die Listen der Listigen noch überlistetest, da du Sonne, Himmel, Morgenröte zum Vorschein brachtest, da hast du fortab nimmer deinen Meister gefunden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+When, O Indra, you slew the first-born of the serpents,  
+then you confounded the illusions of the illusionists,  
+and then, bringing forth the sun, the sky, the dawn,  
+truly then you found no enemies at all.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als, Indra, du der Drachen erstgebornen erschlugst, da tilgtest du der List'gen Listen, Und Sonne, Tag und Morgenröthe zeugend hast keinen Feind du damals mehr gefunden.

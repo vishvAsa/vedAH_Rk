@@ -236,6 +236,16 @@ Free from disease, in sacred food delighting. With knees set firm upon the earth
 Frei von Krankheit, an der Opferspeise uns gütlich tuend, mit aufgestemmten Knieen, soweit die Erde reicht, dem Gelübde des Aditisohn nachzukommen suchend, möchten wir in der Gunst des Mitra stehen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+unailing, rejoicing with refreshing drink,  
+firm-footed on the expanse of the earth,  
+abiding by the ordinance of the Āditya.
+
+May we be in the benevolence of Mitra!  
+Mitra to us, with work, possessing cattle among cows,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Von Krankheit frei, uns frischer Kraft erfreuend, und starken Knies auf dem Rund der Erde, Die Satzung des Aditja treu befolgend, so mögen sein wir in der Huld des Mitra.

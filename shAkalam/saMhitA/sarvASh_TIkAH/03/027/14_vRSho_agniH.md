@@ -257,6 +257,13 @@ Agni, the manly, is kindled, he who draws hither the gods like a horse. The (wor
 Der Bulle Agni wird entzündet, der wie ein Roß die Götter fährt. Ihn berufen sie mit den Opfergaben.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni, the bull, is kindled together;  
+the bull Agni is kindled,  
+like a horse that bears the gods;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Agni, der Stier, wird hell entflammt, gleich wie ein Ross, das Götter fährt, Ihn ehren wir mit Opfertrank.

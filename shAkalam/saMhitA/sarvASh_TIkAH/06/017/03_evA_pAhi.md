@@ -363,6 +363,14 @@ Drink as of old, and let the draught delight thee. hear thou our prayer and let 
 So trink wie früher; er soll dich berauschen, höre die feierliche Rede und erbaue dich an den Lobesworten! Bring die Sonne zum Vorschein, laß die Speisegenüsse anschwellen. Erschlag die Feinde, schlag Rinder heraus, Indra!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Thus drink; let it exhilarate you as of old;  
+hear the sacred prayer and be magnified by songs;  
+make the sun visible; swell refreshments;  
+slay the enemies; pierce through the cows, O Indra.
+</details>
+
 <details><summary>Grassmann</summary>
 
 So trink, er mög' nach alter Art erfreun dich, Gebet vernimm und labe dich an Liedern; Mach offenbar die Sonne, fett die Tränke, die Feinde tödte, Indra, lös die Kühe.

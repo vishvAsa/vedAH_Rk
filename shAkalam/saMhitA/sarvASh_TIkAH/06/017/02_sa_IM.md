@@ -315,6 +315,13 @@ Drink it thou God who art impetuous victor, Lord of our hymns, with beauteousjaw
 Trink ihn, der du der Trinker des Trestersafts, der Überwinder bist, der die Lippen nach dem Soma öffnet, der Befruchter der Gedanken, der Kuhbergspalter, der Keulenträger, der Falbenlenker. Indra, schlage du ansehnliche Gewinne heraus!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Drink this, you who are residueless, victorious,  
+who are full-cheeked, a bull among the inspired,  
+who are breaker of pens, wielder of the thunderbolt, who stand on bay horses;
+</details>
+
 <details><summary>Grassmann</summary>
 
 So trink ihn denn, vordringend du und siegreich, der gross an Lippen du der Andacht Stier bist, Stallöffner du, Blitzträger, Rossbesteiger, erschliesse, Indra, dir die reichen Laben.

@@ -306,6 +306,15 @@ explanation of *devānām* in which it is understood as = *indriyāṇām*
 115.⌋
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+For you are the all-healer,  
+you move as the messenger of the gods.  
+These two winds blow:
+
+From the ocean, from the far distance;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wind, wehe Arzenei herbei, Wind, wehe das Gebrechen fort; Denn du hast alle Arzenei und eilst als Götterbote her.

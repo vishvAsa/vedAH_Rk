@@ -283,6 +283,14 @@ Lead us to ample room, O thou who knowest, to happiness, security, and sunlight.
 Führ uns kundig in ein weites Gefilde zum sonnenhaften Licht, zur Sicherheit, zum Heile! Hoch sind deine Arme, des Stämmigen, o Indra. In diesen schützenden, großen Armen möchten wir Zuflucht finden.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+light endowed with the heavenly realm, freedom from fear, and well-being.
+
+Lofty are your two arms, O ancient Indra;  
+may we take shelter under their broad protection.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Zu weitem Raume leite uns, du weiser, zu hellem Glanze und zu sicherm Wohlsein; Hoch ragen, starker Indra, deine Arme, lass uns zu festen Zufluchtsstätten kommen.

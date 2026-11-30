@@ -337,6 +337,13 @@ authorities as reading *nā́* at beginning of **b**.
 We are thy praisers here, O Pushan: never let us be injured under thy protection.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Pūṣan, under your ordinance may we  
+never come to harm;  
+here we are your praisers.
+</details>
+
 <details><summary>Grassmann</summary>
 
 In deiner Obhut werden wir, o Puschan, Schaden leiden nie; Wir bleiben deine Sänger hier.

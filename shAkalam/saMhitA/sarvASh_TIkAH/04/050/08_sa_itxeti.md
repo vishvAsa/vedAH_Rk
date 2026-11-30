@@ -310,6 +310,15 @@ He truly in his house dwells well-established, To him the sacred food affords ab
 Der wohnt behaglich im eigenen Hause, ihm schwillt die Ila allezeit an. Vor dem König beugen sich von selbst die Untertanen, bei dem der Hohepriester den Vortritt hat.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+for asuric power, of eminent might.  
+He indeed dwells safely in his own home;  
+to him the sacrificial refreshment swells at all times;  
+to him the clans bow down of their own accord,  
+in whose kingdom the Brahmin walks in front.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Nur der wohnt sicher in dem eignen Hause, dem schwillt reichlich zu aller Zeit die Nahrung, dem beugen ganz von selbst sich die Leute, dem König, welcher dem Brahmanen den Vortritt einräumt.

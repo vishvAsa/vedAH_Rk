@@ -354,6 +354,14 @@ by *tadanantaram*, and *tatarda* by *jihiṅsa!* also *vakṣáṇās* in **d**
 by *nadyas.*
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Now I will proclaim the heroic deeds of Indra,  
+which the vajra-wielder performed as the first ones.
+
+He slew the serpent; he drilled through following the waters;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Jetzt will ich Indra's Heldenthaten singen, die ersten, die des Blitzes Herr vollbracht hat; Er schlug den Drachen, liess die Wasser strömen und spaltete der Wolkenberge Bäuche.

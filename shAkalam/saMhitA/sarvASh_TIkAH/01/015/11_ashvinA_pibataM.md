@@ -183,6 +183,15 @@ Drink ye the meath, O Asvins bright with flames, whose acts are pure, who with
 Ihr Asvin von lauterem Wandel, denen das Feuer leuchtet, trinkt nach der Zeit den Süßtrank, durch das Opfer angezogen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+sacrifice to the gods, to the great truth;  
+Agni, sacrifice in your own house!  
+Aśvins, drink the pressed \[soma\],  
+you two whose fires shine, whose vows are pure,  
+carrying the sacrifice in due season!
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Ritter, trinkt den süssen Trank, ihr hellentflammten, reingesinnt, Und nehmt das Opfer nach dem Brauch.

@@ -266,6 +266,14 @@ When night was turning to the grey of morning the Maiden, Surya's Daughter, chos
 Eure Schönheit erkürte die Maid, die Tochter des Surya, in der Entscheidungsstunde. Wenn ihr dem Gottergebenen mit euren Künsten helft, so entgeht durch eure Schutzmittel seine Lebenskraft der Glut.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The maiden chose your beauty,  
+the sun's daughter, at the circling \[contest\].  
+When you protect the godly man with your wondrous powers,  
+the burning heat is yours, your mind, your vigor, the cow;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die junge Maid erwählte eure Schönheit, der Sonne Tochter, in des Morgens Dunkel; Wenn ihr dem Frommen helft mit Wunderkräften, entgeht der Glut er, kommt durch euch zur Labung.

@@ -184,6 +184,14 @@ Parjanya is the God who forms in kine, in mares, in plants of earth,
 Parjanya, der den Keim der Pflanzen, die Leibesfrucht der Kühe, der Rosse und der Weiber bereitet,
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Who makes the embryo of plants,  
+of cattle, of horses,  
+Parjanya, \[and\] of women.  
+To him indeed, into his mouth,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Pardschanja ist es, welcher Frucht in Kräutern und in Rossen auch, In Kühen und in Weibern schafft.

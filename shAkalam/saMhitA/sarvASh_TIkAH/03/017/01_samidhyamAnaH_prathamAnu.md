@@ -233,6 +233,21 @@ _________
 अयं अग्निः समिध्यमानः दीप्यमानः प्रथमः आद्यः प्रथमानो वा नु क्षिप्रं पादपूरणे वा धर्मो धारयिता विश्वस्य विश्ववारः विश्वं वरणीयं यस्य सः सर्ववरिष्ठः विश्वे वाराः काला वा यस्य स विश्ववारः नित्यः । शोचिष्केशः शोचींषि ज्वालाः केशस्थानीया यस्य । घृतनिर्णिक् घृतरूपः घृताधीनरूपसमृद्धिः घृताधीनशुद्धिर्वा । णिजिर् शौचपोषणयोः, भावे क्विप् । पावकः सर्वस्य सुयज्ञः शोभमानो यज्ञो येन । 'नञ् सुभ्याम्'इत्युत्तरपदान्तोदात्तत्वम् । ईदृशोऽयं देवान् यजथाय देवानां यागाय । कर्मणि षष्ठी व्यत्ययेन न प्रवर्तते । अक्तुभिः व्यक्तिहेतुभिस्स्वतेजोभिः समज्यते सम्यगक्तः क्रियते, महाप्रकाशः क्रियत इति यावत् ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+यदुक्तं ब्राह्मणे - “त्रिष्टुम्भी राजन्यस्य " इति, तत्र प्रथममाह—  
+समिध्यमा॑नः प्रथमो नु धर्मः । सम॒क्तुर्भिर- ज्यते विश्ववारः (१०) । शोचिष्कैशो घृतनिर्णि- क् पावकः । सुय॒ज्ञो अ॒ग्निर्य॒जथा॑य दे॒वान्, इति ।  
+अयमग्निर्देवान्यजथाय यष्टुमभिर्धृताक्ताभिः समिद्भिः समज्यते सम्यग-भिव्यज्यते दीप्यते ।  
+कीदृशोऽग्निः सर्वैर्यजमानैः सर्वत्र समिध्यमानः प्रथमो नु सर्वासां देवतानां मध्येऽवश्यं प्रथमभावी ।  
+अत एवान्यत्राऽऽम्नातम् “ अनिग्निः प्रथमो देवतानाम् " इति ।  
+धर्मो विश्वस्य धारयिता ।  
+विश्ववारोऽ-अनिष्टं सर्व निवारयितुं समर्थः ।  
+शोचींषि ज्वाला : केशस्थानीया यस्यासौ शोचिष्केशः ।  
+घृतेन निर्णिज्यते निःशेषेण वोध्यते धूमरहितज्वालायुक्तः क्रियत इति घृतनिर्णिक् ।  
+पावकः सर्वस्य शोधकः ।  
+सुयज्ञः शोभनज्योतिष्टोमा-दियज्ञहेतुः ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -267,6 +282,19 @@ He who is inflamed after the primitive ordinances, is anointed with ointments 1,
 <details><summary>Geldner</summary>
 
 Den ersten Bestimmungen gemäß entzündet, wird er mit Salben gesalbt, allbegehrt, flammenhaarig, in Schmalz festlich gekleidet, der lautere gutopfernde Agni, um den Göttern zu opfern.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Being kindled, the first ordinance now,  
+anointed with unguents, possessing all boons,
+
+hair of flames, robed in clarified butter, purifying,  
+sacrificial Agni, for sacrificing to the gods.  
+Having clarified butter as womb is Agni;  
+kindled with clarified butter, clarified butter is his food;  
+streams dripping with clarified butter bear you;  
+drinking clarified butter, sacrificer of good sacrifices, sacrifice to the gods.
 </details>
 
 <details><summary>Grassmann</summary>

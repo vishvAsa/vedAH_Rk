@@ -245,6 +245,14 @@ They make the mountains rock and reel, they rend the forest-kings apart.
 Sie machen die Berge erzittern, sie durchschütteln die Bäume. Ihr Marut zoget wie Betrunkene los in vollzähligem Clan, Ihr Götter.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+They make the mountains tremble,  
+they sunder the lordly trees;
+
+the Maruts have surged forward like men drunk with passion,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Sie machen, dass der Berg erbebt, des Waldes Bäume schütteln sie;  Ihr Maruts dranget wild hervor, wie Rasende, ihr Götter mit der ganzen Schar.

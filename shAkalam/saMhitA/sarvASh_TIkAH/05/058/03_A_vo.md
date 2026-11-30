@@ -98,6 +98,20 @@ yuvānaḥ ← yúvan- (nominal stem)
 अ॒यं यो अ॒ग्निर्म॑रुतः॒ समि॑द्ध ए॒तं जु॑षध्वं कवयो युवानः ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+आ वो॑ यन्तूदवा॒हासो॑ अ॒द्य ।  
+वृष्टिय्ँ॒ये विश्वे॑ म॒रुतो॑ जु॒नन्ति॑ ।  
+अ॒यय्ँ यो अ॒ग्निर्म॑रुत॒स्समि॑द्धः ।  
+ए॒तञ्जु॑षध्वङ्कवयो युवानः ॥20॥
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+आ᳓ वो यन्तूदवाहा᳓सो अद्य᳓ वृष्टिँ᳓ ये वि᳓श्वे मरु᳓तो जुन᳓न्ति  
+अयँ᳓ यो᳓ अग्नि᳓र्मरुतः स᳓मिद्ध एतं᳓ जुषध्वं कवयो युवानः
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ । वः॒ । य॒न्तु॒ । उ॒द॒ऽवा॒हासः॑ । अ॒द्य । वृ॒ष्टिम् । ये । विश्वे॑ । म॒रुतः॑ । जु॒नन्ति॑ ।  
@@ -242,6 +256,11 @@ _________
 **ये** **विश्वे** व्याप्ताः **मरुतः** **वृष्टिं** **जुनन्ति** प्रेरयन्ति ते **उदवाहासः** उदकस्य वोढारो मरुतः **अद्य** इदानीं **वः** युष्मान् **आ** **यन्तु** आगच्छन्तु हे ऋत्विग्यजमानाः । अथ प्रत्यक्षवादः । हे **मरुतः** **यः** प्रसिद्धः **अयम्** **अग्निः** **समिद्धः** सम्यक् दीपितः **एतम्** अग्निं **जुषध्वं** सेवध्वं हे **कवयः** मेधाविनः हे **युवानः** नित्यतरुणाः सर्वत्र व्याप्ता वा ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+हे मरुतः! ये विश्वे सर्वे मेधा दृष्टिं जुनन्ति जवेन त्वरया प्रेरयन्ति वो युष्मत्संबन्धिन उदवाहास उदकवाहिनो मेघा अद्यास्मिन्कर्मण्यायन्त्वागच्छन्तु ॥ कवयः! सर्वज्ञाः युवानः! नित्यतरुणाः! मरुतः! यूयं योऽग्निरिह समिद्धस्तमेतं जुषध्वं वृष्ट्यर्थं सेवध्वम् ॥ 'अग्निर्वा इतो वृष्टिमुदीरयति मरुतस्सृष्टान्न यन्ति' इति ब्राह्मणम् ॥॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -272,6 +291,12 @@ This day may all your water-bringers, Maruts, they who impel the falling rain, a
 <details><summary>Geldner</summary>
 
 Zu euch sollen heute die Wasserträger kommen, alle Marut, die den Regen herantreiben. Dieser Agni, der für euch entzündet ist, ihr Marut, an dem habet Gefallen, ihr jugendlichen Seher!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May the water-bearing Maruts, all of who impel the rain, come to you today;  
+this Agni, O Maruts, is kindled: enjoy him, O youthful seers.
 </details>
 
 <details><summary>Grassmann</summary>

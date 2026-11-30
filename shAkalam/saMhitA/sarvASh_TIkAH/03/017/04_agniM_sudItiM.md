@@ -95,6 +95,14 @@ nā́bhim ← nā́bhi- (nominal stem)
 त्वां दूतमरतिँ हव्यवाहं देवा अकृण्वन्नमृतस्य नाभिम्
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अ॒ग्निँ सु॑दी॒तिँ सु॒दृश॑ङ्गृ॒णन्तः॑ ।   
+न॒म॒स्याम॒स्त्वेड्य॑ञ्जातवेदः ।  
+त्वान्दू॒तम॑र॒तिँ ह॑व्य॒वाह॑म् ।   
+दे॒वा अ॑कृण्वन्न॒मृत॑स्य॒ नाभि॑म् ॥21॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अ॒ग्निम् । सु॒ऽदी॒तिम् । सु॒ऽदृश॑म् । गृ॒णन्तः॑ । न॒म॒स्यामः॑ । त्वा॒ । ईड्य॑म् । जा॒त॒ऽवे॒दः॒ ।  
@@ -262,6 +270,13 @@ _________
 - **[280_2]** So corr. Ch गणन्ता; D घृणन्तो (Thus emended; Ch reads गणन्ता; D reads घृणन्तो)
 </details>
 
+<details><summary>भट्टभास्कर-टीका</summary>
+
+3अग्निं सुदीतिमिति ॥ हे जातवेदाः! जातानां वेदितः! त्वां अग्निं अङ्गनादिगुणं सुदीतिं शोभनदानं सुदृशं सुष्ठु द्रष्टारं श्रेयसां ईड्यं सर्वैस्स्तुत्यं गृणन्तः स्तुवन्तः वयं नमस्यामः परिचरामः । त्वां हि दूतं हितकारिणं अरतिं पर्याप्तमतिं अरणीयं वा हव्यवाहं हविषां वोढारं त्वां देवा अकृण्वन् अकुर्वन् अमृतस्य अमरणस्य नाभिं नहनस्थानं उदकस्य वा कारणं यज्ञद्वारेण ॥
+
+इति तैत्तिरीये ब्राह्मणे तृतीये षष्ठे नवमोऽनुवाकः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -298,6 +313,16 @@ Praising Agni full of splendour, full of beauty, we adore thee, O Gâtavedas, de
 <details><summary>Geldner</summary>
 
 Den Agni von schönem Glanze, von schönem Aussehen lobend, verneigen wir uns vor dir, dem zu Berufenden, o Jatavedas. Dich machten die Götter zum Boten, zum Rosselenker, zum Opferfahrer, zum Nabel der Unsterblichkeit.
+</details>
+
+<details><summary>Gemini 3.8 Flash (तैत्तिरीय-ब्राह्मणम्)</summary>
+
+the bulls exhilarate themselves for Indra and Agni,  
+for they are the two stones in the lap of the offering-place.  
+Praising Agni of fair radiance, fair to behold,  
+we pay homage to you, the praiseworthy Jātavedas;  
+you as messenger, chariot-wheel, oblation-bearer,  
+the gods made the navel of immortality.
 </details>
 
 <details><summary>Grassmann</summary>

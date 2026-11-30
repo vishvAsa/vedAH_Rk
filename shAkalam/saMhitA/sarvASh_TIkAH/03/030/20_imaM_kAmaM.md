@@ -268,6 +268,14 @@ With kine and horses satisfy this longing with very splendid bounty skill extend
 Dieses Verlangen stille mit Rindern, mit Rossen, mit blinkender Ehrengabe und dehn es noch aus ! Nach dem Sonnenlicht verlangend haben die beredten Kusika´s mit Gedichten dir, dem Indra, ein Fahrzeug bereitet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Delight this desire with cows and horses,  
+and expand it with brilliant reward;  
+seeking heaven through their thoughts for you, the sages,  
+the Kuśikas have made a vehicle for Indra.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Befried'ge diesen Wunsch durch Ross und Rinder, und mach ihn weit durch glänzende Geschenke; Nach Glück verlangend brachten mit Gebeten dem Indra Gaben Kuçiker, die Sänger.

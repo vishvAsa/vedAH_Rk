@@ -289,6 +289,15 @@ COME gracious to our sacrifice, O Indra: pressed Soma-drops are purified to plea
 Ohne Murren komm zum Opfer; für dich klären sich die ausgepreßten Säfte. Wie die Rinder zu ihrem Heim, so komm du Keulenträger Indra als Erster der opferwürdigen Götter!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Without anger, come near to the sacrifice;  
+for thee the pressed drops flow clear,  
+like cattle, O wielder of the vajra, toward their own home.
+
+Come, Indra, first of those worthy of sacrifice!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Komm ohne Zürnen her zu unserm Opfer; dir strömen hell die ausgepressten Indus; Wie Kühe in ihr Haus, so komm, o Blitzer, o Indra, her, als erster du der heil'gen.

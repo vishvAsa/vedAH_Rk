@@ -196,6 +196,13 @@ Sacrifice into (Agni); exalt Agni, while the sacrifice is going on. Choose him f
 Opfert ihm, ehret Agni, wenn das Opfer vor sich geht; erwählet ihn zum Opferfahrer!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Offer oblation, pay worship  
+to Agni as the sacrificial rite proceeds;  
+choose the bearer of oblations.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Begiesst den Agni und beschenkt bei vorgeschrittner Feier ihn, Zum Opferfahrer wählt ihn euch.

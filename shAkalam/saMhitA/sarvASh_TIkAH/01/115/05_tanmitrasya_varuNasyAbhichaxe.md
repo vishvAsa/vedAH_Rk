@@ -454,6 +454,15 @@ This form the Sun takes in the lap of heaven, That Varuṇa and Mitra may regard
 Diese Farbe des Mitra, des Varuna lässt Surya im Schoße des Himmels schauen. Endlos weiß ist seine eine Erscheinung; die andere, schwarze legen die falben Stuten zusammen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That the sun displays for Mitra and Varuṇa to see,  
+his form in the lap of heaven;  
+one bright, radiant splendor of his is endless,  
+the other, dark, his tawny mares gather together.  
+Today, O gods, at the rising of the sun,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Vor Varuna's und Mitra's Aug' entfaltet im Himmelsschooss die Sonne ihre Schönheit; Ohn' Ende führen bald den lichten Schimmer, und bald den dunklen ihre Stuten aufwärts.

@@ -269,6 +269,15 @@ Agni, the Priest, is King, Lord of the homestead, he, Jatayedas, knows all gener
 Agni ist der Hotri, der Hausherr, er der König. Als Jatavedas kennt er alle Geschlechter; der unter Göttern und Menschen der beste Opferer ist, er soll ordungsgemäß opfern.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Agni is the Hotṛ, the master of the house, he the king;  
+he knows all births, Jātavedas;  
+of the gods and of mortals,  
+as the best sacrificer, true to cosmic order, may he sacrifice!  
+And we, O Agni, master of the house of the people,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Agni ist Priester, Hausgebieter, König; der Wesenkenner kennet alle Wesen; Der unter Göttern, und der unter Menschen am besten opfert, opfre nun, der heil'ge.

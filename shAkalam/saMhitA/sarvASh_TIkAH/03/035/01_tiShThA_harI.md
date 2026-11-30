@@ -297,6 +297,14 @@ MOUNT the Bay Horses to thy chariot harnessed, and come to us like Vayu with his
 Besteige das an den Wagen geschirrte Falbenpaar; komm zu uns, wie Vayu die Niyutgespanne besteigend! Im Galopp kommend sollst du bei uns den Trank trinken. Indra! Wohl bekomm´s! Wir haben ihn dir zum Rausche gespendet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Mount the two bay steeds being harnessed to your chariot, and drive forth;  
+like Vāyu with his teams, come toward us.  
+Drink this pressed juice, sent forth for us;  
+O Indra, Svāhā! We have offered it for your exhilaration.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Besteig die Füchse, die den Wagen ziehen, komm zu uns wie der Wind mit seinen Rossen, Zu uns hinschiessend trinke dann den Soma, o Indra, Heil! wir spendeten zum Rausch dir.

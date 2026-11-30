@@ -458,6 +458,14 @@ unlengthened final in **b**, and VS. no with unlingualized nasal in
 **c**.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Bhaga, guide; O Bhaga, of true bounty;  
+O Bhaga, favor this prayer of ours, giving to us!  
+O Bhaga, propagate us with cattle, with horses;  
+O Bhaga, through men may we be rich in men!
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns spendend, O Bhaga, mach uns reich an Ross und Rindern, und lass, o Bhaga, uns an Helden reich sein.

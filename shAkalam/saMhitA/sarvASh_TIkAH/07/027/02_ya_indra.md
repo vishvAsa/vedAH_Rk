@@ -302,6 +302,15 @@ Grant, Indra Maghavan, invoked of many, to these my friends the strength which t
 Was dein Ungestüm ist, gabenreicher Indra, den suche den Genossen, du Vielgerufener, den Herren begreiflich zu machen! Du, der Kluge, entdecktest ja die verschlossenen Schätze, o Gabenreicher. Erschließe die Gabe wie etwas Verschlossenes!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+What vigor is yours, O Indra, O bounteous one—
+
+Give generously to your friends, to the men, O much-invoked one!  
+For you, O bounteous one, are wise \[and open\] the strongholds.  
+Uncover the treasure like an enclosure!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Mit aller Kraft, die dein ist, mächt'ger Indra, gerühmter, hilf den Männern, deinen Freunden; Erschliesse denn, o mächtiger, die Festen, o weiser, und den eingeschlossnen Reichthum.

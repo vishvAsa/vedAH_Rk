@@ -116,6 +116,12 @@ stūyase ← √stu- (root)
 सहस्रिणं वाजमत्यं न सप्तिँ ससवान्सन्स्तूयसे जातवेदः
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+अ॒यँ सो अ॒ग्निर्यस्मि॒न्त्सोम॒मिन्द्र॑स्सु॒तन्द॒धे ज॒ठरे॑ वावशा॒नः ।  
+स॒ह॒स्रियव्ँ॒वाज॒मत्य॒न्न सप्तिँ॑ सस॒वान्त्सन्त्स्तू॑यसे जातवेदः ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अ॒यम् । सः । अ॒ग्निः । यस्मि॑न् । सोम॑म् । इन्द्रः॑ । सु॒तम् । द॒धे । ज॒ठरे॑ । वा॒व॒शा॒नः ।  
@@ -155,6 +161,11 @@ stūyase ← √stu- (root)
 - स᳓म् (*TS*-547, *RV*-608, *TB*-367, *TK*-14, *AV*-562, *SB-M*-1536, *SB-K*-1517, *VS-M*-187, *VS-K*-137, *KS*-174)
 - स्तूयसे
 - जात-वेदः
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+अ॒यम् । सः । अ॒ग्निः । यस्मि॑न् । सोम॑म् । इन्द्रः॑ । सु॒तम् । द॒धे । ज॒ठरे॑ । वा॒व॒शा॒नः ॥ स॒ह॒स्रिय॑म् । वाज॑म् । अत्य॑म् । न । सप्ति॑म् । स॒स॒वान् । सन् । स्तू॒य॒से॒ । जा॒त॒वे॒द॒ इति॑ जात-वे॒दः॒ ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -361,6 +372,11 @@ _________
 - **[230_9]** So corr. Ch वावसानः; D वारसानः (Thus emended; Ch reads वावसानः; D reads वारसानः)
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+यस्मिन्गार्हपत्यचितिरूपेऽऽनौ वावशानः कामयमान इन्द्रः सुतमभिषुतं सोमं जठरे दधे स्वोदरे धारयति स तादृशोऽयमग्निरिदानी मिष्टकाभिश्चीयत इति शेषः ।   हे जातवेदोऽत्यं सप्तिं न सत्वरगमनकुशलमश्वमिव सहस्रियं सहस्रसंख्या-केन धनेन संमितं वाजमन्नं ससवान्दत्तवान्सन्यजमानैः स्तूयसे।
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 मनुष्यों को उत्तम आचरणों के अनुसार वर्त्तना चाहिये, यह विषय अगले मन्त्र में कहा है ॥
@@ -436,6 +452,14 @@ This is that Agni with whom the desiring Indra took the pressed Soma into his bo
 <details><summary>Geldner</summary>
 
 Dies ist der Agni, durch den Indra den ausgepreßten Soma voll Verlangen in seinem Bauch aufgenommen hat. Wie ein Renngespann, das tausendfältigen Preis gewonnen hat, wirst du als der Gewinner gelobt, o Jatavedas.
+</details>
+
+<details><summary>Keith</summary>
+
+This is that Agni in whom as a belly  
+Indra placed the pressed Soma eagerly;  
+Thou art praised, O all-knower, for winning  
+Booty a thousandfold, like a swift steed.
 </details>
 
 <details><summary>Grassmann</summary>

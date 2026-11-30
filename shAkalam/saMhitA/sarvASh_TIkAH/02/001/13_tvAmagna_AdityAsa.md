@@ -95,6 +95,14 @@ tvé ← tvám (pronoun)
 त्वां रा॑ति॒षाचो॑ अध्व॒रेषु॑ सश्चिरे॒ त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+त्वाम॑ग्न आदि॒त्यास॑ आ॒स्य॑म् ।  
+त्वाञ्जि॒ह्वाँ शुच॑यश्चक्रिरे कवे ।  
+त्वाँ रा॑ति॒षाचो॑ अध्व॒रेषु॑ सश्चिरे ।   
+त्वे दे॒वा ह॒विर॑द॒न्त्याहु॑तम् ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 त्वाम् । अ॒ग्ने॒ । आ॒दि॒त्यासः॑ । आ॒स्य॑म् । त्वाम् । जि॒ह्वाम् । शुच॑यः । च॒क्रि॒रे॒ । क॒वे॒ ।  
@@ -233,6 +241,11 @@ _________
 हेअग्ने त्वांआदित्यासः अदितेःपुत्राइन्द्रादयः आस्यंस्वकीयम्मुखम्भक्षणपानादिसाधनं चक्रिरइतिव- क्ष्यमाणेनसम्बन्धः तथा हेकवे क्रान्तप्रज्ञ त्वामेवशुचयः शुद्धादीप्तावादेवाजिह्वांस्वकीयजिह्वास्था- नीयमास्वादनसाधनञ्चक्रिरे त्वन्मुखेनैवभक्षयन्ति त्वज्जिह्वयैवास्वादयन्तीत्यर्थः तथा त्वामेवराति- षाचः रातिर्दानन्दत्तंहविरादिधनंवा तेनसमवेताः देवाः अध्वरेषुयज्ञेषुसश्चिरे सेवन्ते त्वामेवप्रतीक्षन्ते विनात्वयास्वेषांहविर्भक्षणायोगात् एवङ्कृत्वात्वेत्वयिदेवाः सर्वे आहुतंसर्वतोदत्तंहविरदन्तिभक्षयन्ति एवंसर्वदेवोपकारिणम्महानुभावं स्तौमीत्यर्थः ॥ १३ ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+हेऽग्ने, आदित्यासः एते आदित्याः त्वामास्यं मुखं चक्रिरे त्वयि हुतस्य भक्षणात् । हे कवे विद्वन्नग्ने शुचयः शुद्धा अन्येऽपि देवास्त्वां स्वकीयजिह्वां चक्रिरे । रातिं फलदानं सचन्ते समवनयन्तीति रातिषाचः फलप्राप्तिकामा इत्यर्थः । तादृशा यजमानास्त्वामग्निमध्वरेषु यागेषु सश्चिरे फलदानाय प्राप्तवन्तः । देवाः सर्वेऽपि त्वे त्वयि आहुतं सर्वतो हुतं हविरिदमदन्ति ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -266,6 +279,14 @@ The Âdityas have made thee, O Agni, their mouth; the bright ones have made thee
 <details><summary>Geldner</summary>
 
 Dich, Agni, haben die Aditya´s zu ihrem Munde, dich die lauteren zu ihrer Zunge gemacht, o Seher. Dir folgen die von Gaben Begleiteten zum Opfer; in dir verzehren die Götter die geopferte Spende.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You, O Agni, the Ādityas made their mouth;  
+you, O sage, the pure ones made their tongue;  
+you, the bestowers of gifts, attended at the sacrificial rites;  
+in you the gods eat the offered oblation.
 </details>
 
 <details><summary>Grassmann</summary>

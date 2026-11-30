@@ -251,6 +251,14 @@ THE robes which ye put on abound with fatness: uninterrupted courses are your co
 Ihr beide kleidet euch in fettige Gewänder; eure Sorgen sind ununterbrochene Regenströme. Alle Ungesetzlichkeiten unterdrücket ihr; ihr haltet es mit dem Gesetz, Mitra und Varuna!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The two of you put on garments of fatness;  
+without break are your designs and courses.  
+You crossed beyond all falsehoods;  
+you accompany Mitra and Varuṇa with truth.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ihr hüllt euch in fettglänzende Gewänder; ununterbrochen strömen eure Pläne, Zu Boden schlugt ihr, Varuna und Mitra, jedwedes Unrecht, und das Recht beschirmt ihr.

@@ -107,6 +107,18 @@ vande ← √vandⁱ- (root)
 पीय॑ति त्वो॒ अनु॑ त्वो गृणाति व॒न्दारु॑स्ते त॒नुवव्ँ॑वन्दे अग्ने ।
 </details>
 
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+बो᳓धा मे अस्य᳓ व᳓चसो यविष्ठ मँ᳓हिष्ठस्य प्र᳓भृतस्य स्वधावः  
+नि᳓न्दति त्वो अ᳓नु त्वो ववन्द वन्दा᳓रुं ते तन्वँ᳙ वन्दे अग्ने
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+बो᳓धा मे अस्य᳓ व᳓चसो यविष्ठ मँ᳓हिष्ठस्य प्र᳓भृतस्य स्वधावः।  
+नि᳓न्दति त्वो अ᳓नु त्वो गृणाति वन्दा᳓रुं ते तन्वं᳙ वन्दे अग्ने
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 बोध॑ । मे॒ । अ॒स्य । वच॑सः । य॒वि॒ष्ठ॒ । मंहि॑ष्ठस्य । प्रऽभृ॑तस्य । स्व॒धा॒ऽवः॒ ।  
@@ -126,6 +138,30 @@ vande ← √vandⁱ- (root)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 बोध॑ । नः॒ । अ॒स्य॒ । वच॑सः । य॒वि॒ष्ठ॒ । मँहि॑ष्ठस्य । प्रभृ॑त॒स्येति॒ प्र-भृ॒त॒स्य॒ । स्व॒धा॒व॒ इति॑ स्वधा-वः॒ ॥ पीय॑ति । त्वः॒ । अन्विति॑ । त्वः॒ । गृ॒णा॒ति॒ । व॒न्दारुः॑ । ते॒ । त॒नुव॑म् । व॒न्दे॒ । अ॒ग्ने॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-1.147.2)
+
+- बो᳓धा (*TS*-1, *SB-M*-1, *SB-K*-1, *KS*-2)
+- मे
+- अस्य᳓
+- व᳓चसः
+- यविष्ठ
+- मं᳓हिष्ठस्य
+- प्र᳓-भृतस्य
+- स्वधावः
+- नि᳓न्दति (*KS*-1, *Whitney*, *Lanman*)
+- त्वः
+- अ᳓नु
+- त्वः
+- ववन्द (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2)
+- वन्दा᳓रुम् (*TS*-0/2, *RV*-0/4, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-0/2, *VS-K*-0/2, *KS*-1/2)
+- ते
+- तन्व᳙म्
+- वन्दे
+- अग्ने
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -310,6 +346,13 @@ _________
 हे स्वधावः स्वधोपलक्षितान्नवन्यविष्ठ युवतम नोऽस्मदीय-स्यास्य वचसः स्तुतिरूपस्य बोध तात्पर्यं बुध्यस्व।   कीदृशस्य वचसः, मंहिष्ठस्यातिशये-नाभिवृद्धिहेतोः प्रभूतस्य प्रकृष्टेनाऽऽदरेण संपादितस्य ।   पीयति त्वः ।   ओप्यायी बद्धावित्यस्माद्धातोरुत्पन्नः पीयतिशब्दः त्वशब्द एकशब्दार्थे वर्तते।   भवदीयस्तुतिकारि-णोर्द्वयोर्यजमानयोर्मध्ये त्व एकः स्तोता यजमानः पीयति वृद्धिमधिकं वक्ति उचितोक्ति-मुल्लङ्घ्य निन्दारूपेणातिप्रशंसारूपेण वा य   १८८२ त्किंचिद्वक्ति।   त्वोऽऽनुगृणाति, एकः स्तोताऽनुकूलमुचितमेव वक्ति ।   अतोऽस्मदभिप्रायं बुध्यस्वेति प्रार्थ्यते ।   वन्दारुरभिवन्दनपरोऽहं हेऽग्ने त्वदीयां तनुवं वन्दे।
 </details>
 
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[230_5]** D गृह्णाति,
+
+- **[230_6]** Accent ergänzt; in Brl dies Wort ohne Accent (Accent supplied; in Brl this word is without accent)
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि, मा.) - विषयः</summary>
 
 मनुष्य लोग आपस में कैसे पढ़ें और पढ़ावें, इस विषय का उपदेश अगले मन्त्र में किया है ॥
@@ -385,6 +428,18 @@ Give heed to this my proffered hymn, O youngest one, which is most rich in liber
 <details><summary>Geldner</summary>
 
 Achte, du Jüngster, auf diese freigebigste Rede, die von mir vorgebracht wird, du Eigenmächtiger! Der eine widerspricht, der andere zollt Beifall. Als dein Lobredner lobe ich mich selbst, o Agni.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Take heed of this speech of mine, O youngest, most generous, offered, O powerful one!  
+One finds fault, one praises; I praise your praise-worthy body, O Agni.
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Be attentive to this word of mine, o youngest one, most generous, brought forth, o independent one!  
+One finds fault, another praises; I praise your praiseworthy body, o Agni.
 </details>
 
 <details><summary>Grassmann</summary>

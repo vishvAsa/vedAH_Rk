@@ -291,6 +291,14 @@ I gladly, men I with prayer prayed by our fathers have fixed your axle: ye shall
 Indra: "Aus Vorliebe für eure Väter, ihr Herren, habe ich mit deren Kraftwort die Achse umbunden. "Ihr sollt gewiß keinen Schaden nehmen!" - Als in Sakvariversen mit lautem Schalle ihr Vasistha´s dem Indra Mut machtet.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+By the favor of the brahman of your ancestors, O men,  
+like an undecaying axle you shall surely not be harmed,  
+when upon the Śakvarī verses with a loud sound  
+you, O Vasiṣṭhas, placed vigor in Indra.
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Männer, um der Liebe und des Gebetes eurer Väter willen, hab ich die Achse eures Wagens beschützt; nicht sollt ihr Schaden leiden; weil ihr, o Vasischta's, in kunstreichen Versen mit lautem Schalle dem Indra Kraft gegeben habt.

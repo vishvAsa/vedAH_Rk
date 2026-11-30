@@ -252,6 +252,14 @@ Priest of the holy rite, with car that glitters, refulgent Banner of each act of
 Den Hotri des Gottesdienstes mit dem wunderbaren Wagen, das hellfarbige Banner jeglichen Opfers, den Agni, der durch seine Größe jeglichem Gotte gleichberechtigt ist, vermöge seines Vorrangs aber der Gast der Menschen ist-
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The Hotṛ of wondrous chariot at the sacrificial rite,  
+the radiant banner of every sacrifice,  
+the counterpart of every god in greatness,  
+thee, Agni, in glory, the guest of men.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Priester ihn des Fests mit lichtem Wagen, der hell erstrahlt als Fahne jedes Opfers, Der gleich an Macht ist mit den Göttern allen, der Menschen Gast, den Agni, schmückt mit Glanz aus.

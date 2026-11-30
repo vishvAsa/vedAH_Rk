@@ -298,6 +298,15 @@ Flying in terror from the snort of Vrtra, all Deities who were thy friends forso
 Vor dem Schnauben des Vritra weichend verließen dich alle Götter, deine Kameraden. Mit den Marut sollst du Freundschaft halten, Indra, dann wirst du alle diese Kämpfe siegreich bestehen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Fleeing from the snorting of Vṛtra,  
+all the gods, who were your companions, abandoned you;  
+with the Maruts let your friendship be, O Indra.
+
+Then you will conquer all these armies.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Vor Vritra's Schnaufen fliehend hatten alle verbundnen Götter, Indra, dich verlassen, Du mögest mit den Maruts dich verbünden, dann wirst du diese Feinde all' besiegen.

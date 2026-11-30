@@ -334,6 +334,13 @@ With that well-formed most wide-extending palate, wherewith thou ever drinkest s
 Dein wohlbeschaffener, geräumigster Schlund, mit dem du immer wieder die Welle des Mets trinkst, mit dem trinke! Der Adhvaryu ist vorgetreten. Deine nach Kühen lüsterne Keule soll mitkommen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That palate of thine which is well made, which is broad,  
+with which thou drinkest constantly the wave of mead,  
+with that do thou drink; the Adhvaryu has stepped forward for thee;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Welch Schlund dir ist, sehr weit und schön gebildet, mit dem du stets des Methes Welle schlürfest, Mit dem geniesse, vor dir steht der Priester, dein Blitz, o Indra, komme beutelustig.

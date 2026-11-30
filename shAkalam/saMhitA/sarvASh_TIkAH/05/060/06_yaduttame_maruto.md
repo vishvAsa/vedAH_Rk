@@ -326,6 +326,12 @@ Whether, O blessed Maruts, ye be dwelling in highest, midmost, or in lowest heav
 Ob ihr im höchsten oder im mittleren oder im untersten Himmel seid, ihr glücklichen Marut, so nehmet von dort, ihr Rudrasöhne oder du, Agni, Kunde davon, von der Opferspende, die wir weihen wollen!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+or the lowest,  
+from there, O Rudras, or also from here,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Wenn ihr, o reiche Maruts, seid im höchsten, im mittlern oder auch im tiefsten Himmel, Von dort, o Rudra's, kommt, und du auch Agni beachte diese Speise, die wir opfern.

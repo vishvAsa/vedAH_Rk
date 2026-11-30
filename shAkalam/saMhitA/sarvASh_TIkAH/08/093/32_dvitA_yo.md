@@ -216,6 +216,14 @@ Known as best Vrtra-slayer erst, as Indra Satakratu, come
 Der doppelt, als der Erzfeindetöter und als der ratreiche Indra, bekannt ist, komm mit den Falben zu unserem Soma!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra of a hundred resolves,  
+who is indeed the best slayer of Vṛtra,  
+knows our pressed \[soma\]; \[come\] with your two bay steeds.  
+That sun, generating light, \[found\] Indra;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der als der Feind vertilgende sich, Indra, reich an Thaten zeigt, Mit Füchsen komm zu unserm Trank.

@@ -493,6 +493,15 @@ reading *johavīti;* all the three have at the end of **a** the voc.
 *devās.* ⌊Comm. to TB. makes *johavīmi = āhvayati!*⌋
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May Bhaga indeed be fortunate, O gods;  
+through him may we be fortunate!
+
+On you, that Bhaga, do I, one and all, repeatedly call:  
+O Bhaga, be our leader here!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reich sein; Drum ruft zu dir, o Bhaga, wahrlich jeder, so gehe du, o Bhaga, hier voran uns.

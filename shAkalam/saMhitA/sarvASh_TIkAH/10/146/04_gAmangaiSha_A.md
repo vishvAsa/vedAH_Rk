@@ -245,6 +245,14 @@ Here some one calls his cow to him, Another there is felling wood: Who in the fo
 Da ruft wahrhaftig einer seine Kuh, da hat wahrhaftig einer Holz gefällt. Wer des Abends im Walde weilt, meint, es habe einer um Hilfe geschrieen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indeed, this one calls his cow;  
+indeed, this one has chopped wood;  
+dwelling at evening in the forest,  
+he thinks: 'Someone has cried out.'
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dort ruft wol einer seine Kuh, dort hat wol einer Holz gefällt, Jetzt schrie es laut, so meint wol der, der Abends in der Wildniss weilt,

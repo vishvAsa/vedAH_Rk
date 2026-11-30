@@ -277,6 +277,13 @@ O Soma with the spirit still within us, blest with progeny,
 Wir möchten, o Soma, in deinem Dienste, den Geist im Körper tragend, mit Nachkommenschaft gesegnet ihr angehören.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+May we, O Soma, in your service,  
+bearing our mind within our bodies,  
+attain \[blessings\] rich in offspring.
+</details>
+
 <details><summary>Grassmann</summary>
 
 In deinem Dienste mögen wir, o Soma, reich an Kindern, sein, Den Geist bewahrend in dem Leib.

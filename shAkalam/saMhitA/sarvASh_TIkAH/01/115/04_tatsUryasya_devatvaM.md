@@ -465,6 +465,15 @@ This is the Sun's divinity, his greatness: In midst of action he withdraws the d
 Das ist die Göttlichkeit, das die Macht des Surya: Mitten in der Arbeit hat er ihr ausgespanntes Gewebe zusammengelegt. Sobald er die Falbinnen von ihrem Platze geschirrt hat, spannt die Nacht für ihn selbst ihr Gewand aus.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+That is the godhead of the sun, that is his greatness:  
+in the middle of his work he gathered up what was outspread.
+
+When he unyoked his tawny mares from their stand,  
+then Night spreads her garment over everyone.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Das ist des Sonnengottes Macht und Gottheit, im Wirken rollt den Aufzug er zusammen; Hat er vom Wagen losgeschirrt die Stuten, so streckt die Nacht den Schleier über alles.

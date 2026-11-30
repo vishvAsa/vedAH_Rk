@@ -312,6 +312,14 @@ Indra is king of all that's fixed and moving, Of tame and horned beasts, the thu
 Indra ist König über den Fahrenden, den Rastenden, über Zahmes und Gehörntes, der die Keule im Arm trägt. Er gebietet als König über die Völker; wie der Radkranz die Speichen umfaßt er das alles.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra is king of what moves and of what rests,  
+and of the horned and hornless, with the vajra in arm.  
+He indeed dwells as king of the peoples;  
+like a felly around the spokes, he has encompassed them.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Was geht und steht, beherrscht als König Indra, das arbeitsame Vieh und das gehörnte, Den Blitz im Arm beherrscht er alle Menschen, umfasst sie wie des Rades Kranz die Speichen.

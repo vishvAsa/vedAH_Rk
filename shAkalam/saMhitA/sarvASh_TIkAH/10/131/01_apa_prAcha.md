@@ -274,6 +274,16 @@ DRIVE all our enemies away, O Indra, the western, mighty Conqueror, and the east
 Vertreibe, Indra, alle östlichen Feinde, vertreibe die westlichen, o Überlegener, vertreibe die nördlichen, vertreibe die südlichen, o Held, auf daß wir uns unter deinem breiten Schirm erfreuen können!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Drive away all enemies in the east, O Indra,
+
+Drive away those in the south, O conqueror;  
+drive away those in the north, O hero, drive away those in the lower broad space,  
+so that we may rejoice in your protection!  
+We strengthen that Indra
+</details>
+
 <details><summary>Grassmann</summary>
 
 O Indra, stoss hinweg die Feinde alle, die östlichen, die westlichen, o Sieger, Hinweg, o Held, die nördlich sind und südlich, damit in deinem weiten Schutz wir froh sein.

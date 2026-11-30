@@ -264,6 +264,14 @@ The brilliant steeds, bay coursers of the sun-god. Refulgent, dappled, meet for 
 Die glückbringenden falben Stuten des Surya, die prangenden Etagva´s haben von Jubel begrüßt, sich beugend den Rücken des Himmels erstiegen. In einem Tag umwandeln sie Himmel und Erde.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Auspicious are the tawny mares of the sun,  
+bright, swift, praiseworthy;  
+receiving homage, they mounted the back of heaven;  
+in a single day they traverse heaven and earth.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Die schönen, goldnen, lichten Sonnenrosse, die schimmernden, begrüsst von Jubelliedern, Sie stiegen andachtsvoll zur Himmelshöhe und gehn in einem Tag' um Erd' und Himmel.

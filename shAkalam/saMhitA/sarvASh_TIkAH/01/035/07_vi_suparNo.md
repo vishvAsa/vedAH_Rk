@@ -283,6 +283,14 @@ He, strong of wing, hath lightened up the regions, deep-quivering Asura, the gen
 Der Adler hat die Lüfte überschaut, der geheimnisvoll redende Asura, der gute Weiser. Wo ist jetzt die Sonne? Wer weiß es? Welchen Himmel hat ihr Strahl durchdrungen?
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+The beautiful-winged bird has surveyed the midspaces,  
+the asura of deep stirring, the good guide.  
+Where is the sun now? Who has understood it?  
+To which heaven has his ray extended?
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der schön beschwingte hat erhellt die Lüfte, der tieferregte Gott, der herrlich leitet, Wo weilet jetzt der Sonnengott? wer weiss es? und welchen Himmel hat sein Strahl durchdrungen?

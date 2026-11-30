@@ -80,10 +80,23 @@ sváśvyam ← sváśvya- (nominal stem)
 तस्मै॑ धत्तं सु॒वीर्यं॒ गवां॒ पोषं॒ स्वश्व्य॑म् ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+अग्नी॑षोमा॒ यो अ॒द्य वा॑म् ।   
+इ॒दव्ँवच॑स्सप॒र्यति॑ ।  
+तस्मै॑ धत्तँ सु॒वीर्य॑म् ।   
+गवा॒म्पोषँ॒ स्वश्वि॑यम् ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अग्नी॑षोमा । यः । अ॒द्य । वा॒म् । इ॒दम् । वचः॑ । स॒प॒र्यति॑ ।  
 तस्मै॑ । ध॒त्त॒म् । सु॒ऽवीर्य॑म् । गवा॑म् । पोष॑म् । सु॒ऽअश्व्य॑म् ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+अ᳓ग्नी-सोमा । यः᳓ । अद्य᳓ । वाम् । इद᳓म् । व᳓चः । सपर्य᳓ति । त᳓स्मै । धत्तम् । सु-वी᳓र्यम् । ग᳓वाम् । पो᳓षम् । सु᳓ । अ᳓श्वियम् ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -194,6 +207,11 @@ _________
 हे अग्नीषोमौ **यः** यजमानः **अद्य** अस्मिन् कर्मणि **वां** युवाभ्यां युष्मदर्थम् **इदं** स्तुतिलक्षणं **वचः** वाक्यं **सपर्यंति** पूजितं करोति **तस्मै** यजमानाय **गवां** पशूनां **पोषम्** अभिवृद्धिं **धत्तं** प्रयच्छतम् । कीदृशं पोषम् । **सुवीर्यं** शोभनेन वीर्येण सामर्थ्येनोपेतं **स्वश्व्यं** शोभनैरश्वैर्युक्तम् ॥ गवाम् । ‘सावेकाचः' इति प्राप्तस्य विभक्त्युदात्तत्वस्य ‘न गोश्वन्साववर्ण ' इति प्रतिषेधः ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+हे अग्नीषोमौ योऽयं यजमानोऽस्मिन्कर्मणि वां युवां इदं वचः अनेन वचसा प्रयुज्यमानेन मन्त्रेण सपर्यति परिचरति, तस्मै यजमानाय सुवीर्यं शोभनसामर्थ्यं गवां पोषं गोसमृद्धिं स्वश्वियं शोभनाश्वसमूहं च धत्त संपादयतम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 ## English translation:
@@ -224,6 +242,14 @@ The man who honours you to-day, Agni and Soma, with this hymn,
 <details><summary>Geldner</summary>
 
 Agni und Soma! Der euch heute diese Rede weiht, dem bringet die Meisterschaft, Gedeihen der Rinder, Besitz guter Rosse!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Agni and Soma, whoever today  
+serves this word to you two,  
+to him grant heroic power,  
+abundance of cows, good horsemen!
 </details>
 
 <details><summary>Grassmann</summary>

@@ -264,6 +264,13 @@ One of you Twain is Parent of all creatures, the otherjourneys onward all-behold
 Der eine hat alle Wesen erschaffen, der andere wandelt alles beschauend. Soma und Pusan, begünstigt mein Gedicht! Mit euch wollen wir alle Kämpfe siegreich bestehen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+the navel \[source\] of increase of wealth!
+
+May Pūṣan, all-impelling, inspire our vision;
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der eine war's, der alle Wesen zeugte, der andre wandert, alles rings beschauend, O Soma, Puschan, meine Bitt' erfüllet; lasst alle Feinde uns durch euch besiegen.

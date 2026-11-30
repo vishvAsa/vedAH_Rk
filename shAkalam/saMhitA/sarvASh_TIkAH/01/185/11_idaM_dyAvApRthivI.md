@@ -288,6 +288,14 @@ May this my prayer come true, O Earth and Heaven, With which I here address you,
 Dies soll wahr werden, Himmel und Erde, worum ich euch hier bitte, Vater und Mutter! Seid die nächsten der Götter mit euren Hilfen! - Wir möchten einen gastfreien Opferbündler kennen lernen, der rasch schenkt.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+nourish that truth-speaking one, O heaven and earth!  
+May this be true, O heaven and earth,  
+what I speak here to you two, father and mother:  
+be present at the lowest \[station\] of the gods with your protections!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dies werde wahr nun, Himmel du und Erde, was ich zu euch, o Vater, Mutter, rede, Seid unter Göttern uns durch Huld die nächsten. Gebt Labung uns und wasserreiche Fluren.

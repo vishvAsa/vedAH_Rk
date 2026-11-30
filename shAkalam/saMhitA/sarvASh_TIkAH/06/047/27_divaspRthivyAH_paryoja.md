@@ -130,6 +130,12 @@ yaja ← √yaj- (root)
 इन्द्रस्य वज्रं हविषा रथं यज ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+दि॒वᳶ पृ॑थि॒व्याᳶ परि॑ [31]  ओज॒ उद्भृ॑तव्ँ॒वन॒स्पति॑भ्य॒ᳶ पर्याभृ॑तँ॒ सहः॑ ।  
+अ॒पामो॒ज्मान॒म्परि॒ गोभि॒रावृ॑त॒मिन्द्र॑स्य॒ वज्रँ॑ ह॒विषा॒ रथय्ँ॑यज ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 दि॒वः । पृ॒थि॒व्याः । परि॑ । ओजः॑ । उत्ऽभृ॑तम् । वन॒स्पति॑ऽभ्यः । परि॑ । आऽभृ॑तम् । सहः॑ ।  
@@ -195,6 +201,11 @@ yaja ← √yaj- (root)
 - हवि᳓षा
 - र᳓थम्
 - यज
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+दि॒वः । पृ॒थि॒व्याः । परीति॑ । ओजः॑ । उद्भृ॑त॒मित्युत्-भृ॒त॒म् । वन॒स्पति॑भ्य॒ इति॒ वन॒स्पति॑-भ्यः॒ । परीति॑ । आभृ॑त॒मित्या-भृ॒त॒म् । सहः॑ ॥ अ॒पाम् । ओ॒ज्मान॑म् । परीति॑ । गोभिः॑ । आवृ॑त॒मित्या-वृ॒त॒म् । इन्द्र॑स्य । वज्र॑म् । ह॒विषा॑ । रथ॑म् । य॒ज॒ ॥
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -396,6 +407,12 @@ _________
 - **[638_1]** So corr. Cha वज्रो ; vgl. RV 6, 47, 27; MS 3, 16, 3; TS 4, 6, 6, 6; VS 29, 53. (Thus emended; Ch reads वज्रो; cf. RV 6, 47, 27; MS 3, 16, 3; TS 4, 6, 6, 6; VS 29, 53.)
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+हे यजमान त्वं रथमिमं हविषा बलिकर्मणा यजपूजय।  
+कीदृशं रथम, दिवः पृथिव्याः पर्योज उद्भृतं द्युलोकात् भूलोकाच्च सर्वतो बलमानीय संपादितं, तथा वनस्पतिभ्योऽपि परितः सहो वलमानीयाऽऽभृतं संपादितम्।   तथाऽपामोज्मानमप्संबद्धमोज आनीय निष्पादितं, गोभिर्गवादिविकारैः स्नाषीभिर्श्चमर्मरज्जुभिश्च परित आवृतमिन्द्रस्य वज्रमिव दृढीभूतम्।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -468,6 +485,13 @@ the might of waters gathered about with cow-[hides], Indra's bolt—worship the 
 
 The power drawn forth from heaven and earth, the strength gathered from the trees,  
 the might of the waters enclosed with ox-hides—worship the chariot, Indra's bolt, with the oblation!
+</details>
+
+<details><summary>Keith</summary>
+
+From sky, from earth [5] is might collected,  
+From trees is strength gathered;  
+The might of the waters surrounded with the kine, Indra's thunderbolt, the chariot, do thou adore with oblation.
 </details>
 
 <details><summary>Grassmann</summary>

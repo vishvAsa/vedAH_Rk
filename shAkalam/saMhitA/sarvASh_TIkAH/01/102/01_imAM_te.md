@@ -452,6 +452,14 @@ To thee the Mighty One I bring this mighty hymn, for thy desire hath been gratif
 Diese Dichtung trage ich dir vor, auf den Hohen die hohe, da in dem Loblied dieses Sängers deine Tatkraft herausgestrichen wird. Dem Indra, der bei Kampffest und Wettrennen der Sieger ist, jubelten die Götter mächtig zu.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+To the great one I bring forth this great prayer,  
+since the sacred word has anointed itself in praise of him;  
+in the festival and in the contest, Indra the conqueror,  
+him the gods cheered following his might.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dir trag' ich dieses grosse Lied des grossen vor, wenn dir der Becher festlich winkt bei meinem Lob; Dem Indra jauchzten voller Kraft die Götter zu, der siegreich Thaten unternimmt und weiter führt.

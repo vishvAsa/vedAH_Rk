@@ -262,6 +262,14 @@ His chariot decked with pearl, of various colours, lofty, with golden pole, the 
 Savitri, der Anbetungswürdige, hat den perlenbedeckten, allfarbigen hohen Wagen mit goldenen Jochpflöcken bestiegen, der Buntstrahlende, den schwarzen Dunst verbreitend, seine Stärke anlegend.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Covered with pearls, all-formed,  
+with golden yoke-pins, worthy of worship, great,  
+god Savitṛ of bright radiance has mounted his chariot,  
+traversing the dark realms, displaying strength.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den perlgeschmückten, allgestalt'gen Wagen, mit goldnem Joch den hohen hat bestiegen In hellem Glanze Savitar, der hehre, im dunklen Luftraum seine Kraft erweisend.

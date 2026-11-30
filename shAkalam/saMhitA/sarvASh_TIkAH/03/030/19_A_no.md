@@ -306,6 +306,14 @@ Bestow on us resplendent wealth. O Indra let us enjoy thine overflow of bounty.
 Bring uns glänzendes Glück mit, o Indra ! Wir möchten von deiner Gabe etwas auf Vorrat zurücklegen. Wie das Meer hat sich unser Wunsch ausgedehnt; den erfülle, du Herr der Schätze!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bring to us, Indra, radiant good fortune;  
+may we abide in the surplus of your gift;  
+like an abyss, desire has expanded in us;  
+fill that, O lord of possessions, with goods.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Uns bring' herbei, o Indra, schönen Antheil, lass uns der Gabe Ueberfluss empfangen; Wie Meeresbecken dehnt sich unser Wunsch aus, den fülle an mit Gütern, Herr des Gutes.

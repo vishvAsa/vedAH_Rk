@@ -286,6 +286,14 @@ Indra slew Vṛtra and one worse than Vṛtra, Vyaṃsa, with lightning, his res
 Indra erschlug den Vritra, den größten Feind, den Schulterlosen mit der Keule, seiner großen Waffe. Wie Baumstämme, die mit der Axt gefällt sind, liegt der Drache platt auf der Erde.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Indra slew Vṛtra, the greater vṛtra, with shoulders crushed,  
+with his vajra, the great weapon;  
+like tree trunks hewn apart with an axe,  
+the serpent lay clinging to the earth.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Vritra und den schlimmeren Viansa schlug Indra mit dem Blitz, mit mächt'gem Hiebe, Wie Baumgeäst vom Beile abgehauen, liegt hingestreckt der Drache auf der Erde.

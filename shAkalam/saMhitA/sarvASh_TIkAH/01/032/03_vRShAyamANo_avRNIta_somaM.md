@@ -345,6 +345,14 @@ the old Anukr. says: *pañcarcādye* (i.e. 'in the first division of the
 5-verse book') *viṅśateḥ syur navo ”rdhvam.*
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Acting like a bull, he chose the soma;  
+he drank of the pressed \[soma\] in the Trikadruka \[rites\];  
+the generous one took the vajra missile;  
+he slew him, the first-born of the serpents.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Als brünst'ger Stier ersah er sich den Soma, aus den drei Eimern trank er den gebrauten, Als Waffe nahm den Blitz der allgewalt'ge, und tödtete der Drachen erstgebornen.

@@ -218,6 +218,14 @@ Sweet-scented, redolent of balm, Replete with food, though tilling not, Mother o
 Nach Salbe riechend, duftig, speisereich auch ohne Pflügen: diese Mutter des Wildes, die Frau des Waldes habe ich jetzt gepriesen.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Smelling of ointment, fragrant,  
+rich in food without cultivation,  
+the mother of wild beasts,  
+the goddess of the forest, I have praised.
+</details>
+
 <details><summary>Grassmann</summary>
 
 Gerühmt hab' ich die Waldesfrau, sie, die des Wildes Mutter ist, Von Salben duftend und Gewürz, an Speisen reich auch ohne Pflug.

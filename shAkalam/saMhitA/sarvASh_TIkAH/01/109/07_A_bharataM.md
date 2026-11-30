@@ -261,6 +261,21 @@ _________
 हे इन्द्राग्नी! वज्रबाहू! सायुधपाणी! आभरतं सामर्थ्याद्धनमाहरतं आहृत्य तत् शिक्षतं संस्कुरुतं, अतः तत्प्रदानेन अस्मानवतं रक्षतम् । शचीभिः कर्मभिः यैः विश्वं रक्षतः । किञ्च - ये च इमे ते जगत्प्रसिद्धाः रक्षकत्वेन सर्वस्य रश्मयः येभिः यैः सपित्वं समवेतत्वं एकत्वम् । षच समवाये, 'इन् सर्वधातुभ्यः' इति इन् । नः अस्माकं पितरः पूर्वपुरुषाः आयन् गताः तैश्च सह अस्मानवतमिति ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+अथ एकादशोऽनुवाकः ।  
+दशमे मनोतासूक्तमभिहितम् ।  
+पाठस्तु आर्भरत‍ शिक्षतं वज्रबाहू ।  
+अस्मा इन्द्राग्नी अवतः शचीभिः ।  
+इमे नु ते रश्मयः सूर्यस्य ।  
+येभिः सपित्वं पितरों न आर्यन, इति ।  
+हे वज्रबाहू वज्रायुधपाणी इन्द्राग्नी आभरतं धनमाहरतम् ।  
+आहृत्य च शिक्षतं संस्कुरुतम् ।  
+शचीभिः स्वकीय शक्तिभिरवतमस्मात्रक्षतम् ।  
+नोऽस्माकं पितरो येभिर्यैः सूर्यस्य रश्मिभिः सपित्वमायन्संबन्धित्वं प्राप्तास्ते सूर्यस्य रश्मय इमे नु इम एव भवदधीना वर्तन्ते ।  
+अतः पितॄनिवास्मान्पालयतम् ।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -296,6 +311,14 @@ Bring wealth and give it, ye whose arms wield thunder: Indra and Agni, with your
 <details><summary>Geldner</summary>
 
 Bringt mit, strengt euch an, ihr mit der Keule im Arm; stehet uns nach Kräften bei, Indra und Agni! Diese sind noch dieselben Strahlen der Sonne, mit denen unsere Väter gleichzeitig waren.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bring \[wealth\], give \[it\], you two with vajras in your arms;  
+protect us, O Indra-Agni, with your aids.  
+These now are those rays of the sun,  
+by which our fathers came to communion.
 </details>
 
 <details><summary>Grassmann</summary>

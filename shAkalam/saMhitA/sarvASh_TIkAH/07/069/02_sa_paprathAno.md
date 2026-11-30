@@ -285,6 +285,14 @@ Let it approach, yoked by thewill, three-seated, extending far and wide o'er fiv
 Über die fünf Erdteile sich verbreitend soll der dreisitzige Wagen , durch bloßen Gedanken geschirrt, herkommen, auf dem ihr zu den gottergebenen Stämmen kommt, eure Fahrt wohin ihr wollt, richtend, ihr Asvin.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+spreading itself out, \[it has encompassed\] the five realms of earth.  
+May it come three-seated, yoked by thought,  
+by which you two go to the clans that seek the gods;  
+making your journey somewhere, O Aśvins,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Der weit sich ausdehnt über alle Lande, drei Sitze trägt, der geistgeschirrte komme, Auf dem ihr fahret zu den frommen Stämmen, ringshin, o Ritter, eure Fahrten lenkend.

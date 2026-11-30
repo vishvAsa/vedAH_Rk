@@ -280,6 +280,14 @@ Come, taste our offering, Varuna and Mitra: bedew our pasture wil sweet food and
 Kommet, Mitra und Varuna, zum Genuß unseres Opfers; benetzet die Trift mit Schmalz und Segen! Ich rufe euch beide nach Wunsch für das Volk hier. Spendet von dem erwünschten himmlischen Wasser;
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+To our offering of oblation, O Mitra and Varuṇa,  
+sprinkle the pasture with ghee and with refreshments!  
+To your satisfaction here for the people,  
+fill \[us\] with the stream of the lovely divine \[rain\]!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Erfreut durch Opfer, Varuna und Mitra, besprengt mit Fett und Labetrunk die Wiesen Und füllt den Leuten hier nach eurem Willen vom Trunke zu, dem himmlischen, geliebten.

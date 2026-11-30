@@ -110,6 +110,14 @@ ní ← ní (invariable)
 औक्ष॑न् घृ॒तैरस्तृ॑णन् ब॒र्हिर॑स्मा॒ऽआदिद्धोता॑रं॒ न्य᳖सादयन्त ॥७ ॥
 </details>
 
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+त्रीणि॑ श॒ता त्रीष॒हस्रा॑ण्य॒ग्निम् ।  
+त्रिँ॒शच्च॑ दे॒वा नव॑ चाऽसपर्यन्न् ॥36॥  
+औक्ष॑न्घृ॒तैरास्तृ॑णन्ब॒र्हिर॑स्मै ।  
+आदिद्धोता॑र॒न्न्य॑षादयन्त ।
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 त्रीणि॑ । श॒ता । त्री । स॒हस्रा॑णि । अ॒ग्निम् । त्रिं॒शत् । च॒ । दे॒वाः । नव॑ । च॒ । अ॒स॒प॒र्य॒न् ।  
@@ -124,6 +132,11 @@ ní ← ní (invariable)
 <details><summary>पदपाठः - काण्वः</summary>
 
 त्रीणि॑। श॒ता। त्री। स॒हस्रा॑णि। अ॒ग्निम्। त्रिँ॒शत्। च॒। दे॒वाः। नव॑। च॒। अ॒स॒प॒र्य॒न्। औक्ष॑न। घृ॒तैः। अस्तृ॑णन्। ब॒र्हिः। अ॒स्मै॒। आत्। इत्। होता॑रम्। नि। अ॒सा॒द॒य॒न्त॒। ७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
+
+त्री᳓णि । शता᳓ । त्री᳓ । इष । ह᳓स्राणि । अग्नि᳓म् । त्रिंश᳓त् । च । देवाः᳓ । न᳓व । चा । असपर्यन्न् । औ᳓क्षन् । घृतैः᳓ । आ᳓ । अस्तृणन् । बर्हिः᳓ । अस्मै । आ᳓दि᳓त् । हो᳓तारम् । नि᳓ । अषादयन्त ।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -309,6 +322,11 @@ _________
 देवा न्यसादयन्त आसादितवन्तः ॥ ७ ॥
 </details>
 
+<details><summary>सायण-टीका</summary>
+
+यद्यपि हविर्भुजस्त्रयस्त्रिंशद्देवास्तथाऽपि योगैश्वर्यकल्पितलीलाविग्रहभेदाच्छतत्रयं सहस्रत्रयं त्रिंशन्नव चेत्येतावन्तो देवा भवन्ति । ते च देवा अग्निमसपर्यन् परिचितवन्तः । त्रयस्त्रिंशत्संख्याकानामेव मुख्यदेवतानामितरे लीलाविग्रहाः । इत्यमुमर्थं वाजसनेयिनः साकल्यब्राह्मणे समामनन्ति - 'महिमान एवैषां ये ते त्रयस्त्रिंशत्त्वेव देवाः' इति । ते देवाः कथं परिचरन्तीति तदुच्यते - घूरतैराज्यैरौक्षन्नुपरि सिञ्चन्ति जुह्वतीत्यर्थः । अस्मै अग्न्यर्थं बर्हिः आस्तृणन् वेद्यां बर्हिरास्तृणन्ति । आदित् अनन्तरमेवैनमग्निं होतारमनुमन्यमाना न्यषादयन्त निषण्णं कुर्वन्ति ॥
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 कारीगर विद्वान् क्या करें, इस विषय को अगले मन्त्र में कहा है ॥
@@ -371,6 +389,15 @@ Three times a hundred Gods, and thrice a thousand, and three times ten, and nine
 <details><summary>Geldner</summary>
 
 Dreihundert, dreitausend und neununddreißig Götter ehrten den Agni. Sie besprengten ihn mit Schmalz, legten das Barhis aus und setzten ihn als Hotri ein.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Three hundred, three thousand,  
+and thirty-nine gods served Agni.
+
+They sprinkled \[him\] with clarified butter, they spread the sacrificial grass for him;  
+then they seated him as the Hotṛ priest.
 </details>
 
 <details><summary>Grassmann</summary>

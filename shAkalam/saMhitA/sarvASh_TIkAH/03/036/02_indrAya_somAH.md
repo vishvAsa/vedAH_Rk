@@ -279,6 +279,14 @@ For Indra were the Somas erst- discovered, whereby he grew strong-jointed, vast,
 Dem Indra sind seit lange die Somatränke bekannt, durch die er wie Ribhu starkgliederig ward, zu voller Kraft gelangt. Nimm die dargebotenen doch ja an; trink, Indra, von dem bullenstarken, von dem von Bullenstarken im Wasser Geschwenkten!
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+Known of old for Indra are the somas,  
+by which he was Ṛbhu, of bull-like joints, vast;  
+grasp well \[the cups\] as they are held out;  
+O Indra, drink of the bull-shaken bull!
+</details>
+
 <details><summary>Grassmann</summary>
 
 Dem Indra ist von je geweiht der Soma, durch den er kunstreich, gliederstark und gross wird, Ergreife, Indra, schnell den dargereichten, den starken trink, den Starke dir gekeltert.
