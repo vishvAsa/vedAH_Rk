@@ -3088,6 +3088,13 @@ Sonst ist die Frau auch zum gemeinsamen Opfer oder zur Festversammlung gegangen;
 </div>
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/086/11_indrANImAsu_nAriShu.md">
 <details><summary><h5>सर्वाष् टीकाः ...{Loading}...</h5></summary>
+devataa : इन्द्रः
+
+RShiH : इन्द्रः
+
+ChandaH : पङ्क्तिः
+
+
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - इन्द्रः
@@ -3174,10 +3181,49 @@ víśvasmāt ← víśva- (nominal stem)
 न॒ह्य॑स्या अप॒रं च॒न ज॒रसा॒ मर॑ते॒ पति॒र्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इ॑न्द्रा॒णीमा॒सु नारि॑षु सु॒भगा॑म॒हम॑श्रवम्।  
+न॒ह्य᳡स्या अप॒रं च॒न ज॒रसा॒ मर॑ते॒ पति॒र्विश्व॑स्मा॒दिन्द्र॒ उत्त॑रः ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+इन्द्राणी᳓मासु᳓ ना᳓रिषु सुप᳓त्नीमह᳓मश्रवम्।  
+नह्यृस्या अपरं᳓ चन᳓ जर᳓सा म᳓रते प᳓तिर्वि᳓श्वस्मादि᳓न्द्र उ᳓त्तरः
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इ॒न्द्रा॒णीम् । आ॒सु । नारि॑षु । सु॒ऽभगा॑म् । अ॒हम् । अ॒श्र॒व॒म् ।  
 न॒हि । अ॒स्याः॒ । अ॒प॒रम् । च॒न । ज॒रसा॑ । मर॑ते । पतिः॑ । विश्व॑स्मात् । इन्द्रः॑ । उत्ऽत॑रः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इ॒न्द्राणीम्। आ॒सु। नारि॑षु। सु॒ऽभगा॑म्। अ॒हम्। अ॒श्र॒व॒म्। न॒हि। अ॒स्याः॒। अ॒प॒रम्। च॒न। ज॒रसा॑। भर॑ते। पतिः॑। विश्व॑स्मात्। इन्द्रः॑। उत्ऽत॑र। १२६.११।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 2/16 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.86.11)
+
+- इन्द्राणी᳓म्
+- आसु᳓
+- ना᳓रिषु
+- सु-प᳓त्नीम् (*MS*-0/2, *TS*-1/4, *RV*-0/3, *TB*-0/3, *AV*-0/3, *SB-M*-0/2, *SB-K*-0/2, *VS-M*-0/2, *VS-K*-0/2)
+- अह᳓म्
+- अश्रवम्
+- नहि → **नहि᳓** (स्वर-लोपः, *TS*-16, *RV*-113, *AV*-12)
+- अस्याः
+- अपर᳓म्
+- चन᳓ → **चन** (अनुदात्तम्, पा॰ ८.१.१८, *MS*-4, *AV*-3, *SB-M*-74, *SB-K*-66)
+- जर᳓सा
+- म᳓रते
+- प᳓तिः
+- वि᳓श्वस्मात्
+- इ᳓न्द्रः
+- उ᳓त्तरः
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -3296,6 +3342,34 @@ _________
 अथेन्द्राणीमिन्द्रः स्तौति । **आसु** सौभाग्यवत्तया प्रसिद्धासु **नारिषु** स्त्रीषु स्त्रीणां मध्ये **इन्द्राणीं** **सुभगां** सौभाग्यवतीम् **अहम्** इन्द्रः **अश्रवम्** अश्रौषम्। किंच **अस्याः** इन्द्राण्याः **पतिः** पालकः **विश्वस्मात्** **उत्तरः** उत्कृष्टतरः **इन्द्रः** **अपरं** **चन** अन्यद्भूतजातमिव **जरसा** वयोहान्या **नहि** **मरते** न खलु म्रियते । यद्वा । इदं वृषाकपेर्वाक्यम् । तस्मिन् पक्षे त्वहमिति शब्दो वृषाकपिपरतया योज्यः । अन्यत्समानम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- वृषाकपिरिन्द्राणी च 
+- पङ्क्तिः
+- सूक्त-१२६
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+गृहस्थ के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (आसु) इन (नारिषु) चलायी गयी प्रजाओं के बीच (इन्द्राणीम्) इन्द्राणी [बड़े ऐश्वर्यवाले पुरुष की विभूति वा शक्ति] को (सुभगाम्) बड़ी भगवती [ऐश्वर्यवाली] (अहम्) मैंने (अश्रवम्) सुना है (अस्याः) इस [विभूति] का (पतिः) पति [पालन करनेवाला, इन्द्र यह मनुष्य] (अपरम् चन) दूसरे प्राणियों के समान (जरसा) वयोहानि से (नहि) नहीं (मरते) मरता है, (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला मनुष्य] (विश्वस्मात्) सब [प्राणी मात्र] से (उत्तरः) उत्तम है ॥११॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यह वेदादि शास्त्रों से प्रसिद्ध है कि उन्नतिशील मनुष्य अपनी बुद्धि आदि शक्तियों को ठिकाने रखकर सदा बलवान् रहकर यशस्वी होवे ॥११॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ११−(इन्द्राणीम्) इन्द्राणीन्द्रस्य पत्नी-निरु० ११।३७। इन्द्राणी इन्द्रस्य पत्नी इन्द्रस्य विभूतिः-दुर्गाचार्यः। परमैश्वर्यवतः पुरुषस्य विभूतिं शक्तिम्  (आसु) दृश्यमानासु (नारिषु) वसिवपियजि०। उ० ४।१२। नॄ नये-इञ्। नीतासु प्रजासु (सुभगाम्) बह्वैश्वर्यवतीम् (अहम्) मनुष्यः (अश्रवम्) अश्रौषम्। श्रुतवानस्मि (नहि) नैव (अस्याः) विभूतेः (अपरम्) अन्यत् प्राणिजातम् (चन) सादृश्ये (जरसा) वयोहान्या। निर्बलत्वेन (मरते) द्विषते। (पतिः) पालकः। अन्यद् गतम् ॥
+</details>
+
 <details><summary>Tilak - Commentary</summary>
 
 Pischel and Geldner suppose that the first is addressed by Vr̥ṣākapi to Indrāṇī, and the second by Vr̥ṣakapayī. Sāyaṇa understands them to be addressed by Indra. Whichsoever construction we adopt, the meaning remains the same. Indrāṇī is here told that she is highly respected everywhere; she is the blessed of all women, and that her husband never suffers from old age. This is obviously intended to pacify her.
@@ -3324,6 +3398,13 @@ So have I heard Indrani called most fortunate among these Dames,
 <details><summary>Geldner</summary>
 
 Unter diesen Herrinnen, so hörte ich, ist Indrani die Glückliche, denn nicht wird auch in Zukunft ihr Gemahl an Altersschwäche sterben." - Höher als alles steht Indra!
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Among these women I have heard of Indrāṇī as having a good husband;  
+for never hereafter will her husband die of old age;  
+Indra is higher than all!
 </details>
 
 <details><summary>Grassmann</summary>
