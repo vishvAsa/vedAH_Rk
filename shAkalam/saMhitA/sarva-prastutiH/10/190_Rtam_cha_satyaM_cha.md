@@ -45,6 +45,13 @@ This hymn presents a cosmogony with tápas “ascetic heat, fervor” as the ult
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/01_RtaM_cha.md">
 
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+devataa : भाववृत्तं
+
+RShiH : अघमर्षणो माधुच्छन्दसः
+
+ChandaH : अनुष्टुप्
+
+
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -127,6 +134,24 @@ tátas ← tátas (invariable)
 
 ऋ॒तम् । च॒ । स॒त्यम् । च॒ । अ॒भी॑द्धात् । तप॑सः । अधि॑ । अ॒जा॒य॒त॒ ।  
 ततः॑ । रात्री॑ । अ॒जा॒य॒त॒ । ततः॑ । स॒मु॒द्रः । अ॒र्ण॒वः ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋत᳓म् (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- सत्य᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- अभी᳓द्धात्
+- त᳓पसः (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- अजायत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- रा᳓त्री (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- अजायत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- त᳓तः (निपाता आद्युदात्ताः फि॰ ४.१२)
+- समुद्रः᳓
+- अर्णवः᳓
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -362,6 +387,13 @@ Genaht ist dieser bunte Stier; zum Vater und zur Mutter hat Er sich gesetzt beim
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/02_samudrAdarNavAdadhi_saMvatsaro.md">
 
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+devataa : भाववृत्तं
+
+RShiH : अघमर्षणो माधुच्छन्दसः
+
+ChandaH : अनुष्टुप्
+
+
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -432,6 +464,20 @@ víśvasya ← víśva- (nominal stem)
 
 स॒मु॒द्रात् । अ॒र्ण॒वात् । अधि॑ । सं॒व॒त्स॒रः । अ॒जा॒य॒त॒ ।  
 अ॒हो॒रा॒त्राणि॑ । वि॒ऽदध॑त् । विश्व॑स्य । मि॒ष॒तः । व॒शी ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- समुद्रा᳓त्
+- अर्णवा᳓त्
+- अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- संवत्सरः᳓
+- अजायत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अहोरात्रा᳓णि
+- वि-द᳓धत् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- वि᳓श्वस्य (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- मिषतः᳓ (शतुरनुमो नद्यजादी पा॰ ६.१.१७३)
+- वशी᳓
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -613,6 +659,13 @@ Er wandelt in des Lichtes Raum, vor seinem Hauch erlischt das Roth, Der starke h
 <div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/190/03_sUryAchandramasau_dhAtA.md">
 
 <details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+devataa : भाववृत्तं
+
+RShiH : अघमर्षणो माधुच्छन्दसः
+
+ChandaH : अनुष्टुप्
+
+
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भाववृत्तं
@@ -689,6 +742,21 @@ u ← u (invariable)
 
 सू॒र्या॒च॒न्द्र॒मसौ॑ । धा॒ता । य॒था॒पू॒र्वम् । अ॒क॒ल्प॒य॒त् ।  
 दिव॑म् । च॒ । पृ॒थि॒वीम् । च॒ । अ॒न्तरि॑क्षम् । अथो॒ इति॑ । स्वः॑ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सूर्याचन्द्रम᳓सौ
+- धाता᳓ (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- यथापूर्व᳓म्
+- अकल्पयत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- दि᳓वम्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- पृथिवी᳓म्
+- च (अनुदात्तम्, पा॰ ८.१.१८)
+- अन्त᳓रिक्षम्
+- अ᳓थो (निपाता आद्युदात्ताः फि॰ ४.१२)
+- स्वः᳙ (न्यङ्स्वरौ स्वरितौ फि॰ ४.६)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
