@@ -51,6 +51,14 @@ uraú ← urú- (nominal stem)
 उ॒रौ । दे॒वाः॒ । अ॒नि॒ऽबा॒धे । स्या॒म॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- उरौ᳓
+- देवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- अनि-बाधे᳓ (समासस्य पा॰ ६.१.२२३)
+- स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *urau* ← *uru*

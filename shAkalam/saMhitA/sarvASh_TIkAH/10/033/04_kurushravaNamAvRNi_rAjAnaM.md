@@ -66,6 +66,17 @@ vāghátām ← vāghát- (nominal stem)
 मंहि॑ष्ठम् । वा॒घता॑म् । ऋषिः॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- कुरु-श्र᳓वणम्
+- अवृणि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- रा᳓जानम् (उणा॰ १.१५४ कनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- त्रा᳓सदस्यवम्
+- मं᳓हिष्ठम्
+- वाघ᳓ताम्
+- ऋ᳓षिः
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *kuruśravaṇam* ← *kuruśravaṇa*

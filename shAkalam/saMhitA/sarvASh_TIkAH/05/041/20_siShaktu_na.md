@@ -51,6 +51,14 @@ síṣaktu ← √sac- 1 (root)
 सिस॑क्तु । नः॒ । ऊ॒र्ज॒व्य॑स्य । पु॒ष्टेः ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सि᳓सक्तु
+- नः (अनुदात्तम्, पा॰ ८.१.२१)
+- ऊर्जव्य᳙स्य
+- पुष्टेः᳓ (क्तिच् चितः पा॰ ६.१.१६३)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *siṣaktu* ← *sac*

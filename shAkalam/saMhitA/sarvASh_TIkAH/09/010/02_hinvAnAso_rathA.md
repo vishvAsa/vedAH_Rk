@@ -69,6 +69,16 @@ kāríṇām ← kārín- (nominal stem)
 भरा॑सः । का॒रिणा॑म्ऽइव ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- हिन्वाना᳓सः
+- र᳓थाः-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+- दधन्विरे᳓
+- ग᳓भस्त्योः
+- भ᳓रासः
+- कारि᳓णाम्-इव (इव अनुदात्तम् पा॰ ८.१.१८)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *hinvānāso* ← *hinvānāsaḥ* ← *hi*

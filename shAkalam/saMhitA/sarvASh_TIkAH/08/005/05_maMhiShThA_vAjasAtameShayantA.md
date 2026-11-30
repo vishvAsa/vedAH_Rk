@@ -69,6 +69,18 @@ gr̥hám ← gr̥há- (nominal stem)
 गन्ता॑रा । दा॒शुषः॑ । गृ॒हम् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- मं᳓हिष्ठा
+- वाज-सा᳓तमा (समासस्य पा॰ ६.१.२२३; तमप् पित् अनुदात्तः पा॰ ३.१.४)
+- इष᳓यन्ता
+- शुभः᳓
+- प᳓ती
+- ग᳓न्तारा
+- दाशु᳓षः
+- गृह᳓म्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *maṃhiṣṭhā* ← *maṃhiṣṭha*

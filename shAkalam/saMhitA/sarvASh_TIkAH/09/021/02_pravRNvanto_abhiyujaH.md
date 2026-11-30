@@ -66,6 +66,17 @@ vayaskŕ̥taḥ ← vayaskŕ̥t- (nominal stem)
 स्व॒यम् । स्तो॒त्रे । व॒यः॒ऽकृतः॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- प्र-वृण्व᳓न्तः
+- अभि-यु᳓जः (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- सु᳓स्वये
+- वरिवः-वि᳓दः
+- स्वय᳓म्
+- स्तोत्रे᳓ (उदात्तयणो हल्पूर्वात् पा॰ ६.१.१७४)
+- वयः-कृ᳓तः
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *pravṛṇvanto* ← *pravṛṇvantaḥ* ← *pravṛ* ← *√vṛ*

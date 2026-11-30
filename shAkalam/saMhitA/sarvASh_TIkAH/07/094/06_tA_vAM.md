@@ -69,6 +69,18 @@ saniṣyávaḥ ← saniṣyú- (nominal stem)
 मे॒धऽसा॑ता । स॒नि॒ष्यवः॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ता᳓
+- वाम् (अनुदात्तम्, पा॰ ८.१.२०)
+- गीः-भिः᳓
+- विपन्य᳓वः
+- प्र᳓यस्वन्तः
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- मेध᳓-साता
+- सनिष्य᳓वः
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *tā* ← *tad*

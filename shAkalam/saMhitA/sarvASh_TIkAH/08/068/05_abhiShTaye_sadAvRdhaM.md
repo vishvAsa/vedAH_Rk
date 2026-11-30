@@ -69,6 +69,17 @@ nā́nā ← nā́nā (invariable)
 नाना॑ । हव॑न्ते । ऊ॒तये॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अभि᳓ष्टये
+- सदा᳓-वृधम्
+- य᳓म्
+- न᳓रः
+- ना᳓ना (निपाता आद्युदात्ताः फि॰ ४.१२)
+- ह᳓वन्ते
+- ऊत᳓ये
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *abhiṣṭaye* ← *abhiṣṭi*

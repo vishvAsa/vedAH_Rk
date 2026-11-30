@@ -66,6 +66,17 @@ sárasvantam ← sárasvant- (nominal stem)
 सर॑स्वन्तम् । ह॒वा॒म॒हे॒ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- जनि-य᳓न्तः
+- नु᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- अ᳓ग्रवः
+- पुत्रि-य᳓न्तः
+- सु-दा᳓नवः (आद्युदात्तं द्व्यच् छन्दसि पा॰ ६.२.११९)
+- स᳓रस्वन्तम्
+- हवामहे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *janīyanto* ← *janīyantaḥ* ← *janīy*

@@ -63,6 +63,16 @@ váreṇyam ← váreṇya- (nominal stem)
 बृह॒स्पति॑म् । वरे॑ण्यम् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- वृषभ᳓म्
+- चर्षणीना᳓म् (नामन्यतरस्याम् पा॰ ६.१.१७७)
+- विश्व᳓-रूपम् (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
+- अ᳓दाभ्यम्
+- बृ᳓हस्प᳓तिम्
+- व᳓रेण्यम्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *vṛṣabhaṃ* ← *vṛṣabham* ← *vṛṣabha*

@@ -69,6 +69,18 @@ harṣumántaḥ ← harṣumánt- (nominal stem)
 ह॒र्षु॒ऽमन्तः॑ । शूर॑ऽसातौ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- य᳓स्य
+- अ᳓नूनाः
+- गभीराः᳓
+- म᳓दाः
+- उर᳓वः
+- त᳓रुत्राः
+- हर्षु-म᳓न्तः (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- शू᳓र-सातौ (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *yasyānūnā* ← *yasya* ← *yad*

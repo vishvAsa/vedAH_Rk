@@ -66,6 +66,17 @@ sátpatim ← sátpati- (nominal stem)
 भ॒जेऽर॑थस्य । सत्ऽप॑तिम् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓समातिम्
+- नि-तो᳓शनम्
+- त्वेष᳓म्
+- नि-ययि᳓नम्
+- र᳓थम्
+- भजे᳓-रथस्य
+- स᳓त्-पतिम् (पत्यावैश्वर्ये पा॰ ६.२.१८)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *asamātiṃ* ← *asamātim* ← *asamāti*

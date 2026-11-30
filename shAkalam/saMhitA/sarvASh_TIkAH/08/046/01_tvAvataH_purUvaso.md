@@ -69,6 +69,16 @@ sthātar ← sthā́tar- (nominal stem)
 स्मसि॑ । स्था॒तः॒ । ह॒री॒णा॒म् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- त्वा᳓-वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- वय᳓म्
+- इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- स्म᳓सि (पादादावनिघातः पा॰ ८.१.२८)
+- स्थातः
+- हरीणाम्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *tvāvataḥ* ← *tvāvat*

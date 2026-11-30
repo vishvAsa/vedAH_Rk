@@ -66,6 +66,17 @@ rurukṣáṇim ← rurukṣáṇi- (nominal stem)
 श॒तम् । पुरः॑ । रु॒रु॒क्षणि॑म् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सं᳓वृक्त-धृष्णुम्
+- उक्थ्य᳙म् (यत् तित्स्वरितम् पा॰ ६.१.१८५)
+- महा᳓-महिव्रतम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- म᳓दम्
+- शत᳓म्
+- पु᳓रः
+- रुरुक्ष᳓णिम्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *saṃvṛktadhṛṣṇum* ← *saṃvṛkta* ← *saṃvṛj* ← *√vṛj*

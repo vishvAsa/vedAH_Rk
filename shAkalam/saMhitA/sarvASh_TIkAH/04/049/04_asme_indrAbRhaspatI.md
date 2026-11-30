@@ -72,6 +72,16 @@ sahasríṇam ← sahasrín- (nominal stem)
 अश्व॑ऽवन्तम् । स॒ह॒स्रिण॑म् ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अस्मे᳓
+- रयि᳓म्
+- धत्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- शत-ग्वि᳓नम्
+- अ᳓श्व-वन्तम् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- सहस्रि᳓णम्
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 (Non-differing pada-s from the almost identical RV-4.49.4)

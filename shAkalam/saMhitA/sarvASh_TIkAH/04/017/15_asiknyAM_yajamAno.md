@@ -51,6 +51,14 @@ yájamānaḥ ← √yaj- (root)
 असि॑क्न्याम् । यज॑मानः । न । होता॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अ᳓सिक्न्याम्
+- य᳓जमानः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४)
+- न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
+- हो᳓ता (तृन् नित् आद्युदात्तम् पा॰ ६.१.१९७)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *asiknyāṃ* ← *asiknyām* ← *asiknī*
