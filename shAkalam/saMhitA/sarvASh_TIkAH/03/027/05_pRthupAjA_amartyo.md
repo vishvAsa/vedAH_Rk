@@ -79,11 +79,6 @@ yajñásya ← yajñá- (nominal stem)
 अ॒ग्निः । य॒ज्ञस्य॑ । ह॒व्य॒ऽवाट् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-पृथु-पा᳓जाः । अ᳓मर्त्यः । घृत᳓-निर्णिक् । स्वा᳙हुतः । अग्निः᳓ । यज्ञ᳓स्य । हव्य-वा᳓ट् ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *pṛthupājā* ← *pṛthu*

@@ -79,11 +79,6 @@ yújam ← yúj- (nominal stem)
 युज॑म् । वृ॒त्रेषु॑ । व॒ज्रिण॑म् ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-इ᳓न्द्रम् । वय᳓म् । महा-धने᳓ । इ᳓न्द्रम् । अ᳓र्भे । हवामहे । यु᳓जम् । वृत्रे᳓षु । वज्रि᳓णम् ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *indraṃ* ← *indram* ← *indra*

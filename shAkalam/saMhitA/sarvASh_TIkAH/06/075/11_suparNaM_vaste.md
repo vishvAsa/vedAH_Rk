@@ -156,7 +156,7 @@ yaṁsan ← √yam- (root)
 
 (Non-differing pada-s from the almost identical RV-6.75.11)
 
-- सु-पर्ण᳓म् (*RV*-10/29, *TS*-5/17, *VS-M*-2/11, काठके सपर्णं लिपिदोषः)
+- सु-पर्ण᳓म्
 - वस्ते
 - मृगः᳓
 - अस्याः

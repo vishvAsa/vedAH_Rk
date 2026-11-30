@@ -88,11 +88,6 @@ cakruḥ ← √kr̥- (root)
 आ । च॒क्रुः॒ । अ॒ग्निम् । ऊ॒तये॑ ॥
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-त᳓म् । सबा᳓धः । यतः᳓ । स्रुचः । इत्था᳓ । धिया᳓ । यज्ञ᳓वन्तः । आ᳓ । चक्रुः । अग्नि᳓म् । ऊत᳓ये ।
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *taṃ* ← *tam* ← *tad*

@@ -111,7 +111,8 @@ yatathaḥ ← √yat- (root)
 
 (Non-differing pada-s from the almost identical RV-6.67.3)
 
-- आ᳓-यातम् (गतिरनन्तरः पा॰ ६.२.४९)
+- आ᳓
+- यातम्
 - मित्रा-वरुणा
 - सु-शस्ति᳓
 - उ᳓प
