@@ -76,7 +76,7 @@ sárvasmāt ← sárva- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
+मु॒ञ्चन्तु॑ मा शप॒थ्या॒३॒॑दथो॑ वरु॒ण्या॑दु॒त ।  
 अथो॑ य॒मस्य॒ पड्बी॑शा॒त्सर्व॑स्माद्देवकिल्बि॒षात् ॥
 </details>
 
@@ -313,7 +313,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
+पदार्थान्वयभाषाः -  वे [ओषधे] (मा) मुझको (शपथ्यात्) शपथसम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) इन्द्रियों के दोष से (मुञ्चन्तु) मुक्त करें ॥२॥  
 पदार्थान्वयभाषाः -  वे [व्यापनशील इन्द्रियाँ-म० १] (मा) मुझको (शपथ्यात्) शपथ सम्बन्धी (अथो) और (वरुण्यात्) श्रेष्ठों में हुए [अपराध] से (अथो) और (यमस्य) न्यायकारी राजा के (पड्वीशात्) बेड़ी डालने से (उत) और (विश्वस्मात्) सब (देवकिल्बिषात्) परमेश्वर के प्रति अपराध से (मुञ्चन्तु) मुक्त करें ॥२॥
 </details>
 
@@ -391,12 +391,12 @@ Sie sollen mich von den Folgen eines Fluches erlösen und von der Schlinge des V
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-### Notes
+**Notes**
 The verse is repeated below, as vii. 112. 2. It is RV. x. 97. 16, VS.  
 xii. 90, which have *sárvasmāt* in **d**; and Ppp. reads the same; and  
 LśS. ii. 2. 11, ĀpśS. vii. 21. 6 are to be compared. Whether *paḍbīśāt*  
@@ -404,12 +404,12 @@ or *paḍvīśāt* should be read is here, as elsewhere, a matter of
 question; our edited text gives *-b-*, but most of our mss. read *-v-*,  
 as also the great majority of SPP's authorities, and he prints (rightly  
 enough) *-v-*; VS. has *-v-*, RV. *-b-*; the comm. has *-b-*.  
-### Translation
+**Translation**
 2. Let them free me from that which comes from a curse, then also from  
 that which is of Varuṇa, then from Yama's fetter, from all offense  
 against the gods.
 
-### Notes
+**Notes**
 This verse is a repetition of vi. 96. 2.
 </details>
 

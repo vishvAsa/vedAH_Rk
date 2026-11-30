@@ -424,12 +424,12 @@ Am Morgen rufen wir Agni, am Morgen Indra, am Morgen Mitra und Varuna, am Morgen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Early (*prātár*) do we call Agni, early Indra, early  
 Mitra-and-Varuṇa, early the (two) Aśvins, early Bhaga, Pūshan,  
 Brahmaṇaspati, early Soma and Rudra do we call.
 
-### Notes
+**Notes**
 The other texts, and Ppp. with them, read at the end of **d** *huvema*.
 </details>
 

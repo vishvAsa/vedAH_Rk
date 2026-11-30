@@ -101,7 +101,7 @@ tanvàm ← tanū́- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 किं भ्राता॑स॒द्यद॑ना॒थं भवा॑ति॒ किमु॒ स्वसा॒ यन्निरृ॑तिर्नि॒गच्छा॑त् ।  
-काम॑मूता ब॒ह्वे॒३॒॑तद्र॑पामि त॒न्वा॑ मे त॒न्वं१॒॑ सं पि॑पृग्धि ॥
+काम॑मूता ब॒ह्वे॒३॒॑तद्र॑पामि त॒न्वा॑ मे त॒न्वं१॒॑ सं पि॑पृग्धि ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -363,12 +363,12 @@ Was soll dann der Bruder, wenn man schutzlos sein soll? Was die Schwester, wenn 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 12. What should brother be when there is no protector? or what sister,  
 when destruction impends (*ni-gam*)? Impelled by desire, I prate thus  
 much; mingle thou thy body with my body.
 
-### Notes
+**Notes**
 The first half-verse apparently means that the matter of near kindred is  
 overborne in importance by the consideration of her loneliness and of  
 the necessity for continuing their race. The verse agrees throughout  

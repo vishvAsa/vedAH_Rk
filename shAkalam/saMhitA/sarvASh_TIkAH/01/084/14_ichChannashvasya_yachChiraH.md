@@ -171,7 +171,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Wishing for the horse's head hidden in the mountains, he found is Śaryaṇāvat.”
 </details>

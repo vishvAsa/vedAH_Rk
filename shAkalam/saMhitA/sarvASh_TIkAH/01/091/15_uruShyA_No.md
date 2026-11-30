@@ -181,11 +181,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Protect us, **Soma**, from calumny, preserve us from sin; plural ased with our service, be our friend.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Uruṣyatī rakṣakarmā (**Nirukta** 5.23)
 </details>

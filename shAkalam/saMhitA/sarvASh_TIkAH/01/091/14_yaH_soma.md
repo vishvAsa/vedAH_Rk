@@ -178,7 +178,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “The experienced sage commends the mortal who, through affection, divine **Soma**, praises you.”
 </details>

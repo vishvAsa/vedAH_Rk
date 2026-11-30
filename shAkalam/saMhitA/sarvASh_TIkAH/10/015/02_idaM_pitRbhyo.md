@@ -526,12 +526,12 @@ Diese Verbeugung soll heute den Vätern gelten, die früher und die später gega
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 46. Be this homage today to the Fathers, who went first, who went after,  
 who are seated in the space (*rájas*) of earth, or who are now in  
 regions (*díś*) having good abodes (*suvṛjána*).
 
-### Notes
+**Notes**
 The verse is RV. x. 15. 2, which, however, reads in **b** *úparāsas*,  
 and in **d** *vikṣú;* and with it in both respects read the  
 corresponding verses in TS. ii. 6. 12⁴ and MS. iv. 10. 6; also VS. xix.  

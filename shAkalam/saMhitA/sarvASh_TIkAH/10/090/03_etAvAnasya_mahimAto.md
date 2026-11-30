@@ -423,12 +423,12 @@ Solches ist seine Größe und noch gewaltiger als dies ist Purusa. Ein Viertel v
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. So many are his greatnesses; and Purusha is superior (*jyā́jān*) to  
 that; a foot of him is all beings (*bhūtá*); three feet of him are what  
 is immortal in the sky.
 
-### Notes
+**Notes**
 ⌊RV. x. 90. 3; VS. xxxi. 3; SV. i. 621; TA. iii. 12. 1; ChU. iii. 12.  
 6.⌋ RV. reads in **a, b**: *etā́vān asya mahimā́ ’to jy-*; VS.TA. agree  
 with RV. (but TA. ⌊in the Calc. ed. only⌋ shortens the *ū* of *pū́ruṣaḥ*  

@@ -419,12 +419,12 @@ Unser sei Indra, wann die Feldzeichen zusammentreffen. Unsere Pfeile, die sollen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 11. Indra \[is\] ours when the banners meet \[in conflict\]; let the  
 arrows that are ours conquer; let our heroes be superior; us, O gods,  
 aid ye at the invocations.
 
-### Notes
+**Notes**
 All the other texts read in **d** *asmā́ṅ u devās;* and MS. has the  
 peculiar ending *bháreṣv ā́*. The verse is vs. 11 of the RV. hymn, RV.  
 vs. 10 being omitted in the Atharvan (save as it is found in part as  

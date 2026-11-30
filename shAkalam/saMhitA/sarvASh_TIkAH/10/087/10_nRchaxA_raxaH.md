@@ -370,12 +370,12 @@ Mit dem Herrscherauge erspähe den bösen Geist in den Niederlassungen, brich de
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. A men-watcher, do thou look around for the demon among the people  
 (*vikṣú*); crush back his three points (*ágra*); crush, O Agni, his ribs  
 with flame (*háras*); cut up threefold the root of the sorcerer.
 
-### Notes
+**Notes**
 The comm. attempts no explanation of the 'three points,' but simply  
 glosses *agra* with *uparibhāga*.
 </details>

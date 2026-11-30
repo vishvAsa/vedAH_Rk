@@ -366,12 +366,12 @@ Solche Freundschaft will dein Freund nicht, daß Blutsverwandtes wie Fremdartige
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Thy friend wants (*vaś*) not that friendship of thine, that she of  
 like sign should become of diverse form; the sons of the great Asura,  
 heroes, sustainers of the sky (*dív*), look widely about.
 
-### Notes
+**Notes**
 That is, Varuna's spies are on the watch against such unpermitted acts.  
 Our Bp.Bs. read in **b** *sálakṣmyā*. The comm. understands *salakṣmā*  
 as *ekodaratvalakṣaṇaṁ yasyāḥ* 'marked as from the same womb,' and  

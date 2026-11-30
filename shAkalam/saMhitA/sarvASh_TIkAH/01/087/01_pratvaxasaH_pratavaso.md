@@ -227,11 +227,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Annihilators (of adversaries) endowed with great strength, loud-shouting, unbending inseparable partakers of the evening oblation, constantly worshipped, and leaders (of the clouds), (the **Maruts**), by their person nal decorations,a re conspicuous (in the sky) like certain rays of the sun.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Inseparable = alway sassociated in troops (hene, **marutgaṇa**);
 

@@ -195,7 +195,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Defend us, royal **Soma**, from every one seeking to harm us; the friend of one like you can never perish.”
 </details>

@@ -370,12 +370,12 @@ Die Seher schirren die Pflüge, sie stecken einzeln die Joche vor, die Kenner, u
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. The poets (*kaví*) harness the plows (*sī́ra*), they extend severally  
 the yokes—they the wise ones (*dhī́ra*), with desire of favor (?) toward  
 the gods.
 
-### Notes
+**Notes**
 The verse seems to imply a hidden comparison of the poet's work with the  
 plowman's. The other texts (RV. x. 101. 4; VS. xii. 67; TS. iv. 2. 5⁵;  
 MS. ii. 7. 12; K. xvi. 11; Kap. xxv. 3) read *sumnayā́* (but K. has  

@@ -305,11 +305,11 @@ Auf daß die Lohngeber durch seine Gnade kinderreich seien und auch wir - sei da
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. In order that thy patrons, O Agni; in order \[namely\] that we may be  
 propagated for thee with progeny—gleaming away our evil—
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

@@ -86,7 +86,7 @@ pári ← pári (invariable)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यस्मि॑न्दे॒वा वि॒दथे॑ मा॒दय॑न्ते वि॒वस्व॑तः॒ सद॑ने धा॒रय॑न्ते ।  
-सूर्ये॒ ज्योति॒रद॑धुर्मा॒स्य१॒॑क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ॥
+सूर्ये॒ ज्योति॒रद॑धुर्मा॒स्य१॒॑क्तून्परि॑ द्योत॒निं च॑रतो॒ अज॑स्रा ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -332,12 +332,12 @@ Bei welchem Opfer die Götter schwelgen, für welche Stätte des Vivasvat sie si
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 35. In whom the gods revel at the council, maintain themselves in  
 Vivasvant's seat—they placed light in the sun, rays in the moon: the  
 two, unfailing, wait upon (*pari-car*) the brightness (*dyotaní*).
 
-### Notes
+**Notes**
 The verse is x. 12. 7, without variant. The comm. separates *yásmin*  
 from *vidáthe*, supplying *agnāu* for the former to qualify (the RV.  
 comm. does the same); perhaps rather *manmani* is to be inferred from  

@@ -330,12 +330,12 @@ Sein Mund ward zum Brahmanen, seine beiden Arme wurden zum Rajanya gemacht, sein
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. When they separated (*vi-dhā*) Purusha, in how many parts did they  
 distribute (*vi-kḷp*) him? what was his face? what his (two) arms? what  
 are called his (two) thighs \[and\] feet?
 
-### Notes
+**Notes**
 ⌊RV. x. 90. 11; VS. xxxi. 10; TA. iii. 12. 5.⌋ The mss. vary between  
 *vyádadhus* and *vy àdadhus;* the *pada*-mss., between *ví: ad-* and  
 *ví: ád-*: the latter is (without any good reason: cf. my *Skt. Gr.*²  

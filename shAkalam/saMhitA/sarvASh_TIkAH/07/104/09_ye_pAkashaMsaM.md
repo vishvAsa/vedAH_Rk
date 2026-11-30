@@ -297,7 +297,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (ये) जो [दुष्ट] (एवैः) शीघ्रगामी [पुरुषार्थी] पुरुषों के साथ [वर्तमान] (पाकशंसम्) दृढ़ स्तुतिवाले पुरुष को (विहरन्ते) विशेष करके नष्ट करते हैं, (वा) अथवा (स्वधाभिः) आत्मधारणाओं के साथ [रहनेवाले] (भद्रम्) कल्याण को (दूषयन्ति) दूषित करते हैं। (सोमः) ऐश्वर्यवान् राजा (वा) अवश्य (तान्) उन्हें (अहये) सर्प [समान क्रूर पुरुष] को (प्र ददातु) दे देवे, (वा) अथवा (निर्ऋतेः) अलक्ष्मी की (उपस्थे) गोद में (आ दधातु) रख देवे ॥९॥
+पदार्थान्वयभाषाः -  (ये) जो [दुष्ट] (एवैः) शीघ्रगामी [पुरुषार्थी] पुरुषों के साथ [वर्तमान] (पाकशंसम्) दृढ़ स्तुतिवाले पुरुष को (विहरन्ते) विशेष करके नष्ट करते हैं, (वा) अथवा (स्वधाभिः) आत्मधारणाओं के साथ [रहनेवाले] (भद्रम्) कल्याण को (दूषयन्ति) दूषित करते हैं। (सोमः) ऐश्वर्यवान् राजा (वा) अवश्य (तान्) उन्हें (अहये) सर्प [समान क्रूर पुरुष] को (प्र ददातु) दे देवे, (वा) अथवा (निर्ऋतेः) अलक्ष्मी की (उपस्थे) गोद में (आ दधातु) रख देवे ॥९॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -352,13 +352,13 @@ Die die schlichte Rede absichtlich verdrehen, oder die das Gute willkürlich sch
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 9. They who distract (*vi-hṛ*) with \[their\] courses him of simple  
 intent, or who spoil at their will (*svadhā́bhis*) what is excellent—let  
 Soma either deliver them up to the serpent, or let him set them in the  
 lap of perdition.
 
-### Notes
+**Notes**
 The comm. declares *svadhā* in **b** an *annanāma*, and renders  
 *svadhābhis* by *annāir nimittabhūtāiḥ*, 'for food'! An accent-mark is  
 wanting in our text over the *ya* of *dūṣáyanti* in **b**.

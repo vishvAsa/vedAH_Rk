@@ -256,11 +256,11 @@ Denn du, nach allen Seiten Schauender, bist nach allen Seiten der Schirmer - sei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. For, O thou that facest in every direction, thou art \[our\]  
 encompasser on all sides: gleaming away our evil.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

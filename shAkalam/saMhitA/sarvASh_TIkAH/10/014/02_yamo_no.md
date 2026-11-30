@@ -98,7 +98,7 @@ svā́ḥ ← svá- (pronoun)
 <details><summary>मूलम् - शाकलम्</summary>
 
 य॒मो नो॑ गा॒तुं प्र॑थ॒मो वि॑वेद॒ नैषा गव्यू॑ति॒रप॑भर्त॒वा उ॑ ।  
-यत्रा॑ नः॒ पूर्वे॑ पि॒तरः॑ परे॒युरे॒ना ज॑ज्ञा॒नाः प॒थ्या॒३॒॑ अनु॒ स्वाः ॥
+यत्रा॑ नः॒ पूर्वे॑ पि॒तरः॑ परे॒युरे॒ना ज॑ज्ञा॒नाः प॒थ्या॒३॒॑ अनु॒ स्वाः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -359,12 +359,12 @@ Yama hat uns zuerst den Weg aufgefunden; dieser begangene Weg ist uns nicht mehr
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 50. Yama first found for us a track (*gātú*); that is not a pasture to  
 be borne away; where our former Fathers went forth, there (*enā́*) \[go\]  
 those born \[of them\], along their own roads.
 
-### Notes
+**Notes**
 The corresponding RV. verse (x. 14. 2) reads *pareyús* at end of **c**,  
 and MS. (in iv. 14. 16) agrees with it. The comm. has *yena* instead of  
 *enā* in **d**. The verse (with vs. 51?) is used by Kāuś. (81. 35) next  

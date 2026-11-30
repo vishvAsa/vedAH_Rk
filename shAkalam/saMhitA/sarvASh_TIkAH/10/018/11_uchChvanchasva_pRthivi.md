@@ -338,12 +338,12 @@ Wölbe dich auf, o Erde, bedrücke ihn nicht, gib ihm guten Zugang und guten Unt
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 50. Swell thou up, O earth; do not press down; be to him easy of access,  
 easy of approach; as a mother her son with her skirt (*síc*), do thou, O  
 earth (*bhū́mi*), cover him.
 
-### Notes
+**Notes**
 The corresponding verse in RV. (x. 18. 11) has at end of **b**  
 *sūpavañcanā́*. TA. (in vi. 7. 1) has in **a** *úchmañcasva* and *ví  
 bādhithās*, in **b** *-vañcanā́*, and at end of **d** *bhūmi vṛṇu*. We  

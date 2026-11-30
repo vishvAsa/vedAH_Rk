@@ -383,7 +383,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “We rejoice, **Soma**, contemplating you, invincible in battle, triumphant amongst hosts, the granter of heaven, the giver of rain, the preserver of strength, born amidst sacrifices, occupying a brilliant dwelling, renowned and victorious.”
 </details>

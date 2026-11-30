@@ -531,7 +531,7 @@ _________
 
 <details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  हे (इन्द्र) सेनाओं के पति ! तू (कुचरः) कुटिल चाल चलता (गिरिष्ठाः) पर्वतों में रहता (भीमः) भयङ्कर (मृगः) सिंह के (न) समान (परावतः) दूरदेशस्थ शत्रुओं को (आ, जगन्थ) चारों ओर से घेरे (परस्याः) शत्रु की सेना पर (तिग्मम्) अति तीव्र (पविम्) दुष्टों को दण्ड से पवित्र करनेहारे (सृकम्) वज्र के तुल्य शस्त्र को (संशाय) सम्यक् तीव्र करके (शत्रून्) शत्रुओं को (वि, ताढि) ताड़ित कर और (मृधः) सङ्ग्रामों को (वि, नुदस्व) जीत कर अच्छे कर्मों में प्रेरित कर ॥७१ ॥
+पदार्थान्वयभाषाः -  हे (इन्द्र) सेनाओं के पति ! तू (कुचरः) कुटिल चाल चलता (गिरिष्ठाः) पर्वतों में रहता (भीमः) भयङ्कर (मृगः) सिंह के (न) समान (परावतः) दूरदेशस्थ शत्रुओं को (आ, जगन्थ) चारों ओर से घेरे (परस्याः) शत्रु की सेना पर (तिग्मम्) अति तीव्र (पविम्) दुष्टों को दण्ड से पवित्र करनेहारे (सृकम्) वज्र के तुल्य शस्त्र को (संशाय) सम्यक् तीव्र करके (शत्रून्) शत्रुओं को (वि, ताढि) ताड़ित कर और (मृधः) सङ्ग्रामों को (वि, नुदस्व) जीत कर अच्छे कर्मों में प्रेरित कर ॥७१ ॥
 </details>
 
 <details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
@@ -598,12 +598,12 @@ Im Gebirge hausend wie das furchtbare umherschweifende wilde Tier, bist du aus f
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Like a fearful wild beast, wandering, mountain-staying, from distant  
 distance may he come hither; sharpening, O Indra, \[thy\] missile (?  
 *sṛká*), \[thy\] keen rim, smite away the foes, push away the scorners.
 
-### Notes
+**Notes**
 The first half-verse was read above as 26. 2 **b, c**. The verse is RV.  
 x. 180. 2, TS. i. 6. 12⁴ (as noted under the preceding verse), and also  
 SV. ii. 1223, MS. iv. 12. 3, VS. xviii. 71; their only variant is at  

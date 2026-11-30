@@ -103,7 +103,7 @@ varṣmáṇā ← varṣmán- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे ।  
+अ॒हं सु॑वे पि॒तर॑मस्य मू॒र्धन्मम॒ योनि॑र॒प्स्व१॒॑न्तः स॑मु॒द्रे ।  
 ततो॒ वि ति॑ष्ठे॒ भुव॒नानु॒ विश्वो॒तामूं द्यां व॒र्ष्मणोप॑ स्पृशामि ॥
 </details>
 
@@ -364,12 +364,12 @@ Ich gebäre den Vater im Haupte dieser Welt; mein Ursprung ist im Wasser, im Mee
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. I quicken (give birth to?) the father in its (his?) head; my womb  
 (*yóni*) is within the waters, the ocean; thence I extend myself  
 (*vi-sthā*) to all beings; even yon sky I touch with my summit.
 
-### Notes
+**Notes**
 RV. reads in **c** *bhúvanā́ ’nu* for *-nāni*. The comm., followed by one  
 of SPP's authorities, has the odd blunder *caṣṭe* for *tiṣṭhe* in **c**.  
 He further takes *asya* in **a** as meaning *dṛśyamānasya prapañcasya*,  

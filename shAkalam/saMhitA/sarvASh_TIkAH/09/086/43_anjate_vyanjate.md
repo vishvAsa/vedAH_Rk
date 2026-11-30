@@ -343,13 +343,13 @@ Sie salben sich, sie salben sich bunt, sie salben sich gleich, sie lecken seine 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. They anoint, they anoint out (*ví*), they anoint together (*sám*);  
 they lick the rite (? *krátu*), they smear (*abhi-añj*) with honey; the  
 bull (*ukṣán*) flying in the upheaving of the river, the victim (*paśú*)  
 do the gold-purifiers seize (*gṛh*) in them ⌊f.⌋.
 
-### Notes
+**Notes**
 The verse is RV. ix. 86. 43, the only variant in which is *gṛbhṇate* at  
 the end (and our I. also has this; also the comm.). SV. (i. 564; ii.  
 964) has it also and agrees with RV. in this word, but also has before  

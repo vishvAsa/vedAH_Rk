@@ -429,11 +429,11 @@ Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevoll
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. What is your most propitious savor (*rása*), of that make us share  
 here, like zealous mothers.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

@@ -377,12 +377,12 @@ Nicht soll der Zauberer böser Geist uns beikommen, die Morgenröte soll das Kim
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 23. Let not the sorcerous demon reach us; let the *kimīdíns* that are  
 paired fade away; let the earth protect us from earthly distress, let  
 the atmosphere protect us from heavenly.
 
-### Notes
+**Notes**
 RV. reads, in **a, b**, *yātumā́vatām ápo ’chatu mithunā́ yā́ kimīdínā*.  
 Ppp. has *kimādinām*. The comm. glosses *apo ’chantu* with simple *apa  
 gacchantu*. The *pada*-division of *yāt-* in **a** is *yātu॰mā́vat* both  

@@ -466,11 +466,11 @@ he means to say when he says, 'The wise ever behold that highest step of Vishṇ
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. That highest step of Vishṇu the patrons (*sūrí*) ever behold, like an  
 eye stretched on the sky.
 
-### Notes
+**Notes**
 In all the texts, this verse is given in connection with the preceding  
 one. RV.SV., and also VS. (vi. 5), have precisely our text; TS. (i. 3.  
 6² et al.) differs only by accenting, according to its usage, *divī́  

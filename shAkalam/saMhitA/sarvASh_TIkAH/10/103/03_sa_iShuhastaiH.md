@@ -86,7 +86,7 @@ ugrádhanvā ← ugrádhanvan- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 स इषु॑हस्तैः॒ स नि॑ष॒ङ्गिभि॑र्व॒शी संस्र॑ष्टा॒ स युध॒ इन्द्रो॑ ग॒णेन॑ ।  
-सं॒सृ॒ष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्यु१॒॑ग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥
+सं॒सृ॒ष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्यु१॒॑ग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -505,13 +505,13 @@ Er ist mit seinen Pfeilträgern, er mit den Köchergewappneten, er mit seinem Ge
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. He with the arrow-armed, he with the quiver-hung, \[is\] controller;  
 he, Indra with his train, brings together the fighters—\[he,\]  
 conquering those brought together, soma-drinker, defiant with his arms,  
 of formidable bow, shooting with fitted \[arrows\].
 
-### Notes
+**Notes**
 ⌊Vs. 3 in RV.⌋ TS.MS. read in **d** *ūrdhvádhanvā;* and MS. has a very  
 different **b**, *sáṁsṛṣṭāsu yutsv índro gaṇéṣu*. Many of the mss. (as  
 often in such words) read in **b** *sáṁsṛṣṭā;* some (as also elsewhere)  

@@ -298,11 +298,11 @@ Wenn des gewaltigen Agni Strahlen nach allen Seiten ausgehen - sei das Übel von
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. As of the powerful Agni the lusters (*bhānú*) go forth in every  
 direction—gleaming away our evil.
 
-### Notes
+**Notes**
 These four verses are (rejecting the intrusive refrain) one connected  
 sentence: the *prá*'s in vss. 3 and 4 repeat by anticipation the  
 *jā́yemahi prá* of vs. 4 **b**; "we" are, in fact, Agni's *sūri*'s, since  

@@ -91,7 +91,7 @@ vocat ← √vac- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-यस्मि॑न्दे॒वा मन्म॑नि सं॒चर॑न्त्यपी॒च्ये॒३॒॑ न व॒यम॑स्य विद्म ।  
+यस्मि॑न्दे॒वा मन्म॑नि सं॒चर॑न्त्यपी॒च्ये॒३॒॑ न व॒यम॑स्य विद्म ।  
 मि॒त्रो नो॒ अत्रादि॑ति॒रना॑गान्त्सवि॒ता दे॒वो वरु॑णाय वोचत् ॥
 </details>
 
@@ -358,12 +358,12 @@ In welchem geheimen Gedanken die Götter zusammenkommen, wir wissen es nicht. Mi
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 36. In what secret (*apīcyà*) devotion (*mánman*) the gods go about  
 (*sam-car*)—we know it not; may Mitra, may Aditi, may god Savitar  
 declare us here guiltless to Varuṇa.
 
-### Notes
+**Notes**
 The verse is RV. x. 12. 8, without variant. Our comm. explains *mánmani*  
 by *mantavye sthāne varuṇākhye*.
 </details>

@@ -273,11 +273,11 @@ Der aus fernster Ferne über die Steppe hinweg leuchtet, der helfe uns über die
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. He who from distant distance shines over across the wastes: may he  
 etc. etc.
 
-### Notes
+**Notes**
 Ppp. reads, for **c**, *tiro viśvā ’dhirocate*.
 </details>
 

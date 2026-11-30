@@ -107,7 +107,7 @@ sahate ← √sah- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 स्वा॒दुष्किला॒यं मधु॑माँ उ॒तायं ती॒व्रः किला॒यं रस॑वाँ उ॒तायम् ।  
-उ॒तो न्व१॒॑स्य प॑पि॒वांस॒मिन्द्रं॒ न कश्च॒न स॑हत आह॒वेषु॑ ॥
+उ॒तो न्व१॒॑स्य प॑पि॒वांस॒मिन्द्रं॒ न कश्च॒न स॑हत आह॒वेषु॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -367,12 +367,12 @@ Der ist gewiß schmackhaft und der ist süß; der ist gewiß scharf und der ist 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 48. Sweet verily is this \[*sóma*\], and full of honey is this; strong  
 (*tīvrá*) verily is this, and full of sap is this; and no one soever  
 overpowers in conflicts (*āhavá*) Indra, having now drunk of it.
 
-### Notes
+**Notes**
 The verse is RV. vi. 47. 1, without real variant; its applicability in  
 the funeral book is not apparent, and neither Kāuś. nor Vāit. uses it.  
 Part of our mss. (O.R.K.), with nearly all SPP's, combine at the  

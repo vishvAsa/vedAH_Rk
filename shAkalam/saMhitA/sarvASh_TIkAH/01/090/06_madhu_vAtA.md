@@ -343,11 +343,11 @@ May the winds be honeyful for us, who wish the settled order; may the rivers pou
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “The winds bring sweet (rewards) to the sacrificer; the rivers bring sweet (waters); may the herbs yield sweetness to us.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Evayavaḥ, the winds, i.e. the troops of **Maruts**, because of ther going with horses, evaiḥ
 </details>

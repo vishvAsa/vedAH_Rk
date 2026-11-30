@@ -361,7 +361,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
 
-भावार्थभाषाः -  जिस सेना में शूर वीर सैनिक बिजुली की शक्ति और वायु के चढ़ाव-उतार क्रियाओं में कुशल होते है, वे सेनापति और सेनादल परस्पर सहाय करके विजयी होते हैं ॥३॥
+भावार्थभाषाः -  जिस सेना में शूर वीर सैनिक बिजुली की शक्ति और वायु के चढ़ाव-उतार क्रियाओं में कुशल होते है, वे सेनापति और सेनादल परस्पर सहाय करके विजयी होते हैं ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
@@ -466,12 +466,12 @@ Des Indra Donnerkeil, die Heeresspitze der Marut, das Kind des Mitra, des Varuna
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Indra's force, the Maruts' front (*ánīka*), Mitra's embryo, Varuṇa's  
 navel—do thou, enjoying this oblation-giving of ours, O divine chariot,  
 accept the oblations.
 
-### Notes
+**Notes**
 All the other versions have *vájras* for *ójas* in '**a**, and Ppp.  
 agrees with them. All, too (not Ppp.), combine *sé ’mā́m* at beginning of  
 **c**, against the requirement of the meter. The GB. quotes (i. 2. 21)  

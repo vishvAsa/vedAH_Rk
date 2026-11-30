@@ -256,11 +256,11 @@ Jene Gewässer, die bei der Sonne sind oder mit denen die Sonne ist, die sollen 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. They who are yonder at the sun, or together with whom is the sun—let  
 them further our sacrifice.
 
-### Notes
+**Notes**
 The verse is found further, without variant, in VS. (vi. 24 e).
 </details>
 

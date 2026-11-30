@@ -231,7 +231,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Agni** and **Soma**, grant to him who addresses this prayer to you both, store of cattle with sound strength and good horses.”
 </details>

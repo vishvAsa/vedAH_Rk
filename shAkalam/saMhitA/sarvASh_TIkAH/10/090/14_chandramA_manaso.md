@@ -261,11 +261,11 @@ Aus dem Nabel ward der Luftraum, aus dem Haupte ging der Himmel hervor, aus den 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. The moon \[is\] born from his mind; from his eye the sun was born;  
 from his mouth both Indra and Agni; from his breath Vāyu was born.
 
-### Notes
+**Notes**
 ⌊RV. x. 90. 13; VS. xxxi. 12; TA. iii. 12. 6.⌋ RV.TA. have no variant  
 from our text; VS. reads for the second line *śrótrād vāyúś ca prāṇáś ca  
 múkhād agnír ajāyata*. ⌊KaṭhaB. has for **b** the much better *cákṣuṣor  

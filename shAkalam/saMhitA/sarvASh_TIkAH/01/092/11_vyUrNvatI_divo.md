@@ -231,11 +231,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “She has been seen illuminating the boundaries of the sky, and driving into disappearance the spontaneously-retiring (night); wearing away the ages of the human race, she shines with light like the bride of the sun.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Svasāram = svayam sarantim, going to her own accord (night);
 

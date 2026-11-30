@@ -422,11 +422,11 @@ Sinivali mit breitem Zopfe, die du Schwester der Götter bist, genieße die geop
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. O Sinīvālī, of the broad braids, that art sister of the gods! enjoy  
 thou the offered oblation; appoint us progeny, O goddess.
 
-### Notes
+**Notes**
 Some of the mss. (including our Bp.P.) wrongly leave *ási* unaccented in  
 **b**. Most of our mss. read *didiḍhḍhi* in **d**, but SPP. reports  
 nothing of the kind from his authorities; Ppp. gives *didiḍhi*. The  

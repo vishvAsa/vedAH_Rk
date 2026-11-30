@@ -351,12 +351,12 @@ Tvastri richtet seiner Tochter die Hochzeit aus", auf solche Kunde kommt diese g
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 53. Tvashṭar makes a wedding-car for his daughter; by reason of this,  
 all this creation comes together; the mother of Yama, wife of great  
 Vivasvant, being drawn about, disappeared.
 
-### Notes
+**Notes**
   
   
   

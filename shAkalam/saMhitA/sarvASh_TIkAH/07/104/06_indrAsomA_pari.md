@@ -391,13 +391,13 @@ Indra und Soma! Dieses Lied soll euch rings umfangen wie der Gurt die Streitross
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. O Indra-and-Soma, be there about you on all sides this prayer  
 (*matí*), as a girth \[about\] two vigorous (*vājín*) horses, the  
 invocation (*hótrā*) that I send forth to you with wisdom; these acts of  
 worship (*bráhman*) quicken ye like two lords of men.
 
-### Notes
+**Notes**
 RV. reads in **d** *nṛpátī ’va*, as the meter demands, and so do our  
 P.M.W.R.T.K. and part of SPP's authorities, also the comm., and Ppp.,  
 and this is, almost beyond question, the true text; but SPP. adopts in  

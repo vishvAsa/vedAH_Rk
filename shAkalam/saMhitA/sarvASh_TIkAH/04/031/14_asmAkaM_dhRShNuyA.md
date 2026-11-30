@@ -159,7 +159,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May our chariot, **Indra**, foe-repelling, brilliant unfailing, proceed (everywhere), possessing us of cattle and of horses.”
 </details>

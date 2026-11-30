@@ -100,7 +100,7 @@ tásmāt ← sá- ~ tá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
+यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
 अचि॑त्ती॒ यत्तव॒ धर्मा॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
 </details>
 
@@ -365,7 +365,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
+पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -427,12 +427,12 @@ Was wir Menschen auch als Frevel am göttlichen Volke hier begehen, o Varuna, we
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
 beings practise here, if without intention we have obstructed thine  
 ordinances (*dhármān*), do not, O god, harm us for that sin.
 
-### Notes
+**Notes**
 The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
 *cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
 4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  

@@ -325,12 +325,12 @@ Dir führten sie zuerst die Surya samt dem Brautzug zu. Gib sie, Agni, den Gatte
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. For thee in the beginning they carried about Sūryā, together with the  
 bridal-car; mayest thou, O Agni, give to us husbands the wife, together  
 with progeny.
 
-### Notes
+**Notes**
 The verse is RV. x. 85. 38, RV. reading *púnaḥ* for *sá naḥ* in **c**.  
 All our mss. accent in **d** *ágne*, but it has been emended to *agne*  
 in our edition. Ppp. agrees with RV. in having in **c** *punaṣ pat-*.  

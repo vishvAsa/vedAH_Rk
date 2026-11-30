@@ -364,12 +364,12 @@ Zum Glück soll uns der schirmende Gott Savitri sein, zum Glück sollen uns die 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. Weal for us be the rescuing god Savitar; weal for us be the  
 outshining dawns; weal for us be Parjanya for our progeny; weal for us  
 be the wealful lord of the field (*kṣétra*).
 
-### Notes
+**Notes**
 The comm. quotes a verse to the effect that some regard Rudra, and some  
 Agni, as 'lord of the field.'
 </details>

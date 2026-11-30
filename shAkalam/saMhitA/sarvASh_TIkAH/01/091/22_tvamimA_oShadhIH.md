@@ -98,7 +98,7 @@ ví ← ví (invariable)
 <details><summary>मूलम् - शाकलम्</summary>
 
 त्वमि॒मा ओष॑धीः सोम॒ विश्वा॒स्त्वम॒पो अ॑जनय॒स्त्वं गाः ।  
-त्वमा त॑तन्थो॒र्व१॒॑न्तरि॑क्षं॒ त्वं ज्योति॑षा॒ वि तमो॑ ववर्थ ॥
+त्वमा त॑तन्थो॒र्व१॒॑न्तरि॑क्षं॒ त्वं ज्योति॑षा॒ वि तमो॑ ववर्थ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -418,7 +418,7 @@ ___________________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “You, **Soma**, have genitive rated all these herbs, the water and the kine; you have spread out the spacious firmament; you have scattered darkness with light.”
 </details>

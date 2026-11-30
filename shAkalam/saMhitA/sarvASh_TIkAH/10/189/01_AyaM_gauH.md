@@ -480,11 +480,11 @@ Dieser bunte Stier ist hergeschritten und hat sich vor Mutter Erde und Vater Him
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Hither hath stridden this spotted steer, hath sat upon his mother in  
 the east, and going forward to his father, the heaven (*svàr*).
 
-### Notes
+**Notes**
 All the texts agree in this verse, except that TS. has *ásanat* and  
 *púnaḥ* in **b**, while Ppp. has *prayat* in **c**. It seems to be a  
 description of the rising of a heavenly body,—the comm. and the  

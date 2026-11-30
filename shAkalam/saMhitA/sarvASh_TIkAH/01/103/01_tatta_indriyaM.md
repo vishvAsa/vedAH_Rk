@@ -101,7 +101,7 @@ samanā́ ← samanā́ (invariable)
 <details><summary>मूलम् - शाकलम्</summary>
 
 तत्त॑ इन्द्रि॒यं प॑र॒मं प॑रा॒चैरधा॑रयन्त क॒वयः॑ पु॒रेदम् ।  
-क्ष॒मेदम॒न्यद्दि॒व्य१॒॑न्यद॑स्य॒ समी॑ पृच्यते सम॒नेव॑ के॒तुः ॥
+क्ष॒मेदम॒न्यद्दि॒व्य१॒॑न्यद॑स्य॒ समी॑ पृच्यते सम॒नेव॑ के॒तुः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -282,7 +282,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “The sages have formerly been possessed of this your supreme power, **Indra**, as if it were present with them, one light of whom shines upon the earth, the other in heaven, and both are in combination with each other, as banner (mingles with banner) in battle.”
 </details>

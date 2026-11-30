@@ -94,7 +94,7 @@ upabdaíḥ ← upabdá- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हा त॒न्वं१॒॑ गूह॑माना ।  
+प्र या जिगा॑ति ख॒र्गले॑व॒ नक्त॒मप॑ द्रु॒हा त॒न्वं१॒॑ गूह॑माना ।  
 व॒व्राँ अ॑न॒न्ताँ अव॒ सा प॑दीष्ट॒ ग्रावा॑णो घ्नन्तु र॒क्षस॑ उप॒ब्दैः ॥
 </details>
 
@@ -367,12 +367,12 @@ Die Unholdin, die wie eine Eule des Nachts zum Vorschein kommt, sich hinter eine
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 17. She who goes forth in the night like an owl (?), hateful, hiding  
 herself away—may she fall down into an endless hole (*vavrá*); let the  
 \[pressing-\] stones smite the demoniacs with \[their\] noises.
 
-### Notes
+**Notes**
 RV. again (as in 7 **d**) reads *druhā́* for *druhús* in **b**; also  
 *vavrā̈ṅ anantā́ṅ áva* in **c**. Ppp. reads *dūhas* in **b**; and the  
 comm. has *upa* instead of *apa*. He glosses *khargálā* with *ulūkī*.

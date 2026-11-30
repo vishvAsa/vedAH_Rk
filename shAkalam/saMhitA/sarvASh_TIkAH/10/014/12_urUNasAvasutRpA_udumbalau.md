@@ -378,12 +378,12 @@ Die zwei breitnasigen Lebensräuber, die ..................., gehen als Yama´s 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 13. Broad-nosed, feeding on lives (? *asutṛ́p*), copper-colored, Yama's  
 two messengers go about after men (*jána*); let them give us back here  
 today excellent life (*ásu*), to see the sun.
 
-### Notes
+**Notes**
 The corresponding verse in RV. (x. 14. 12) differs only by combining in  
 **a** *-tṛ́pā ud-* (p. *-tṛ́pāu: ud-*). TA. has the verse in vi. 3. 2: it  
 reads in **a** *-pāv ulumbalāú* ⌊which seems to answer phonetically to a  

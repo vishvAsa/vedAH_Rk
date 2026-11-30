@@ -331,12 +331,12 @@ Indra und Varuna, ihr Bullen, schüttet in euch vom süßesten, bullenstarken So
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. O Indra-and-Varuṇa, of the bull soma, most rich in sweet, pour in, ye  
 bulls; here is your beverage (*ándhas*), poured about; sitting on this  
 *barhís*, do ye revel.
 
-### Notes
+**Notes**
 RV. fills out the meter and sense of **c** by adding at the end *asmé*  
 (the Anukr. ignores the deficiency), and Ppp. seems to read *idaṁ vām  
 asme pariṣiktam andhā ”sad-* etc.; it also has *vṛṣetā* at end of **b**.  

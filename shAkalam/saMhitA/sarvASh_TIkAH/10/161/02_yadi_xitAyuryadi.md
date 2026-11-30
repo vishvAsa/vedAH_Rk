@@ -335,12 +335,12 @@ Ob sein Leben zur Neige ging, ob er schon hinüber ist, ob er schon in die Nähe
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. If of exhausted life-time, or if deceased, if gone down even to the  
 presence (*antiká*) of death, him I take from the lap of perdition; I  
 have won (*spṛ*) him for \[life\] of a hundred autumns.
 
-### Notes
+**Notes**
 The translation implies in **d** *áspārṣam*, which is the reading of our  
 edition, supported by RV., and also by the comm. (= *prabalaṁ karomi!*),  
 and two of SPP's mss. that follow the latter; the *áspārśām* of nearly  

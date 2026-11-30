@@ -517,12 +517,12 @@ Ich habe dich geholt, bleibe unter uns; steh fest ohne zu wanken! Alle Clane sol
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. I have taken thee; thou hast become within; stand thou fixed, not  
 unsteady; let all the people (*víśas*) want thee; let not the kingdom  
 fall away from thee.
 
-### Notes
+**Notes**
 The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
 xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
 though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  

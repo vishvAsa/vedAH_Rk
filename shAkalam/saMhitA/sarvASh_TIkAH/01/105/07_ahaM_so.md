@@ -103,7 +103,7 @@ vittám ← √vid- 2 (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒हं सो अ॑स्मि॒ यः पु॒रा सु॒ते वदा॑मि॒ कानि॑ चित् ।  
-तं मा॑ व्यन्त्या॒ध्यो॒३॒॑ वृको॒ न तृ॒ष्णजं॑ मृ॒गं वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
+तं मा॑ व्यन्त्या॒ध्यो॒३॒॑ वृको॒ न तृ॒ष्णजं॑ मृ॒गं वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -278,7 +278,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “I am he, Gods, who formerly recited (your praise) when the libation was poured out; yet sorrows assail me, like a wolf (that falls upon) a thirsty deer. Heaven and earth, be conscious of this (my affliction).”
 </details>

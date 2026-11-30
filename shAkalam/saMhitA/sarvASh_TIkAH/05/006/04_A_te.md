@@ -444,12 +444,12 @@ Wir möchten, Gott Agni, dein glänzendes, alterloses Feuer entzünden, auf daß
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 88. Thee, O Agni, would we kindle, full of light (*dyumánt*), O god,  
 unwasting; as that very wondrous fuel of thine shall shine in the sky  
 (*dív*), bring thou food for thy praisers.
 
-### Notes
+**Notes**
 The verse is RV. v. 6. 4, and occurs also as SV. i. 419 and ii. 372, and  
 in TS. iv. 4. 4⁶ and MS. ii. 13. 7. All these agree together throughout,  
 reading in **a** *te agna idh-* for *tvā ’gna idh-*, and in **c** *syā́*  

@@ -532,12 +532,12 @@ Die somawürdigen Väter sind jetzt geladen zu den beliebten, auf das Barhis ges
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 45. Called unto \[are\] our delectable (*somyá*) Fathers, to dear  
 deposits on the *barhís;* let them come; let them listen here; let them  
 bless, let them aid us.
 
-### Notes
+**Notes**
 The verse is RV. x. 15. 5, which differs only by omitting the  
 meter-disturbing *nas* in **a**. Other texts (VS. xix. 57; TS. ii. 6.  
 12³; MS. iv. 10. 6) agree with RV.; but TS. combines *té avantu* in  

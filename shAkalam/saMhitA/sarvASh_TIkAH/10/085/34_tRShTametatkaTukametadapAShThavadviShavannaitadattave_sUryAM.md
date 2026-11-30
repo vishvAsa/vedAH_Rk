@@ -308,12 +308,12 @@ Brennend ist es, beißend ist es, mit Krallen versehen, so wenig wie vergiftete 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 29. Harsh is that, sharp, barbed, poisoned; that is not to be eaten;  
 what priest (*brahmán*) knows Sūryā, he indeed deserves the bride's  
 \[garment\].
 
-### Notes
+**Notes**
 RV. (x. 85. 34) inserts another *etát* after *káṭukam*, and reads  
 *vidyā́t* for *véda* in **c**. The omission of *káṭukam* (with, in RV.,  
 *etát*) would rectify the meter of **a**; as it stands, it is an  

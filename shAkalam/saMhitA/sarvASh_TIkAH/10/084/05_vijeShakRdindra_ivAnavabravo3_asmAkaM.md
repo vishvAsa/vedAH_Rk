@@ -94,7 +94,7 @@ yátas ← yátas (invariable)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-वि॒जे॒ष॒कृदिन्द्र॑ इवानवब्र॒वो॒३॒॑ऽस्माकं॑ मन्यो अधि॒पा भ॑वे॒ह ।  
+वि॒जे॒ष॒कृदिन्द्र॑ इवानवब्र॒वो॒३॒॑ऽस्माकं॑ मन्यो अधि॒पा भ॑वे॒ह ।  
 प्रि॒यं ते॒ नाम॑ सहुरे गृणीमसि वि॒द्मा तमुत्सं॒ यत॑ आब॒भूथ॑ ॥
 </details>
 
@@ -369,12 +369,12 @@ Ein Siegbereiter gleich Indra, keine Absage gebend, sei du, Manyu, hier unser Sc
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Victory-making, like Indra, not to be talked down, do thou, O fury,  
 be our over-lord here; thy dear name we sing, O powerful one; we know  
 that fount whence thou camest (*ā-bhū*).
 
-### Notes
+**Notes**
 The comm. explains *anavabravá* as "speaking things—i.e. means of  
 victory—that are not new (*a-nava*)." The verses 5-7 are not full  
 *jagatīs*.

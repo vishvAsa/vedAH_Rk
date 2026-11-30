@@ -95,7 +95,7 @@ sómena ← sóma- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 ब्र॒ह्म॒चा॒री च॑रति॒ वेवि॑ष॒द्विषः॒ स दे॒वानां॑ भव॒त्येक॒मङ्ग॑म् ।  
-तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
+तेन॑ जा॒यामन्व॑विन्द॒द्बृह॒स्पतिः॒ सोमे॑न नी॒तां जु॒ह्वं१॒॑ न दे॑वाः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -338,12 +338,12 @@ Er lebt als Brahmanschüler seine Dienste verrichtend, er wird ein Glied der Gö
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. The Vedic student (*brahmacārin*) goes about serving (*viṣ*) much  
 service; he becomes one limb of the gods; by him Brihaspati discovered  
 the wife, conducted by Soma, like the sacrificial spoon, O gods.
 
-### Notes
+**Notes**
 In **d** RV. has the doubtless better reading *devā́s*, 'as the gods  
 \[discovered\] the sacrificial spoon.' For *nītā́m* Ppp. reads *nihatām*.  
 Though called a *triṣṭubh*, the verse has two *jagatī* pādas.

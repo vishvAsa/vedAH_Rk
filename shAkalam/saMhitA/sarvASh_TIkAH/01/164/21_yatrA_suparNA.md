@@ -359,12 +359,12 @@ Dort, wo die Vögel, ohne zu ruhen, nach einem Anteil an der Unsterblichkeit, na
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 22. Where the eagles, with counsel (*vidátha*), sound incessantly  
 (*ánimeṣam*) unto the draught of *amṛ́ta*,—thus the shepherd of all  
 existence, he the wise one entered there into me that am simple.
 
-### Notes
+**Notes**
 RV. reads *bhāgám* for *bhakṣám* in **a**. For *enā́* in **c**, RV. has  
 *inás*, and Ppp. *yo no;* ⌊Ppp's *yo no* seems to be an attempt to make  
 sense out of the rare and probably unintelligible *inó*⌋. ⌊The Kaṭha  

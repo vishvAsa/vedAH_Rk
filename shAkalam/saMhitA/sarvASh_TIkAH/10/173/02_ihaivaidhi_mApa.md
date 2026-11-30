@@ -375,11 +375,11 @@ Hier bleibe ich, weiche nicht, wie der Berg nie wankend! Wie Indra bleibe hier f
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Be thou just here; be not moved away; like a mountain, not unsteady;  
 O Indra, stand thou fixed just here; here do thou maintain royalty.
 
-### Notes
+**Notes**
 RV.TB. have again *-cācalis* at end of **b**, and TB. has *vyathiṣṭhās*  
 for *ápa cyoṣṭhās* in **a**. The metrical contraction *parvate ’va* is  
 not opposed by the Anukr. At beginning of **c**, RV.TB.Āp. have the  

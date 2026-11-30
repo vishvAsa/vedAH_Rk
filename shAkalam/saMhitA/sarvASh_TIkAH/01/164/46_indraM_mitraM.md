@@ -371,12 +371,12 @@ Sie nennen es Indra, Mitra, Varuna, Agni und es ist der himmlische Vogel Garutma
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 28. They call \[him\] Indra, Mitra, Varuṇa, Agni; likewise he \[is\]  
 the heavenly winged eagle; what is one the sages (*vípra*) name (*vad*)  
 variously; they call \[him\] Agni, Yāma, Mātariśvan.
 
-### Notes
+**Notes**
 Our *pada*-text differs from that of RV. ⌊vs. 46⌋ by dividing  
 *bahu॰dhā́*.  
   

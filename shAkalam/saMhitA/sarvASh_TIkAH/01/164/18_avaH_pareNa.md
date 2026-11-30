@@ -366,12 +366,12 @@ Wer, der den Vater dieses Kalbes unterhalb des jenseitigen Raumes, jenseits dies
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. Below the distant whoever knows his father, below the distant, thus  
 beyond the lower—who, playing the poet, shall proclaim \[him\] here?  
 from whence \[is\] heavenly mind produced?
 
-### Notes
+**Notes**
 RV. and Ppp. read, in **a, b**, *yó asyā ’nuvéda pará enā́-*, rectifying  
 the meter and lightening the construction. Only the first two pādas have  
 any "*jagatī*" character, and they are very irregular. But by giving  

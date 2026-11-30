@@ -88,7 +88,7 @@ kimīdíne ← kimīdín- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒वाँ इ॑व ।  
+इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒वाँ इ॑व ।  
 ब्र॒ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मी॒दिने॑ ॥
 </details>
 
@@ -360,12 +360,12 @@ Indra und Soma! Rings um den Bösredenden soll die böse Glut sieden wie ein vom
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. O Indra-and-Soma, against ⌊*abhí*⌋ the evil-plotter, the evil, let  
 heat boil all up ⌊*sam-yas*⌋ like a fiery pot; assign unavoidable hate  
 unto the brahman-hating, flesh-eating *kimīdín* of terrible aspect.
 
-### Notes
+**Notes**
 The construction and meaning of the first half-verse are doubtful; the  
 comm. glosses *yayastu* with simple *gacchatu*. RV. has *agnivā́ṅ*  
 instead of *-mā́ṅ* in **b**. In our edition, the accent-sign which should  

@@ -480,13 +480,13 @@ Von Himmel und Erde ward die Kraft entnommen, von den Bäumen ist seine Stärke 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Forth from heaven, from earth \[is its\] force brought up; forth  
 from forest-trees \[is its\] power brought hither; to the force of the  
 waters, brought forth hither by the kine, to Indra's thunderbolt, the  
 chariot, do thou sacrifice with oblation.
 
-### Notes
+**Notes**
 Or all the nouns ("force" and "power" in **a, b** as well) are to be  
 taken as accusatives with *yaja* 'sacrifice to.' Ppp. reads *ābhṛtaṁ* at  
 end of **a**, and *parisambhṛtaṁ* in **b**. All the other versions have  

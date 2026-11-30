@@ -198,11 +198,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “You, **Soma**, fond of praise, the lord of plural nts, are life to us; if you will, we shall not die.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Somo vā oṣadhīnām **rājā** (**Taittirīya** **Saṃhitā** 6.1.9.1)
 </details>

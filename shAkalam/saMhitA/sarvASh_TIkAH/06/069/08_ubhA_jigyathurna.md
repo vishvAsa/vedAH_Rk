@@ -448,12 +448,12 @@ Ihr beide habt gesiegt, nicht seid ihr unterlegen; keiner von ihnen beiden ist u
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Ye have both conquered; ye are not conquered; neither one of them  
 hath been conquered; O Vishṇu, Indra also, what ye fought, a  
 thousand—that did ye triply disperse.
 
-### Notes
+**Notes**
 The other texts have but a single\* variant, *enos* for *enayos* at end  
 of **b**; but Ppp. has instead of this *eva vām;* and further, in **d**,  
 *sahasraṁ yad adhīraethām*. Some of the *pada*-mss. (including our D.)  

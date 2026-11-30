@@ -184,7 +184,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Aśvins**, destroyers of foes, turn with favourable intentions your chariot towards our abode, which contains cattle and gold.”
 </details>

@@ -381,12 +381,12 @@ Ich selbst verkünde dieses, was von Göttern und Menschen gut aufgenommen wird.
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. I my own self say this, \[which is\] enjoyable of gods and of men;  
 whomsoever I desire, him I make formidable, him priest (*brahmán*), him  
 seer, him very wise.
 
-### Notes
+**Notes**
 RV. (vs. 5) has in **b** the equivalent *devébhis* and *mā́nuṣebhis*. The  
 comm. absurdly explains *brahmā́ṇam* by *sraṣṭāram*, or the god Brahman.+++(5)+++
 </details>

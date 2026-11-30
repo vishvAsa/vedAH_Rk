@@ -298,11 +298,11 @@ Rettung sollen hier die Götter bringen, Rettung der Marut Schar, Rettung alle W
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Let the gods rescue this man, let the troops of Maruts rescue, let  
 all beings rescue, that this man may be free from complaints.
 
-### Notes
+**Notes**
 In RV., this verse and the following one change places. In **a**, RV.  
 reads *ihá* for *imám*, and in **b** the sing. *trā́yatām...gaṇáḥ*. Ppp.  
 ends **b** with *maruto gaṇāiḥ*, and **d** with *agado ‘sati*. The first  

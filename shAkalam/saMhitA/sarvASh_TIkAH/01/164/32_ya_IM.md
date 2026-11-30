@@ -424,12 +424,12 @@ Wer ihn hervorgebracht hat, der kennt ihn nicht; wer ihn gesehen hat, dem entsch
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. He who made him knows not of him; \[he is\] verily out of sight now  
 of him who saw him; he, enveloped within his mother's womb, with his  
 much progeny, entered into perdition (*nírṛti*).
 
-### Notes
+**Notes**
   
   
   

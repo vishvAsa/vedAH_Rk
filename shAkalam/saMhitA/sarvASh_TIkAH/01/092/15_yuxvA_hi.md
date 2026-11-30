@@ -200,7 +200,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Possessor of food, Uṣas, yoke, indeed, today your purple steeds and bring to us all good things.”
 </details>

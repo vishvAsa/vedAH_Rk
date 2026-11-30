@@ -406,7 +406,7 @@ _________
 
 “We invoke them with an ancient text, **Bhaga**, **Mitra**, **Aditi**, **Dakṣa**, Asridh, **Aryaman**, **Varuṇa**, **Soma**, the **Aśvins**; and may the gracious **Sarasvatī** grant us happiness.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Pūrvoyā nividā: nivid = vāk, speech, or a text. Bhaga and Mitra are **Ādityas** (Mitra is the lord of the day: maitram vā **ahar** (**Taittirīya** **Brāhmaṇa**); Dakṣa is a **Prajāpati**, able to make the world (he is also the creator, **Hiraṇyagarbha**, diffused among breathing or living creatures as breath or life; prāṇo vai **dakṣaḥ**, dakṣa is verily breath (Taittirīya **Saṃhitā**: 2.5.2.4);
 

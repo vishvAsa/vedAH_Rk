@@ -363,12 +363,12 @@ Dieses Auge, o Agni, setze dem Barden ein, mit dem du den hufzerbrechenden Zaube
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 21. Set thou in the reciter, O Agni, that eye with which thou seest the  
 hoof-breaking sorcerers; Atharvan-like, with brightness of the gods,  
 scorch (*uṣ*) down the truth-damaging fool (*acít*).
 
-### Notes
+**Notes**
 The obscure epithet in **b** is divided in *pada*-text *śapha॰ārújaḥ*  
 (RV. *-jam*, and later *yātudhā́nam*). The comm. is in part obscure:  
 *śaphārujaḥ śaphavat śaphāḥ: nakhā ity arthaḥ;* but he adds as  

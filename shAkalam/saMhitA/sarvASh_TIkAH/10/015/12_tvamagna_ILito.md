@@ -532,13 +532,13 @@ Du, Agni Jatavedas, hast dazu berufen die Opferspende duftig gemacht und sie bef
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 42. Thou, O Agni, Jātavedas, being praised, hast carried the offerings,  
 having made them fragrant; thou hast given to the Fathers; they have  
 eaten after their wont (? *svadháyā*); eat thou, O god, the presented  
 oblations.
 
-### Notes
+**Notes**
 The verse corresponds to RV. x. 15. 12, found also in VS. (xix. 66) and  
 TS. (in ii. 6. 12⁵). ⌊Disregarding *īlitó*,⌋ RV. differs only by reading  
 *kṛtvī́* at end of **b**; and VS. agrees with it in this, but has  

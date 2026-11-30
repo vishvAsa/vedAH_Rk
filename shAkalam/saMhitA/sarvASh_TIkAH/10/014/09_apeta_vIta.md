@@ -395,12 +395,12 @@ Weichet, entweichet, verkriechet euch von da: diesem haben die Väter jene Stät
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 55. Go ye away, go asunder, and creep apart from here; for this man the  
 Fathers have made this world; adorned with days, with waters, with rays  
 (*aktú*), a rest (*avasā́na*) Yama gives to him.
 
-### Notes
+**Notes**
 The verse is RV. x. 14. 9, without variant; and TA. (in i. 27. 5; vi. 6.  
 1) has the first, third, and fourth pādas; while VS. (xii. 45) and TS.  
 (in iv. 2. 4¹), TB. (i. 2. 1¹⁶), and MS. (ii. 7. 11), have only the  

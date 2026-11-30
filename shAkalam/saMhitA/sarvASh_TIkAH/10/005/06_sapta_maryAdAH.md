@@ -336,13 +336,13 @@ Sieben Schranken haben die Seher geschaffen; zu einer von diesen gelangt der Ein
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Seven bourns (*maryā́dā*) did the poets fashion; unto one of these  
 verily went one distressed; in the nest of the nearest (*upamá*)  
 community (? *āyú*) stood the pillar (*skambhá*), at the release  
 (*visargá*) of the roads, in the supports (*dharúṇa*).
 
-### Notes
+**Notes**
   
   
   

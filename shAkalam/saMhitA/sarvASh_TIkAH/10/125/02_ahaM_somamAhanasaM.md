@@ -86,7 +86,7 @@ yájamānāya ← √yaj- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒हं सोम॑माह॒नसं॑ बिभर्म्य॒हं त्वष्टा॑रमु॒त पू॒षणं॒ भग॑म् ।  
-अ॒हं द॑धामि॒ द्रवि॑णं ह॒विष्म॑ते सुप्रा॒व्ये॒३॒॑ यज॑मानाय सुन्व॒ते ॥
+अ॒हं द॑धामि॒ द्रवि॑णं ह॒विष्म॑ते सुप्रा॒व्ये॒३॒॑ यज॑मानाय सुन्व॒ते ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -301,12 +301,12 @@ Ich trage den stürmischen Soma, ich den Tvastri und Pusan, Bhaga. Ich schaffe d
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. I bear the heady (? *āhanás*) soma, I Tvashṭar, also Pūshan, Bhaga; I  
 assign property to the giver of oblations, to the very zealous (?), the  
 sacrificer, the presser of soma.
 
-### Notes
+**Notes**
 RV. (vs. 2) has in **c** the sing. *dráviṇam*, and in **d** the dative  
 *suprāvyè* (which is implied in the translation given); in both points  
 the comm. agrees with RV., and one of SPP's authorities supports him.  

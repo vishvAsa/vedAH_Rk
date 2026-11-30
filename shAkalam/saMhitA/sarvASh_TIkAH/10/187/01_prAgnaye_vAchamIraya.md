@@ -246,11 +246,11 @@ Auf Agni heb die Rede an, auf den Bullen der Stämme; er helfe uns über die Fei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Send thou forth the voice for Agni, bull of people (*kṣití*): may he  
 pass us over our haters.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

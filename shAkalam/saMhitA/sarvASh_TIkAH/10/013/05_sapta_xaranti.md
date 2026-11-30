@@ -319,13 +319,13 @@ Sieben Flüsse fließen für den Jungen, der von den Marut begleitet wird. Die S
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Seven flow for the Marut-accompanied young one (*śíśu*); for the  
 father the sons have made to understand righteous things; both indeed  
 bear rule over this of both kinds; both strive, both prosper (*puṣ*) of  
 it.
 
-### Notes
+**Notes**
 The verse is RV. x. 13. 5; but RV. reads *ṛtám* at end of **b**, and  
 twice (in **c, d**) *ubháyasya* for *ubhé asya*. The translation follows  
 the RV. reading in **c**. "Both," it is to be noticed (in **c, d**), is  

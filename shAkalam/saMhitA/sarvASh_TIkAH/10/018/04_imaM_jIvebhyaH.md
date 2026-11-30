@@ -502,12 +502,12 @@ Diese Schranke setze ich für die Lebenden , nicht möge ein anderer unter ihnen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 23. I set this enclosure for the living; let not another of them now go  
 to that goal; living a hundred numerous autumns, let them set an  
 obstacle to death with a mountain.
 
-### Notes
+**Notes**
 The verse is RV. x. 18. 4, and found also in VS. (xxxv. 15), TB. (iii.  
 7. ll³), TA. (vi. 10. 2), and Āp. (ix. 12. 4; xiv. 22. 3). RV. differs  
 from our text only by reading *jīvantu* in **c**, and *antár* (for  

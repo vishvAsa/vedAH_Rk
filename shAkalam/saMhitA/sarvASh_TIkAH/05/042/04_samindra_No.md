@@ -435,13 +435,13 @@ Verhilf uns, Indra, durch unsere Einsicht zu Kühen, zu freigebigen Herren, o Fa
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Lead us together, O Indra, with mind, with kine, together with  
 patrons, thou of the bay horses, together with well-being, together with  
 what of the prayers (*bráhman*) is pleasing (*-hitá*) to the gods,  
 together with the favor of the worshipful gods.
 
-### Notes
+**Notes**
 The verse is RV. v. 42. 4, and also occurs in VS. (viii. 15), TS. (i. 4.  
 44¹), TB. (ii. 8. 2⁶), and MS. (i. 3. 38). All save MS. read *ṇo* after  
 *indra* in **a** (also the comm., and one of SPP's mss.), and all (also  

@@ -438,13 +438,13 @@ Was der schwarze Vogel von dir angepickt hat, die Ameise, die Schlange oder ein 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 55. What of thee the black bird (*śakuná*) thrust at, the ant, the  
 serpent, or also the beast of prey (*śvā́pada*), let the all-eating  
 ⌊*viśva-ád*⌋ Agni make that free from disease, and the soma that hath  
 entered the Brahmans.
 
-### Notes
+**Notes**
 The verse is RV. x. 16. 6 without variant. TA. has it also, in vi. 4. 2.  
 TA. reads in **c** ⌊for *viśvā́d* ('all-consuming') *agadám*, the  
 curiously perverted⌋ *víśvād* ('from every') *anṛṇám* ⌊which is glossed  

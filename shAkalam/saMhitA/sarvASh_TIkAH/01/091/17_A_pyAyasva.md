@@ -349,11 +349,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Exulting **Soma**, increase with all twining plural nts; be to us a friend; well supplied with food, we may prosper.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 **Śravaḥ** ityannāma (**Nirukta** 10.3)
 </details>

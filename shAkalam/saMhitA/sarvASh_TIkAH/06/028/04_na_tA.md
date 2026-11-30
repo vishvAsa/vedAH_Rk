@@ -400,12 +400,12 @@ Nicht holt sie das Streitroß mit staubbedecktem Nacken ein, nicht kommen sie zu
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. No dust-raising horseman (? *árvan*) reaches them; not unto the  
 slaughter-house (?) do they go; those kine of that sacrificing mortal  
 roam over wide-going fearlessness.
 
-### Notes
+**Notes**
 RV. differs only by retaining the *a* of *aśnute* in **a**, as do one or  
 two of our mss. (O.K.) and half of SPP's; and its *pada*-text divides  
 *saṁskṛta॰tra* in **b**, while the AV. *pada*-mss. (except our Op.)  

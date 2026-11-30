@@ -341,13 +341,13 @@ Die Götter, die sieben Rishi´s, die sich zur Kasteiung niedergesetzt hatten, b
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. The gods of old verily spoke about her, the seven seers who sat down  
 with penance (*tápas*); fearful \[is\] the wife of the Brahman when led  
 away; she makes (*dhā*) discomfort (*durdhā́*) in the highest firmament  
 (*vyòman*).
 
-### Notes
+**Notes**
   
   
   

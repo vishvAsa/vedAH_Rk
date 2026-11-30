@@ -277,12 +277,12 @@ Denn du bist durch deine Übermacht berühmt, durch die Vritratötung als Vritra
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 38. For thou art famed for might (*śávas*), for Vritra-slaying, a  
 Vritra-slayer; thou out-bestowest the bounteous with thy bounties, O  
 hero.
 
-### Notes
+**Notes**
 The verse is RV. viii. 24. 2, and without variant, if, with SPP., we  
 read *śrutás* at end of **a**. Our text has *śritás*, with a part of the  
 mss.; they vary between *śrutás* (our O.Op.D.R., and half of SPP's;  

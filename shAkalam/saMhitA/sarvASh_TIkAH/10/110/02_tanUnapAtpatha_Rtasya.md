@@ -521,14 +521,14 @@ Tanunapat! Die gangbaren Wege der Ordnung mit Honig salbend mache das Opfer schm
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. O Tanūnapāt (son of thyself?), do thou, anointing with honey  
 (*mádhu*) the roads that go to righteousness (*ṛtá*), sweeten them, O  
 well-tongued one; prospering (*ṛdh*) with prayers (did) the devotions  
 (*mánman*) and the sacrifice, put (*kṛ*) thou also among the gods our  
 service (*adhvará*).
 
-### Notes
+**Notes**
 The mss. accent, without assignable reason, *svadáyā* in **b**, but the  
 edition emends to *svadayā*, in agreement with the other texts.  
   

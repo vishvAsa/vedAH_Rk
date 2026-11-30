@@ -363,13 +363,13 @@ Indra und Varuna, ihr Somatrinker, trinket diesen ausgepreßten berauschenden So
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. O Indra-and-Varuṇa, soma-drinkers, this pressed soma, intoxicating,  
 drink ye, O ye of firm courses; let your chariot, the sacrifice (?  
 *adhvará*), for the god-feast, approach toward the stall (*svásara*), to  
 drink.
 
-### Notes
+**Notes**
   
   
   

@@ -365,12 +365,12 @@ Zum Glück sollen Himmel und Erde bei dem Frühanruf sein. Das Luftreich soll un
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Weal for us be heaven-and-earth in our early invocation; the  
 atmosphere be weal for us to see; weal for us be the herbs, the trees  
 (*vanín*), weal for us be the conquering lord of the welkin (*rájas*).
 
-### Notes
+**Notes**
 The comm. regards Indra as intended in the last pāda.
 </details>
 

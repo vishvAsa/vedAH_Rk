@@ -347,7 +347,7 @@ May the vegetable be honeyful for us; may the sun be honeyful; may the cows be h
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May **Vanaspati** be possessed of sweetness towards us; may the sun be imbued with sweetness; may the cattle be sweet to us.”
 </details>

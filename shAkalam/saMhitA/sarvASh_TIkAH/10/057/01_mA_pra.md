@@ -275,11 +275,11 @@ Wir wollen uns nicht vom rechten Wege entfernen, nicht von dem Opfer des Somaspe
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 59. Let us not go forth from the road, nor, O Indra, from the sacrifice  
 with soma; let not the niggards stand between us.
 
-### Notes
+**Notes**
 That is, between us and something else, so as to cut us off from our  
 desire or object. The verse is, without variant, RV. x. 57. 1, and found  
 also in JB. iii. 168. It is used once in Vāit. (18. 8), and several  

@@ -361,12 +361,12 @@ Ich befreie dich durch Opferspende, auf daß du lebest, von heimlicher Auszehrun
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. I release thee by oblation, in order to living, from unknown *yákṣma*  
 and from royal *yákṣma;* if now seizure (*gráhi*) hath seized him, from  
 it, O Indra-and-Agni, do ye release him.
 
-### Notes
+**Notes**
 RV. inserts *vā* after *yádi* in **c**. Ppp. has, in the second  
 half-verse, *grāhyā gṛhīto yady eṣa yatas tata ind-*. The comm. explains  
 *rājayakṣma* as either "king of *yakṣmas*" or else "the *y.* that seized  

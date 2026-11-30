@@ -295,11 +295,11 @@ Geist war ihr Wagen, und der Himmel war das Wagendach. Die beiden Lichter waren 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. Mind was her cart; heaven also was \[its\] canopy; the two  
 draft-oxen were white (*śukrá*), when Sūryā went to her husband.
 
-### Notes
+**Notes**
 RV. (x. 85. 10) has at end *gṛhám* instead of *pátim*.
 </details>
 

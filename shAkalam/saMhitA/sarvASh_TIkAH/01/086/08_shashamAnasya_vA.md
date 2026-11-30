@@ -153,7 +153,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Possessors of true vigour, be cognizant of the wishes of him who praises you, and toils in your service, desirous of (your favour).”
 </details>

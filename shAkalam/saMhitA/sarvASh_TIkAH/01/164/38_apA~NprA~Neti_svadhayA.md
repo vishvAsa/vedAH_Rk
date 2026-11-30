@@ -95,7 +95,7 @@ ní ← ní (invariable)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अपा॒ङ्प्राङे॑ति स्व॒धया॑ गृभी॒तोऽम॑र्त्यो॒ मर्त्ये॑ना॒ सयो॑निः ।  
-ता शश्व॑न्ता विषू॒चीना॑ वि॒यन्ता॒ न्य१॒॑न्यं चि॒क्युर्न नि चि॑क्युर॒न्यम् ॥
+ता शश्व॑न्ता विषू॒चीना॑ वि॒यन्ता॒ न्य१॒॑न्यं चि॒क्युर्न नि चि॑क्युर॒न्यम् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -368,12 +368,12 @@ Rückwärts, vorwärts geht er durch Eigengesetz festgehalten. Der Unsterbliche 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 16. Offward, forward goes, seized by *svadhā́*, the immortal one, of  
 like source with the mortal; the two, constantly going separate  
 apart—the one they noted, the other they noted not.
 
-### Notes
+**Notes**
 Haug and Hillebrandt (*Ved. Mythol.*, i. 336, note) both understand  
 *svadhā́* here as meaning the offering to the manes, but their  
 conjectural interpretations of the verse are totally discordant. ⌊The  

@@ -345,13 +345,13 @@ Der Bulle hat für den Bullen durch Melkung seine Himmelsmilch melken lassen, de
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. The bull yieldeth (*duh*) milks for the bull with the milking of the  
 sky (*dív*), he the unharmable son (? *yahvá*) of Aditi; everything  
 knoweth he, like Varuṇa, by thought (*dhī́*); he, sharing the sacrifice  
 (*yajñíya*), sacrificeth to the seasons that share the sacrifice.
 
-### Notes
+**Notes**
   
   
   

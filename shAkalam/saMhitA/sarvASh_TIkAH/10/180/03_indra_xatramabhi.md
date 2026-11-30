@@ -360,12 +360,12 @@ Indra, du wurdest zu guter Herrschaft und Stärke geboren, du Bulle der Völker.
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. O Indra, unto dominion, \[unto\] pleasant force, wast thou born, thou  
 bull of men (*carṣaṇí*); thou didst push away the inimical people; thou  
 didst make wide room for the gods.
 
-### Notes
+**Notes**
 This verse and the next are two verses, connected (but in inverted  
 order), in RV. (x. 180. 3, 2), found also in TS. i. 6. 12⁴. Both these  
 read in **c** *amitrayántam*, their only variant in this verse. In **d**  

@@ -518,13 +518,13 @@ Prangend ist das Antlitz der Götter aufgegangen, das Auge von Mitra, Varuna, Ag
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 35. The wondrous front of the gods hath arisen, the eye of Mitra, of  
 Varuṇa, of Agni; he hath filled heaven-and-earth, the atmosphere; the  
 sun is the soul of the moving creation (*jágat*) and of the stationary  
 (*tasthivā́ṅs*).
 
-### Notes
+**Notes**
 The verse is RV. i. 115. 1 (only variant *ā́: aprāḥ* in **c**), and it is  
 found almost everywhere else: thus, in SV. (i. 630: Nāigeya appendix),  
 VS. (vii. 42; xiii. 46), TS. (1. 4. 43¹; ii. 4. 14⁴), TB. (ii. 8. 7³),  

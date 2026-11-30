@@ -419,12 +419,12 @@ Diese Kühe sind mir wie Bhaga, die Kühe wie Indra erschienen, die Kühe wie ei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. The kine \[are\] Bhaga; Indra has seemed to me the kine; the kine  
 \[are\] the draught of first soma; these kine—that, O people, \[is\]  
 Indra; with whatever heart \[and\] mind I seek Indra.
 
-### Notes
+**Notes**
 The translation implies in **a** the RV. reading *achān*, of which our  
 *ichāt* seems merely an unintelligent and unintelligible corruption; TB.  
 has instead *acchāt*, and our O.K. give the same. Both the other texts  

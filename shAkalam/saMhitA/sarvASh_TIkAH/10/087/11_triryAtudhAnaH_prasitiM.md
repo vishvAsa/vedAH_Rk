@@ -338,13 +338,13 @@ Dreimal soll der Zauberer dir ins Garn gehen, der der Wahrheit mit der Lüge ins
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 11. Let the sorcerer thrice come within thy reach (? *prásiti*), who, O  
 Agni, slays truth (*ṛtá*) with untruth; roaring \[at\] him with thy  
 flame (*arcís*), O Jātavedas, do thou put him down (*ni-yuj*) before the  
 eyes of the singer.
 
-### Notes
+**Notes**
 Our *ní yun̄dhi* at the end is a weakened corruption of RV. *ni vṛn̄dhi*,  
 which is read also by Ppp., the comm., and one of SPP's authorities.  
 SPP. reads *yun̄gdhi*, not heeding the rule of the Prāt. (ii. 20) to the  

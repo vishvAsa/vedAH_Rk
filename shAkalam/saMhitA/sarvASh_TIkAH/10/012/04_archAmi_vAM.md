@@ -359,13 +359,13 @@ Ich preise euer Werk, damit es gedeihe, ihr Schmalztriefenden; Himmel und Erde, 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 31. I praise (*arc*) your (du.) work unto increase, ye ghee-surfaced  
 ones; O heaven-and-earth, hear me, ye two firmaments (*ródasī*); when  
 days, O gods, went to the other life (*ásunīti*), let the two parents  
 (*pitárā*) sharpen us here with honey.
 
-### Notes
+**Notes**
 The rendering is only mechanical, the obscurity of the verse being  
 unresolved. It is RV. x. 12. 4, which, however, reads for **c** *áhā yád  
 dyā́vó ‘sunītim áyan*. Our mss. and the authorities of SPP. vary in **c**  

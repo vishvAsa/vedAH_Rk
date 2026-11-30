@@ -185,7 +185,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Soma**, be our protector with those assistances which are sources of happiness to the donor (of oblations).”
 </details>

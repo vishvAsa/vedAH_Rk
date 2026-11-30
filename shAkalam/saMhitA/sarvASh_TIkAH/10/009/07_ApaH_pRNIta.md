@@ -65,7 +65,7 @@ sū́ryam ← sū́rya- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॒३॒॑ मम॑ ।  
+आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॒३॒॑ मम॑ ।  
 ज्योक्च॒ सूर्यं॑ दृ॒शे ॥
 </details>
 
@@ -249,11 +249,11 @@ Ihr Gewässer, spendet reichlich Arzenei als Schutz für meinen Leib, und das ic
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. O waters, bestow a remedy, protection (*várūtha*) for my body, and  
 long to see the sun.
 
-### Notes
+**Notes**
 Only RV. has this verse.
 </details>
 

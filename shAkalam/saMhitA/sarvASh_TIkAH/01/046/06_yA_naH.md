@@ -276,11 +276,11 @@ Das lichtreiche Labsal, das uns über die Finsternis hinwegbringen soll, das gew
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. That food (? *íṣ*) O Aśvins, which, full of light, shall make us  
 pass through the darkness, may ye give (*rā*) to us.
 
-### Notes
+**Notes**
 The verse corresponds to RV. i. 46. 6, and is translated from the RV.  
 text, the AV. version being utterly corrupt, and offering a very  
 noteworthy measure of what this nineteenth book can do in the way of  

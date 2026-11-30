@@ -179,7 +179,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Accepting this our sacrifice, and this our praise, approach, **Soma**, and be to us as the augmenter of our rite.”
 </details>

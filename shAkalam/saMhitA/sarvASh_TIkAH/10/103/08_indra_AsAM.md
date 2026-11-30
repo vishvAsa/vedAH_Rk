@@ -467,12 +467,12 @@ Indra soll als deren Anführer, Brihaspati, die Daksina, das Opfer und Soma vora
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 9. Indra \[be\] their leader; let Bṛihaspati, the sacrificial gift, the  
 sacrifice, soma, go in front; in the midst of the smashing conquering  
 armies of the gods let the Maruts go.
 
-### Notes
+**Notes**
 ⌊RV. vs. 8⌋ The text of MS. agrees throughout with ours; the others read  
 *āsām* in **a**, and *ágram* (for *mádhye*) in **d** ⌊but TS. *ágre*⌋.  
 The comm. does here a thing which is hardly paralleled elsewhere in his  

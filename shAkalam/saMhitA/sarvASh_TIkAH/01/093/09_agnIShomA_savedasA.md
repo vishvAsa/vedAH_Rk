@@ -195,11 +195,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Agni** and **Soma**, endowed with the like wealth, and invoked by a common invocation, share our praises, for you have (ever) been the chief of the gods.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 **Devatrā** = deveṣu **praśastaḥ**; rājānau vā etau devānām yad agniṣomau, Agni and Soma are they who are the two kings of the gods
 </details>

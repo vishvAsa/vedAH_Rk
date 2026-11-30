@@ -463,11 +463,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Aditi** is heaven; Aditi is the firmament; Aditi is mother, father and son; Aditi is all the gods; Aditi is the five classes of people; Aditi is genitive ration and birth.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Aditi = lit. independent or indivisible, may signify the earth or the mother of the gods. Aditi is hymned as the same with the universe. aditer vibhutim ācaṣṭe, the hymn declares the might of Aditi (**Nirukta** 4,23); five classes of people: **gandharvas** (including apsarāsas, serpents), **pitṛs** (ancestors), gods, **asuras** and **rākṣasas**;
 
@@ -499,12 +499,12 @@ Aditi ist der Himmel, Aditi das Luftreich, Aditi die Mutter, dieselbe auch Vater
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Aditi \[is\] heaven, Aditi atmosphere, Aditi mother, she father, she  
 son; all the gods \[are\] Aditi, the five races (jána); Aditi \[is\]  
 what is born, Aditi what is to be born.
 
-### Notes
+**Notes**
 This verse is, without variation, RV. i. 89. 10 (also VS. xxv. 23; TA.  
 i. 13. 2; MS. iv. 14. 4); only RV. (in F. M. Müller's editions: but  
 probably by an error) divides the last word *jáni-tvam* in the  

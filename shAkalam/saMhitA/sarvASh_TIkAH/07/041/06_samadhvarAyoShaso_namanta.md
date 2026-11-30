@@ -422,13 +422,13 @@ Dem Opfer sollen die Morgenröten geneigt sein, wie Dadhikravan der reinen Opfer
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. The dawns submit themselves (? *sam-nam*) to the sacrifice  
 (*adhvará*), as Dadhikrāvan to the bright place; hitherward let them  
 convey for me Bhaga, acquirer of good things, as vigorous (*vājín*)  
 horses a chariot.
 
-### Notes
+**Notes**
 All the other texts, including Ppp., read *nas* instead of *me* at end  
 of **c**. The comm. renders *sáṁ namanta* by *saṁ gacchantām*, calls  
 *dadhikrāvan* a horse's name, and explains the action of the obscure  

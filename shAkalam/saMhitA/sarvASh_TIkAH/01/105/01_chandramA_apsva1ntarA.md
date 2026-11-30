@@ -90,7 +90,7 @@ vittám ← √vid- 2 (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-च॒न्द्रमा॑ अ॒प्स्व१॒॑न्तरा सु॑प॒र्णो धा॑वते दि॒वि ।  
+च॒न्द्रमा॑ अ॒प्स्व१॒॑न्तरा सु॑प॒र्णो धा॑वते दि॒वि ।  
 न वो॑ हिरण्यनेमयः प॒दं वि॑न्दन्ति विद्युतो वि॒त्तं मे॑ अ॒स्य रो॑दसी ॥
 </details>
 
@@ -338,12 +338,12 @@ Der Mond scheint im Wasser, der beschwingte läuft am Himmel. Nicht finden sie e
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 89. The moon among the waters runs, an eagle in the sky (*dív*); they  
 find not your track, O golden-rimmed lightnings: know me as such, O  
 firmaments (*ródasī*).
 
-### Notes
+**Notes**
 The verse is RV. i. 105. 1 and also SV. i. 417 ⌊Trāita Sāman⌋; and its  
 first two pādas are VS. xxxiii. 90 **a, b**; it is quoted by *pratīka*  
 in GB. i. 2. 9; ⌊pāda **e** is refrain all through the RV. hymn, save in  

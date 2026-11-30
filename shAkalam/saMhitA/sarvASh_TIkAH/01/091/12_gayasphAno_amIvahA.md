@@ -223,7 +223,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Be unto us, **Soma**, the bestower of wealth, the remover of disease, the cognizant of riches, the augmenter of nutriment, an excellent friend.”
 </details>

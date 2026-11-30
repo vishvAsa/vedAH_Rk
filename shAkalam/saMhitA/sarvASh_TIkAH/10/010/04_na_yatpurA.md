@@ -417,13 +417,13 @@ Was wir früher nicht getan haben, sollen wir das jetzt tun? Das Rechte redend w
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. What we (pl.) did not do formerly, why \[do that\] now? speaking  
 righteousness, should we prate unrighteousness? The Gandharva in the  
 waters and the watery woman (*yóṣā*)—that is our (du.) union (*nā́bhi*),  
 that our ⌊du.⌋ highest relation (*jāmí*).
 
-### Notes
+**Notes**
 RV. x. 10. 4 reads *ṛtā́* in **b**, and *sā́ no n-* in **d**, but *nāu* at  
 the end. ⌊The inconcinnity of number as between *no* and *nāu* tempts  
 one to think that here at least the text of the AV. has scored a point  

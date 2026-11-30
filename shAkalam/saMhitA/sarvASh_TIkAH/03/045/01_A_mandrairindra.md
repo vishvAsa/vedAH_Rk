@@ -554,11 +554,11 @@ Komm, Indra, mit den erfreulichen Falben, den pfauenschweifhaarigen! Nicht solle
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Come, O Indra, with pleasant peacock-haired bays; let not any hold  
 thee away, as snarers a bird; go over them as \[over\] a waste.
 
-### Notes
+**Notes**
 The verse is RV. iii. 45. 1, found also as SV. i. 246 et al., VS. xx.  
 53, TA. i. 12. 2. Our (and SPP's) reading *yāhí* in **b** agrees with  
 all these, but is against our mss. and all but two of SPP's; they leave  

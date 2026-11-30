@@ -421,13 +421,13 @@ Mit hohem Banner geht Agni voran; der Bulle brüllt beide Welten an. Er reicht h
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 65. Agni shines forth with great show (*ketú*); the bull roars loudly  
 unto the two firmaments (*ródasī*); ⌊even⌋ from the end of heaven he  
 hath attained unto me (?); in the lap of the waters the buffalo  
 increased.
 
-### Notes
+**Notes**
 The verse corresponds to RV. x. 8. 1, and is also found as SV. i. 71 and  
 in TA. vi. 3. 1. RV. and SV. read in **a** *yāti;* in **b** ⌊which  
 occurs again as RV. vi. 73. 1 **d** also⌋, TA. has *āvír víśvāni* (for  

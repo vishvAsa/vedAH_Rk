@@ -467,13 +467,13 @@ In die Sonne soll dein Auge gehen, in den Wind der Lebenshauch, geh in den Himme
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. Go thou to the sun with thine eye, to the wind with thy soul  
 (*ātmán*); go both to heaven and to earth with \[their\] due shares (?  
 *dhárman*); or go to the waters, if there it is acceptable (*hitá*) to  
 thee; in the herbs stand firm with thy bodies.
 
-### Notes
+**Notes**
 In the corresponding RV. verse (x. 16. 3) is read in **a** *cákṣur  
 gachatu* and *ātmā́;* in **b**, *dyā́m* and *dhármaṇā;* TA. (vi. 1. 4: cf.  
 9. 2) has the same, but also inserts *te* in *a* after *sū́ryam*, and  

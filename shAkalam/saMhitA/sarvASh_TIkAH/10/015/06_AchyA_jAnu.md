@@ -528,12 +528,12 @@ Das Knie gebeugt, zur Rechten im Süden, sich hinsetzend heißet alle diese Opfe
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 52. Bending the knee, sitting down on the right, let all assent to  
 (*abhi-gṛ*) this libation of ours; injure us not, O Fathers, by reason  
 of any offense (*ā́gas*) which we may do to you through humanity.
 
-### Notes
+**Notes**
 That is, through human frailty. The corresponding RV. verse (x. 15. 6)  
 reads for **b** *imáṁ yajñám abhí gṛṇīta víśve;* and VS. (xix. 62)  
 agrees with RV.; the comm., too, so far as to have *gṛṇīta*. In Kāuś.  

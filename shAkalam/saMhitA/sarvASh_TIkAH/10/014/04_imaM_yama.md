@@ -395,12 +395,12 @@ Setze dich, Yama, darum auf diesen Grasbüschel in Eintracht mit den Angiras´, 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 60. Ascend thou, O Yama, this cushion (*prastará*), in concord with the  
 An̄giras Fathers; let the sacred utterances (*mántra*) made in praise by  
 the poets bring thee; then (*enā́*), O king, revel thou in the oblation.
 
-### Notes
+**Notes**
 This verse also is found as RV. x. 14. 4, and in TS. ii. 6. 12⁶ and MS.  
 iv. 14. 16, all of which have *sī́da* for *róha* in **a**, and *havíṣā*  
 for *-ṣas* in **d**. The comm., too, reads *sīda*. The only one of our  

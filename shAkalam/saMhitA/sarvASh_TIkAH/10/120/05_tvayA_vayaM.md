@@ -327,13 +327,13 @@ Auf dich setzen wir in den Kämpfen unser Vertrauen, die wir viele zu bestehende
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. By thee do we prevail in the contests, looking forward to many   
 things to be fought \[for\]; I stir up thy weapons with spells  
 (*vácas*); I sharpen up thy powers (*váyas*) with incantation  
 (*bráhman*).
 
-### Notes
+**Notes**
 RV. and Ppp. have no variants.
 </details>
 

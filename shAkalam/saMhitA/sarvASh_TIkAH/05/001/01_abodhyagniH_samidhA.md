@@ -484,12 +484,12 @@ Agni ist durch das Brennholz der Menschen wach geworden in Erwartung der Usas, d
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 46. Agni hath been awakened by the kindling of men to meet the dawn  
 coming like a milch-cow; like young (*yahvá*) \[birds?\] rising forth to  
 a branch, the lights (*bhānú*) go forth unto the firmament (*nā́ka*).
 
-### Notes
+**Notes**
 Ppp. reads in **d** *sasṛje*. The verse is RV. v. 1. 1, and is found  
 also in other texts: SV. (i. 73; ii. 1096), VS. (xv. 24), TS. (iv. 4.  
 4¹), and MS. (ii. 13. 7), everywhere without a variant. ⌊SV. (both  

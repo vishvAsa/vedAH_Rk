@@ -248,11 +248,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Agni** and **Soma**, that prowess of yours, by which you have carried off the cows that were the food of **Paṇi**, is (well) known to us; you have slain the offspring of Bṛsya and you have obtained the luminary (the sun), for the benefit of the many.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Bṛsayasya **śeṣa** = **Bṛsaya**'s **āpatya**, offspring (**Nirukta**, 3.2);
 

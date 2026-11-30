@@ -333,12 +333,12 @@ Wahrlich, der Soma fördert nicht den Unredlichen, nicht den Herrscher, der fäl
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 13. Soma by no means furthers the wicked \[man\], nor the *kshatríya*  
 who maintains \[anything\] falsely; he smites the demon; he smites the  
 speaker of untruth; both lie within reach of Indra.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

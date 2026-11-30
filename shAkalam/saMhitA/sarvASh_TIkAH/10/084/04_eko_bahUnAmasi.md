@@ -363,12 +363,12 @@ Einzig du bist von vielen angerufen, Manyu; mache jeden Clan zum Kampfe scharf! 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Thou art the one praised (?) of many, O fury; sharpen up clan on clan  
 (*víś*) unto fighting; with thee as ally (*yuj*), O thou of undivided  
 brightness (?), we make a clear noise unto victory.
 
-### Notes
+**Notes**
 RV. has at the end *kṛṇmahe*, as has also Ppp. The translation follows  
 in **a** the RV. reading *īḻitás*, given also by the comm., and by one  
 of SPP's authorities that follows him; *īḍitā́* would have to be  

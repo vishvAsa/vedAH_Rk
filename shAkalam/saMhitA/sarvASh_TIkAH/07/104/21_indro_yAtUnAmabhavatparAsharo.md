@@ -97,7 +97,7 @@ satáḥ ← √as- 1 (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-इन्द्रो॑ यातू॒नाम॑भवत्पराश॒रो ह॑वि॒र्मथी॑नाम॒भ्या॒३॒॑विवा॑सताम् ।  
+इन्द्रो॑ यातू॒नाम॑भवत्पराश॒रो ह॑वि॒र्मथी॑नाम॒भ्या॒३॒॑विवा॑सताम् ।  
 अ॒भीदु॑ श॒क्रः प॑र॒शुर्यथा॒ वनं॒ पात्रे॑व भि॒न्दन्त्स॒त ए॑ति र॒क्षसः॑ ॥
 </details>
 
@@ -363,13 +363,13 @@ Indra ward der Zerschmetterer der bösen Geister, die das Opfer stören, und die
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 21. Indra was the crusher-away of the familiar demons (*yātú*), of the  
 oblation-disturbers, of them who strive to win upon \[it\]; let the  
 mighty one (*śakrá*) attack them that are demoniacs as an ax the woods,  
 splitting \[them\] like vessels.
 
-### Notes
+**Notes**
 RV. reads *eti* in **d**, and no small share of the AV. mss. (the  
 majority of SPP's) do the same (including our P.s.m.I.D.R.p.m.Kp.); both  
 editions give *etu*. The AV. *pada*-text, like the RV., divides and  

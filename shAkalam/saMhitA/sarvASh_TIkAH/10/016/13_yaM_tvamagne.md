@@ -310,11 +310,11 @@ Den du, Agni, verbrannt hast, den lösche auch wieder! Kiyambu soll hier wachsen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Whom thou, O Agni, didst consume, him do thou extinguish again;, let  
 there grow here the *kyā́mbū*, the *śāṇḍadūrvā́*, the *vyàlkaśā*.
 
-### Notes
+**Notes**
 RV. (x. 16. 13) has the same verse, but calls two of the plants  
 *kiyā́mbu* and *pākadūrvā́*. *Vyàlkaśā* (p. *ví॰alkaśā*) might well be an  
 adjective, 'free from *alkaśa*' or the like, if we only knew what  

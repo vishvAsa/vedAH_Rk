@@ -169,7 +169,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Possessors of true vigour, you have displayed your might, with the lustre (of which) you have destroyed the **rākṣasas**.”
 </details>

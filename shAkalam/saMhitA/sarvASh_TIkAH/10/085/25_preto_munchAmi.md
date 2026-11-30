@@ -376,11 +376,11 @@ Ich löse die von hier, nicht von dort; dort mache ich sie festgebunden, auf da�
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. I release \[her\] from here, not from yonder; I make her well-bound  
 yonder, that she, O gracious Indra, may be rich in sons, well-portioned.
 
-### Notes
+**Notes**
 Is RV. x. 85. 25, without variant ⌊save that our text does not give  
 *muñcāmi* the antithetical accent⌋. Prāt. ii. 65 teaches the combination  
 *-tas karam*. Ppp. begins *pre ’to muñcata mā ’mutah*. The *mantrapāṭha*  

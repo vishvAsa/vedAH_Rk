@@ -104,7 +104,7 @@ pitā́ ← pitár- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 द्यौर्मे॑ पि॒ता ज॑नि॒ता नाभि॒रत्र॒ बन्धु॑र्मे मा॒ता पृ॑थि॒वी म॒हीयम् ।  
-उ॒त्ता॒नयो॑श्च॒म्वो॒३॒॑र्योनि॑र॒न्तरत्रा॑ पि॒ता दु॑हि॒तुर्गर्भ॒माधा॑त् ॥
+उ॒त्ता॒नयो॑श्च॒म्वो॒३॒॑र्योनि॑र॒न्तरत्रा॑ पि॒ता दु॑हि॒तुर्गर्भ॒माधा॑त् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -368,12 +368,12 @@ Der Himmel ist mein Vater, der Erzeuger, dort ist mein Nabel. Diese große Erde 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 12. The heaven our father, generator, navel here; this great earth our  
 connection, mother; the womb (*yóni*) within the (two) outstretched cups  
 (*camū́*); here the father hath set (*ā-dhā*) the daughter's embryo.
 
-### Notes
+**Notes**
 'Navel,' i.e. 'central point, place of union.' RV. ⌊vs. 33⌋ reads *me*  
 for *nas* in **a** and **b**.
 </details>

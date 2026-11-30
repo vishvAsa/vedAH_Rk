@@ -426,12 +426,12 @@ Wie die Tage in richtiger Folge erscheinen, wie die Jahreszeiten um Jahreszeiten
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 25. As days take place (*bhū*) one after another, as seasons go along  
 with seasons, as an after one does not desert (*hā*) a preceding—so, O  
 creator (*dhā́tṛ*), arrange their life-times.
 
-### Notes
+**Notes**
 This verse is RV. x. 18. 5, found also in TA. (vi. 10. 1). For *sākám*,  
 at end of **b**, RV. reads *sādhú*, and TA. *kḷptā́ḥ*.
 </details>

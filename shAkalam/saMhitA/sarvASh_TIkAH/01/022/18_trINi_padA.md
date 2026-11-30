@@ -344,11 +344,11 @@ Drei Schritte schritt er aus, der untrügliche Wächter Vishnu, von dort die Ges
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Three steps Vishnu strode out, the unharmable shepherd, ordaining  
 (*dhṛ*) here (*itás*) \[his\] ordinances.
 
-### Notes
+**Notes**
 RV.SV. read *átas* at beginning of **c**, and VS. (xxxiv. 43) agrees  
 with them; TB. (ii. 4. 6¹) has instead *tátas*. It seems hardly possible  
 to give *itás* its distinctive meaning 'from here'; but Henry combines  

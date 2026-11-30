@@ -168,7 +168,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “For they are the distributors of wealth (over the world); and never heedless, discharge their functions every day.”
 </details>

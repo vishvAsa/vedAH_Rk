@@ -329,13 +329,13 @@ Mit deinem scharfen Auge, Agni, bewache das Opfer, führe es vorwärts den Gött
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 9. With sharp eye, O Agni, defend thou the sacrifice; conduct it forward  
 to the Vasus, O forethoughtful one; thee that art harmful, greatly  
 gleaming against the demons, let not the sorcerers injure, O  
 men-watcher.
 
-### Notes
+**Notes**
   
   
   

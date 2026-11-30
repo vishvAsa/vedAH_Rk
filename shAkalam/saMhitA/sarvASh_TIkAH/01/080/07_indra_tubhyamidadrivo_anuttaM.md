@@ -281,11 +281,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Cloud-borne, **Indra**, wielder of the thunderbolt, verily your prowess is undisputed, since you, with (superior) craft, have slain that deceptive deer, manifesting your own sovereignty.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Deceptive deer: **Vṛtra** assumed the form of a deer
 </details>

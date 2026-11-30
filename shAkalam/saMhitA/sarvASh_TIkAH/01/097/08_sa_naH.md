@@ -281,11 +281,11 @@ Bring uns hinüber zum Heil wie mit dem Schiff über den Strom - sei das Übel v
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 8. Do thou pass us over unto well-being, as \[over\] a river with a  
 boat: gleaming away our evil.
 
-### Notes
+**Notes**
 Ppp. agrees with RV. ⌊and TA.⌋ in reading *nāváyā* (which implies  
 *síndhum ’va*) instead of *nāvā́* at end of **a**; and our O. has the  
 same.

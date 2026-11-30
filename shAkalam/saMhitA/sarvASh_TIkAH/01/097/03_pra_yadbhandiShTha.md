@@ -282,11 +282,11 @@ Auf daß der Beste unter ihnen und alle unsere Lohngeber den Vorrang haben - sei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. In order that the most excellent of them, and in order that our  
 patrons (*sūrí*)—gleaming away our evil—
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

@@ -369,7 +369,7 @@ __________________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “By what means may he who is ever augmenting, who is wonderful, who is our friend, be present with us, by what most effective rite?”
 </details>

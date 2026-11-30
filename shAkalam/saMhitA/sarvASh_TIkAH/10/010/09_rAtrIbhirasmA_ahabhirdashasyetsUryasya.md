@@ -343,13 +343,13 @@ Sie würde ihm Tag und Nacht gefällig sein, sie würde für ein Weilchen das Au
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. By nights, by days one may pay reverence (*daśasy*) to him; the  
 sun's eye may open (? *ún mimīyāt*) for a moment; with heaven, with  
 earth paired, of near connection;—Yamī must bear the unbrotherly  
 (*ájāmi*) \[conduct\] of Yama.
 
-### Notes
+**Notes**
 RV. x. 10. 9 differs from our text only by reading in **d** *bibhṛyāt;*  
 and this reading the translation implies, *vivṛhāt* seeming  
 unexplainable save as a corruption, suggested by the forms of *vi-vṛh*  

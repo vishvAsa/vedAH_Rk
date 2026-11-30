@@ -483,12 +483,12 @@ Aus diesem vollständig geopferten Opfer entstanden die Verse und Sangesweisen, 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 14. From that all-sacrificing sacrifice was collected the speckled  
 butter (*pṛṣadājyá*); it made those cattle belonging to Vāyu—those that  
 are of the forest and of the village.
 
-### Notes
+**Notes**
 That is, the wild and the tame. ⌊The verse is RV. x. 90. 8; VS. xxxi. 6;  
 TA. iii. 12. 4.⌋ RV. alone combines in **c** *paśū́n tā́-*; in **d**, RV.  
 and TA. read *āraṇyā́n*. SPP. unaccountably accents at end of **b**  

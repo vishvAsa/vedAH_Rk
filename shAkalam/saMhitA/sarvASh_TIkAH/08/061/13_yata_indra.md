@@ -358,12 +358,12 @@ Wovor wir uns fürchten, Indra, davor nimm uns die Furcht! Mache, du Gabenreiche
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. What we fear, O Indra, make thou fearlessness for us of it; O  
 bounteous one, help (*śak*) that for us by thy aids; smite away haters,  
 away scorners.
 
-### Notes
+**Notes**
   
   
   

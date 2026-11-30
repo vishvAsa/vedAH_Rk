@@ -301,11 +301,11 @@ Dunkelblau und rot ist es, der Zauber, die Ansteckung malt sich darin. Es gedeih
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 26. It becomes blue-red; \[as\] witchcraft, infection, it is driven away  
 (?); her relations (*jñātí*) thrive; her husband is bound in bonds.
 
-### Notes
+**Notes**
 Is RV. X. 85. 28, without variant. *Vy àjyate* is translated as coming  
 from root *aj* instead of *añj*, 'is smeared.' Pāda **a** perhaps refers  
 to the bloody discoloration of the garment; **d** to its ill effects if  

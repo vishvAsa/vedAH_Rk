@@ -366,13 +366,13 @@ Wenn der Nektar der Kuh in der eigenen Gewalt des Gottes steht, so erhalten die 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 32. If the god's immortality (*amṛ́ta*) is easy to appropriate for the  
 cow, thence those who are born maintain themselves on the broad  
 \[earth\]; all the gods go after that sacrificial formula of thine, when  
 the hind yields (*duh*) the ghee, heavenly liquor (*vā́r*).
 
-### Notes
+**Notes**
 The verse is RV. x. 12. 3, without variant. It is all extremely obscure,  
 especially the first pāda, which admits of being rendered in  
 half-a-dozen different ways; the translation given is purely tentative.  

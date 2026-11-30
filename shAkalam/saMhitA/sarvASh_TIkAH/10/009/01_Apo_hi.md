@@ -508,11 +508,11 @@ Ihr Gewässer seid ja labend; verhelfet ihr uns zur Kraft, um große Freude zu s
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Since ye are kindly waters, do ye set us unto refreshment (*ū́rj*),  
 unto sight of great joy.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

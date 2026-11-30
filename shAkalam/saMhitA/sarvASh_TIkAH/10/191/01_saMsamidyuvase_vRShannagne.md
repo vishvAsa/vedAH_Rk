@@ -489,12 +489,12 @@ Alle Schätze, auch des hohen Herren, nimmst du, Bulle Agni, ganz in Beschlag. A
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Thou collectest together for thyself, O Agni, bull, all things from  
 the foe (?); thou art kindled in the track of sacrifice (*íḍ*); do thou  
 bring to us good things.
 
-### Notes
+**Notes**
 This is a RV. verse, found at x. 191. 1 (vss. 2-4 are our next hymn),  
 and is also to be met with at VS. xv. 30, TS. ii. 6. 11⁴, and MS. ii.  
 13. 7—in all its occurrences offering precisely the same text. It was  

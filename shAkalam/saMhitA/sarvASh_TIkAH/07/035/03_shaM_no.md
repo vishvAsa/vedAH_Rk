@@ -392,13 +392,13 @@ Zum Glück soll uns der Schöpfer und zum Glück uns der Erhalter sein; zum Glü
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Weal for us be Dhātar, and weal for us Dhartar; weal for us be the  
 wide-spreading one (*urūcī́*) with her powers (? *svadhā́*); weal the two  
 great firmaments (*ródasī*), weal for us the rock (*ádri*); weal for us  
 be the successful invocations of the gods.
 
-### Notes
+**Notes**
 The mss. write in **b** *urūcī́*, *urucī́*, and *ūrūcī́;* the comm.  
 explains it as the earth, *dhartṛ* as Varuṇa, separator (*vidhārayitṛ*)  
 of the good and bad, and *svadhā* as *anna;* *adri* he simply glosses by  

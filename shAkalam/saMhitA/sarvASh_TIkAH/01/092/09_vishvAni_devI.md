@@ -242,7 +242,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “The divine (Uṣas), having lighted up the whole world, spreads, expanding with her radiance, towards the west, arousing all living creatures to their labours; she hears the speech of all endowed with thought.”
 </details>

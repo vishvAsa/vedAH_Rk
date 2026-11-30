@@ -86,7 +86,7 @@ yutsú ← yúdh- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानोऽद॒यो वी॒रः श॒तम॑न्यु॒रिन्द्रः॑ ।  
-दु॒श्च्य॒व॒नः पृ॑तना॒षाळ॑यु॒ध्यो॒३॒॑ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ॥
+दु॒श्च्य॒व॒नः पृ॑तना॒षाळ॑यु॒ध्यो॒३॒॑ऽस्माकं॒ सेना॑ अवतु॒ प्र यु॒त्सु ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -445,12 +445,12 @@ Der mit Gewalt in die Kuhställe eindringt, ohne Erbarmen, der Held Indra mit hu
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. Plunging with power into the cow-stalls, Indra, pitiless, formidable,  
 of hundred-fold fury, immovable, overpowering fighters, invincible—let  
 him favor our armies in the fights.
 
-### Notes
+**Notes**
 The stalls, namely, in which the kine are shut up by the Asuras. All the  
 *saṁhitā*-mss. read *‘dāyá ugráḥ* at beginning of **b**, but all the  
 *pada*-mss. (except one of SPP's) give *adayáḥ*, and one of ours puts  

@@ -164,7 +164,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May **Varuṇa** and the wise **Mitra** lead us, by straight paths, (to our desires) and **Aryaman**, rejoicing with the gods.”
 </details>

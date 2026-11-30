@@ -332,20 +332,20 @@ Von jeher zermalmst du, Agni, die Zauberer, nicht haben dich die Unholde im Kamp
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 11. From of old, O Agni, thou killest the sorcerers; the demons have not  
 conquered thee in fights; burn up the flesh-eaters together with their  
 dupes (?); let them not be freed from thy heavenly missile.
 
-### Notes
+**Notes**
 This verse is repeated below as viii. 3. 18, in the midst of the RV.  
 hymn of which it forms a part: see the note upon it there.  
-### Translation
+**Translation**
 18. From of old, O Agni, thou killest the sorcerers; the demons have not  
 conquered thee in fights; burn up the flesh-eaters together with their  
 dupes (? *mūrá*); let them not be freed from thy heavenly missile.
 
-### Notes
+**Notes**
 We had this verse above, as v. 29. 11. The only variant in the version  
 of RV. (vs. 19) is that, in **c**, *sahámūrān* is put after *ánu daha;*  
 ⌊so also SV. i. 80, which has besides *kayā́das* for *kravyā́das*. The  

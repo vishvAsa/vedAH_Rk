@@ -104,7 +104,7 @@ vrajám ← vrajá- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 अधि॒ पेशां॑सि वपते नृ॒तूरि॒वापो॑र्णुते॒ वक्ष॑ उ॒स्रेव॒ बर्ज॑हम् ।  
-ज्योति॒र्विश्व॑स्मै॒ भुव॑नाय कृण्व॒ती गावो॒ न व्र॒जं व्यु१॒॑षा आ॑व॒र्तमः॑ ॥
+ज्योति॒र्विश्व॑स्मै॒ भुव॑नाय कृण्व॒ती गावो॒ न व्र॒जं व्यु१॒॑षा आ॑व॒र्तमः॑ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -289,11 +289,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Uṣas cuts off the accusative ulated (glooms), as a barber (cuts off the hair); she bares her bosom as a cow yields her udder (to the milker); and, as cattle hasten to their pastures, she speeds to the east, and shedding light upon all the world, dissipates the darkness.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Nṛtūr iva, like a barber;
 

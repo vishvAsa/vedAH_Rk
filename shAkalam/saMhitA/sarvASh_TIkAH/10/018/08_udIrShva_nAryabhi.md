@@ -445,13 +445,13 @@ Erhebe dich, o Weib, zur Welt der Lebenden; du liegst bei diesem Entseelten, kom
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Go up, O woman, to the world of the living; thou liest by (*upa-śī*)  
 this one who is deceased: come! to him who grasps thy hand, thy second  
 spouse (*didhiṣú*), thou hast now entered into the relation of wife to  
 husband.
 
-### Notes
+**Notes**
   
   
   

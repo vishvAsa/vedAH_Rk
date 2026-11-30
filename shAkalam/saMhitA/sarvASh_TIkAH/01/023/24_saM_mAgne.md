@@ -341,12 +341,12 @@ Begab mich, Agni, mit Ansehen, mit Nachkommenschaft und langem Leben! Die Götte
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers  
 (*ṛ́ṣi*).
 
-### Notes
+**Notes**
 The verse is repeated below as ix. i. 15 and x. 5. 47. It is RV. i. 23.  
 24; RV. reads, in **c**, *asya* unaccented, as the comm. also defines  
 our word to be; and one or two of our mss. (Bp.K.R.s.m.) so give it. The  
@@ -354,17 +354,17 @@ comm. explains *me asya* by *enam mām* (supplying *pūtam*), or,
 alternatively, *etādṛśasya me* (supplying *abhimataphalaṁ sādhayitum*).  
 Ppp. reads, for **b**, *prajayā ca bahuṁ kṛdhi*, and combines in **d**  
 *saharṣ-*. ⌊Perhaps the Anukr. scans **c, d** as 7 + 9.⌋  
-### Translation
+**Translation**
 15. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers.
 
-### Notes
+**Notes**
 We had the verse above, as vii. 89. 2.  
-### Translation
+**Translation**
 47. Unite me, O Agni, with splendor, with progeny, with life-time; may  
 the gods know me as such; may Indra know, together with the seers.
 
-### Notes
+**Notes**
 These two verses we had above, as vii. 89. 1, 2. Neither they nor the  
 two that follow are found in Ppp. here.
 </details>

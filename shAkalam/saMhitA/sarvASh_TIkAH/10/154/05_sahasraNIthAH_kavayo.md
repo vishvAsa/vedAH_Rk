@@ -251,11 +251,11 @@ Die als Seher tausend Weisen kennen, die die Sonne behüten, zu den Kasteiung ü
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. Poets (*kaví*) of a thousand lays (*-nīthá*), who guard the sun—to  
 the seers rich in fervor, born of fervor, O Yama, do thou go.
 
-### Notes
+**Notes**
 The verse is RV. x. 154. 5, without variant. The comm. adds this time to  
 its explanation of *yama* (cf. under vs. 15) *niyata śakaṭe baddha vā*.
 </details>

@@ -287,12 +287,12 @@ Ich bin zu dir mit Gesundheitsmitteln und mit Heilmitteln gekommen. Heilsame Kra
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. I have come unto thee with wealfulnesses, likewise with  
 uninjurednesses; I have brought for thee formidable dexterity; I drive  
 (*sū*) away for thee the *yákṣma*.
 
-### Notes
+**Notes**
 The RV. text has in **c** *te bhadrám ā́ ’bhārṣam;* both editions give  
 the false form *ā́ ’bhāriṣam*, because this time all the mss. (except our  
 E.p.m.) chance to read it; in such cases they are usually divided  

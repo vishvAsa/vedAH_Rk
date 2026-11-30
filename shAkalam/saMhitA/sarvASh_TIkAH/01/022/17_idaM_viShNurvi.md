@@ -308,11 +308,11 @@ Vishnu hat dieses All ausgeschritten, dreimal hat er seine Spur hinterlassen. In
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Here Vishṇu strode out; thrice he set down his steps; \[it is\]  
 collected in his dust.
 
-### Notes
+**Notes**
 This and the three following verses form one connected passage also in  
 RV. (i. 22. 17-20) and SV. (ii. 1019-22), but not in the other texts in  
 which they are, in part or all, found. In this verse, RV.SV. read  

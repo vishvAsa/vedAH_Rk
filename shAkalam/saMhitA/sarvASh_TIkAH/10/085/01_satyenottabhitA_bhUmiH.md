@@ -279,12 +279,12 @@ Durch die Wahrheit wird die Erde emporgehalten, durch die Sonne wird der Himmel 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. By truth is the earth established (*ut-stabh*); by the sun is the sky  
 established; by righteousness the Ādityas stand; Soma is set (*śritá*)  
 upon the sky.
 
-### Notes
+**Notes**
 The verse is RV. x. 85. 1, without variant. The *pada*-text also reads  
 *úttabhitā*, by Prāt. iv. 62, the *s* being omitted by ii. 18. Kāuś.  
 directs vss. 1 and 23 to be used in preparing the sacrificial fire, at  

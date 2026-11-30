@@ -372,7 +372,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (ताः) वे [विद्यायें] (न) नहीं (नशन्ति) नष्ट होती हैं, (न) न [उन्हें] (तस्करः) चोर (दभाति) ठगता है, (न) न (आमित्रः) पीड़ा देनेवाला (व्यथिः) व्यथाकारी शत्रु (आसाम्) इनकी (आ दधर्षति) हंसी उड़ाता है। (च) और (गोपतिः) विद्याओं का स्वामी, वाचस्पति (याभिः) जिन [विद्याओं] से (देवान्) दिव्य गुणों को (यजते) पूजता (च) और (ददाति) देता है, (ताभिः सह) उन [विद्याओं] के साथ (ज्योक् इत्) बहुत ही काल तक वह (सचते) मिला रहता है ॥३॥
+पदार्थान्वयभाषाः -  (ताः) वे [विद्यायें] (न) नहीं (नशन्ति) नष्ट होती हैं, (न) न [उन्हें] (तस्करः) चोर (दभाति) ठगता है, (न) न (आमित्रः) पीड़ा देनेवाला (व्यथिः) व्यथाकारी शत्रु (आसाम्) इनकी (आ दधर्षति) हंसी उड़ाता है। (च) और (गोपतिः) विद्याओं का स्वामी, वाचस्पति (याभिः) जिन [विद्याओं] से (देवान्) दिव्य गुणों को (यजते) पूजता (च) और (ददाति) देता है, (ताभिः सह) उन [विद्याओं] के साथ (ज्योक् इत्) बहुत ही काल तक वह (सचते) मिला रहता है ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -424,13 +424,13 @@ Nicht sollen sie verloren gehen, kein Räuber soll sie überrumpeln, kein Feinds
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. They shall not be lost; no thief shall harm \[them\]; no hostile  
 \[person\] shall dare attack their track (?); with whom he both  
 sacrifices to the gods and gives, long verily with them does the  
 kine-lord go in company.
 
-### Notes
+**Notes**
 Both the other texts\* accent *vyáthis* in **b**, as does one of our  
 mss. (O.), and one of SPP's. Before this word TB. has *nāí ’nā amitró*.  
 The comm. explains *vyathis* as *vyathājanakam āyudham*. The pāda is  

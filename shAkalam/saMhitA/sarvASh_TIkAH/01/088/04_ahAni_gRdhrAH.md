@@ -269,7 +269,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Fortunate days have befallen you, (sons of **Gotama**), when thirsty, and have given lustre to the rite for which water was essential; the sons of Gotama, (offering) oblations with sacred hymns, have raised aloft the well (provided) for their dwelling.”
 </details>

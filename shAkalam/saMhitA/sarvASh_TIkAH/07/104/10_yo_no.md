@@ -107,7 +107,7 @@ tanvā̀ ← tanū́- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यो नो॒ रसं॒ दिप्स॑ति पि॒त्वो अ॑ग्ने॒ यो अश्वा॑नां॒ यो गवां॒ यस्त॒नूना॑म् ।  
-रि॒पुः स्ते॒नः स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॒३॒॑ तना॑ च ॥
+रि॒पुः स्ते॒नः स्ते॑य॒कृद्द॒भ्रमे॑तु॒ नि ष ही॑यतां त॒न्वा॒३॒॑ तना॑ च ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -395,13 +395,13 @@ Wer uns den Saft der Speise verderben will, den unserer Rosse, Kühe oder unsere
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. Whoever, O Agni, tries to harm our taste of drink, of horses, of  
 kine, whoever of our bodies—let the enemy, the thief, the  
 theft-committer, go to want (*dabhrá*); let him be degraded with self  
 and with posterity.
 
-### Notes
+**Notes**
   
   
   

@@ -453,7 +453,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “You, **Soma**, are thoroughly apprehended by our understanding; you lead us along a straight path; by your guidance, **Indra**, our righteous fathers obtained wealth among the gods.”
 </details>

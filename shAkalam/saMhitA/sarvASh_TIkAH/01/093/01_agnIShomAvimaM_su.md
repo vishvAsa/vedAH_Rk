@@ -224,7 +224,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Agni** and **Soma**, showerers (of desires), favourably hear this my invocation, graciously accept my hymns, and bestow felicity on the donor (of the oblation).”
 </details>

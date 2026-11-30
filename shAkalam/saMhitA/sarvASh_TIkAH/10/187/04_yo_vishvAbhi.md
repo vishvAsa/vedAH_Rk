@@ -262,11 +262,11 @@ Der nach allen Geschöpfen ausschaut und sie überschaut, der helfe uns über di
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Who looks forth upon and beholds together all beings: may he etc.  
 etc.
 
-### Notes
+**Notes**
 Ppp. reads *nipaśyati* in **a**.
 </details>
 

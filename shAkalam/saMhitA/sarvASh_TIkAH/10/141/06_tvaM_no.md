@@ -313,12 +313,12 @@ Du, Agni, mache mit den anderen Agni´s Segensspruch und Opfer gedeihlich! Schä
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Do thou, O Agni, with the fires (*agní*), increase our worship  
 (*bráhman*) and sacrifice; do thou, O god, stir us up to give, unto  
 giving wealth.
 
-### Notes
+**Notes**
 The second half-verse is of doubtful meaning—perhaps 'impel to us wealth  
 for giving' etc.—being evidently corrupted from the better text of RV.  
 (x. 141. 6; also SV. ii. 855), which reads in **c** *devátātaye* for  

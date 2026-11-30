@@ -440,13 +440,13 @@ Wir haben den Weg der Götter beschritten, um, soviel wir vermögen, vor uns zu 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. We have come unto the road of the gods, to convey (*vah*) along  
 forward what we may be able; Agni \[is\] knowing; he shall make  
 offering; he verily is *hótar;* he shall arrange the sacrifices  
 (*adhvará*), he the seasons.
 
-### Notes
+**Notes**
 The verse is RV. x. 2. 3, and found also in TS. i. 1. 14³, MS. iv. 10.  
 2, and śB. xii. 4. 4¹. These texts read in **c, d** *sé ’d u hótā só  
 adhv-*, and all save śB. accent *ánu* in **b**. The comm's text also has  

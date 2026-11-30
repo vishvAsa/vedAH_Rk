@@ -369,13 +369,13 @@ Indra und Soma! Verbrennet den bösen Geist, fanget ihn ein; streckt die im Dunk
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. O Indra-and-Soma, burn the demon, oppress (*ubj*) \[him\]; put  
 (*arpay-*) down, ye two bulls, them that thrive in darkness; crush away,  
 scorch down the fools (*acít*); slay, push, pin (*śā*) down the  
 devourers.
 
-### Notes
+**Notes**
 *Tamovṛ́dh* may be (so Ludwig) 'increaser of darkness.' The comm. has  
 nothing better than *hiṅs* to suggest for *ubj*.
 </details>

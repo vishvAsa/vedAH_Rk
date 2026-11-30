@@ -437,13 +437,13 @@ Hat uns denn der König Varuna gefaßt? Was haben wir wider sein Gebot getan? We
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 33. Why forsooth hath the king seized (*grah*) us? what have we done in  
 transgression of (*áti*) his ordinance (*vratá*)? who discerns \[it\]?  
 for even Mitra, swerving the gods, like a song of praise (*ślóka*), is  
 the might also of them that go.
 
-### Notes
+**Notes**
 The verse is RV. x. 12. 5, without variant. The second half-verse,  
 especially the last pāda, is bafflingly obscure. The accent of *ásti*,  
 as well as the absence of other construction for *mitrás*, strongly  

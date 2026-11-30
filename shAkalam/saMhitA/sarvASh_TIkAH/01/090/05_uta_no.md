@@ -187,11 +187,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Pūṣan**, **Viṣṇu**, **Maruts**, make our rites restorative of our cattle; make us prosperous”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Viṣṇu = pervading deity
 </details>

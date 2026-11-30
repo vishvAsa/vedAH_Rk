@@ -307,13 +307,13 @@ Atmend ruht das Leben und ist doch schnellen Ganges, sich regend und doch fest i
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 8. Breathing lies the swift moving thing, living, stirring, fixed, in  
 the midst of the abodes (*pastyā̀*); the living one moves at the will (?  
 *svadhā́bhis*) of the dead one; the immortal one \[is\] of like source  
 with the mortal.
 
-### Notes
+**Notes**
 The verse is excessively obscure, and Hillebrandt's translation of the  
 second half, and reference to the moon (*Ved. Mythol.*, pp. 336, 498),  
 very forced and implausible. The verse lacks a syllable in **a** (and  

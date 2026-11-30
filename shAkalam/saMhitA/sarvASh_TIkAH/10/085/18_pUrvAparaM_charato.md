@@ -419,12 +419,12 @@ Bald voraus, bald hinterdrein wandeln abwechselnd diese beiden durch ein Kunstst
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. These two move on one after the other by magic (*māyā́*); two playing  
 young ones (*śíśu*), they go about the sea; the one looks abroad upon  
 all beings; thou, the other, disposing the seasons art born new.
 
-### Notes
+**Notes**
   
   
   
@@ -442,12 +442,12 @@ the thrice occurring haplography, *víśvānyó* for *víśvānyanyó*, cf. iv.
 5. 5, note.⌋ Too irregular (11 + 12: 9 + 12 = 44) to be passed simply as  
 *triṣṭubh*. ⌊The other texts suggest the true rectification of the meter  
 of **c**.⌋  
-### Translation
+**Translation**
 23. These two move on one after the other by magic; two sporting young  
 ones go about the ocean; the one looks abroad upon all beings; thou, the  
 other, disposing the seasons art born new.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

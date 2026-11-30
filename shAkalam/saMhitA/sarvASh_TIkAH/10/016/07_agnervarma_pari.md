@@ -385,13 +385,13 @@ Mit den Kuhteilen lege dir einen Panzer gegen Agni um, bedecke dich mit Fett und
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 58. Wrap about thee of kine a protection from the fire; cover thyself up  
 with grease and fatness, lest the bold one, exulting with violence  
 (*háras*), shake thee strongly (*dadṛ́ḥ*) about, intending to consume  
 thee.
 
-### Notes
+**Notes**
   
   
   

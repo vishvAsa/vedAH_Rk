@@ -435,11 +435,11 @@ Dort fahren den Gott Jatavedas seine Strahlen herauf, auf daß die ganze Welt de
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 16. This heavenly Jātavedas the lights (*ketú*) draw (*vah*) up, for  
 every one to see the sun.
 
-### Notes
+**Notes**
 Or *sū́ryam* may be in apposition with *jātávedasam*. 'Draw,' i.e. as  
 horses do. This verse, with the eight that follow, constitute RV. i. 50.  
 1-9, in the same order of verses, and with few variants; they are also  

@@ -353,11 +353,11 @@ Ich habe dich geholt, ich habe dich gefunden; du bist wiedergekommen, du Neugebo
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 20. I have taken, I have found thee; thou hast come back renewed;  
 whole-limbed one! I have found thy whole sight, and thy whole life-time.
 
-### Notes
+**Notes**
 The verse is RV. x. 161. 5, which has another *tvā* after *ā́ ’hārṣam* in  
 **a**, and the voc. *punarnava* ⌊with unlingualized *n*⌋ at end of  
 **b**, with both of which variants the comm. agrees, while Ppp. also  

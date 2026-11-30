@@ -242,11 +242,11 @@ Um Gutes Feld, um guten Weg und um Gut bringen wir Opfer - sei das Übel von uns
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. With desire of pleasant fields, of welfare, of good things, we  
 sacrifice—gleaming away our evil—
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

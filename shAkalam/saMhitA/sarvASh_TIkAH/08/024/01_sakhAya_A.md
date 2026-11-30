@@ -260,12 +260,12 @@ Genossen! Wir wünschen fein dem Keulenträger Indra eine Erbauung zu singen fü
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 37. O companions, we would supplicate (*ā-śas*) worship (*bráhman*) for  
 Indra, possessor of the thunderbolt, to praise, indeed, the most manly,  
 the daring.
 
-### Notes
+**Notes**
 The verse is RV. viii. 24. 1 (also SV. i. 390), which reads in **a**  
 *śiṣāmahi* (SV. *-he*), and inserts in **c** *vas* after *ū ṣú*, as  
 required by the meter. The comm's text (but not his exposition) also has  

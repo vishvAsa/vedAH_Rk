@@ -408,12 +408,12 @@ Denn als der ehemalige, bei den Opfern zu berufende Hotri, hast du seit alters d
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Since, an ancient one, to be praised at the sacrifices, thou sittest  
 as *hótar* both of old and recent—do thou, O Agni, both gratify thine  
 own self, and bestow (*ā-yaj*) good fortune on us.
 
-### Notes
+**Notes**
 The verse is RV. viii. 11. 10 (also TA. x. 1⁶⁹). Our text has several  
 bad readings, which are corrected in the other version: *kám* in **a**  
 should be *kam*, *satsi* should be *sátsi*, and *piprā́yasva* should be  

@@ -273,11 +273,11 @@ Die Frauen, die auf der Bank, die auf dem Sessel, die im Bette liegen, die wohld
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. The women that are lying on a bench, lying on a couch, lying in a  
 litter; the women that are of pure odor—all of them we make to sleep.
 
-### Notes
+**Notes**
   
   
   

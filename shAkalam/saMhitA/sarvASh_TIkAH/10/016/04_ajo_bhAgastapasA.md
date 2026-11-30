@@ -389,13 +389,13 @@ Der Bock ist dein Anteil, den brenne mit deiner Brunst! Den soll deine Glut verb
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 8. The goat is the share of the heat (*tápas*); heat thou that; that let  
 thine ardor (*śocís*) heat, that thy flame (*arcís*); what propitious  
 bodies (*tanū́*) are thine, O Jātavedas, with them carry him to the world  
 of the well-doing.
 
-### Notes
+**Notes**
 The RV. version of this verse has (x. 16. 4) *tápasā* in **a**; in this  
 case, as seldom, the AV. reading is better. TA. (in vi. 1 . 4) also  
 gives *tápasā*, and it ends differently: *vahe ’máṁ sukṛ́tāṁ yátra  

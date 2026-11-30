@@ -106,7 +106,7 @@ yáḥ ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-प॒रः सो अ॑स्तु त॒न्वा॒३॒॑ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑ ।  
+प॒रः सो अ॑स्तु त॒न्वा॒३॒॑ तना॑ च ति॒स्रः पृ॑थि॒वीर॒धो अ॑स्तु॒ विश्वाः॑ ।  
 प्रति॑ शुष्यतु॒ यशो॑ अस्य देवा॒ यो नो॒ दिवा॒ दिप्स॑ति॒ यश्च॒ नक्त॑म् ॥
 </details>
 
@@ -417,12 +417,12 @@ Der soll um Leib und Kinder kommen; er soll unter alle drei Erdräume versinken.
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 11. Be he far away, with self and with posterity, be he beneath all the  
 three earths, let his glory dry up, ye gods, who by day and who by night  
 tries to harm me.
 
-### Notes
+**Notes**
 RV. reads in **d** *nas* instead of *mā*.
 </details>
 

@@ -166,7 +166,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Enjoying the protection of you who behold all things, we have offered you, **Maruts**, (oblations) for many years.”
 </details>

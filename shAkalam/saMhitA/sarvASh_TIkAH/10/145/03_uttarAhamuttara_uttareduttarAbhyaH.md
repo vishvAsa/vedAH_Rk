@@ -290,12 +290,12 @@ Ich sei die Obere, o Oberster, noch über den Obersten, und meine Nebenbuhlerin 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Superior \[am\] I, O superior one; superior, indeed, to them (f.)  
 that are superior; below \[is\] she that is my rival; lower \[is\] she  
 than they (f.) that are lower.
 
-### Notes
+**Notes**
 RV. has the better reading *áthā* for *adhás* in **c**, allowing **c**  
 and **d** to be combined into one sentence; and the comm. gives  
 correspondingly *adha*. Ppp. is more discordant and corrupt: *uttarā  

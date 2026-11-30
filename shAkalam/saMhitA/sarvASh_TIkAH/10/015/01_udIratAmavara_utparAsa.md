@@ -646,12 +646,12 @@ Es sollen sich die näheren, die ferneren und die mittleren somawürdigen Väter
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 44. Let the lower, let the higher, let the midmost Fathers, the  
 soma-drinking (? *somyá*), go up; they who went to life (*ásu*),  
 unharmed (*avṛká*), right-knowing—let those Fathers aid us at our calls.
 
-### Notes
+**Notes**
 The verse is found, without variant, as RV. x. 15. 1, VS. xix. 49, and  
 in TS. ii. 6. 12³, MS. iv. 10. 6. It is used twice by Kāuś. in the  
 funeral book: once (80. 43) at the piling of the funeral pile, and once  

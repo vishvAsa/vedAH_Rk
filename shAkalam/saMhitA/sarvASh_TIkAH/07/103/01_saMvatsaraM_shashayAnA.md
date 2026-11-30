@@ -293,11 +293,11 @@ Nachdem sie ein Jahr lang still dalagen wie Brahmanen, die ein Gelübde einhalte
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 13. Having lain for a year, \[like\] Brahmans performing a vow, the  
 frogs have spoken forth a voice quickened by Parjanya.
 
-### Notes
+**Notes**
 The mss. (except one of SPP's, which follows the comm.) absurdly read  
 *vā́tam* at beginning of **c**; both editions emend to *vā́cam*, which the  
 comm. gives, and which is also read in the corresponding RV. verse, vii.  

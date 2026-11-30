@@ -439,12 +439,12 @@ Die mütterlichen Gewässer sollen uns reinigen, sie sollen uns mit Schmalz läu
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Let the mother waters further (*sūd*) us; let the ghee-purifying ones  
 purify us with ghee; since the heavenly ones carry forth all evil  
 (*riprá*), forth from them, indeed, I come clean, purified.
 
-### Notes
+**Notes**
 The verse is found also as RV. x. 17. 10, with the single variant  
 *śundhayantu* at end of **a**; the comm. gives to *sūd-* the same  
 meaning (*kṣālayantu pāparahitān śuddhān kurvantu*). VS. (iv. 2) also  

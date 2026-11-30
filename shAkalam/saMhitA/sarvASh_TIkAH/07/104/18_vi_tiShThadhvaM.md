@@ -97,7 +97,7 @@ yé ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-वि ति॑ष्ठध्वं मरुतो वि॒क्ष्वि१॒॑च्छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन ।  
+वि ति॑ष्ठध्वं मरुतो वि॒क्ष्वि१॒॑च्छत॑ गृभा॒यत॑ र॒क्षसः॒ सं पि॑नष्टन ।  
 वयो॒ ये भू॒त्वी प॒तय॑न्ति न॒क्तभि॒र्ये वा॒ रिपो॑ दधि॒रे दे॒वे अ॑ध्व॒रे ॥
 </details>
 
@@ -362,12 +362,12 @@ Verteilet euch, ihr Marut, in den Ansiedlungen, suchet, nehmet fest, zerquetsche
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 18. Scatter yourselves, O Maruts, among the people (*vikṣú*); seek,  
 seize, crush (*sam-piṣ*) the demoniacs, who, becoming birds, fly in the  
 nights, or who have put defilements (*rípas*) on the heavenly sacrifice.
 
-### Notes
+**Notes**
 RV. has *bhūtvī́* in **c**. SPP. reads *i3cchata* in **a**, because the  
 great majority of his authorities give it. This is contrary to the  
 established usage of both RV. and AV. (but in accordance with that of  

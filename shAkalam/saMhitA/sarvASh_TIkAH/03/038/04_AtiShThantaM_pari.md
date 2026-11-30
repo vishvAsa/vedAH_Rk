@@ -529,13 +529,13 @@ Alle umringten ihn, als er den Wagen bestieg. Seine Herrlichkeiten anlegend wand
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Him approaching all waited upon (*pari-bhūṣ*); clothing himself in  
 fortune, he goes about (*car*), having own brightness; great is that  
 name of the virile (*vṛ́ṣan*) Asura; having all forms, he approached  
 immortal things.
 
-### Notes
+**Notes**
 This is a RV. verse (iii. 38. 4: repeated without variant as VS. xxxiii.  
 22), transferred from Indra to the king; RV. reads, as does Ppp.,  
 *śṛíyas* in **b**. TB. (as above) has *svárocās* at end of **b**, and  

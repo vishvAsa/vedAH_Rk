@@ -290,11 +290,11 @@ Der Surya, den Göttern, Mitra und Varuna, die der Schöpfung kundig sind, habe 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 46. Unto Sūryā, unto the gods, unto Mitra and Varuṇa, unto them who are  
 forethoughtful of that which exists, have I paid this homage.
 
-### Notes
+**Notes**
 The verse is RV. x. 85. 17, with a differently ordered **d**, *idáṁ  
 tébhyo ‘karaṁ námaḥ*, by which is avoided the redundancy of a  
 syllable—which the Anukr. passes unheeded. ⌊Ppp. avoids it in yet  

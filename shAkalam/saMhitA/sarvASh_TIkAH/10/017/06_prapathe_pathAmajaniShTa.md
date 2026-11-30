@@ -332,12 +332,12 @@ In der Ferne der Wege ist Pusan geboren, in der Ferne des Himmels, in der Ferne 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. On the forward road of the roads hath Pūshan been born, on the  
 forward road of heaven, on the forward road of the earth; unto both the  
 dearest stations, both hither and yon, goeth he, foreknowing.
 
-### Notes
+**Notes**
 The verse is, without variation, RV. x. 17. 6 (also TB. ii. 8. 5³, and  
 MS. iv. 14. 16, the latter with *ájaniṣṭa* accented).
 </details>

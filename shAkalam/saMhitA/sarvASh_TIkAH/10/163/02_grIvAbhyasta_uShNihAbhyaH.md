@@ -74,7 +74,7 @@ vr̥hāmi ← √vr̥h- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 ग्री॒वाभ्य॑स्त उ॒ष्णिहा॑भ्यः॒ कीक॑साभ्यो अनू॒क्या॑त् ।  
-यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
+यक्ष्मं॑ दोष॒ण्य१॒॑मंसा॑भ्यां बा॒हुभ्यां॒ वि वृ॑हामि ते ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -262,12 +262,12 @@ Von deinem Nacken, von den Halswirbeln, von den Rippen, vom Rückgrat ziehe ich 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. From thy neck (*grīvás*), nape (*uṣṇíhās*), vertebræ (*kī́kasā*),  
 backbone, (two) shoulders, (two) fore-arms, I eject for thee the  
 *yákṣma* of the arms.
 
-### Notes
+**Notes**
 This, again, is precisely RV. x. 163. 2. Ppp. reads in **b** *anūkyās*,  
 and in **d** *urastas* (for *bāhubhyām*) and *vṛhāmasi.* The pl.  
 *grīvā́s* for 'neck' designates, according to the comm., the 14 small  

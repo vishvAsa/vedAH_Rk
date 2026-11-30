@@ -97,7 +97,7 @@ yós ← yós (invariable)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-बर्हि॑षदः पितर ऊ॒त्य१॒॑र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म् ।  
+बर्हि॑षदः पितर ऊ॒त्य१॒॑र्वागि॒मा वो॑ ह॒व्या च॑कृमा जु॒षध्व॑म् ।  
 त आ ग॒ताव॑सा॒ शन्त॑मे॒नाथा॑ नः॒ शं योर॑र॒पो द॑धात ॥
 </details>
 
@@ -630,12 +630,12 @@ Ihr Väter, die ihr auf dem Barhis sitzet, kommt mit eurer Gunst näher! Diese S
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 51. Ye *barhís*-seated Fathers, hitherward with aid! these offerings  
 have we made for you; enjoy \[them\]! do ye come with most wealful aid;  
 then assign to us weal \[and\] profit, free from evil.
 
-### Notes
+**Notes**
 The corresponding RV. verse (x. 15. 4) has *áthā* at beginning of **d**.  
 VS. (xix. 55) agrees throughout with RV.; TS. (in ii. 6. 12²) spoils the  
 meter of **d** by changing *nas* to *asmábhyam;* MS. (in iv. 10. 6) has  

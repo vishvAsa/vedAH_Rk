@@ -375,12 +375,12 @@ Sie verbargen die Unsterbliche vor den Sterblichen, machten eine Gleichaussehend
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 33. They hid away the immortal one (f.) from mortals; having made one of  
 like color, they gave her to Vivasvant; what that was carried also the  
 two Aśvins; and Saraṇyū deserted two twins.
 
-### Notes
+**Notes**
 Whether 'two pairs of twins' is meant is not altogether certain; but  
 that would be strictly *dvé mithuné;* ⌊but see BR. v. 777, line 3⌋. The  
 verb *abharat* does not mean 'bore,' in the sense of 'gave birth to,'  

@@ -312,11 +312,11 @@ Surya hat die sieben sauberen Töchter des Wagens angeschirrt. Mit diesen, die s
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 24. The sun hath yoked the seven neat (*śundhyú*) daughters of the  
 chariot; with them, \[who are\] self-yoked, he goeth.
 
-### Notes
+**Notes**
 SV. (i. 640) reads in **b** *naptryàḥ*, and TB. (ii. 4. 5⁴), according  
 to its commentary, has ⌊*naptriyaḥ*⌋, although *ná príyaḥ* is printed  
 instead in the text ⌊of Calcutta, and *naptríyaḥ* in the Poona text, p.  

@@ -615,12 +615,12 @@ Und wie unsere fernsten Ahnen, die sich vor alters für das Rechte ereiferten, o
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 21. So then as our distant Fathers, the ancient ones, O Agni, sharpening  
 the rite: they went to the bright, they shone,\* ⌊*should be* shining⌋,  
 praising with song; splitting the ground, they uncovered the ruddy ones.
 
-### Notes
+**Notes**
 The verse corresponds to RV. iv. 2. 16, found also in VS. (xix. 69) and  
 TS. (in ii. 6. 12⁴) which read precisely with RV. The variants of our  
 text are no better than corruptions; the others have at end of **b**  

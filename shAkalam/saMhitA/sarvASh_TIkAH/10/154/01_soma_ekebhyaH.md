@@ -336,11 +336,11 @@ Für die einen wird Soma geläutert, andere sitzen bei dem Schmalz. Für die der
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 14. Soma purifies itself for some; some wait upon (*upa-ās*) ghee; for  
 whom honey runs forward (?), unto them do thou go.
 
-### Notes
+**Notes**
 The 'go' in these verses is *gachatāt*, imperative of remoter or after  
 action. The translation implies restoration in **c** of the RV. (x. 154.  
 1) reading *pradhā́vati*, of which our *pradhā́v* (p. *pra॰dhāú*) *ádhi*  

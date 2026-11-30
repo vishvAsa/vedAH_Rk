@@ -530,13 +530,13 @@ Der Tropfen fiel daneben an den ersten Tagen, in diesen Schoß und in den, der e
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 28. The drop leaped (*skand*) toward the earth, the sky (*dív*), toward  
 both this lair (*yóni*) and the one that was of old; of the drop that  
 goes about toward the same lair do I make oblation, after seven  
 invocations (*hótrā*).
 
-### Notes
+**Notes**
 The verse is RV. x. 17. 11, and found also in several other texts: VS.  
 (xiii. 5), TS. (iv. 2. 8², 9⁵), TA. (vi. 6. 1), MS. (ii. 5. 10), śB.  
 (vii. 4. 1²⁰). RV. differs from our text by reading in **a** *prathamā́ṅ  

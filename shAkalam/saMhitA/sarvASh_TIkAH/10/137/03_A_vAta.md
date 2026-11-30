@@ -316,12 +316,12 @@ Wind, wehe das Heilmittel her! Wind, wehe das Gebreste fort, denn du, der Allhei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Hither, O wind, blow healing; away, O wind, blow what complaint  
 \[there is\]; for thou, all-healing one, goest \[as\] messenger of the  
 gods.
 
-### Notes
+**Notes**
 TB.TA. (as above) put this verse before the one that precedes it here  
 and in RV. All the three read in **c** *viśvábheṣajas*, and Ppp. intends  
 to agree with them (*-bhejajo de-*). The comm. offers an alternative  

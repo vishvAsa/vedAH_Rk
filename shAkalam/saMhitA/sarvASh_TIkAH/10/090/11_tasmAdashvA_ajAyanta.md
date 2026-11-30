@@ -371,12 +371,12 @@ Als sie den Purusa auseinander legten, in wie viele Teile teilten sie ihn? Was w
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 12. From that were born horses, and whatever \[animals\] have teeth in  
 both jaws; kine were born from that; from that \[are\] born goats and  
 sheep.
 
-### Notes
+**Notes**
   
   
   

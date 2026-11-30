@@ -177,11 +177,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Maruts**, bearers of oblations, hear the invocation of the praises of the worshipper with or (without) sacrifices.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Yajñair-vā = lit. with sacrifices (will also mean, without sacrifices)
 </details>

@@ -155,7 +155,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Favour us, **Indra**, daily with infinite riches (protect) us with all protections.”
 </details>

@@ -274,7 +274,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “You conquer, and withhold not the booty; in trifling or in serious conflicts, we sharpen you, fierce **Maghavan**, for our defence; do you, therefore, inspirit us in our defiances.”
 </details>

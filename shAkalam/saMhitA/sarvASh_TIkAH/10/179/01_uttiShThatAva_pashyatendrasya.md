@@ -278,11 +278,11 @@ Erhebet euch, schaut rechtzeitig nach dem Opferanteil des Indra! Wenn er gar ist
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Stand ye up; look down at Indra's seasonable portion; if cooked, do  
 ye offer \[it\]: if uncooked, do ye wait (*mad*).
 
-### Notes
+**Notes**
 RV. makes the construction in the second half-verse more distinct by  
 reading *śrātás* and *áśrātas*, nominatives; the comm. regards our  
 *śrātám* (= *pakvam*) and *áśrātam* as made neuter to qualify a *havis*  

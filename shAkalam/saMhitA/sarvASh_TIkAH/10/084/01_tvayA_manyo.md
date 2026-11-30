@@ -347,13 +347,13 @@ Mit dir, Manyu, auf einem Wagen, zerschmetternd, kampffroh, mutig, du Marutfreun
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. In alliance (*sarátham*) with thee, O fury, battering, feeling  
 excitement, excited, O companion of the Maruts, having keen arrows,  
 sharpening up their weapons, let \[our\] men go forward unto \[the  
 foe\], having forms of fire.
 
-### Notes
+**Notes**
 This verse is found further in TB. (in ii. 4. 1¹⁰). RV. and TB. read for  
 **b** *hárṣamāṇāso dhṛṣitā́*\* *marutvaḥ;* at beginning of **d**, RV. has  
 the decidedly preferable *abhí* for *úpa;* TB. gives in **d** *yanti*,  

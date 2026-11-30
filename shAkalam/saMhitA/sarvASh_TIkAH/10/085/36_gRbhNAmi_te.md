@@ -340,12 +340,12 @@ Ich ergreife deine Hand zum Glücke, auf daß du mit mir als Gatten hohes Alter 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 50. I grasp thy hand in order to good-fortune, that with me as husband  
 thou mayest be long-lived; Bhaga, Aryaman, Savitar, Purandhi  
 ⌊*púraṁdhi*⌋—the gods have given thee to me in order to housewifeship.
 
-### Notes
+**Notes**
 The verse is RV. x. 85. 36, which varies only by reading at the  
 beginning *gṛbhṇā́mi*. MB. (i. 2. 16) has precisely the RV. form of the  
 verse; HGS. (i. 20. 1) and Āpast. (Wint., p. 49 ⌊MP. i. 3. 3⌋) read in  

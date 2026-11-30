@@ -309,12 +309,12 @@ In dem Nabenloch des Streitwagens, in dem Nabenloch des Karrens, in des Joches L
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 41. In the hole of the chariot, in the hole of the cart, in the hole of  
 the yoke, O thou of a hundred activities, having thrice purified Apālā,  
 O Indra, thou didst make her sun-skinned.
 
-### Notes
+**Notes**
 The verse is RV. viii. 80 (91). 7, which has for sole variant *pūtvī́* in  
 **c**. Prāt. ii. 64 prescribes the combination *triṣ p-*, but part of  
 our mss. (O.R.K.) read *triḥ*. The Āpast. version (Wint., p. 43 ⌊MP. i.  

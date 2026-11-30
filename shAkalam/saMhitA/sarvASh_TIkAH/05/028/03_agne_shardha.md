@@ -493,12 +493,12 @@ Agni, sei stark zu großem Glücke, dein Glanz soll der höchste sein! Bring ein
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 10. O Agni, be bold unto great good-fortune; let thy brightnesses  
 (*dyumná*) be highest; put together a well-ordered house-headship;  
 trample on the greatnesses of them that play the foe.
 
-### Notes
+**Notes**
 The verse is (as noted above) RV. v. 28. 3, and found also in TB. and  
 MS., and further in VS. xxxiii. 12 and ĀpśS. iii. 15. 5—everywhere  
 without variant. Our comm. explains *śardha* as = *ārdrahṛdayo bhava*.  

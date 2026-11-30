@@ -411,13 +411,13 @@ Sie beweinen einen Lebenden, sie sind bei dem Opfer fröhlich; die Männer sanne
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 46. They bewail the living one (m.); they lead away the sacrifice  
 (*adhvará*); the men sent their thoughts after ⌊root *dhī...ánu*⌋ a long  
 reach (*prásiti*); what is lovely (*vāmá*) for the Fathers who came  
 together here; joy to the husbands for embracing the wife.
 
-### Notes
+**Notes**
 This is a literal version of this extremely obscure verse. RV. (x. 40.  
 10) reads in **a** *ví mayante adhvaré*; in **b**, the equivalent  
 *dīdhiyus* ⌊so also Ppp.⌋; in **c**, the equivalent *sameriré;* in  

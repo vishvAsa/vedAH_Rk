@@ -86,7 +86,7 @@ yéna ← yá- (pronoun)
 <details><summary>मूलम् - शाकलम्</summary>
 
 इन्द्रा॑सोमा व॒र्तय॑तं दि॒वो व॒धं सं पृ॑थि॒व्या अ॒घशं॑साय॒ तर्ह॑णम् ।  
-उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
+उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -335,13 +335,13 @@ Indra und Soma! Schleudert gemeinsam die zermalmende Waffe vom Himmel, von der E
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. O Indra-and-Soma, cause to roll (*vṛt*) from the sky the deadly  
 weapon, from the earth also, a shattering for the evil-plotter; shape  
 out from the mountains (*párvata*) the noisy one, wherewith ye burn down  
 the increasing demon.
 
-### Notes
+**Notes**
 The comm. glosses *svaryà* with *svaraṇārha*. Ppp. has the easier  
 reading *pra harataṁ* for *vartayatam* in **a**.
 </details>

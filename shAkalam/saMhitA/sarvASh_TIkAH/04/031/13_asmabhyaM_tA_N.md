@@ -185,7 +185,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “With fresh protections, **Indra**, like a warrior, open for us those pastures filled with cattle.”
 </details>

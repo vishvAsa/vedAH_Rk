@@ -757,12 +757,12 @@ Prajapati, kein anderer als du umspannt schützend alle diese Geschöpfe. Mit we
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. O Prajāpati, no other than thou, encompassing, gave birth to all  
 these forms; what desiring we make libation to thee, be that ours; may  
 we be lords of wealth.
 
-### Notes
+**Notes**
 ⌊Cf. vii. 79. 4.⌋ This verse is RV. x. 121. 10, and is repeated in  
 various other collections: VS. (x. 20 et al.), TS. (i. 8. 14² et al.),  
 TB. (ii. 8. 1³ et al.), MS. (ii. 6. 12; iv. 14. 1), MB. (ii. 5. 9). ⌊Cf.  

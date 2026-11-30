@@ -107,7 +107,7 @@ tāri ← √tr̥̄- 1 (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यथा॑ ह॒ त्यद्व॑सवो गौ॒र्यं॑ चित्प॒दि षि॒ताममु॑ञ्चता यजत्राः ।  
-ए॒वो ष्व१॒॑स्मन्मु॑ञ्चता॒ व्यंहः॒ प्र ता॑र्यग्ने प्रत॒रं न॒ आयुः॑ ॥
+ए॒वो ष्व१॒॑स्मन्मु॑ञ्चता॒ व्यंहः॒ प्र ता॑र्यग्ने प्रत॒रं न॒ आयुः॑ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -408,7 +408,7 @@ Even as ye here, Gods Excellent and Holy, have loosed the cow that by the foot w
 <details><summary>Gemini 3.8 Flash</summary>
 
 Fushimi's input)](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani*unaccented.3.16.1) — Sanskrit  
-## Linked texts (1)  
+**Linked texts (1)**
 - [Maitrāyaṇīsaṃhitā](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani.3.16.1) — Sanskrit
 </details>
 

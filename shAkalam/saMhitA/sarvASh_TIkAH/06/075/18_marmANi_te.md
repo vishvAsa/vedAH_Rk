@@ -447,12 +447,12 @@ Deine edlen Teile bedecke ich mit dem Panzer, König Soma soll dich mit seinem L
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. I cover thy vitals with armor; let king Soma dress thee over with the  
 immortal (*amṛ́ta*); let Varuṇa make for thee \[room\] wider than wide;  
 after thee conquering let the gods revel.
 
-### Notes
+**Notes**
 The verse is also RV. vi. 75. 18, found further as SV. ii. 1220, VS.  
 xvii. 49, all these without variation from our text; but TS. (in iv. 6.  
 4⁵) has *-vármabhis* in **a**, *abhí* (for *ánu*) in **b**, *várivas te  

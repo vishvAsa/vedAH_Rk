@@ -459,12 +459,12 @@ Ich stemme die Erde über dir empor. Wenn ich diese Scholle niederlege, möchte 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 52. I brace up (*ut-stabh*) the earth from about thee; setting down this  
 clod (? *logá*), let me take no harm; this pillar do the Fathers  
 maintain for thee; let Yama there make seats for thee.
 
-### Notes
+**Notes**
 The corresponding RV. verse (x. 18. 13) reads in **c-d** *dhārayantu té  
 ‘trā* ⌊p. *te átra*⌋, and ends with *minotu*. The TA. (in vi. 7. 1)  
 reads *tabhnomi* in **a** ⌊despite the interposition of *te:* an  

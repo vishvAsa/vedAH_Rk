@@ -325,12 +325,12 @@ König Soma gab zuerst ohne Groll des Brahmanen Weib zurück, Varuna und Mitra w
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. King Soma first gave (*pra-yam*) back the Brahman's wife, not bearing  
 enmity; he who went after \[her\] was Varuṇa, Mitra; Agni, invoker,  
 conducted \[her\] hither, seizing her hand.
 
-### Notes
+**Notes**
 Ppp. reads *mitro ā-* in **c**. *Anvartitár* ⌊*Gram.* §233 a⌋ is  
 doubtful; perhaps 'one who disputes possession': cf. MS. iii. 7. 3 (p.  
 78. 1).

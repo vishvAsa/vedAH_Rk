@@ -381,12 +381,12 @@ Brihaspati soll uns von hinten und von oben, von unten vor dem Übelwollenden sc
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Let Brihaspati protect us round about from behind, also from above,  
 from below, against the malignant one; let Indra from in front and from  
 midway make wide space for us, a companion for companions.
 
-### Notes
+**Notes**
 The directions admit also of being understood as from west, north,  
 south, and east. RV. (and TS.) reads *várivas* in **d**, and so does  
 Ppp. (*varivaṣ kṛṇotu*).  

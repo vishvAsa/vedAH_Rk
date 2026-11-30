@@ -335,13 +335,13 @@ Manyu ward Indra, Manyu selbst ward jeder Gott, Manyu der Hotri, Varuna, Jataved
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Fury \[was\] Indra, fury indeed was a god; fury \[was\] priest  
 (*hótar*), Varuṇa, Jātavedas; the clans (*víś*) which are descended from  
 Manu (*mā́nuṣa*) praise fury; protect us, O fury, in accord with fervor  
 (*tápas*).
 
-### Notes
+**Notes**
 The translation assumes in **c** the reading *manyúm* (instead of  
 *-yús*), which is given by RV., the comm. (with one of SPP's mss.), and  
 TB. (ii. 4. 1¹¹) and MS. (iv. 12. 3); the nomin. here appears to be a  

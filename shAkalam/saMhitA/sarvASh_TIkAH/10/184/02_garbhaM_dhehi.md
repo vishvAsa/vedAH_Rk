@@ -309,11 +309,11 @@ Mache eine Leibesfrucht, Sinivali; mache eine Leibesfrucht, Sarasvati! Die beide
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Place the embryo, O Sinīvālī; place the embryo, O Sarasvatī; let both  
 the Aśvins, garlanded with blue lotus, set thine embryo.
 
-### Notes
+**Notes**
 The verse is RV. x. 184. 2 and MB. i. 4. 7 and MP. ⌊i. 12. 2⌋, where  
 however is read in **c** *aśvínāu devā́v*. Ppp. reads both times (in  
 **a** and **b**) *dehi*. śB. (xiv. 9. 4¹⁰) follows RV. (but with  

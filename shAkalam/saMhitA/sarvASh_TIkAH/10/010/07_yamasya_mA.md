@@ -97,7 +97,7 @@ vr̥heva ← √vr̥h- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-य॒मस्य॑ मा य॒म्यं१॒॑ काम॒ आग॑न्त्समा॒ने योनौ॑ सह॒शेय्या॑य ।  
+य॒मस्य॑ मा य॒म्यं१॒॑ काम॒ आग॑न्त्समा॒ने योनौ॑ सह॒शेय्या॑य ।  
 जा॒येव॒ पत्ये॑ त॒न्वं॑ रिरिच्यां॒ वि चि॑द्वृहेव॒ रथ्ये॑व च॒क्रा ॥
 </details>
 
@@ -336,12 +336,12 @@ I, Yami, am possessed by love of Yama, that I may rest on the same couch beside 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 8. Desire of Yama hath come unto me Yamī, in order to lying together in  
 the same lair (*yóni*); I would fain yield (*ric*) my body, as wife to  
 husband; may we whirl off, like two chariot wheels.
 
-### Notes
+**Notes**
 That is, probably, like the wheels of two chariots interlocked with each  
 other in battle. RV. x. 10. 7 has no variants from our text. The comm.  
 makes *ví vṛheva* mean *saṁśleṣaṁ karavāva*, adding *itaretarayoḥ  

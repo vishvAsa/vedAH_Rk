@@ -279,7 +279,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Who is to be invoked by the brave and by the timid, by the vanquished and by victors, and whom all eings plural ce before them (in their ites); we invoke to become our friend, **Indra**, attended by the **Maruts**.”
 </details>

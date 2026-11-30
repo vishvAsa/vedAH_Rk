@@ -364,7 +364,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Do you, the protector of us your friends and praisers, be present with a hundred protections.”
 </details>

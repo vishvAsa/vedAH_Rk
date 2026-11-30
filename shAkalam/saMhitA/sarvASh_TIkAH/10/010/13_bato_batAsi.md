@@ -406,12 +406,12 @@ O Elend, ein Elender bist du, Yama! Mitnichten haben wir Sinn und Herz von dir g
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 15. A weakling (? *batá*), alas, art thou, O Yama; we have not found  
 mind and heart thine; verily, another woman shall embrace thee, as a  
 girth a harnessed \[horse\], as a twining plant (*líbujā*) a tree.
 
-### Notes
+**Notes**
 RV. x. 10. 13 varies from this only by reading (as also our Bp.) in  
 **d** *ṣvajāte*. The translation given of *kakṣyè ’va yuktám* agrees  
 with the comm. (also the comm. to RV.), which renders *yuktam* by  

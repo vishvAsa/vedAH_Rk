@@ -756,12 +756,12 @@ Im Anfang wurde er zum goldnen Keim. Geboren ward er der alleinige Herr der Sch�
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. The golden embryo was evolved (*sam-vṛt*) in the beginning; it was,  
 when born, the sole lord of existence (*bhūtá*); it maintained earth and  
 heaven—to what god may we pay worship with oblation?
 
-### Notes
+**Notes**
 As noted above, this is the first verse in the other continuous versions  
 of the hymn (it is VS. xiii. 4). The others agree in reading at the end  
 of **c** *pṛthivī́m dyā́m ute ’mam;* and, in addition, PB. (ix. 9. 12)  

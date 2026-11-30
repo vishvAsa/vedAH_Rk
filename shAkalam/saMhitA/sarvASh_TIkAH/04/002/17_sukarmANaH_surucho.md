@@ -386,13 +386,13 @@ Die Guteswirkenden, Erleuchteten, Gottergebenen sind gekommen. Ihn anfachend, sc
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 22. Of good actions, well-shining, pious, heavenly ones (*devá*),  
 forging the generations as \[smiths forge\] metal, brightening Agni,  
 increasing Indra, they have made for us a wide conclave (*pariṣád*),  
 rich in kine.
 
-### Notes
+**Notes**
 The corresponding verse in RV. (iv. 2. 17) combines in **a-b**  
 *devayántó ‘yo*, has in **c** *vavṛdh-*, and for **d** *ūrváṁ gávyam  
 pariṣádanto agman;* its *pada*-text in **b** reads ⌊jánima like ours⌋.  

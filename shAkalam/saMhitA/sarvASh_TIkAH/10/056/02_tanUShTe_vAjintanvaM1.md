@@ -97,7 +97,7 @@ svám ← svá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-त॒नूष्टे॑ वाजिन्त॒न्वं१॒॑ नय॑न्ती वा॒मम॒स्मभ्यं॒ धातु॒ शर्म॒ तुभ्य॑म् ।  
+त॒नूष्टे॑ वाजिन्त॒न्वं१॒॑ नय॑न्ती वा॒मम॒स्मभ्यं॒ धातु॒ शर्म॒ तुभ्य॑म् ।  
 अह्रु॑तो म॒हो ध॒रुणा॑य दे॒वान्दि॒वी॑व॒ ज्योतिः॒ स्वमा मि॑मीयाः ॥
 </details>
 
@@ -307,7 +307,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (वाजिन्) हे बलवान् राजन् ! (ते) तेरा (तनूः) शरीर (तन्वम्) हमारे शरीर को (नयन्ती) ले चलता हुआ (अस्मभ्यम्) हमारे लिये और (तुभ्यम्) तेरे लिये (वामम्) सेवनीय धन और (शर्म) सुख (धावतु) शीघ्र पहुँचावे। (अह्रुतः) कुटिलता रहित (देवः) विजय चाहनेवाले आप (धरुणाय) हमारे धारण के लिये (महः) बड़ी (त्वम्) अपनी (ज्योतिः) ज्योति (आ) भले प्रकार (मिमीयात्) निर्माण करें (दिवि इव) जैसे सूर्यमण्डल में [ज्योति] ॥३॥
+पदार्थान्वयभाषाः -  (वाजिन्) हे बलवान् राजन् ! (ते) तेरा (तनूः) शरीर (तन्वम्) हमारे शरीर को (नयन्ती) ले चलता हुआ (अस्मभ्यम्) हमारे लिये और (तुभ्यम्) तेरे लिये (वामम्) सेवनीय धन और (शर्म) सुख (धावतु) शीघ्र पहुँचावे। (अह्रुतः) कुटिलता रहित (देवः) विजय चाहनेवाले आप (धरुणाय) हमारे धारण के लिये (महः) बड़ी (त्वम्) अपनी (ज्योतिः) ज्योति (आ) भले प्रकार (मिमीयात्) निर्माण करें (दिवि इव) जैसे सूर्यमण्डल में [ज्योति] ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -347,12 +347,12 @@ Dein Leib, du sieghafter Renner, der einen Leib führt, möge uns Glück bringen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Let thy body, O steed, conducting a body, run pleasance (*vāmá*) for  
 us, protection for thyself; uninjured, great, a god for maintaining, may  
 he set up his own light in the sky, as it were.
 
-### Notes
+**Notes**
 This is translated literally according to the AV. text, although  
 comparison with the corresponding RV. verse (x. 56. 2) shows that its  
 readings are in part pure corruptions. So, in **b**, RV. makes ⌊the  

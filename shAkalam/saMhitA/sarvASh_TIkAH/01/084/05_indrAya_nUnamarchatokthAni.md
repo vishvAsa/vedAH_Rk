@@ -189,7 +189,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Offer worship quickly to **Indra**; recite hymns (in his praise); let the effused drops exhilarate him; pay adoration to his superior strength.”
 </details>

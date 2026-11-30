@@ -288,7 +288,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Rejoice, **Indra**, with the steeds who are of your nature; open your jaws, set wide your throat (to drink **Soma**); let your horses bring you, who have a handsome chin, (hither), and, benignant towards us, be plural ased by our oblations.”
 </details>

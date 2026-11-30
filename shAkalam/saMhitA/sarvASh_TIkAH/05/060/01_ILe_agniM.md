@@ -401,13 +401,13 @@ Agni, den gnädigen, rufe ich unter Verbeugungen an. Hierher gesetzt möge er f�
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. I praise Agni, who owns good things, with acts of homage; here,  
 attached, may he divide (*vi-ci*) our winnings; I am borne forward as it  
 were by booty-winning chariots; forward to the right may I further the  
 praise of the Maruts.
 
-### Notes
+**Notes**
 The verse is RV. v. 60. 1, found also in TB. (ii. 7. 12⁴) and MS. (iv.  
 14. 11). All these texts give *sv-ávasam* in **a**, of which our reading  
 seems an awkward corruption; in **b** they have *prasattás* (but TB.  

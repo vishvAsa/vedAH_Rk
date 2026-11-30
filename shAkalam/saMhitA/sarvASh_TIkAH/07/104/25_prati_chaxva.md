@@ -261,12 +261,12 @@ Schau hin, schau aus; seid wachsam, Indra und Soma! Schleudert die Waffe nach de
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 25. Look thou on; look abroad; O Soma, Indra also, watch ye; hurl ye the  
 deadly weapon at the demons, the thunderbolt at the sorcerers  
 (*yātumánt*).
 
-### Notes
+**Notes**
 ⌊Here ends the second *anuvāka*, with 2 hymns and 51 verses. The quoted  
 Anukr. says *turīyam āhur iha pañcaviṅśakam.*⌋
 </details>

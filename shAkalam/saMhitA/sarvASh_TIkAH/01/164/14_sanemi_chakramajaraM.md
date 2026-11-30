@@ -347,12 +347,12 @@ Das Rad dreht sich ohne abzunutzen mitsamt der Felge; zehn ziehen an die waagere
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 14. The unwasting wheel, with rim, rolls about; ten harnessed ones draw  
 upon the outstretched one (fem.); the sun's eye goes surrounded with the  
 welkin (*rájas*), in which stood all existences.
 
-### Notes
+**Notes**
 Ppp. has *vrajanti* for *vahanti* in **b**, and, for **d** *yasminn  
 ārpitā bhuvanāny ārpitā;* RV. has *tásminn ā́rpitā* for our *yásminn  
 ātasthúḥ*. The Anukr. calls the verse simply a *jagatī*, though only two  

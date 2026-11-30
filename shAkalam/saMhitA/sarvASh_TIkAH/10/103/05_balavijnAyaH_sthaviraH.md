@@ -540,13 +540,13 @@ An seiner Stärke zu erkennen, standfest, ein hervorragender Held, überlegen, s
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. To be known by his strength, stout, foremost hero, powerful, vigorous  
 (*vājín*), overpowering, formidable, excelling heroes, excelling  
 warriors, conquering with power—mount, O Indra, the victorious  
 kine-winning chariot.
 
-### Notes
+**Notes**
   
   
   

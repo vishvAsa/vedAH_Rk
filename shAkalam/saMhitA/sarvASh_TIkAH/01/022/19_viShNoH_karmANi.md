@@ -378,11 +378,11 @@ Schaut die Werke des Vishnu, von wo aus er auf seine Gebote acht gibt, des Indra
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Behold ye the deeds of Vishṇu, from where he beholds \[your\] courses  
 (*vratá*), \[he\] Indra's suitable companion.
 
-### Notes
+**Notes**
 Or *yátas* in **b** may mean simply 'as.' Not only RV.SV., but also the  
 other texts containing this verse (VS. vi. 4 et al.; TS. 1. 3. 6²; MS.  
 i. 2. 14), have the same readings with ours. The comm. explains  

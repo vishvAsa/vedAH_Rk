@@ -374,7 +374,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “To him who present (offerings), **Soma** gives a cow, a swift horse, and a son who is able in affairs, skilful in domestic concerns, assiduous in worship, eminent in society, and who is an honour to his father.”
 </details>

@@ -341,12 +341,12 @@ Der den großen Wasserläufen nachgezogen ist und für viele den Weg entdeckt ha
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 49. Him that went away to the advances called great, spying out the road  
 for many, Vivasvant's son, gatherer of people, king Yama, honor  
 (*sapary*) ye with oblation.
 
-### Notes
+**Notes**
 The verse is RV. x. 14. 1, which, however, reads *ánu* for *íti* at end  
 of **a**, and *duvasya* for *saparyata* in **d**. A verse in MS. iv. 14.  
 16 has the RV. version throughout. TA. (in vi. 1. 1) gives at the end  

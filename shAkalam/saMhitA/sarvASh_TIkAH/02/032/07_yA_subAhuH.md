@@ -331,11 +331,11 @@ Sinivali mit schönen Armen, schönen Fingern, die leicht gebärende, viel gebä
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. She that is of good arms, of good fingers, bearing well, giving birth  
 to many—to that Sinīvālī, mistress of the people, offer ye oblation.
 
-### Notes
+**Notes**
 The verse is RV. ii. 32. 7, without variant (also TS.MS., as above, both  
 with *supāṇís* for *subāhús*). Ppp. reads in **a, b** *suman̄galis  
 suṣumā*.

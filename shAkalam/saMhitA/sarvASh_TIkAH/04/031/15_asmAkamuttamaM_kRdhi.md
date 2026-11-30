@@ -174,7 +174,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Sūrya**, make our fame exalted among the gods, as (you have plural ced) the sky, the shedder of most copious rain, above (all other regions).”
 </details>

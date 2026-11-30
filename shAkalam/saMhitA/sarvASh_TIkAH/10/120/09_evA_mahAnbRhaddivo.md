@@ -88,7 +88,7 @@ vardháyanti ← √vr̥dh- (root)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-ए॒वा म॒हान्बृ॒हद्दि॑वो॒ अथ॒र्वावो॑च॒त्स्वां त॒न्व१॒॑मिन्द्र॑मे॒व ।  
+ए॒वा म॒हान्बृ॒हद्दि॑वो॒ अथ॒र्वावो॑च॒त्स्वां त॒न्व१॒॑मिन्द्र॑मे॒व ।  
 स्वसा॑रो मात॒रिभ्व॑रीररि॒प्रा हि॒न्वन्ति॑ च॒ शव॑सा व॒र्धय॑न्ति च ॥
 </details>
 
@@ -352,12 +352,12 @@ Also hat der große Brihaddiva Atharvan zu ihm selbst, zu Indra gesprochen: Die 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 9. So hath the great Brihaddiva Atharvan spoken of his own self (*tanū́*)  
 \[as of\] Indra; the two blameless, mother-growing sisters—\[men\] both  
 impel them with might (*śávas*) and increase them.
 
-### Notes
+**Notes**
 The second half-verse seems again a corruption of the RV. version, which  
 has plurals instead of duals in **c**, and omits the meter-disturbing  
 *ene* (p. *ene íti*) in **d**. Ppp. again agrees with RV.; but in **b**  

@@ -346,13 +346,13 @@ Der auch ohne Verband, bevor das Geschoß die Schulterknochen durchbohrt, das Ge
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 47. He who, without a clamp (? *abhiśríṣ*), before the piercing of the  
 neck-ropes (? *jatrú*), combines (*sam-dhā*) a combination—he the  
 bountiful, the one of much good—removes again what is spoiled  
 (*víhruta*).
 
-### Notes
+**Notes**
 ⌊Or 'joins a joining' and 'mends again what is damaged,' as W. suggests  
 in pencil.⌋ This obscure verse is RV. viii. 1 . 12, and is found also in  
 several other texts, as SV. (i. 244), MS. (iv. 9. 12), TA. (iv. 20. 1),  

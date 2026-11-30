@@ -364,12 +364,12 @@ Durch mich ißt man Speise; wer sieht, wer atmet, wer das Gesprochene hört, tut
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. By me doth he eat food who looks abroad, who breathes, who indeed  
 hears what is spoken; unknowing (? *amantú*) they dwell upon me; hear  
 thou, heard-of one; I say to thee what is to be credited.
 
-### Notes
+**Notes**
   
   
   

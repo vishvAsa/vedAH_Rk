@@ -301,11 +301,11 @@ Ich bin die Siegende und du bist die Siegerin. Beide siegesstark geworden wollen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. I am overpowering; likewise art thou very powerful; we both, becoming  
 full of power, will overpower my rival.
 
-### Notes
+**Notes**
 The verse xix. 32. 5 is a variation on this. RV. reads *átha* for *átho*  
 in **b**, and the older *bhūtvī́* for *bhūtvā́* in **c**.
 </details>

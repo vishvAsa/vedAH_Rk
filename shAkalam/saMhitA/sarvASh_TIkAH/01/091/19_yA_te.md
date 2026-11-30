@@ -472,7 +472,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Whichever of your glories (men) worship with oblations, may our sacrifice be invested with them all; come to our mansions, **Soma**, who are the bestower of wealth, the transporter (over difficulties); attended by valiant heroes, the non-destroyer of progeny.”
 </details>

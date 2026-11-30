@@ -278,12 +278,12 @@ Halt, Indra, des Hassers Absicht ab, die Mordwaffe des, der uns Gewalt antun wil
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Off, O Indra, the mind of the hater, off the deadly weapon of him  
 that would scathe; extend great protection; keep very far off the deadly  
 weapon.
 
-### Notes
+**Notes**
 RV. reads *manyós* for *mahát* in **c**, *yavayā* for *yāv-* in **d**.  
 TS. (iii. 5. 8, only **a, b**) supplies in the first half-verse the  
 missing verb, *jahi*, putting it in place of *vadhám*. Unless we resolve  

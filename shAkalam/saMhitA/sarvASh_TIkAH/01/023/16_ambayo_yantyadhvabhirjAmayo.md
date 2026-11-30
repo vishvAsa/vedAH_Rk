@@ -224,11 +224,11 @@ Die Mütter der diensttuenden Priester, die Schwestern ziehen ihre Wege, ihre Mi
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. The mothers go on their ways, sisters of them that make sacrifice,  
 mixing milk with honey.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

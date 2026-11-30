@@ -452,12 +452,12 @@ Und zu dieser Stunde möchten wir glücklich sein und im Vorrücken der Sonne un
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Both now may we be fortunate (*bhágavant*), and in the advance (?  
 *prapitvá*) and in the middle of the days; and, O bounteous one, at the  
 up-going of the sun, may we be in the favor of the gods.
 
-### Notes
+**Notes**
 As to the difficult word *prapitvá*, see Bloomfield, JAOS. xvi. 24 ff.;  
 "up-going" is probably here 'out-going, disappearance'; the comm.  
 renders *prapitvé* by *sāyāhne;* his understanding of *úditāu* is lost  

@@ -372,12 +372,12 @@ Und den Vorsprung des Gegners überspielend wird er gewinnen, indem er wie der S
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Also, a superior player, he wins the advance (?); he divides in time  
 the winnings like a gambler; he who, a god-lover, obstructs not  
 riches—him verily he unites with wealth at pleasure (?).
 
-### Notes
+**Notes**
 The verse is full of technical gambling expressions, not understood by  
 us. It is RV. x. 42. 9, with variants: RV. reads *atidī́vya jayāti* in  
 **a**; in **b**, *yát* for *iva*, and hence *vicinóti;* in **c**, *dhánā  

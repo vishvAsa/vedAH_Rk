@@ -340,13 +340,13 @@ Indra ist König über die Welt, über die Völker, über das Mannigfaltige, das
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Indra \[is\] king of the moving creation (*jágat*), of human beings  
 (*carṣaṇí*), whatever of various form is upon the earth (*kṣám*); thence  
 he gives good things to his worshiper (*dāśvā́ṅs*); may he, whenever  
 praised, urge (*cud*) hitherward bestowal (*rā́dhas*).
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Gemini 3.8 Flash</summary>

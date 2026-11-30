@@ -366,13 +366,13 @@ Wer es dir, Manyu, recht gemacht hat, du Indrakeule, du Geschoß, der entfaltet 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. He who hath worshiped thee, O fury, missile thunderbolt, gains  
 (*puṣ*) power, force, everything, in succession; may we, with thee as  
 ally, that art made of power, overpower the barbarian, the Aryan, with  
 powerful power.
 
-### Notes
+**Notes**
 Ppp. has *sadyo* for *manyo* in **a**, and *sahīyasā* at the end. All  
 the mss. accent *púṣyati* in **b**, and SPP. very properly so reads; our  
 text was altered to conform with RV., which in general is distinctly  

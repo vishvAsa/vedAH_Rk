@@ -95,7 +95,7 @@ vā́jam ← vā́ja- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 सदा॑सि र॒ण्वो यव॑सेव॒ पुष्य॑ते॒ होत्रा॑भिरग्ने॒ मनु॑षः स्वध्व॒रः ।  
-विप्र॑स्य वा॒ यच्छ॑शमा॒न उ॒क्थ्यं१॒॑ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ॥
+विप्र॑स्य वा॒ यच्छ॑शमा॒न उ॒क्थ्यं१॒॑ वाजं॑ सस॒वाँ उ॑प॒यासि॒ भूरि॑भिः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -368,13 +368,13 @@ Immer bist du erfreulich wie die Weide für den Viehzüchter, der du, Agni, mit 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 22. Ever art thou pleasant (*raṇvá*), as pastures to him that enjoys  
 (*puṣ*) them, being, O Agni, well sacrificed to with the offerings of  
 man (*mánus*); or when, active, praiseworthy, having won the strength  
 (*vā́ja*) of the inspired one (*vípra*), thou approachest with very many.
 
-### Notes
+**Notes**
 RV. x. 11. 5 differs only by reading *ukthyàm* at end of **c**. The  
 construction and meaning of the second half-verse are difficult and  
 obscure. The comm. explains *śaśamānas* by *śaṅsan yajamānam praśaṅsan*  

@@ -360,13 +360,13 @@ Geh drauf los, bleib zu meiner Rechten, dann wollen wir beide viele Feinde ersch
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. Go thou forth against \[them\]; be on our right hand; then will we  
 (two) smite and slay many Vṛtras; I offer to thee the sustaining top of  
 the sweet (*mádhu*); let us both drink first the initial draught (?  
 *upāṅśú*).
 
-### Notes
+**Notes**
 Ppp. has at the end *pibeva*. RV. has *me* instead of *nas* at end of  
 **a**, and combines *ubhā́ up-* in **d**. The comm. begins **b** with  
 *atha*. Compare also RV. viii. 100 (89). 2, of which the present verse  

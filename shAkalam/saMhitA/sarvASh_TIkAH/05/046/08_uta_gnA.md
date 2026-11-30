@@ -96,7 +96,7 @@ yáḥ ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-उ॒त ग्ना व्य॑न्तु दे॒वप॑त्नीरिन्द्रा॒ण्य१॒॑ग्नाय्य॒श्विनी॒ राट् ।  
+उ॒त ग्ना व्य॑न्तु दे॒वप॑त्नीरिन्द्रा॒ण्य१॒॑ग्नाय्य॒श्विनी॒ राट् ।  
 आ रोद॑सी वरुणा॒नी शृ॑णोतु॒ व्यन्तु॑ दे॒वीर्य ऋ॒तुर्जनी॑नाम् ॥
 </details>
 
@@ -335,12 +335,12 @@ Auch die Götterfrauen sollen gern kommen, die Gemahlinnen der Götter: Indrani,
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. And let the women (*gnā́*) partake (*vī*), whose husbands are  
 gods—Indrāṇī, Agnāyī, Aśvinī the queen; let Ródasī, let Varuṇānī listen;  
 let the goddesses partake, \[at\] the season that is the wives'.
 
-### Notes
+**Notes**
 The other texts offer no variants, save that the RV. *pada*-text  
 unaccountably reads in **c** *ródasī íti*, as if the word were the  
 common dual, instead of a proper name. The verse can be read as of 40  

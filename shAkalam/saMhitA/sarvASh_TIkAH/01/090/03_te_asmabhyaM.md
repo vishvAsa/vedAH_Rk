@@ -156,7 +156,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May they, who are immortal, bestow upon us mortals, happiness, annihilating our foes.”
 </details>

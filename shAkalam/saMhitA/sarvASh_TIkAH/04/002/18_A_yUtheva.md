@@ -398,12 +398,12 @@ Er hat sie wie die Viehherden bei einem Viehbesitzer gezählt, da die Geschlecht
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 23. As herds at food (*kṣúm*), the formidable one hath looked over  
 ⌊*áti*⌋ the cattle, the births of the gods, near by; mortals have  
 lamented the *urváśīs*, unto the increase of the pious, of the next man.
 
-### Notes
+**Notes**
 The translation is purely mechanical, and sundry of the words in it are  
 extremely questionable. The verse corresponds to RV. iv. 2. 18, which,  
 however, reads in **a** *kṣumáti* as one word (p. *kṣu॰máti;* our p.  

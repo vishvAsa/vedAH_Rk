@@ -478,12 +478,12 @@ Bhaga, du Führer, Bhaga, du wahrhaft Belohnender, Bhaga, nimm dieses Gebet gut 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. O Bhaga, conductor, Bhaga, thou of true bestowal, Bhaga, help upward  
 this prayer (*dhī́*), giving to us; O Bhaga, cause us to multiply with  
 kine, with horses, O Bhaga, with men,—rich in men may we be.
 
-### Notes
+**Notes**
 In this verse AV. and RV. agree throughout; TB. reads *ava* with  
 unlengthened final in **b**, and VS. no with unlingualized nasal in  
 **c**.

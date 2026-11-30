@@ -95,7 +95,7 @@ yātudhā́nān ← yātudhā́na- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यद॑ग्ने अ॒द्य मि॑थु॒ना शपा॑तो॒ यद्वा॒चस्तृ॒ष्टं ज॒नय॑न्त रे॒भाः ।  
-म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
+म॒न्योर्मन॑सः शर॒व्या॒३॒॑ जाय॑ते॒ या तया॑ विध्य॒ हृद॑ये यातु॒धाना॑न् ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -345,13 +345,13 @@ Was heute, Agni, ein streitendes Paar flucht, was Giftiges an Rede die Barden vo
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 12. What, O Agni, the pair utter in curses today, what harshness  
 (*tṛṣṭá*) of speech the reciters (*rebhá*) produce: the shaft that is  
 born of fury of the mind—with that pierce thou the sorcerers in the  
 heart.
 
-### Notes
+**Notes**
 'That' in **d** is fem., as if referring to the 'shaft' alone; and the  
 comm. regards **a** and **b** as describing faults caused by the  
 sorcerers, which Agni is to requite—which is doubtless the true  
@@ -359,12 +359,12 @@ connection. *Mithunā* is explained as = *strīpuṅsāu*, and *śapātas* as =
 *parasparam ākrośatas*. The verse is RV. vs. 13, its vs. 12 being found  
 much further on, as our vs. 21. Ppp. again reads *viddhi* for *vidhya*  
 in **d**.  
-### Translation
+**Translation**
 48. What, O Agni, the pair utter in curses today, what harshness of  
 speech the reciters produce: the shaft that is born of fury of the  
 mind—with that pierce thou the sorcerers in the heart.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Griffith (शौनकम्)</summary>

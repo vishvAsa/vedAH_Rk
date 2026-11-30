@@ -380,13 +380,13 @@ Mit der eigenen Hand muß er ihr Pfand fassen, wenn sie entschieden haben: Dies 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. To be seized by the hand indeed is the pledge (? *ādhí*) of her, if  
 one has said "\[she is\] the Brahman's wife"; she stood not to be sent  
 forth for a messenger: so is made safe (*gupitá*) the kingdom of the  
 Kshatriya.}}
 
-### Notes
+**Notes**
 The sense of **a** and **c** is obscure; perhaps we ought to read  
 *háste* (or *-tena*) *nāí ’vá* in **a**, 'nothing of hers is to be  
 meddled with, when once she is declared the Brahman's.' The mss. vary  

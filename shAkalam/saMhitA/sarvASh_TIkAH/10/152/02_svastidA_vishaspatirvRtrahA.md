@@ -307,12 +307,12 @@ Der heilspendende Clanherr, der Vritratöter, der die Verächter vertreibt, der 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Giver of well-being, lord of the people (*víś*), Vṛtra-slayer,  
 remover of scorners, controlling, let the bull Indra go before us,  
 soma-drinker, producing fearlessness.
 
-### Notes
+**Notes**
 The comm. renders *vimṛdhás* by *viśeṣeṇa mardhayitā śatrūṇām*, although  
 he explains *mṛ́dhas* in vss. 2, 3 by *saṁgrāmān;* the word is plainly a  
 possessive compound ⌊accent! no genitive⌋, expressing in form of epithet  

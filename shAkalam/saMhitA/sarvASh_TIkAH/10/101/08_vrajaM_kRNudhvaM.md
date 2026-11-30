@@ -368,13 +368,13 @@ Machet einen Pferch, denn dieser dienet euren Herren zum Trunke! Nähet die Koll
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. Make ye a pen (*vrajá*), for that is men-protecting for you; sew ye  
 coats-of-mail (*várman*), abundant, broad; make ye strongholds of metal,  
 unattackable (*ádhṛṣṭā*); let not your bowl leak (*sru*); make it  
 strong.
 
-### Notes
+**Notes**
 The verse is RV. x. 101. 8, with slight variation: RV. has *várma* in  
 *saṁhitā* as well as in *pada* in **b**; the mss., too, leave *dṛ́ṅhatā*  
 in **d** without accent, and SPP. does not correct their error. ⌊Roth  

@@ -184,7 +184,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Soma**, dwell happy in our hearts, like cattle in fresh pastures, like men in their own abodes.”
 </details>

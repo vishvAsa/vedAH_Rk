@@ -98,7 +98,7 @@ viviśyāḥ ← √viś- (root)
 <details><summary>मूलम् - शाकलम्</summary>
 
 उ॒शन्ति॑ घा॒ ते अ॒मृता॑स ए॒तदेक॑स्य चित्त्य॒जसं॒ मर्त्य॑स्य ।  
-नि ते॒ मनो॒ मन॑सि धाय्य॒स्मे जन्युः॒ पति॑स्त॒न्व१॒॑मा वि॑विश्याः ॥
+नि ते॒ मनो॒ मन॑सि धाय्य॒स्मे जन्युः॒ पति॑स्त॒न्व१॒॑मा वि॑विश्याः ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -353,12 +353,12 @@ Die Unsterblichen wollen gerade das: einen Leibeserben von dem einzigen Sterblic
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Truly those immortals want that—posterity (? *tyajás*) of the one  
 mortal; may thy mind be set in our mind; mayest thou enter \[as\]  
 husband a wife's body.
 
-### Notes
+**Notes**
   
   
   

@@ -354,14 +354,14 @@ Errege die beiden Eltern wie der Buhle die Liebe! Der Erwünschte hat ein Begehr
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 23. Send thou up the (two) fathers, \[as\] a lover, unto enjoyment  
 (*bhága*). The welcome one (*haryatá*) desires to sacrifice; he sends  
 from the heart; the bearer (*váhni*) speaks out; the merry one (?  
 *makhá*) does a good work; the Asura shows might (*taviṣy*); he trembles  
 with purpose (? *matī́*).
 
-### Notes
+**Notes**
   
   
   

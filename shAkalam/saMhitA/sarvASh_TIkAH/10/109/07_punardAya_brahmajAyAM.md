@@ -289,12 +289,12 @@ Nachdem sie des Brahmanen Weib zurückgegeben und durch die Götter Entsühnung 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 11. Having given back the Brahman's wife, having brought about (*kṛ*)  
 freedom of offense with the gods, sharing (*bhaj*) the refreshment  
 (*ū́rj*) of the earth, they occupy (*upa-ās*) broad space (*urugyá*).
 
-### Notes
+**Notes**
 RV. has the more antique forms *kṛtvī́* and *bhaktvā́ya* in **b** and  
 **c**. P.M.W. read *nakilb-* in **b**.
 </details>

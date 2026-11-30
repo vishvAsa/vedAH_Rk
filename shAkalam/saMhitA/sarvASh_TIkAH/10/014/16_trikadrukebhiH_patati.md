@@ -399,12 +399,12 @@ An den Trikadrukatagen fliegt er. Sechs Räume gibt es, das eine Hohe. Tristubh,
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. With the *trikadrukas* it purifies itself; six wide ones, verily one  
 great one; *triṣṭúbh*, *gāyatrī́*, the meters: all those \[are\] set in  
 Yama.
 
-### Notes
+**Notes**
 RV. x. 14. 16, the corresponding verse, has in **a** *patati*, and at  
 the end *ā́hitā;* TA, (in vi. 5. 3) agrees with it, but transposes  
 *triṣṭúbh* and *gāyatrī́* in **c**. The sense of the verse is wholly  

@@ -378,12 +378,12 @@ Diese Frauen, Nichtwitwen mit guten Gatten, sollen mit Butter als Augensalbe ges
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 31. Let these women, not widows, well-spoused, touch themselves with  
 ointment, with butter; tearless, without disease, with good treasures  
 (*-rátna*), let the wives ascend first to the place of union (*yóni*).
 
-### Notes
+**Notes**
 This verse is repeated below, as xviii. 3. 57. It is RV. x. 18. 7, and  
 found also in TA. (vi. 10. 2). RV. has *viśantu*, and TA. *mṛśantām*,  
 for our *spṛśantām* in **b**, and TA. *suśévas* for *surátnās* in **c**;  
@@ -394,12 +394,12 @@ adhi talpaṁ vṛheyuḥ* ⌊intending *ruheyuḥ*⌋. With our verse, in Kāu�
 11, grass shoots dipped in butter are handed to the women; and 72. 12  
 appears to quote the Ppp. verse (the *pratīka* is given as *ime jīvā  
 avidhavāḥ sujāmaya*) to accompany a similar act to the men.  
-### Translation
+**Translation**
 57. Let these women, not widows, well-spoused, touch themselves with  
 ointment, with butter; tearless, without disease, with good treasures,  
 let the wives ascend first to the place of union.
 
-### Notes
+**Notes**
 This verse (= RV. x. 18. 7; TA. vi. 10. 2) was found above, as xii. 2.  
 31, where see: it is not used by Kāuś. in the book of funeral and  
 ancestral ceremonies.

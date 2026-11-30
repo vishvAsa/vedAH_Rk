@@ -311,11 +311,11 @@ Erkenntnis war das Kissen, das Auge ihr Salböl. Himmel und Erde waren die Truhe
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Intention (*cítti*) was the pillow, sight was the ointment, heaven  
 \[and\] earth were the coffer (*kóśa*), when Sūryā went to her husband.
 
-### Notes
+**Notes**
 Is RV. x. 85. 7, without variant.
 </details>
 

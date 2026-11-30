@@ -344,12 +344,12 @@ Drei Langhaarige lassen sich zu bestimmter Zeit blicken: Der eine unter ihnen sc
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 26. Three hairy ones look out seasonably; in the (a?) year one of them  
 shears itself; another looks upon all with might (*śácībhis*); of one is  
 seen the rush, not the form.
 
-### Notes
+**Notes**
 The RV. version ⌊vs. 44⌋ has in **c** *víśam éko abhí caṣṭe;* our  
 *abhicáṣṭe* is a regular case of antithetical accent. The RV.  
 *pada*-text does not divide *saṁvatsare*. Haug interprets the verse of  

@@ -378,12 +378,12 @@ Als sie dich als Vogel zum Himmel fliegen sahen mit dem Herzen schauend, des Var
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 66. As, longing with the heart, they looked upon thee, flying up\*  
 \[as\] an eagle in the firmament (*nā́ka*), golden-winged messenger of  
 Varuṇa, busy (*bhuraṇyú*) bird (*śakuná*) in the lair of Yama.
 
-### Notes
+**Notes**
 The RV. has the verse (x. 123. 6), and it is found also in SV. (i. 320  
 and ii. 1196), TB. (in ii. 5. 8⁵), and TA. (vi. 3. 1); all read alike  
 throughout, save that the RV. (not the SV.) pada-text has the bad  

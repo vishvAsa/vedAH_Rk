@@ -269,7 +269,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “He upholds, and has spread out, the earth; having struck (the clouds), he has extricated the waters; he has slain Ahi, he has pierced **Rauhiṇa**, he has destroyed, by his prowess, the mutilated (**Vṛtra**).”
 </details>

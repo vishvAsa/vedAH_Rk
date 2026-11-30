@@ -91,7 +91,7 @@ yásyām ← yá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-तां पू॑षञ्छि॒वत॑मा॒मेर॑यस्व॒ यस्यां॒ बीजं॑ मनु॒ष्या॒३॒॑ वप॑न्ति ।  
+तां पू॑षञ्छि॒वत॑मा॒मेर॑यस्व॒ यस्यां॒ बीजं॑ मनु॒ष्या॒३॒॑ वप॑न्ति ।  
 या न॑ ऊ॒रू उ॑श॒ती वि॒श्रया॑ते॒ यस्या॑मु॒शन्तः॑ प्र॒हरा॑म॒ शेप॑म् ॥
 </details>
 
@@ -326,12 +326,12 @@ Bringet sie hin, o Pusan, die gar Erfreuliche, in die die Menschen den Samen sä
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 38. Send, O Pūshan, her, most propitious, in whom men scatter seed  
 (*bī́ja*); who, eager, shall part our thighs; in whom we, eager, may  
 insert the member.
 
-### Notes
+**Notes**
 The verse is RV. x. 85. 37, which, however, reads at end of **c** (with  
 Ppp.) *-śrayāte* ⌊'who, eager, shall part her thighs, for us'⌋, and of  
 **d** *-hárāma śépam*. All our mss. accent *pū́ṣan* in **a**; Bp. begins  

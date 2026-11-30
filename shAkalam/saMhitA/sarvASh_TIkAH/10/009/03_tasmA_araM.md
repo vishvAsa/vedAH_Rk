@@ -497,11 +497,11 @@ Dem möchten wir euch recht kommen, für dessen Haus ihr uns erfrischet und neug
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. We would satisfy you in order to that to the possession of which ye  
 quicken, O waters, and generate us.
 
-### Notes
+**Notes**
   
   
   

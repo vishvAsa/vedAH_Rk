@@ -321,11 +321,11 @@ Ich wehe wie der Wind, alle Wesen erfassend, weiter als der Himmel, weiter noch 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 8. I myself blow forth like the wind, taking hold upon all beings;  
 beyond the sky, beyond the earth here—such have I become by greatness.
 
-### Notes
+**Notes**
 RV. has *mahinā́* instead of *mahimnā́* in **d** ⌊cf. Bloomfield, JAOS.  
 xvi. p. clvi = PAOS. Dec. 1894⌋. In our edition, *divó* in **c** is a  
 misprint for *divā́*. ⌊*Enā́* is hardly for *enayā* (Weber): cf. JAOS. x.  

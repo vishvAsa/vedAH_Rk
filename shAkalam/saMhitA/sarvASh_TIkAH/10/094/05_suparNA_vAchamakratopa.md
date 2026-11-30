@@ -92,7 +92,7 @@ sūryaśvítaḥ ← sūryaśvít- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 सु॒प॒र्णा वाच॑मक्र॒तोप॒ द्यव्या॑ख॒रे कृष्णा॑ इषि॒रा अ॑नर्तिषुः ।  
-न्य१॒॑ङ्नि य॒न्त्युप॑रस्य निष्कृ॒तं पु॒रू रेतो॑ दधिरे सूर्य॒श्वितः॑ ॥
+न्य१॒॑ङ्नि य॒न्त्युप॑रस्य निष्कृ॒तं पु॒रू रेतो॑ दधिरे सूर्य॒श्वितः॑ ॥
 </details>
 
 <details><summary>मूलम् - शौनकम्</summary>
@@ -402,13 +402,13 @@ Die Adler haben ihre Stimme gen Himmel erhoben, die schwarzen Antilopen haben ei
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. The eagles have uttered (*kṛ*) their voice close in the sky; in the  
 lair (*ākhará*) the black lively ones have danced; when they come down  
 to the removal of the lower \[stone\], they have assumed much seed, they  
 that resort to the sun.
 
-### Notes
+**Notes**
 In **c**, RV. has *nyàn̄* (p. *nyàk*) *ní yanti*, for which our reading  
 is evidently a corruption—as is probably also *níṣkṛtim* for RV.  
 *niṣkṛtám*, and *sūryaśrítas* for RV. *-śvítas* at the end. The comm.  

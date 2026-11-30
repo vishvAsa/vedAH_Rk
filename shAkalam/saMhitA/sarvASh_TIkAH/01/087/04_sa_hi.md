@@ -97,7 +97,7 @@ vŕ̥ṣā ← vŕ̥ṣan- (nominal stem)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-स हि स्व॒सृत्पृष॑दश्वो॒ युवा॑ ग॒णो॒३॒॑ऽया ई॑शा॒नस्तवि॑षीभि॒रावृ॑तः ।  
+स हि स्व॒सृत्पृष॑दश्वो॒ युवा॑ ग॒णो॒३॒॑ऽया ई॑शा॒नस्तवि॑षीभि॒रावृ॑तः ।  
 असि॑ स॒त्य ऋ॑ण॒यावाने॑द्यो॒ऽस्या धि॒यः प्रा॑वि॒ताथा॒ वृषा॑ ग॒णः ॥
 </details>
 
@@ -278,11 +278,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “The troop of **Maruts** is self-moving deer-borne, ever young, lords of this (earth), and invested with vigour; you, who are sincere liberators from debt, irreproachable, and shedders of rain, are the protectors of this our rite.”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Liberators form debt: by makign their worshippers wealthy
 </details>

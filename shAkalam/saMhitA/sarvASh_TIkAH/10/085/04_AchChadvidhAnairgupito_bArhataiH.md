@@ -278,12 +278,12 @@ Von dem zu deiner Bedeckung Bestimmten behütet, o Soma, von dem im hohen Himmel
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Guarded by covering-arrangements, defended by watchmen (??  
 *bárhata*), O Soma, thou standest hearing the pressing-stones; no  
 earthly one partakes of thee.
 
-### Notes
+**Notes**
 Is RV. X. 85. 4, without variant. All this talk about the moon as  
 identical with Soma at the beginning of the *Sūryā*-hymn seems very  
 meaningless unless Sūryā is really the moon, who every month "goes to"  

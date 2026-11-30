@@ -394,13 +394,13 @@ Bewältige, Manyu, den feindlichen Anschlag gegen uns; zerschmetternd, malmend, 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. Overpower for us (?), O fury, the hostile plotter; go forward  
 breaking, killing, slaughtering the foes; thy formidable rush (?  
 *pā́jas*) surely they have not impeded; thou, controlling, shalt bring  
 them under control, O sole-born one.
 
-### Notes
+**Notes**
 The translation given follows in **a** the RV. reading *asmé*, which was  
 also received by emendation into our text; all the mss. and the comm.  
 have instead *asmāí*, which SPP. retains. ⌊Ppp. has *abhimātim asmahe;*  

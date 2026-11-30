@@ -258,11 +258,11 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “We invoke to be our friend, **Indra**, who is attended by the **Maruts**; he who, with increasing wrath, slew the mutilated **Vṛtra** and **Śambara**, and the unrighteous Pipru, and who extirpated the unabsorbable **Śuṣṇa**”
 
-## Commentary by Sāyaṇa: Ṛgveda-bhāṣya
+**Commentary by Sāyaṇa: Ṛgveda-bhāṣya**
 
 Śambara and Pipru are **asuras**;
 

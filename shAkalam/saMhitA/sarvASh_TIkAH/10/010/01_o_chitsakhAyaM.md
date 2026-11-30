@@ -349,12 +349,12 @@ Ich möchte doch den Freund zu einem Freundschaftsdienst bewegen. Auch wenn er n
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Unto a friend would I turn with friendship; having gone through much  
 ocean, may the pious one take a grandson of \[his\] father, considering  
 further onward upon the earth (*kṣám*).
 
-### Notes
+**Notes**
 That is, 'making thoughtful provision for the future.' The verse is,  
 without variant, RV. x. 10. 1. Our Bs.E. have *purú* in *saṁhitā*. The  
 verse is also SV. i. 340, which has a considerably different text: for  

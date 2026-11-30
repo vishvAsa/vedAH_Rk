@@ -484,12 +484,12 @@ Strömt ein gutes Lobgedicht aus, machet ein Wettrennen um die Kühe! Bringet un
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Sing (*arc*) ye good praise unto the contest for kine; put ye in us  
 excellent possessions; lead ye this sacrifice of ours unto the gods; let  
 streams of ghee purify themselves sweetly.
 
-### Notes
+**Notes**
 The verse is found also as RV. iv. 58. 10 and VS. xvii. 98. Both read in  
 **a** *arṣata* (which is better), and at the the *pavante*. The comm.  
 understands *devatās* in **c**. He regards the waters or the kine as  

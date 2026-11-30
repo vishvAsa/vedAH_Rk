@@ -352,7 +352,7 @@ May honey be for us at night and dawn; may the earthly world be honeyful; may th
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May night and moring be sweet; may the region of the earth (lokā rajāṃsyucyate-**Nirukta** 4.19) be full of sweetness; may the protecting heaven be sweet to us.”
 </details>

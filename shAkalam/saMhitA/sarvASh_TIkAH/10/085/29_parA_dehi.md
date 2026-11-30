@@ -354,12 +354,12 @@ Gib das befleckte Gewand weg, an die Brahmanen verteile Gut! Dieser Zauber, der 
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 25. Give thou away the *śāmulyà;* share out goods to the priests  
 (*brahmán*); it, becoming a walking (*padvánt*) witchcraft, enters the  
 husband \[as\] a wife.
 
-### Notes
+**Notes**
 RV. (x. 85. 29) differs only by reading *bhūtvī́* in **c**; our  
 *pada*-text has *bhūtvā́: ā́: j-*. According to Kāuś. 79. 20, the verse  
 accompanies the giving away of the bride's undergarment, which is  

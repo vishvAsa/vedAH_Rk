@@ -313,11 +313,11 @@ Durch Soma sind die Aditya´s stark, durch Soma ist die Erde groß, und in den S
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. By Soma are the Ādityas strong; by Soma is the earth great; likewise  
 in the lap of these asterisms is Soma placed (*ā-dhā*).
 
-### Notes
+**Notes**
   
   
   

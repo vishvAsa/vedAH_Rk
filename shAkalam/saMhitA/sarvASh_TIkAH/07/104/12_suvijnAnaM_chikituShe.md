@@ -386,12 +386,12 @@ Für den kundigen Mann ist das leicht zu unterscheiden: das wahre und das falsch
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 12. It is easy of understanding for a knowing man (*jána*) \[that\] true  
 and untrue words (*vácas*) are at variance; of them what is true,  
 whichever is more right, that Soma verily favors; he smites the untrue.
 
-### Notes
+**Notes**
 Ppp. reads *paspṛśāte* at end of **b**.
 </details>
 

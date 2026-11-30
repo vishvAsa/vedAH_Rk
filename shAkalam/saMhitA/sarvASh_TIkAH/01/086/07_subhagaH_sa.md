@@ -157,7 +157,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Maruts**, who are to be especially worshipped, may the man whose offering you accept be ever prosperous.”
 </details>

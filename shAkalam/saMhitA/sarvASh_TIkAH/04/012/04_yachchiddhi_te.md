@@ -101,7 +101,7 @@ víṣvak ← víṣvañc- (nominal stem)
 <details><summary>मूलम् - शाकलम्</summary>
 
 यच्चि॒द्धि ते॑ पुरुष॒त्रा य॑वि॒ष्ठाचि॑त्तिभिश्चकृ॒मा कच्चि॒दागः॑ ।  
-कृ॒धी ष्व१॒॑स्माँ अदि॑ते॒रना॑गा॒न्व्येनां॑सि शिश्रथो॒ विष्व॑गग्ने ॥
+कृ॒धी ष्व१॒॑स्माँ अदि॑ते॒रना॑गा॒न्व्येनां॑सि शिश्रथो॒ विष्व॑गग्ने ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>
@@ -425,7 +425,7 @@ Whatever sin we, being human, have committed against you through lack of thought
 make us completely sinless before Aditi; loosen our guilt on every side, O Agni!  
 As indeed, O Vasus, worthy of sacrifice, you released the buffalo-cow tied by the foot,  
 even so release us from distress; may our lifespan be extended further, O Agni!  
-## Other recensions (1)  
+**Other recensions (1)**
 - [Maitrāyaṇīsaṃhitā (unaccented copy of M.
 </details>
 

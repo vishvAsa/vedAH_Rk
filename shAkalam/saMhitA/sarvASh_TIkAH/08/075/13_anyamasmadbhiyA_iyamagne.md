@@ -251,9 +251,9 @@ May this terror, this misfortune, O Agni, fasten on another than us; Increase ou
 <details><summary>Gemini 3.8 Flash</summary>
 
 O impetuous one, increase our might.  
-## Other recensions (1)  
+**Other recensions (1)**
 - [Maitrāyaṇīsaṃhitā (unaccented copy of M. Fushimi's input)](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani*unaccented.4.11.1) — Sanskrit  
-## Linked texts (1)  
+**Linked texts (1)**
 - [Maitrāyaṇīsaṃhitā](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani.4.11.1) — Sanskrit
 </details>
 

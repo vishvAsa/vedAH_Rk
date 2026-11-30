@@ -222,7 +222,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “You bestow, **Soma**, upon him who worships, you, whether old or young, wealth, what he may enjoy and live.”
 </details>

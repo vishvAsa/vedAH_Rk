@@ -254,11 +254,11 @@ Der am anderen Ende dieses Luftraumes als der helle Agni geboren wird, der helfe
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 5. Who, the bright Agni, was born on the further shore of this firmament  
 (*rájas*): may he etc. etc.
 
-### Notes
+**Notes**
 Nearly all our mss. (all save O.D.K.), and the great majority of SPP's,  
 read *ajāyata*, without accent, at end of **b**; both editions give  
 *áj-*. RV. has *asya*, unaccented, in **a**. The verse is also found in  

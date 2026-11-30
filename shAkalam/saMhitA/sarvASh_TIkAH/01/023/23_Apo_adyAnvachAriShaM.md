@@ -334,9 +334,9 @@ The Waters I this day have sought, and to their moisture have we come:
 
 I have followed after the waters today; we have united with their sap;  
 rich in milk have I come, O Agni; unite me with that splendor!  
-## Other recensions (1)  
+**Other recensions (1)**
 - [Maitrāyaṇīsaṃhitā (unaccented copy of M. Fushimi's input)](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani*unaccented.1.3.1) — Sanskrit  
-## Linked texts (1)  
+**Linked texts (1)**
 - [Maitrāyaṇīsaṃhitā](https://indike.org/pramana/in.veda.samhita.krsnayajur*maitrayani.1.3.1) — Sanskrit
 </details>
 

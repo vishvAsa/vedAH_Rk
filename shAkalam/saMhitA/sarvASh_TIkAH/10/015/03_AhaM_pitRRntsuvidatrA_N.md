@@ -607,13 +607,13 @@ Ich habe die leicht aufzufindenden Väter aufgefunden, den Enkel und den Schritt
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 45. I have won hither (*ā-vid*) the beneficent Fathers, both the  
 grandson and the wide-striding of Vishṇu; they who, sitting on the  
 *barhís*, partake of the pressed drink with *svadhā́*—they come  
 especially hither.
 
-### Notes
+**Notes**
 The verse is, without variant, RV. x. 15. 3, VS. xix. 56, and found in  
 TS. ii. 6. 12³ and MS. iv. 10. 6 (MS. puts *yé* after *svadháyā* in  
 **c**). Our comm. is uncertain from which root *vid* to make *avitsi*,  

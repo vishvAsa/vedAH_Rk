@@ -364,13 +364,13 @@ Tritt mit den Vätern zusammen, mit Yama, mit deinen Opfern und den anderen gute
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 58. Unite thyself (*sam-gam*) with the Fathers, with Yama, with thy  
 sacred and charitable works in the highest firmament; abandoning what is  
 reproachful, come again home;—let him unite himself with a body, very  
 splendid.
 
-### Notes
+**Notes**
   
   
   

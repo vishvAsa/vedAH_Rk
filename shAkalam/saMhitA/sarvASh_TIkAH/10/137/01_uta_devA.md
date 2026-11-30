@@ -288,12 +288,12 @@ Auch den Untergetauchten, ihr Götter, holet ihr Götter wieder herauf; auch dem
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 1. Both, O ye gods, him that is put down, O ye gods, ye lead up again,  
 and him that hath done evil (*ā́gas*), O ye gods, O ye gods, ye make to  
 live again.
 
-### Notes
+**Notes**
 Found without variant as RV. x. 137. 1, and also in MS. (iv. 14. 2.) But  
 Ppp. reads *uddharatā* for *ún nayathā* in **b**, and its second  
 half-verse is *tato manuṣyaṁ taṁ devā devăṣ kṛṇuta jīvase*. The comm.  

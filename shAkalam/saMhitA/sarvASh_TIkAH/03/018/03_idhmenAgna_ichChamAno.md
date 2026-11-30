@@ -307,13 +307,13 @@ Einen Wunsch hegend, o Agni, bring ich mit Brennholz, mit Schmalz eine Opferspen
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 3. With fuel, O Agni, with ghee, I, desiring, offer the oblation, in  
 order to energy (*táras*), to strength;—revering with worship  
 (*bráhman*), so far as I am able—this divine prayer (*dhī́*), in order to  
 hundred-fold winning.
 
-### Notes
+**Notes**
 The verse is RV. iii. 18. 3, without variant—save that RV. accents of  
 course *juhómi*, as does our edition by necessary emendation, while SPP.  
 follows all the mss. in giving *juhomi* (the *pada*-text puts a sign of  

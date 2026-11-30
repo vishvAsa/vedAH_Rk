@@ -332,12 +332,12 @@ Als Tor, der in seinem Verstand sich nicht auskennt, frage ich nach den darin hi
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 6. Simple, not discerning (*vi-jñā*) with the mind, I ask about the thus  
 set-down tracks of the gods; over the yearling (? *baṣkáya*) calf have  
 the poets stretched out seven lines (*tántu*) for weaving.
 
-### Notes
+**Notes**
 </details>
 
 <details><summary>Grassmann</summary>

@@ -217,7 +217,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Acquainted with hymns, we elevate you with praises; do you, who are benignant, approach.”
 </details>

@@ -229,7 +229,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “Indignant **Indra**, encountering him, has struck with his bolt the jaw of the trembling **Vṛtra**, setting the waters free to flow, and manifesting his own soverignty.”
 </details>

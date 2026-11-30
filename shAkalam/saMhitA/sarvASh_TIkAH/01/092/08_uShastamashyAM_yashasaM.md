@@ -247,7 +247,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May I obtain, Uṣas, that ample wealth with confers fame, posterity, troops of slaves, and is characterized by horses; which you, who abount in riches and are the giver of food, display, (when gratified) by hymns and holy sacrifices.”
 </details>

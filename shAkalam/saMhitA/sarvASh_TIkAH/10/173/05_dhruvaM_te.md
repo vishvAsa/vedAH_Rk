@@ -301,11 +301,11 @@ Fest doll König Varuna, fest Gott Brihaspati, fest Indra und Agni deine Herrsch
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 2. Fixed for thee let king Varuṇa, fixed let divine Brihaspati, fixed  
 for thee let both Indra and Agni maintain royalty fixed.
 
-### Notes
+**Notes**
 The RV. verse differs in no respect from this.
 </details>
 

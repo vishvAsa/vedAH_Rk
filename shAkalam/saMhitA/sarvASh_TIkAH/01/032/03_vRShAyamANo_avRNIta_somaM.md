@@ -352,12 +352,12 @@ Gierig wie ein Stier erwählte er sich den Soma; in den Trikadruka´s trank er v
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 7. Acting like a bull, he chose the soma; he drank of the pressed  
 \[draught\] in the *tríkadrukas;* the bounteous one (*maghávan*) took  
 his missile thunderbolt; he slew that first-born of dragons.
 
-### Notes
+**Notes**
 RV. (and TB.) combines in **a** *-ṇo ‘vṛṇīta*, and some of the mss.  
 (including our O.) do the same. The comm. understands the *trikadrukas*  
 as the three *abhiplava* days. ⌊For **d**, rather, 'smote him, the  

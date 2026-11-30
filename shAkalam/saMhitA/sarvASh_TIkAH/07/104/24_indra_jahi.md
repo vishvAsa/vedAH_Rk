@@ -287,7 +287,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवाले राजा ! (यातुधानम्) दुःखदायी (पुमांसम्) पुरुष को (उत) और (मायया) कपट से (शाशदानाम्) अति तीक्ष्णस्वभाववाली (स्त्रियम्) स्त्री को (जहि) नष्ट कर दे। (मूरदेवाः) मूढ़ [निर्बुद्धि] व्यवहारवाले (विग्रीवासः) ग्रीवारहित होकर (ऋदन्तु) नष्ट हो जावें, (ते) वे (उच्चरन्तम्) उदय होते हुए (सूर्यम्) सूर्य को (मा दृशन्) न देखें ॥२४॥
+पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवाले राजा ! (यातुधानम्) दुःखदायी (पुमांसम्) पुरुष को (उत) और (मायया) कपट से (शाशदानाम्) अति तीक्ष्णस्वभाववाली (स्त्रियम्) स्त्री को (जहि) नष्ट कर दे। (मूरदेवाः) मूढ़ [निर्बुद्धि] व्यवहारवाले (विग्रीवासः) ग्रीवारहित होकर (ऋदन्तु) नष्ट हो जावें, (ते) वे (उच्चरन्तम्) उदय होते हुए (सूर्यम्) सूर्य को (मा दृशन्) न देखें ॥२४॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -341,12 +341,12 @@ Indra, erschlag den männlichen Zauberer und seine Frau, die auf ihr Blendwerk p
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 24. O Indra, smite the man sorcerer, likewise the woman ⌊who is⌋  
 prevailing with magic (*māyā́*); let the neckless false-worshipers vanish  
 (? *ṛd*); let them not see the sun moving upward.
 
-### Notes
+**Notes**
 The obscure *ṛdantu* in **c** is glossed by the comm. with *naśyantu;*  
 Ppp. reads *rujanta* instead. *śā́śadānām* the comm. explains as =  
 *hiṅsatīm*.

@@ -214,7 +214,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “**Aśvins**, who have sent adorable light from heaven to man, bring us strength.”
 </details>

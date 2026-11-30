@@ -166,7 +166,7 @@ _________
 
 <details><summary>Wilson</summary>
 
-## English translation:
+**English translation:**
 
 “May the adorable **Indra**, the **Maruts**, **Pūṣan**, and **Bhaga**, so direct our paths, (that they may lead) to the attainment of good gifts.”
 </details>

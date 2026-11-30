@@ -309,11 +309,11 @@ Auf die Papageien, auf die Ropanaka´s legen wir meine Gelbsucht und auf die Har
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 4. In the parrots, in the *ropaṇā́kās*, we put thy yellowness; likewise  
 in the *hā́ridravas* we deposit thy yellowness.
 
-### Notes
+**Notes**
 Not one of our mss. gives at the beginning the true reading *śúkesu*, as  
 found in RV. i. 50. 12 ⌊and Ppp.⌋ (and TB. iii. 7. 6²²), but it is  
 presented by the comm., and by three of SPP's authorities. RV. and TB.  

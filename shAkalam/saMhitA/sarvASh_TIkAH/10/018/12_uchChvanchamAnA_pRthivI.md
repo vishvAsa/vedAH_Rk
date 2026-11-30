@@ -386,12 +386,12 @@ Sich aufwölbend soll die Erde recht feststehen, denn tausend Pfosten sollen ang
 
 <details><summary>Whitney</summary>
 
-### Translation
+**Translation**
 51. Let the earth kindly remain swelling up, for let a thousand props  
 support (*upa-śri*) it; let these houses, dripping with ghee, pleasant,  
 be forever a refuge for him there (*átra*).
 
-### Notes
+**Notes**
 ⌊As to *uchváñc-*, see note to vs. 50.⌋ The verse is RV. x. 18. 12,  
 which in **c** reads *bhavantu* for *syonā́s*. TA. (in vi. 7. 1) has in  
 **a** *úchmáñc-* ⌊so Calc. ed.: Poona has *ucchmáñc-*⌋ and *hí*  
