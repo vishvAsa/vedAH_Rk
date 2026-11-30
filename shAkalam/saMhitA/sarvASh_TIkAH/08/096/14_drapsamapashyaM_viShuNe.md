@@ -89,10 +89,21 @@ yúdhyata ← √yudh- (root)
 नभो॒ न कृ॒ष्णम॑वतस्थि॒वांस॒मिष्या॑मि वो वृषणो॒ युध्य॑ता॒जौ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+द्र॒प्सम॑पश्यं॒ विषु॑णे॒ चर॑न्तमुपह्व॒रे न॒द्यो᳡ अंशु॒मत्याः॑।  
+नभो॒ न कृ॒ष्णम॑वतस्थि॒वांस॒मिष्या॑मि वो वृषणो॒ युध्य॑ता॒जौ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 द्र॒प्सम् । अ॒प॒श्य॒म् । विषु॑णे । चर॑न्तम् । उ॒प॒ऽह्व॒रे । न॒द्यः॑ । अं॒शु॒ऽमत्याः॑ ।  
 नभः॑ । न । कृ॒ष्णम् । अ॒व॒त॒स्थि॒ऽवांस॑म् । इष्या॑मि । वः॒ । वृ॒ष॒णः॒ । युध्य॑त । आ॒जौ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+द्र॒प्सम्। अ॒प॒श्य॒म्। विषु॑णे। चर॑न्तम्। उ॒प॒ऽह्व॒रे। न॒द्यः॑। अं॒शु॒ऽमत्याः॑। नभः॑। न। कृ॒ष्णम्। अ॒व॒त॒स्थि॒ऽवांस॑म्। इष्या॑मि। वः॒। वृ॒ष॒णः॒। युध्य॑त। आ॒जौ। १३७.८।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -222,6 +233,34 @@ _________
 केचिद् **इष्यामि वो मरुत** इति पठन्ति । तत्र हे मरुतः वो युष्मान् इच्छामीत्य् अर्थो भवति ॥ १४ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः 
+- तिरश्चीराङ्गिरसो द्युतानो वा
+- त्रिष्टुप्
+- सूक्त १३७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (द्रप्सम्) घमण्डी को (अंशुमत्याः) विभागवाली [सीमावाली] (नद्यः) नदी के (उपह्वरे) समीप में (विषुणे) विरुद्ध आचरण [अन्याय] के बीच में (चरन्तम्) विचरते हुए, (नभः) आकाश से (अवतस्थिवांसम्) उतरे हुए (कृष्णम् न) कौवे के समान (अपश्यम्) मैंने देखा है, (वृषणः) हे ऐश्वर्यवाले वीरो ! (वः) तुमको (इष्यामि) प्रेरणा करता हूँ, (आजौ) संग्राम में (युध्यत) युद्ध करो ॥८॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा लुटेरे शत्रु को सीमा पर आते देखकर अपने वीरों को भेजकर उसे रोक दे ॥८॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ८−(द्रप्सम्) म० ७। गर्ववन्तम् (अपश्यम्) अदर्शम् (विषुणे) क्षुधिपिशिमिथिभ्यः कित्। उ० ३।। विष विप्रयोगे-उनन् कित्। विषुणस्य विषमस्य-निरु० ४।१९। विरुद्धाचरणे। अन्याये (चरन्तम्) विचरन्तम् (उपह्वरे) अथ० २०।२२।९। समीपे (नद्यः) नद्याः (अंशुमत्याः) म० ७। विभागवत्याः। सीमायुक्तायाः (नभः) विभक्तेर्लुक्। नभसः। आकाशात् (न) यथा (कृष्णम्) म० ७। काकम् (अवतस्थिवांसम्) अवस्थितम् (इष्यामि) इष गतौ। प्रेरयामि (वः) युष्मान् (वृषणाः) अथ० ११।१।२। हे ऐश्वर्यवन्तः। वीराः (युध्यत) संप्रहरत (आजौ) अ० २०।१६।२। संग्रामे ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -246,15 +285,20 @@ I dispatch you, bulls. Fight in the contest.”
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/096/14-15.md">
 <details><summary><h2>14-15 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Both Lüders (Var. 20, 506) and Schlerath (Kö. 139) consider this sequence to be a satyakriya. I can see the point, but if it is a truth-formulation, it is a muted one. The concept is clearest in 15a “Let this truth be protective of me,” esp. since this is the last verse of the hymn. The truth-formulation itself could be either the preceding verse (so Lüders) or the whole hymn (Schlerath allows both possibilities). In the absence of the standard instrumental ṛtéṇa (later satyena) that signals a satyakriya I am reluctant to label it as such, though certainly it is akin.
 
 Schlerath also point out that the last word of the hymn is rājan.
+</details>
 
 </details>
 </div>
 
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/096/13-15.md">
 <details><summary><h2>13-15 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
 
 As indicated in the introduction, the identity of the ‘droplet’ (drapsá-) and the purport of this tṛca are quite unclear. Geldner takes both drapsá- and kṛṣṇá- (‘black’) as PNs and the tṛca as their “saga.” Since such a saga is otherwise unknown and both words have lexical meaning, such an approach does not seem to gain us much. 
 
@@ -263,6 +307,7 @@ Oldenberg’s discussion is, as usual, very sharp, but his own interpretation, t
 Schmidt (1968: 112-13) rejects Oldenberg’s interpretation and suggests that it describes in mystical fashion the freeing of the soma-drop in the form of the sun, but declines to tr. the tṛca because of the many uncertainties. 
 
 I am inclined to see it as a treatment of the ritual step of rinsing the soma in water, as I said in the published introduction, though much remains murky.
+</details>
 </details>
 </div>
 

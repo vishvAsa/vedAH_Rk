@@ -78,6 +78,12 @@ uśatī́ḥ ← √vaś- (root)
 उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
+उ॑श॒तीरि॑व मा॒तरः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यः । वः॒ । शि॒वऽत॑मः । रसः॑ । तस्य॑ । भा॒ज॒य॒त॒ । इ॒ह । नः॒ ।  
@@ -99,6 +105,11 @@ uśatī́ḥ ← √vaś- (root)
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 यः । वः॒ । शि॒वत॑म॒ इति॑ शि॒व-त॒मः॒ । रसः॑ । तस्य॑ । भा॒ज॒य॒त॒ । इ॒ह । नः॒ ॥ उ॒श॒तीः । इ॒व॒ । मा॒तरः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। वः॒। शि॒वऽत॑मः। रसः॑। तस्य॑। भा॒ज॒य॒त॒। इ॒ह। नः॒। उ॒श॒तीःऽइ॑व। मा॒तरः॑।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -314,6 +325,34 @@ ________________
 य इति ॥ वः युष्माकं सम्बन्धी यश्शिवतमो रसः तस्य तृतीयार्थे षष्ठी, तेन रसेन नः अस्मान् भाजयत सः यथा अस्मान्भजते तथा कुरुत इह लोके उशतीः कामयमाना इव मातरो यथा मातरोवत्सला भूत्वा स्तन्यं प्रापयन्ति तद्वत् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अपांनपात् सोम आपश्च देवताः
+- सिन्धुद्वीपम्
+- गायत्री
+- जल चिकित्सा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बल की प्राप्ति के लिये उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे मनुष्यो !] (यः) जो (वः) तुम्हारा (शिवतमः) अत्यन्त सुखकारी (रसः) रस है, (इह) यहाँ [संसार में] (नः) हमको (तस्य) उसका (भाजयत) भागी करो, (इव) जैसे (उशतीः) प्रीति करती हुई (मातरः) माताएँ ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे माताएँ प्रीति के साथ सन्तानों को सुख देती हैं और जैसे जल संसार में उपकारी पदार्थ है, वैसे ही सब मनुष्य परस्पर उपकारी बन कर लाभ उठावें और आनन्द भोगें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−शिव-तमः। अतिशायने तमबिष्ठनौ। पा० ५।३।५५। इति तमप्। अतिशयेन कल्याणकरः। रसः। रस आस्वादे−अच्। सारः। भाजयतम्। हेतुमति च। पा० ३।१।२६। इति भज सेवायां−णिच्-लोट्। भागिनः कुरुत। सेवयत। उशतीः। वश कान्तौ=अभिलाषे-शतृ। उगितश्च। पा० ४।१।६। इति ङीप्। वा छन्दसि। पा० ६।१।१०६। इति जसि पूर्वसवर्णदीर्घः। उशत्यः, कामयमानाः, प्रीतियुक्ताः। मातरः। १।२।१। जनन्यः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -361,6 +400,20 @@ like loving mothers!
 <details><summary>Geldner</summary>
 
 Was euer angenehmstes Naß ist, des machet uns hier teilhaftig wie die liebevollen Mütter ihrer Milch!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. What is your most propitious savor (*rása*), of that make us share  
+here, like zealous mothers.
+
+### Notes
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Here grant to us a share of dew, that most auspicious dew of yours, Like mothers in their longing love.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -92,10 +92,27 @@ kimīdíne ← kimīdín- (nominal stem)
 ब्र॒ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मी॒दिने॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रा॑सोमा॒ सम॒घशं॑सम॒भ्य१॒॑घं तपु॑र्ययस्तु च॒रुर॑ग्नि॒माँ इ॑व।  
+ब्र॑ह्म॒द्विषे॑ क्र॒व्यादे॑ घो॒रच॑क्षसे॒ द्वेषो॑ धत्तमनवा॒यं कि॑मीदिने ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+इ᳓न्द्रासोमा स᳓मघ᳓शँसमभ्य᳙घं᳓ त᳓पुर्ययस्तु चरु᳓रग्निमाँ᳓ इव।  
+ब्रह्मद्वि᳓षे क्रव्या᳓दे घोर᳓चक्षसे द्वे᳓षो धत्तमनवायं᳓ किमीदि᳓ने
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑सोमा । सम् । अ॒घऽशं॑सम् । अ॒भि । अ॒घम् । तपुः॑ । य॒य॒स्तु॒ । च॒रुः । अ॒ग्नि॒वान्ऽइ॑व ।  
 ब्र॒ह्म॒ऽद्विषे॑ । क्र॒व्य॒ऽअदे॑ । घो॒रऽच॑क्षसे । द्वेषः॑ । ध॒त्त॒म् । अ॒न॒वा॒यम् । कि॒मी॒दिने॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रा॑सोमा। सम्। अ॒घऽशं॑सम्। अ॒भि। अ॒घम्। तपुः॑। य॒य॒स्तु॒। च॒रुः। अ॒ग्नि॒मान्ऽइ॑व। ब्र॒ह्म॒द्विषे॑। क्र॒व्यऽअदे॑। घो॒रऽच॑क्षसे। द्वेषः॑। ध॒त्त॒म्। अ॒न॒वा॒यम्। कि॒मी॒द‍िने॑। ४.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -230,6 +247,39 @@ _________
 हे इन्द्रासोमौ **अघशंसम्** अघस्यानर्थस्य शंसितारम् **अघम्** आगत्य हन्तारं राक्षसं **सं** सहैव । **अभि** इति श्रुतेर्योग्यक्रियाध्याहारः । अभिभवतम् । स च **तपुः** युवयोस्तेजसा तप्यमानो राक्षसः **अग्निवानिव** अग्नियुक्तोऽग्नौ प्रक्षिप्तः **चरुः** इव **ययस्तु** । ‘ यसु प्रयत्ने'। केवलोऽप्ययमाङ्पूर्वार्थो द्रष्टव्यः । आयस्यतु आयासं प्राप्नोतु । उपक्षीयतामित्यर्थः । अपि च **ब्रह्मद्विषे** ब्राह्मणेभ्योऽस्मभ्यं द्वेष्ट्रे **क्रव्यादे** क्रव्यं मांस भक्षयित्रे **घोरचक्षसे** घोरदर्शनाय परुषभाषिणे वा **किमीदिने** किमिदानीमिति चरते पिशुनाय **द्वेषः** द्वेष्यभावम् **अनवायम्** अव्यवायमनवयवं नैरन्तर्येण यथा भवति तथा **धत्तं** दत्तम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रासोमौ, अर्यमा
+- चातनः
+- जगती
+- शत्रुदमन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और मन्त्री के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्रासोमा) हे सूर्य और चन्द्र [समान राजा और मन्त्री !] (अघशंसम् अभि) बुरा चीतनेवाले को (तपुः) तपन करनेवाला (अघम्) दुःख (सम् ययस्तु) क्लेश देता रहे, (इव) जैसे (अग्निमान्) अग्निवाला (चरुः) चरु [पात्र] क्लेश देता है। (ब्रह्मद्विषे) वेद के द्वेषी, (क्रव्यादे) मांस खानेवाले, (किमीदिने) लुतरे के लिये (अनवायम्) निरन्तर (द्वेषः) द्वेष (धत्तम्) तुम दोनों धारण करो ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा और मन्त्री घोर पापियों को निरन्तर दण्ड देकर प्रजापालन करें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इन्द्रासोमा) म० १। (सम्) सम्यक् (अवशंसम्) अ० ४।२१।७। अनिष्टं चिन्तकम् (अभि) प्रति (अघम्) दुःखम् (तपुः) अर्तिपॄवपि०। उ० २।११७। तप दाहे-उसि। तापकम् (ययस्तु) यसु प्रयत्ने। आयासयुक्तं क्लेशप्रदं भवतु (चरुः) पात्रम् (अग्निमान्) अग्नियुक्तः (इव) यथा (ब्रह्मद्विषे) वेदद्वेष्ट्रे, (क्रव्यादे) मांसभक्षकाय (घोरचक्षसे) चक्षिङ् व्यक्तायां वाचि दर्शने च-असुन्। क्रूररूपाय। परुषवचनाय (द्वेषः) अप्रीतिम् (धत्तम्) धारयतम् (अनवायम्) अन+अव परिभवे+इण् गतौ-अच्। अव्यवहितम्। निरन्तरम् (किमीदिने) अ० १।७।१। पिशुनाय ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[365_6]** Accent corr. Brl ययस्तु᳓; cf. RV 7, 104, 2. (Accent emended; Brl reads ययस्तु᳓; cf. RV 7, 104, 2.)
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -280,6 +330,29 @@ Indra and Soma, let sin round the wicked boil like as a caldron set amid the fla
 <details><summary>Geldner</summary>
 
 Indra und Soma! Rings um den Bösredenden soll die böse Glut sieden wie ein vom Feuer erhitzter Kochtopf. Setzet dem Feind des heiligen Wortes, dem Aasfresser mit dem bösen Auge, dem Kimidin unerbittliche Feindschaft!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. O Indra-and-Soma, against ⌊*abhí*⌋ the evil-plotter, the evil, let  
+heat boil all up ⌊*sam-yas*⌋ like a fiery pot; assign unavoidable hate  
+unto the brahman-hating, flesh-eating *kimīdín* of terrible aspect.
+
+### Notes
+The construction and meaning of the first half-verse are doubtful; the  
+comm. glosses *yayastu* with simple *gacchatu*. RV. has *agnivā́ṅ*  
+instead of *-mā́ṅ* in **b**. In our edition, the accent-sign which should  
+stand under *gni* in this word has slipped to the right, under *māṅ*.  
+⌊Here W. seems to take *sam* as intensive and to render its force by  
+"all up." Neither in BR. nor in the *Index* is it joined with *yas:* but  
+cf. *saṁ-yāsa*.⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Indra and Soma, against the evildoer let the glowing heat boil together, like a cauldron possessed of fire!  
+Upon the hater of sacred lore, the devourer of raw flesh, the dreadful-eyed Kimīdin, inflict ceaseless hatred!
 </details>
 
 <details><summary>Grassmann</summary>

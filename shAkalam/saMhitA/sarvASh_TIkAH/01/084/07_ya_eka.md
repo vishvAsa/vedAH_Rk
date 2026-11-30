@@ -73,10 +73,21 @@ aṅgá ← aṅgá (invariable)
 ईशा॑नो॒ अप्र॑तिष्कुत॒ इन्द्रो॑ अ॒ङ्ग ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+य एक॒ इद्वि॒दय॑ते॒ वसु॒ मर्ता॑य दा॒शुषे॑।  
+ईशा॑नो॒ अप्र॑तिष्कुत॒ इन्द्रो॑ अ॒ङ्ग ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यः । एकः॑ । इत् । वि॒ऽदय॑ते । वसु॑ । मर्ता॑य । दा॒शुषे॑ ।  
 ईशा॑नः । अप्र॑तिऽस्कुतः । इन्द्रः॑ । अ॒ङ्ग ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। एकः॑। इत्। वि॒ऽदय॑ते। वसु॑। मर्ता॑य। दा॒शुषे॑। ईशा॑नः। अप्र॑तिऽस्कुतः। इन्द्रः॑। अ॒ङ्ग। ६३.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -160,6 +171,34 @@ _________
 **यः** इन्द्रः **एकः** **इत्** एक एव **दाशुषे** हविर्दत्तवते **मर्ताय** मनुष्याय यजमानाय **वसु** धनं **विदयते** विशेषेण ददाति । **अङ्ग** इति क्षिप्रनाम । **अप्रतिष्कुतः** परैरप्रतिशब्दितः प्रतिकूलशब्दरहित इत्यर्थः । एवंभूतः सः **इन्द्रः** क्षिप्रम् **ईशानः** सर्वस्य जगतः स्वामी भवति । विदयते । ‘दय दानगतिरक्षणहिंसादानेषु' । शपः पित्त्वात् अनुदात्तत्वम्। तिङश्च लसार्वधातुकस्वरेण धातुस्वरः एव शिष्यते । यद्वृत्तयोगादनिघातः । अप्रतिष्कुतः । ‘कु शब्दे'। प्रतिकूलं कूयते शब्द्यते इति प्रतिष्कुतः । पारस्करादेराकृतिगणत्वात् सुट् । सुषामादित्वात् षत्वम् । नञ्समासे अव्ययपूर्वपदप्रकृतिस्वरत्वम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- गोतमः
+- उष्णिक्
+- सूक्त-६३
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+१-६ राजा और प्रजा के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जो (एकः) अकेला (इत्) ही (दाशुषे) दाता (मर्ताय) मनुष्य के लिये (वसु) धन (विदयते) बहुत प्रकार देता है, (अङ्ग) हे मित्र ! वह (ईशानः) समर्थ, (अप्रतिष्कुतः) बे-रोक गतिवाला (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला सभापति] होता है ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य सबमें बड़ा उत्साही निर्भय शूर पुरुष हो, वही सभापति राजा होवे ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र ४-६ ऋग्वेद में है-१।८४।७-९ सामवेद-उ० ।२। तृच २२, मन्त्र ७ साम०-पू० ४।१०।९ ॥  ४−(यः) पुरुषः (एकः) अद्वितीयः (इत्) एव (विदयते) विविधं ददाति (धनम् (मर्ताय) मनुष्याय (दाशुषे) दात्रे (ईशानः) समर्थः (अप्रतिष्कुतः) अ० २०।४१।१। अप्रतिगतः (इन्द्रः) परमैश्वर्यवान् सभापतिः (अङ्ग) हे मित्र ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -182,7 +221,10 @@ the unrepulsable master – (that’s) Indra indeed!
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/084/07-09.md">
 <details><summary><h2>07-09 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Bloomfield (Rig-Veda Repetitions, ad I.7.8) suggests that each of these three verses reads like a brahmodya, with the last two words (the four-syllable tag índro aṅgá, which he considers to be prose “quite out of the metre”) serving as the answer. This analysis words best for vs. 7, but his separation of the two-word tag from the rest of the verse is clearly correct for all three verses -- though I do not think we need to consider índro aṅgá “simple prose.”
+</details>
 </details>
 </div>
 

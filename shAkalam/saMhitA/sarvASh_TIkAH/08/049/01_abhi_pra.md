@@ -86,10 +86,21 @@ sahásreṇa ← sahásra- (nominal stem)
 यो ज॑रि॒तृभ्यो॑ म॒घवा॑ पुरू॒वसुः॑ स॒हस्रे॑णेव॒ शिक्ष॑ति ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+अ॒भि प्र वः॑ सु॒राध॑स॒मिन्द्र॑मर्च॒ यथा॑ वि॒दे।  
+यो ज॑रि॒तृभ्यो॑ म॒घवा॑ पुरू॒वसुः॑ स॒हस्रे॑णेव शिक्षति ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अ॒भि । प्र । वः॒ । सु॒ऽराध॑सम् । इन्द्र॑म् । अ॒र्च॒ । यथा॑ । वि॒दे ।  
 यः । ज॒रि॒तृऽभ्यः॑ । म॒घऽवा॑ । पु॒रु॒ऽवसुः॑ । स॒हस्रे॑णऽइव । शिक्ष॑ति ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अ॒भि। प्र। वः॒। सु॒ऽराध॑सम्। इन्द्र॑म्। अ॒र्च॒। यथा॑। वि॒दे। यः। ज॒रि॒तृभ्यः॑। म॒घऽवा॑। पु॒रु॒ऽवसुः॑। स॒हस्रे॑णऽइव। शिक्ष॑ति। ५१.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -203,6 +214,34 @@ _________
 Sayana bhashya empty
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- प्रस्कण्वः
+- प्रगाथः
+- सूक्त-५१
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे विद्वान् !] (सुराधसम्) सुन्दर धनों के देनेवाले (इन्द्रम्) इन्द्र [बड़े ऐश्वर्यवाले परमेश्वर] को (अभि) सब ओर से (प्र) अच्छे प्रकार (वः) स्वीकार कर और (यथा) जैसा (विदे) वह है [वैसा उसे] (अर्च) पूज। (यः) जो (मघवा) पूजनीय, (पुरूवसुः) बड़ा धनी [परमेश्वर] (जरितृभ्यः) स्तुति करनेवालों को (सहस्रेण इव) सहस्र प्रकार से (शिक्षति) देता है ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस परमात्मा ने हमें अनेक सुख दिये हैं, उसके गुणों को मनुष्य यथावत् जानकर उसकी सदा उपासना करें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र १, २ ऋग्वेद में है-८।४९।१, २ [सायणभाष्य, परिशिष्ट, बालखिल्य १।१, २]। सामवेद-उ० २।१।१३ तथा मन्त्र १ पू० ३।।३ ॥  १−(अभि) सर्वतः (प्र) प्रकर्षेण (वः) वृञ् वरणे स्वीकरणे-लोडर्थे लुङ्। मन्त्रे घस०। पा० २।४।८०। च्लेर्लुक्। बहुलं छन्दस्यमाङ्योगेऽपि। पा० ६।४।७। अडभावः। वृणु। स्वीकुरु (सुराधसम्) सु शोभनानि राधांसि धनानि यस्मात् तम्। बहुधनदातारम् (इन्द्रम्) परमैश्वर्यवन्तं परमात्मानम् (अर्च) पूजय (यथा) येन प्रकारेण (विदे) अ० २०।२२।४। विद्यते सः (यः) परमेश्वरः (जरितृभ्यः) स्तोतृभ्यः (मघवा) पूजनीयः (पुरूवसुः) प्रभूतधनः (सहस्रेण) बहुप्रकारेण (इव) पादपूरणः (शिक्षति) ददाति-निघ० ३।२० ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -219,6 +258,11 @@ Chant forth to Indra, the very generous, in the way that is known— who as a bo
 <details><summary>Geldner</summary>
 
 Stimmt euer Lied auf den freigebigen Indra an, wie er bekannt ist, der wie ein schätzereicher Freigebiger mit tausend Kühen den Sängern gern zu Diensten steht.
+</details>
+
+<details><summary>Griffith</summary>
+
+For you will I sing Indra's praise who gives good gifts as well we know; Praise of the Bounteous Lord who, rich in treasure, aids his singers with wealth thousandfold.
 </details>
 
 <details><summary>Grassmann</summary>

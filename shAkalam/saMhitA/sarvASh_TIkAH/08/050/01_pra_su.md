@@ -86,10 +86,21 @@ sahásreṇa ← sahásra- (nominal stem)
 यः सु॑न्व॒ते स्तु॑व॒ते काम्यं॒ वसु॑ स॒हस्रे॑णेव॒ मंह॑ते ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्र सु श्रु॒तं सु॒राध॑स॒मर्चा॑ श॒क्रम॒भिष्ट॑ये।  
+यः सु॑न्व॒ते स्तु॑व॒ते काम्यं॒ वसु॑ स॒हस्रे॑णेव॒ मंह॑ते ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्र । सु । श्रु॒तम् । सु॒ऽराध॑सम् । अर्च॑ । श॒क्रम् । अ॒भिष्ट॑ये ।  
 यः । सु॒न्व॒ते । स्तु॒व॒ते । काम्य॑म् । वसु॑ । स॒हस्रे॑णऽइव । मंह॑ते ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्र। सु। श्रु॒तम। सु॒ऽराध॑सम्। अर्च॑। श॒क्रम्। अ॒भिष्ठ॑ये। यः। सु॒न्व॒ते। स्तु॒व॒ते। काम्य॑म्। वसु॑। स॒हस्रे॑णऽइव। मंहते। ५१.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -201,6 +212,34 @@ _________
 Sayana bhashya empty
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- पुष्टिगुः
+- प्रगाथः
+- सूक्त-५१
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सु श्रुतम्) बड़े विख्यात, (सुराधसम्) सुन्दर धनों के देनेवाले, (शक्रम्) शक्तिमान् [परमेश्वर] को (अभिष्टये) अभीष्ट सिद्ध के लिये (प्र अर्च) अच्छे प्रकार पूज। (यः) जो [परमात्मा] (सुन्वते) तत्त्व निचोड़नेवाले, (स्तुवते) स्तुति करनेवाले को (काम्यम्) मनभावना (वसु) धन (सहस्रेण इव) सहस्र प्रकार से (मंहते) देता है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  परमात्मा अपने अनन्त भण्डार से अपने सेवकों की कामनाएँ पूरी करता है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र ३, ४ ऋग्वेद में है-८।०।१, २ [सायणभाष्य परिशिष्ट, बालखिल्य]। १, २ ॥  ३−(प्र) प्रकर्षेण (सु) सुष्ठु (श्रुतम्) विख्यातम् (सुराधसम्) म० १। बहुधनदातारम् (अर्च) (शक्रम्) शक्तिमन्तम् (अभिष्टये) अभीष्टसिद्धये (यः) परमेश्वरः (सुन्वते) तत्त्वं संस्कुर्वते (स्तुवते) स्तुतिं कुर्वते (काम्यम्) कमनीयम्। मनोहरम् (वसु) धनम् (सहस्रेण इव) म० १। (मंहते) ददाति-निघ० ३।२० ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -224,6 +263,11 @@ Others are identical words but placed differently: ab: (abhí) prá ... arca. Th
 <details><summary>Geldner</summary>
 
 Stimm fein das Lied auf den berühmten freigebigen Mächtigen an, um zur Geltung zu kommen, der dem Somapressenden, dem Lobsänger erwünschtes Gut wie durch eine Tausendschenkung spendet.
+</details>
+
+<details><summary>Griffith</summary>
+
+Sakra I praise, for victory, far-famed, exceeding bountiful. Who gives, as 'twere in thousands, precious wealth to him who sheds the juice and worships him.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -83,10 +83,21 @@ nábhaḥ ← nábhas- (nominal stem)
 आ वां॒ स्तोमा॑ इ॒मे मम॒ नभो॒ न चु॑च्यवीरत ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+आ नू॒नं र॒घुव॑र्तनिं॒ रथं॑ तिष्ठाथो अश्विना।  
+आ वां॒ स्तोमा॑ इ॒मे मम॒ नभो॒ न चु॑च्यवीरत ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 आ । नू॒नम् । र॒घुऽव॑र्तनिम् । रथ॑म् । ति॒ष्ठा॒थः॒ । अ॒श्वि॒ना॒ ।  
 आ । वा॒म् । स्तोमाः॑ । इ॒मे । मम॑ । नभः॑ । न । चु॒च्य॒वी॒र॒त॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+आ। नू॒नम्। र॒घुऽव॑र्तनिम्। रथ॑म्। ति॒ष्ठा॒थः॒। अ॒श्वि॒ना। आ। वा॒म्। स्तोमाः॑। इ॒मे। मम॑। नभः॑। न। चु॒च्य॒वी॒र॒त॒। १४०.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -195,6 +206,34 @@ _________
 हे अश्विनौ **रघुवर्तनिं** लघुवर्तनं शीघ्रगमनं **रथं** **नूनम्** अवश्यमिदानीमेव **आ** **तिष्ठाथः** आतिष्ठतम् अधिरोहतम् । वालमूललघ्वलम्' इति लघोर्लकारस्य रेफः । **मम** मदीयाः **इमे** **स्तोमाः** स्तोत्राणि **नभो** **न** सूर्यमिव तेजस्विनौ **वां** युवाम् **आ** **चुच्यवीरत** आच्यवन्ते अभिगच्छन्ति । यद्वा । च्यवतिरत्र अन्तर्भावितण्यर्थः । आच्यावयन्ति युवामभिप्रापयन्ति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अश्विनौ
+- शशकर्णः
+- अनुष्टुप्
+- सूक्त १४०
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+दिन और रात्रि के उत्तम प्रयोग का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अश्विना) हे दोनों अश्वी ! [व्यापक दिन-राति] (रघुवर्तनिम्) हलके घूमनेवाले [अति शीघ्रगामी] (रथम्) रथ पर (नूनम्) अवश्य (आ तिष्ठाथः) तुम चढ़ते हो, (मम) मेरे (इमे) यह (स्तोमाः) स्तुति के वचन (वाम्) तुम दोनों को (नभः न) मेघ के समान [शीघ्र] (आ) सब ओर से (चुच्यवीरत) [हमें] प्राप्त कराते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे पवन से बादल आकाश में दौड़ता है, उससे भी अधिक शीघ्रगामी काल को वश में लाकर बुद्धिमान् आनन्द पाते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(आ तिष्ठाथः) अधितिष्ठथः (नूनम्) अवश्यम् (रघुवर्तनिम्) वृतेश्च। उ० २।१०६। लघु+वृतु वर्तने-अनि, लस्य रः। लघुवर्तनोपेतम्। अतिशीघ्रगामिनम् (रथम्) यानम् (अश्विना) म० २। हे व्यापकौ। अहोरात्रौ (आ) समन्तात् (वाम्) युवाम् (स्तोमाः) स्तुतिवचनानि (इमे) (मम) (नभः) मेघः (न) यथा (चुच्यवीरत) अन्तर्गतण्यर्थः। च्यवयन्ति। गमयन्ति ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -212,11 +251,14 @@ Here and now you two will mount the swift-tracked chariot, o Aśvins. Here shoul
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/009/08-09.md">
 <details><summary><h2>08-09 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 With Kümmel (181-82), I assign the curious paired reduplicated med. opt.
 
 forms (ā́…) cucyavīrata (8) and ācucyuvīmáhi (9) to the caus. reduplicated aorist, which is otherwise only active. I have no explanation for the difference in the grade of the root syllable (-cyav- vs. -cyuv-); no morphological or metrical factors can explain the variation between these two almost adjacent forms. Possibly the 3rd pl.
 
 has full grade in some kind of imitation of the full grade of act. 3rd pl. imperfects to redupl. presents (type ájuhavur vs. ájuhuma), but that is found only in the active voice and not in the optative, so it would be a bizarre and tenuous imitation indeed.
+</details>
 
 </details>
 </div>

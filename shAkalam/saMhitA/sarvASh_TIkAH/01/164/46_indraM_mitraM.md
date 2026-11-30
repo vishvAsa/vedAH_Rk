@@ -101,10 +101,21 @@ yamám ← yamá- (nominal stem)
 एकं॒ सद्विप्रा॑ बहु॒धा व॑दन्त्य॒ग्निं य॒मं मा॑त॒रिश्वा॑नमाहुः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रं॑ मि॒त्रं वरु॑णम॒ग्निमा॑हु॒रथो॑ दि॒व्यः स सु॑प॒र्णो ग॒रुत्मा॑न्।  
+ए॒कं सद्विप्रा॑ बहु॒धा व॑दन्त्य॒ग्निं य॒मं मा॑तरिश्वानमाहुः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑म् । मि॒त्रम् । वरु॑णम् । अ॒ग्निम् । आ॒हुः॒ । अथो॒ इति॑ । दि॒व्यः । सः । सु॒ऽप॒र्णः । ग॒रुत्मा॑न् ।  
 एक॑म् । सत् । विप्राः॑ । ब॒हु॒धा । व॒द॒न्ति॒ । अ॒ग्निम् । य॒मम् । मा॒त॒रिश्वा॑नम् । आ॒हुः॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑म्। मि॒त्रम्। वरु॑णम्। अ॒ग्निम्। आ॒हुः॒। अथो॒ इति॑। दि॒व्यः। सः। सु॒ऽप॒र्णः। ग॒रुत्मा॑न्। एक॑म्। सत्। विप्राः॑। ब॒हु॒ऽधा। व॒द॒न्ति॒। अ॒ग्निम्। य॒मम्। मा॒त॒रिश्वा॑नम्। आ॒हुः॒। १५.२८।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -291,6 +302,34 @@ It is misinterpreted as saying that one brahman appears in multiple superficial 
 Yes - One reality is spoken of in multiple ways (because it consists of multiple things). The idea that these distinctions are merely distinctions of "form", and not anything deeper does not hold up. There is no such claim in the original.
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- गौः, विराट्, अध्यात्मम्
+- ब्रह्मा
+- त्रिष्टुप्
+- आत्मा सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+जीवात्मा और परमात्मा के लक्षणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्निम्) अग्नि [सर्वव्यापक परमेश्वर] को (इन्द्रम्) इन्द्र [बड़े ऐश्वर्यवाला] (मित्रम्) मित्र, (वरुणम्) वरुण [श्रेष्ठ] (आहुः) वे [तत्त्वज्ञानी] कहते हैं, (अथो) और (सः) वह (दिव्यः) प्रकाशमय (सुपर्णः) सुन्दर पालन सामर्थ्यवाला (गरुत्मान्) स्तुतिवाला [गुरु आत्मा महान् आत्मा] है (विप्राः) बुद्धिमान् लोग (एकम्) एक (सत्) सत्तावाले [ब्रह्म] को (बहुधा) बहुत प्रकारों से (वदन्ति) कहते हैं, (अग्निम्) उसी अग्नि [सर्वव्यापक परमात्मा] को (यमम्) नियन्ता और (मातरिश्वानम्) आकाश में श्वास लेता हुआ [अर्थात् आकाश में व्यापक] (आहुः) वे बताते हैं ॥२८॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वान् लोग परमात्मा के अनेक नामों से उसके गुण कर्म स्वभाव को जानकर और उसकी उपासना करके संसार में उन्नति करें ॥२८॥ यह मन्त्र ऋग्वेद में है−१।१६४।४६। और निरुक्त ७।१८ ॥  इति पञ्चमोऽनुवाकः ॥ इत्येकविंशः प्रपाठकः ॥  इति नवमं काण्डम् ॥  इति श्रीमद्राजाधिराजप्रथितमहागुणमहिमश्रीसयाजीरावगायकवाड़ाधिष्ठितबड़ोदेपुरीगतश्रावणमासपरीक्षायाम् ऋक्सामाथर्ववेदभाष्येषु लब्धदक्षिणेन श्रीपण्डितक्षेमकरणदासत्रिवेदिना कृते अथर्ववेदभाष्ये नवमं काण्डं समाप्तम् ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २८−(इन्द्रम्) परमैश्वर्यवन्तं परमात्मानम् (मित्रम्) स्नेहशालिनम् (वरुणम्) श्रेष्ठम् (अग्निम्) सर्वव्यापकम् (आहुः) कथयन्ति तत्त्वज्ञाः (अथो) अपि च (दिव्यः) दिवि प्रकाशे भवः (सः) (सुपर्णः) अ० १।२४।१। शोभनपालनः (गरुत्मान्) मृग्रोरुतिः। उ० १।९४। गॄ शब्दे स्तुतौ च−उति, मतुप्। गृणातिरर्चतिकर्मा-निघ० ३।१४। गृत्स इति मेधाविनाम गृणातेः स्तुतिकर्मणः-निरु० ९।५। गरुत्मान् गरणवान् गुर्वात्मा महात्मेति वा-निरु० ७।१८। स्तुतिमान्। महात्मा (एकम्) अद्वितीयम् (सत्) सत्ताविशिष्टम्। विद्यमानं ब्रह्म (विप्राः) मेधाविनः (बहुधा) अनेकप्रकारेण (वदन्ति) (अग्निम्) सर्वव्यापकं परमात्मानम् (यमम्) नियन्तारम् (मातरिश्वानम्) अ० ५।१०।८। मातरि अन्तरिक्षे श्वसन्तं चेष्टमानम् (आहुः) कथयन्ति ॥
+</details>
+
 <details><summary>Griffith</summary>
 
 They call him Indra, Mitra, Varuna, Agni, and he is heavenly nobly-winged Garutman.  
@@ -300,6 +339,30 @@ They call him Indra, Mitra, Varuna, Agni, and he is heavenly nobly-winged Garutm
 <details><summary>Geldner</summary>
 
 Sie nennen es Indra, Mitra, Varuna, Agni und es ist der himmlische Vogel Garutmat. Was nur das Eine ist, benennen die Redekundigen vielfach. Sie nennen es Agni, Yama, Matarisvan.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+28. They call \[him\] Indra, Mitra, Varuṇa, Agni; likewise he \[is\]  
+the heavenly winged eagle; what is one the sages (*vípra*) name (*vad*)  
+variously; they call \[him\] Agni, Yāma, Mātariśvan.
+
+### Notes
+Our *pada*-text differs from that of RV. ⌊vs. 46⌋ by dividing  
+*bahu॰dhā́*.  
+  
+⌊The fifth *anuvāka*, with 2 hymns and 50 verses, ends here.⌋  
+  
+⌊One of our mss., P., sums up the book as of 8 *artha-sūktas* \[their  
+vss. number 214\] and 7 *paryāya-sūktas* \[hymns 6 and 7: their ¶'s  
+number 62 + 26 = 88\] or "15 *sūktas* of both kinds" reckoned together.  
+Cf. the introduction, p. 517. The same ms., P., sums up the  
+*avasānarcas* \[of hymns 6 and 7\] as 99 \[73 + 26\] and the "verses of  
+both kinds" as 313 \[that is 214 + 99\]; but codex I. gives 302 \[that  
+is 214 + 88\].⌋  
+  
+⌊The twenty-first *prapāṭhaka* ends here.⌋
 </details>
 
 <details><summary>Grassmann</summary>

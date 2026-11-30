@@ -81,10 +81,21 @@ utá ← utá (invariable)
 उ॒तो तत्स॒त्यमित्तव॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यद्वा॑ प्रवृद्ध सत्पते॒ न म॑रा॒ इति॒ मन्य॑से।  
+उ॒तो तत्स॒त्यमित्तव॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यत् । वा॒ । प्र॒ऽवृ॒द्ध॒ । स॒त्ऽप॒ते॒ । न । म॒रै॒ । इति॑ । मन्य॑से ।  
 उ॒तो इति॑ । तत् । स॒त्यम् । इत् । तव॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यत्। वा॒। प्र॒ऽवृ॒द्ध॒। स॒त्ऽप॒ते॒। न। म॒रै॒। इति॑। मन्य॑से। स॒तो इति॑। तत्। स॒त्यम्। इत्। तव॑। ११२.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -188,6 +199,34 @@ _________
 वाशब्दः समुच्चये । अपि च हे **प्रवृद्ध** स्वबलेन प्रवर्धमान **सत्पते** सतां पते स्वप्रकाशाधिक्येन सतां  नक्षत्राणां पते हे इन्द्र **न** **मरै** **इति** मनुष्यवद्वार्धक्येनाहं न म्रिय इति **यत्** यदि **मन्ये** युध्यसे। मृङ् प्राणत्यागे'। लेट्यडागमः।' वैतोऽन्यत्र' इत्यैकारः। **उतो** अपि च **तव** **तत्** न म्रिय इति मननं **सत्यमित्** यथार्थमेव । इन्द्रो न म्रियत इत्यर्थे मन्त्रान्तरं-- न ह्यस्या अपरं चन जरसा मरते पतिः' (ऋ. सं. १०. ८६. ११) इति ॥ ॥ २१ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- सुकक्षः
+- गायत्री
+- सूक्त-११२
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (प्रवृद्ध) हे बढ़े हुए (सत्पते) सत्पुरुषों के रक्षक ! [पुरुष] (वा) और (यत्) जो (इति) ऐसा (मन्यसे) तू मानता है−(न मरै) मैं न मरूँ, (उतो) सो (तत्) वह (तव) तेरा [वचन] (सत्यम्) सत्य (इत्) ही [होवे] ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य प्रयत्न करके सत्पुरुषों की रक्षा करते हुए धर्म में प्रवृत्त रहकर अपना नाम बनाये रक्खें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(यत्) यदि (वा) च (प्रवृद्ध) प्रवर्धमान (सत्पते) सतां पालक (न) निषेधे (मरै) अहं म्रिये (इति) एवम् (मन्यसे) बुध्यसे (उतो) अपि च (तत्) वचनम् (सत्यम्) यथार्थम् (इत्) एव (तव) ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -210,11 +249,14 @@ Or if, o lord of settlements grown strong, you think, “I shall not die,” jus
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/093/04-06.md">
 <details><summary><h2>04-06 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 I do not understand the force of the vā in 5a, since this verse does not seem to me a logical alternative to vs. 4. Nor do I understand the utá-u beginning 5c, which should not be conjoining the dependent clause of ab with the main clause of c.
 
 However Klein’s discussion (I.450) of utá appears to be on the right track and probably can account not only for the utá but also for the vā, if the explanation is fleshed out a bit. It seems that the three verses in this tṛca, esp. the first two, are loosely parallel to each other, esp. in their third pādas. Vss. 4 and 5 begin with a twopāda yád clause (though the two yád-s are functionally different), with the third-pāda main clause resuming with a tád that is asserted to be in Indra’s domain: 4c sárvaṃ tád indra te váśe “all that is under your will” and 5c (utá) tát satyám ít táva “just that (comes) true for you” — with te matching táva and with sárvam and satyám, the referent and predicate respectively of the two tád-s, phonologically similar. Thus both the disjunctive vā and the conjunctive utá serve rhetorical purposes, marking parallel structures, even though those structures do not have parallel or contrastive content. The third verse (6) varies the structure a bit: instead of yád there are two yés in ab and instead of tád pāda c has tā́n; moreover, c is not a nominal sentence attributing all to Indra but requires Indra himself to make a move (gachasi ‘you go’).
 
 But sárvāṃs tā́n indra … semi-duplicates 4c sárvaṃ tád indra …, and the same total control is implied.
+</details>
 
 </details>
 </div>

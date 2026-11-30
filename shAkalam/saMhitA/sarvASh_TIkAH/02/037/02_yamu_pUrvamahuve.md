@@ -113,10 +113,21 @@ sómam ← sóma- (nominal stem)
 अ॒ध्व॒र्युभिः॒ प्रस्थि॑तं सो॒म्यं मधु॑ पो॒त्रात्सोमं॑ द्रविणोदः॒ पिब॑ ऋ॒तुभिः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यमु॒ पूर्व॒महु॑वे॒ तमि॒दं हु॑वे॒ सेदु॒ हव्यो॑ द॒दिर्यो नाम॒ पत्य॑ते।  
+अ॑ध्व॒र्युभिः॒ प्रस्थि॑तं सो॒म्यं मधु॑ पो॒त्रात्सोमं॑ द्रविणोदः॒ पिब॑ ऋ॒तुभिः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यम् । ऊं॒ इति॑ । पूर्व॑म् । अहु॑वे । तम् । इ॒दम् । हु॒वे॒ । सः । इत् । ऊं॒ इति॑ । हव्यः॑ । द॒दिः । यः । नाम॑ । पत्य॑ते ।  
 अ॒ध्व॒र्युऽभिः॑ । प्रऽस्थि॑तम् । सो॒म्यम् । मधु॑ । पो॒त्रात् । सोम॑म् । द्र॒वि॒णः॒ऽदः॒ । पिब॑ । ऋ॒तुऽभिः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यम्। ऊं॒ इति॑। पूर्व॑म्। अहु॑वे। तम। इ॒दम्। हु॒वे॒। सः। इत्। ऊं॒ इति॑। हव्यः॑। द॒दिः। यः। नाम॑। पत्य॑ते। अ॒ध्व॒र्युभिः॑। प्रऽस्थि॑तम्। सो॒म्यम्। मधु॑। पो॒त्रात्। सोम॑म्। द्र॒वि॒णः॒ऽदः॒। पिब॑। ऋ॒तुऽभिः॑। ६७.७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -286,6 +297,34 @@ _________
 हेद्रविणोदः यमु यन्त्वामेवपूर्वंहोतृकर्तृकेसोमयागेहुवे आहुतवानस्मि इदंसम्प्रति तं तमेव पोतृ कर्तृकेसोमयागेहुवे आह्वयामि सेत् सएवद्रविणोदाः हव्यः ह्वातव्यः उइतिपूरणे ददिरभीष्ट फलस्यदातायोनाम यः खलुपत्यते देवतात्वेनेष्टे तस्मैद्रविणोदसे सोम्यंसोमात्मकं मधुअध्वर्युभिः प्रस्थितम्प्रणीतमासीत् हेद्रविणोदः पोत्रात् पोतुर्यागात् ऋतुभिः ऊर्जसञ्ज्ञकैः सहसोमम्पिब ॥ २ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- द्रविणोदाः
+- गृत्समदः
+- जगती
+- सूक्त-६७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यम्) जिस [पराक्रमी] को (उ) ही (पूर्वम्) पहिले (अहुवे) मैंने ग्रहण किया था, (तम्) उस [पुरुष] को (इदम्) अब (हुवे) मैं ग्रहण करता हूँ, (सः इत्) वही (उ) निश्चय करके (हव्यः) ग्रहण करने योग्य है, (यः) जो (ददिः) दाता (नाम) नाम [होकर] (पत्यते) स्वामी होता है। (द्रविणोदः) हे धन देनेवाले (पोत्रात्) पवित्र व्यवहार से (अध्वर्युभिः) हिंसा न चाहनेवाले पुरुषों करके (प्रस्थितम्) उपस्थित किये हुए (सोम्यम्) ऐश्वर्य के लिये हितकारी (मधु) निश्चित ज्ञान को और (सोमम्) सोम [तत्त्वरस] को (ऋतुभिः) ऋतुओं के साथ (पिब) तू पी ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वान् पुरुष सुपरीक्षित गुणी पराक्रमी मनुष्य को सदा उत्तम व्यवहारों के लिये नियुक्त करें ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ७−(यम्) पराक्रमिणम् (उ) एव (पूर्वम्) पूर्वकाले (अहुवे) हु दानादानयोः-लङ् शपः लुक्। गृहीतवानस्मि (तम्) (इदम्) इदानीम् (हुवे) हु दानादानयोः। गृह्णासि (सः) (इत्) एव (उ) निश्चयेन (हव्यः) ग्रहीतुमर्हः (ददिः) दाता (यः) पुरुषः (नाम) प्रसिद्धौ (पत्यते) ईष्टे (अध्वर्युभिः) हिंसामनिच्छुभिः पुरुषैः (प्रस्थितम्) उपस्थितम् (सोम्यम्) ऐश्वर्याय हितम् (मधु) निश्चितज्ञानम् (पोत्रात्) पवित्रव्यवहारात् (सोमम्) तत्त्वरसम् (द्रविणोदः) अ० २०।२।४। हे धनप्रद (पिब) अनुभव (ऋतुभिः) ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -303,7 +342,10 @@ The somian honey has been set forth by the Adhvaryus. The soma from  the Potar�
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/02/037/01-03.md">
 <details><summary><h2>01-03 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 The d pādas of the first three vss. have a rigid structure: PRIEST’S CUP sómaṃ draviṇodaḥ píbartúbhiḥ. Noteworthy is only that píba is accented in all three vss., though there is no obvious reason for this, and the last three vss. (4-6), which also contain imperatives to √pā, though of different form (4d pibatu, 5d pibatam, 6d pāyayā), in syntactically variant constructions, lack such accent. I have no explanation (and it seems not to have attracted any attention) beyond the suggestion that píbartúbhiḥ is treated as a detachable refrain, even though what precedes it in the pāda must be construed with it. See now also remarks ad III.32.1.
+</details>
 
 </details>
 </div>

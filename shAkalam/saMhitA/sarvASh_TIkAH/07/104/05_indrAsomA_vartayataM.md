@@ -86,10 +86,29 @@ yántu ← √i- 1 (root)
 तपु॑र्वधेभिर॒जरे॑भिर॒त्रिणो॒ नि पर्शा॑ने विध्यतं॒ यन्तु॑ निस्व॒रम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रा॑सोमा व॒र्तय॑तं दि॒वस्पर्य॑ग्नित॒प्तेभि॑र्यु॒वमश्म॑हन्मभिः।  
+तपु॑र्वधेभिर॒जरे॑भिर॒त्त्रिणो॒ नि पर्शा॑ने विध्यतं॒ यन्तु॑ निस्व॒रम् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इन्द्रासोमा वर्तयतं दिवस् पर्य्  
+अग्नितप्तेभिर् युवम् अश्महन्मभिः ।  
+तपुर्वधेभिर् अजरेभिर् अत्रिणो  
+नि पर्शाने विध्यतं यन्तु निस्वरम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑सोमा । व॒र्तय॑तम् । दि॒वः । परि॑ । अ॒ग्नि॒ऽत॒प्तेभिः॑ । यु॒वम् । अश्म॑हन्मऽभिः ।  
 तपुः॑ऽवधेभिः । अ॒जरे॑भिः । अ॒त्रिणः॑ । नि । पर्शा॑ने । वि॒ध्य॒त॒म् । यन्तु॑ । नि॒ऽस्व॒रम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रा॑सोमा। व॒र्तय॑तम्। दि॒वः। परि॑। अ॒ग्नि॒ऽत॒प्तेभिः॑। यु॒वम्। अश्म॑हन्मऽभिः। तपुः॑ऽवधेभिः। अ॒जरे॑भिः। अ॒त्त्रिणः॑। नि। पर्शा॑ने। वि॒ध्य॒त॒म्। यन्तु॑। नि॒ऽस्व॒रम्। ४.५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -217,6 +236,34 @@ _________
 हे इन्द्रासोमौ **दिवः** अन्तरिक्षात् परितः सर्वतः **वर्तयतम्** आयुधानि प्रेरयतम् । **युवं** तौ युवाम् **अग्नितप्तेभिः** अग्निना संतप्तैः **तपुर्वधेभिः** तापकप्रहारैः **अजरेभिः** जरारहितैर्दृढैः **अश्महन्मभिः** अश्मसारभूतस्यायसो विकारैर्हननसाधनैस्तैरायुधैः **अत्रिणः** राक्षसस्य **पर्शाने** पार्श्वस्थाने **नि** **विध्यतं** निहतम् । ते च राक्षसाः **निःस्वरं** निःशब्दं **यन्तु** अपयन्तु निर्गच्छन्तु ॥ ॥५॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रासोमौ, अर्यमा
+- चातनः
+- जगती
+- शत्रुदमन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+हथियार बनाने का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्रासोमा) हे सूर्य और चन्द्र [समान राजा और मन्त्री !] (युवम्) तुम दोनों (दिवः) आकाश से (अग्नितप्तेभिः) अग्नि से तपाये हुए, (अश्महन्मभिः) मेघ के समान चलनेवाले [अथवा फैलनेवाले पदार्थों पत्थर, लोहे आदि से मार करनेवाले] (अजरेभिः) अजर [अटूट] (तपुर्वधेभिः) तपा देनेवाले हथियारों से (अत्त्रिणः) खाऊ लोगों को (परि वर्तयतम्) लुढ़कवा दो, (पर्शाने) गढ़े के बीच (नि विध्यतम्) छेद डालो, वे लोग (निस्वरम्) चुप्पी (यन्तु) प्राप्त करें ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सेनापति लोग वायुयानों में चढ़ कर आकाश से आग्नेय हथियारों द्वारा शत्रुओं को मार गिरावें ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५−(इन्द्रासोमा) म० १। (परिवर्तयतम्) वर्तनेन प्रेरयतम् (दिवः) आकाशात् (अग्नितप्तेभिः) अग्निना संतप्तैः (युवम्) युवाम् (अश्महन्मभिः) अशिशकिभ्यां छन्दसि। उ० ४।१४७। अशू व्याप्तौ संघाते च-मनिन्। अश्मा मेघः-निघ० १।१०। हन हिंसागत्योः-मनिन्। मेघवद् गमनशीलैः। यद्वा व्यापनशीलैः पदार्थैः पाषाणलोहादिभिर्मारयद्भिः (तपुर्वधेभिः) तापकैरायुधैः (अजरेभिः) अजीर्णैः। दृढैः (नि) नितराम् (पर्शाने) सम्यानच् स्तुवः। उ० २।८९। स्पृश स्पर्शने-आनच्। यद्वा, पर+शॄ हिंसायाम्-आनच्, स च डित्। पृषोदरादिरूपम्। पर्शानो मेघः−टिप्पणी, निघ० १।१०। गुहायाम्। गर्ते (विध्यतम्) ताडयतम् (यन्तु) प्राप्नुवन्तु ते शत्रवः (निस्वरम्) शब्दराहित्यम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -252,6 +299,24 @@ Indra and Soma, cast ye downward out of heaven your deadly darts of stone burnin
 <details><summary>Geldner</summary>
 
 Indra und Soma! Schleudert vom Himmel her die Geschosse! Mit den feuergeglühten, wie Stein schlagenden Geschossen, mit den glutbewaffneten, nie altersschwachen Flammen, stoßet die Atrin´s in die Versenkung! Lautlos sollen sie dahingehen.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+5. O Indra-and-Soma, cause \[it\] to roll forth from the sky; with  
+fireheated, stone-smiting, unaging heat-weapons do ye pierce the  
+devourers in the abyss; let them go to silence.
+
+### Notes
+Ppp. reads *divas* for *yuvam* in **b**; the comm. has in **d**  
+*niḥsvaram*, which would be a good reading, but is against the  
+*pada*-texts of both RV. and AV. (*ni॰svarám*).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Indra and Soma, cast ye downward from the sky your deadly bolts of stone burning with fiery flame, Eternal, scorching darts. Plunge the voracious fiends within the depth, and let them pass without a sound.
 </details>
 
 <details><summary>Grassmann</summary>

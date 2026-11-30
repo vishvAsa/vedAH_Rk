@@ -86,10 +86,21 @@ yéna ← yá- (pronoun)
 येना॒ यति॑भ्यो॒ भृग॑वे॒ धने॑ हि॒ते येन॒ प्रस्क॑ण्व॒मावि॑थ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+तत्त्वा॑ यामि सु॒वीर्यं॒ तद्ब्रह्म॑ पू॒र्वचि॑त्तये।  
+येना॒ यति॑भ्यो॒ भृग॑वे॒ धने॑ हि॒ते येन॒ प्रस्क॑ण्व॒मावि॑थ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 तत् । त्वा॒ । या॒मि॒ । सु॒ऽवीर्य॑म् । तत् । ब्रह्म॑ । पू॒र्वऽचि॑त्तये ।  
 येन॑ । यति॑ऽभ्यः । भृग॑वे । धने॑ । हि॒ते । येन॑ । प्रस्क॑ण्वम् । आवि॑थ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+तत्। त्वा॒। या॒मि॒। सु॒ऽवीर्य॑म्। तत्। ब्रह्म॑। पू॒र्वऽचि॑त्तये। येन॑। यति॑ऽभ्यः। भृग॑वे। धने॑। हि॒ते। येन॑। प्रस्क॑ण्वम्। आवि॑थ। ९.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -211,6 +222,35 @@ _________
 हे **इन्द्र** **तत्** **सुवीर्यं** शोभनवीर्यं **त्वा** त्वां **यामि** याचामि । छान्दसो वर्णलोपः । तथा **तत्** **ब्रह्म** परिवृढमन्नं **पूर्वचित्तये** पूर्वप्रज्ञानायान्येभ्यः पूर्वमेव लाभाय त्वां याचामि । **धने** **हिते** अभीष्टे सति **येन** सुवीर्येण **यतिभ्यः** कर्मसूपरतेभ्योऽयष्टृभ्यो जनेभ्यः सकाशाद्धनमाहृत्य **भृगवे** महर्षये प्रयच्छसि । यद्वा । कर्मसु नियता अङ्गिरसो यतयः । तेषामर्थं धनं प्रयच्छसि । तादर्थ्ये चतुर्थी। **येन** च ब्रह्मणा **प्रस्कण्वं** कण्वप्रभवं कण्वस्य पुत्रमृषिम् **आविथ** ररक्षिथ। तदुभयं याचामीत्यन्वयः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- मेध्यातिथि
+- प्रगाथः
+- सूक्त-९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे परमात्मन् !] (त्वा) तुझसे (तत्) वह (सुवीर्यम्) बड़ा वीरत्व और (तत्) वह (ब्रह्म) बढ़ता हुआ अन्न (पूर्वचित्तये) पहिले ज्ञान के लिये (यामि) मैं माँगता हूँ। (येन) जिस [वीरत्व और अन्न] से (धने हिते) धन के स्थापित होने पर (यतिभ्यः) यतियों [यत्नशीलों] के लिये (भृगवे=भृगुम्) परिपक्व ज्ञानी को और (येन) जिससे (प्रस्कण्वम्) बड़े बुद्धिमान् पुरुष को (आविथ) तूने बचाया है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को परमात्मा की उपासना करके पुरुषार्थ के साथ प्रथम श्रेणी के पराक्रमी, अन्नवान् और धनी होना चाहिये, जिसके अनुकरण से प्रयत्नशील पुरुष सुरक्षित रहें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र ३, ४ ऋग्वेद में है-८।३।९, १० ॥  ३−(तत्) तादृक् (त्वा) त्वाम् (यामि) अथापि वर्णलोपो भवति तत्त्वा यामिति-निरु० २।१। याचामि। याचे (सुवीर्यम्) महद्वीरत्वम् (तत्) (ब्रह्म) प्रवृद्धम् अन्नम्-निघ० २।७ (पूर्वचित्तये) चिती संज्ञाने-क्तिन् प्रथमज्ञानाय (येन) सुवीर्येण ब्रह्मणा च (यतिभ्यः) सर्वधातुभ्य इन्। उ० ४।११८। यती प्रयत्ने-इन्। प्रयत्नशीलेभ्यः (भृगवे) प्रथिम्रदिभ्रस्जां सम्प्रसारणं सलोपश्च। उ० १।२८। भ्रस्ज पाके-कु। द्वितीयार्थें चतुर्थी। भृगुम्। परिपक्वज्ञानिनम् (धने) (हिते) स्थापिते (येन) (प्रस्कण्वम्) प्रकृष्टश्चासौ कण्वो मेधावी च तं यथा दयानन्दभाष्ये, ऋ० १।४४।६ (आविथ) अव रक्षणे-लिट्। त्वं ररक्षिथ ॥  
+टिप्पणी:   ४-७−एते मन्त्रा व्याख्याताः-अ० २०।९।१-४ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -234,11 +274,14 @@ That with which, when the stake was set, (you were there) for the Yatis  and for
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/003/09-10.md">
 <details><summary><h2>09-10 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Although Geldner takes the second hemistich as dependent on the first, because of the parallel yénā clause opening vs. 10, I prefer to take 9cd and 10a as dependent on 10b, with the yénā’s of 9c, 9d, and 10a all referring to śávaḥ in 10b.
 
 But this sequence can also be seen as a type of modulation: the hearer is invited to assume that the yénā’s of 9c and 9d have 9b bráhma as their antecedent, but the opening of the next verse can cause reanalysis and a refocusing on śávaḥ in 10b.
 
 In 9c a verb needs to be supplied. Although the sentiment seems to be essentially identical to 9d (“you helped X”), the root √av ‘help’ does not take a dative recipient. I therefore supply a form of √as or √bhū with the meaning “be there for…” Geldner rather “zu Hilfe kamst.”
+</details>
 
 </details>
 </div>

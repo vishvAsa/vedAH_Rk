@@ -75,10 +75,21 @@ te ← tvám (pronoun)
 ए॒वा ते॒ राध्यं॒ मनः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+ए॒वा ह्यसि॑ वीर॒युरे॒वा शूर॑ उ॒त स्थि॒रः।  
+ए॒वा ते॒ राध्यं॒ मनः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 ए॒व । हि । असि॑ । वी॒र॒ऽयुः । ए॒व । शूरः॑ । उ॒त । स्थि॒रः ।  
 ए॒व । ते॒ । राध्य॑म् । मनः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+ए॒व। हि। असि॑। वी॒र॒ऽयुः। ए॒व। शूरः॑। उ॒त। स्थि॒रः। ए॒व। ते॒। राध्य॑म्। मनः॑। ६०.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -172,6 +183,34 @@ _________
 हे इन्द्र त्वं वीरयुः वीरान् युद्धकर्मणि समर्थान् शत्रून् हन्तुं कामयमानएवासि भवसि खलु । हि प्रसिद्धौ । अतएव त्वं शूरः सामर्थ्यवानेवभवसि । उतापिच स्थिरः सङ्ग्रामे धैर्यवान् भवसि एकत्रस्थित्वैव शत्रून् सम्प्रहरसीत्यर्थः । एवंसति ते तव मनोराध्यं स्तुतिभिराराधनीयमेव यतोनेन मनसा त्वं शत्रुवधं सङ्ग्रामे धैर्यादिकञ्च करोषीति तवमनएव सर्वैः स्तुत्यमित्यर्थः ॥ २८ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- सुतकक्षः
+- गायत्री
+- सूक्त-६०
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्य के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे पुरुष !] तू (एव) निश्चय करके (हि) ही (वीरयुः) वीरों का चाहनेवाला, (एव) निश्चय करके (शूरः) शूर (उत) और (स्थिरः) दृढ़ (असि) है, (एव) निश्चय करके (ते) तेरा (मनः) मन [विचारसामर्थ्य] (राध्यम्) बड़ाई योग्य है ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य धार्मिक सत्य सङ्कल्पों की पूर्ति के लिये सदा दृढ़ प्रयत्न करे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र १-३ ऋग्वेद में हैं-८।९२ [सायणभाष्य ८१]।२८-३०। सामवेद-उ० २।१। तृच १८ मन्त्र १-पू० ३।४।१० ॥  १−(एव) निश्चयेन (हि) अवधारणे (असि) (वीरयुः) वीर-क्यच्। उप्रत्ययः वीरान् कामयमानः (एव) (शूरः) (उत) अपि (स्थिरः) दृढः (एव) (ते) तव (राध्यम्) आराधनीयम् (मनः) मननसामर्थ्यम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -189,7 +228,10 @@ just as surely is your thought to be realized—
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/092/28-29.md">
 <details><summary><h2>28-29 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Geldner tr. rā́dhya- as “leicht zu gewinnen,” but I take it rather as “to be realized, brought to success.” What the content of Indra’s thought is may be clarified by V.39.3 yát te ditsú prarā́dhyam mánaḥ ... “your thought ... which is eager to give, should be realized.” The giving theme is made explicit in the next verse. His intention (the mánas- of 28c) is to give, and this intention will be realized, because giving (rātí-, 29a) has been ordained as part of his nature. Then 29c reaffirms the ritual partnership of mutual giving between Indra and his worshipers. I consider Geldner’s “und doch (bist du), Indra, bei mir” not sufficiently specific, esp. given the strong assertion of connection between us and Indra in the tvā́yujā́(31c), tváyéd … yujā́ (32c) “with you as yokemate” found in following verses, not to mention 32c tvám asmā́kaṃ táva smasi “You are ours; we are yours.”
+</details>
 
 </details>
 </div>

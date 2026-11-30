@@ -95,10 +95,60 @@ u ← u (invariable)
 इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठे॒ह रा॒ष्ट्रमु॑ धारय ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इ॒हैवैधि॒ माप॑ च्योष्ठाः॒ पर्व॑त इ॒वावि॑चाचलत्।  
+इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठे॒ह रा॒ष्ट्रमु॑ धारय ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
+
+इ॒हैवैधि॒ मा व्य॑थिष्ठाः ॥19॥  
+पर्व॑त इ॒वावि॑चाचलिः ।
+इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठ ।
+इ॒ह रा॒ष्ट्रमु॑ धारय ।
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इहैवैधि माप च्योष्ठाः  
+पर्वत इवाविचाचलत् । +++(Bhatt. ivāvicācaliḥ)+++  
+इन्द्रेह ध्रुवस् तिष्ठ-  
+-इह राष्ट्रं नि धारय ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इ॒ह । ए॒व । ए॒धि॒ । मा । अप॑ । च्यो॒ष्ठाः॒ । पर्व॑तःऽइव । अवि॑ऽचाचलिः ।  
 इन्द्रः॑ऽइव । इ॒ह । ध्रु॒वः । ति॒ष्ठ॒ । इ॒ह । रा॒ष्ट्रम् । ऊं॒ इति॑ । धा॒र॒य॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इ॒ह। ए॒व। ए॒धि॒। मा। अप॑। च्यो॒ष्ठाः॒। पर्व॑तःऽइव। अवि॑ऽचाचलत्। इन्द्रः॑ऽइव। इ॒ह। ध्रु॒वः। ति॒ष्ठ॒। रा॒ष्ट्रम्। ऊं॒ इति॑। धारय। ८७.२।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-6.87.2)
+
+- इह᳓
+- ए᳓व (समानान्तर-पाठः (AV), *TS*-2, *RV*-31, *TB*-27, *AV*-1, *SB-M*-29, *SB-K*-281, *VS-M*-2, *VS-K*-1, *KS*-5, *MS*-27)
+- एधि
+- मा᳓
+- अ᳓प
+- च्योष्ठाः
+- प᳓र्वतः (*TS*-1/10, *RV*-13/115, *TB*-0/1, *AV*-2/43, *SB-M*-1/8, *SB-K*-1/8, *VS-M*-0/6, *VS-K*-0/7, *KS*-1/6, *MS*-1/13)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
+- अ᳓वि-चाचलत्
+- इ᳓न्द्र (*TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
+- इह᳓
+- ध्रुवः᳓
+- तिष्ठे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *TB*-2, *AV*-2, *SB-M*-2, *SB-K*-1, *KS*-1, *MS*-3)
+- ह (अनुदात्तम्, पा॰ ८.१.१८, *TS*-61, *RV*-184, *TB*-119, *TK*-115, *AV*-70, *SB-M*-3472, *SB-K*-3822, *VS-M*-9, *VS-K*-6, *KS*-17, *MS*-173)
+- राष्ट्र᳓म्
+- नि᳓ (*TS*-125, *RV*-482, *TB*-75, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-46, *VS-K*-36, *KS*-51, *MS*-181)
+- धारय
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -232,6 +282,47 @@ _________
 हे राजन् इहास्मिन्नेव राज्य एधि। स्वामित्त्वेन सर्वदा वर्तमानो भव। मापच्योष्ठाः। अपच्युतो मा भूः। मापगमः। पर्वत इव यथा पर्वतो नैश्चल्येनावतिष्ठते एवमचिचाचलिश्चलनरहितो भव। इन्द्र इव यथा स्वर्ग इन्द्रः एवमिह लोके त्वं ध्रुवस्तिष्ठ। स्थिरो भव। राष्ट्रस्य् राष्ट्रं चेह लोके धारय। स्वे स्वे कर्मण्यवस्थापय॥२॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- ध्रुवः
+- अथर्वा
+- अनुष्टुप्
+- राज्ञः संवरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजतिलक यज्ञ के लिये उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे राजन् !] (पर्वतः इव) पहाड़ के समान (अविचाचलत्) निश्चल स्वभाव तू (इह एव) यहाँ ही (एधि) रह, (मा अप च्योष्ठाः) कदापि मत गिर। (इन्द्रः इव) सूर्य के समान (इह) यहाँ पर (ध्रुवः) स्थिर स्वभाव होकर (तिष्ठ) ठहर, (उ) और (इह) यहाँ पर (राष्ट्रम्) राज्य को (धारय) अधिकार में रख ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रजागण धार्मिक राजा का यथावत् सहाय करें, जिससे वह प्रजापालन में ऐसा दृढ रहे, जैसे सूर्य अपनी कक्षा में स्थिर रह कर वृष्टि आदि से अनेक लोकों का पालन करता है ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(इह) अस्माकं मध्ये (एव) निश्चयेन (एधि) अस भुवि−लोट्। भव। सर्वदा वर्तस्व (मा अप च्योष्ठाः) च्युङ् गतौ−माङि लुङि च्लेः सिच्। न माङ्योगे। पा० ६।४।७४। इत्यडभावः। कदापि प्रच्युतो मा भूः (पर्वतः) महीधरः (इव) यथा (अविचाचलत्) म० १। दृढस्वभावः (इन्द्रः) सूर्यः (इव) (इह) अस्मिन् राज्ये (ध्रुवः) स्थिरः (तिष्ठ) वर्तस्व (इह) अस्मिन् लोके (राष्ट्रम्) राज्यम् (उ) चार्थे (धारय) स्वाधिकारे स्थापय ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+22इहैवैधीति ॥ **इहैव** राष्ट्रे **एधि** राजा भव । **मा व्यथिष्ठाः पर्वत इव अविचाचलिः** अविचलो भव । 'उपसर्गाच्छन्दसि' इति इप्रत्ययः । **इन्द्र इव ध्रुवो** भव । **इह** राजभावे **तिष्ठ** । **राष्ट्रं** च **धारय** । अवधारणे उकारः । राष्ट्रं धारयैव माऽमुचः ॥
+</details>
+
+<details><summary>English</summary>
+
+Grow right here, don't be distressed.  
+Like a mountain un-fickle.  
+Like Indra, stand firm here.  
+Bear the nation here.
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -255,6 +346,26 @@ Be even here; fall not away be like a mountain unremoved.
 <details><summary>Geldner</summary>
 
 Hier bleibe ich, weiche nicht, wie der Berg nie wankend! Wie Indra bleibe hier fest, hier behaupte deine Herrschaft!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. Be thou just here; be not moved away; like a mountain, not unsteady;  
+O Indra, stand thou fixed just here; here do thou maintain royalty.
+
+### Notes
+RV.TB. have again *-cācalis* at end of **b**, and TB. has *vyathiṣṭhās*  
+for *ápa cyoṣṭhās* in **a**. The metrical contraction *parvate ’va* is  
+not opposed by the Anukr. At beginning of **c**, RV.TB.Āp. have the  
+better reading *índra ive ’há* (to be read *índre ’ve ’há:* whence,  
+doubtless, the AV. version); and, as the comm. gives the same, SPP. has  
+adopted it in his text, against all his authorities as well as ours. The  
+AV. version (found also in Ppp.) is not to be rejected as impossible;  
+the person is himself addressed in it as Indra: i.e., as chief. Ppp. has  
+*ni* for *u* in **d**. ĀpśS. (xiv. 27. 7) has the RV. version, except  
+*yajñam* for *rāṣṭram* in **d**. In our text an accent-sign has dropped  
+out under the *ṣṭhe* of *-ṣṭhe ’há* in **c-d**.
 </details>
 
 <details><summary>Grassmann</summary>

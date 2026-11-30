@@ -86,10 +86,21 @@ yujā́ ← yúj- (nominal stem)
 विशो॒ अदे॑वीर॒भ्या॒३॒॑चर॑न्ती॒र्बृह॒स्पति॑ना यु॒जेन्द्रः॑ ससाहे ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+अध॑ द्र॒प्सो अं॑शु॒मत्या॑ उ॒पस्थेऽधा॑रयत्त॒न्वं᳡ तित्विषा॒णः।  
+विशो॒ अदे॑वीर॒भ्या॒३॒॑चर॑न्ती॒र्बृह॒स्पति॑ना यु॒जेन्द्रः॑ ससाहे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अध॑ । द्र॒प्सः । अं॒शु॒ऽमत्याः॑ । उ॒पऽस्थे॑ । अधा॑रयत् । त॒न्व॑म् । ति॒त्वि॒षा॒णः ।  
 विशः॑ । अदे॑वीः । अ॒भि । आ॒ऽचर॑न्तीः । बृह॒स्पति॑ना । यु॒जा । इन्द्रः॑ । स॒स॒हे॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अध॑। द्र॒प्सः। अं॒शु॒ऽमत्याः॑। उ॒पऽस्थे॑। अधा॑रयत्। त॒न्व॑म्। ति॒त्वि॒षा॒णः। विशः॑। अदे॑वीः। अ॒भि। आ॒ऽचर॑न्तीः। बृह॒स्पत‍ि॑ना। यु॒जा। इन्द्रः॑। स॒स॒हे॒। १३७.९।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -205,6 +216,34 @@ _________
 तत्र इन्द्रो गत्वा **बृहस्पतिना** एतन् नामकेन देवेन **युजा** सहायेन **अदेवीः** अद्योतमानाः कृष्णरूपा- इत्यर्थः । यद्वा पापयुक्तत्वादस्तुत्याः आचरन्तीः आगच्छन्तीर्विशः असुरसोनाः अभिससहे जघान । तमवधीदित्यर्थः प्रसङ्गादवगम्यते ॥ १५ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्राबृहस्पतिः
+- तिरश्चीराङ्गिरसो द्युतानो वा
+- त्रिष्टुप्
+- सूक्त १३७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अध) फिर (तित्विषाणः) भड़कीले (द्रप्सः) घमण्डी ने (अंशुमत्याः) विभागवाली [सीमावाली नदी] के (उपस्थे) समीप में (तन्वम्) अपने शरीर को (अधारयत्) पुष्ट किया। [तव] (युजा) अपने मित्र, (बृहस्पतिना) बृहस्पति [बड़ी विद्याओं के स्वामी] के साथ (इन्द्रः) इन्द्र [बड़े प्रतापी राजा] ने (अभि) सब ओर (आचरन्तीः) घूमती हुई, (अदेवीः) कुव्यवहारवाली (विशः) प्रजाओं को (ससाहे) जीत लिया ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि शत्रु लोग बार-बार एकत्र होकर उपद्रव मचावें, नीतिकुशल राजा मित्रों का सहाय लेकर वैरियों को हरावे ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ९−(अव) अथ (द्रप्सः) म० ७। अभिमानी (अंशुमत्याः) म० ७। विभागवत्या नद्याः (उपस्थे) समीपे (अधारयत्) अपोषयत् (तन्वम्) स्वशरीरम् (तित्विषाणः) त्विष दीप्तौ-कानच्। दीप्यमानः (विशः) प्रजाः। शत्रुसेनाः (अदेवीः) कुव्यवहारवतीः (अभि) सर्वतः (आचरन्तीः) विचरन्तीः (बृहस्पतिना) बृहतीनां महतीनां विद्यानां स्वामिना (युजा) सहायेन (इन्द्रः) परमैश्वर्यवान् राजा (ससाहे) षह अभिभवे-लिट्। अभिबभूव ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -227,15 +266,20 @@ With Br̥haspati as yokemate, Indra overcame the godless clans as they  attacked
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/096/14-15.md">
 <details><summary><h2>14-15 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Both Lüders (Var. 20, 506) and Schlerath (Kö. 139) consider this sequence to be a satyakriya. I can see the point, but if it is a truth-formulation, it is a muted one. The concept is clearest in 15a “Let this truth be protective of me,” esp. since this is the last verse of the hymn. The truth-formulation itself could be either the preceding verse (so Lüders) or the whole hymn (Schlerath allows both possibilities). In the absence of the standard instrumental ṛtéṇa (later satyena) that signals a satyakriya I am reluctant to label it as such, though certainly it is akin.
 
 Schlerath also point out that the last word of the hymn is rājan.
+</details>
 
 </details>
 </div>
 
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/096/13-15.md">
 <details><summary><h2>13-15 ...{Loading}...</h2></summary>
+
+<details><summary>Jamison Brereton Notes</summary>
 
 As indicated in the introduction, the identity of the ‘droplet’ (drapsá-) and the purport of this tṛca are quite unclear. Geldner takes both drapsá- and kṛṣṇá- (‘black’) as PNs and the tṛca as their “saga.” Since such a saga is otherwise unknown and both words have lexical meaning, such an approach does not seem to gain us much. 
 
@@ -244,6 +288,7 @@ Oldenberg’s discussion is, as usual, very sharp, but his own interpretation, t
 Schmidt (1968: 112-13) rejects Oldenberg’s interpretation and suggests that it describes in mystical fashion the freeing of the soma-drop in the form of the sun, but declines to tr. the tṛca because of the many uncertainties. 
 
 I am inclined to see it as a treatment of the ritual step of rinsing the soma in water, as I said in the published introduction, though much remains murky.
+</details>
 </details>
 </div>
 

@@ -80,10 +80,29 @@ sū́ryatvacam ← sū́ryatvac- (nominal stem)
 अ॒पा॒लामि॑न्द्र॒ त्रिष्पू॒त्व्यकृ॑णोः॒ सूर्य॑त्वचम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+खे रथ॑स्य॒ खेऽन॑सः॒ खे यु॒गस्य॑ शतक्रतो।  
+अ॑पा॒लामि॑न्द्र॒ त्रिष्पू॒त्वाकृ॑णोः॒सूर्य॑त्वचम् ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+खे रथस्य खे ऽनसः  
+खे युगस्य शतक्रतो ।  
+अपालाम् इन्द्र त्रिष् पूत्व्य्  
+अकृणोः सूर्यत्वचम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 खे । रथ॑स्य । खे । अन॑सः । खे । यु॒गस्य॑ । श॒त॒क्र॒तो॒ इति॑ शतऽक्रतो ।  
 अ॒पा॒लाम् । इ॒न्द्र॒ । त्रिः । पू॒त्वी । अकृ॑णोः । सूर्य॑ऽत्वचम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+खे। रथ॑स्य। खे। अन॑सः। खे। यु॒गस्य॑। श॒त॒क्र॒तो॒ इति॑ शतक्रतो। अ॒पा॒लाम्। इ॒न्द्र॒। त्रिः। पू॒त्वा। अकृ॑णोः। सूर्य॑ऽत्ववचम्। १.४१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -196,6 +215,34 @@ _________
 अनयापालां सूर्यसदृशप्रभामकरोदित्याह । हे **शतक्रतो** हे शतसंख्याकयज्ञ बहुविधप्रज्ञ वा हे **इन्द्र** **रथस्य** स्वकीयस्य **खे** पृथुतरे छिद्रे तथा **अनसः** शकटस्य **खे** तदपेक्षयाल्पे छिद्रे **युगस्य** **खे** चाल्पतरे सूक्ष्मे छिद्रे रथशकटयुगानां छिद्रेषु त्वग्दोषपरिहाराय **त्रिः** त्रिवारं निष्कर्षणेन **पूत्वी** शोधयित्वा ततः अपालाम् एतन्नामिकामत्रिसुतां ब्रह्मवादिनीं **सूर्यत्वचं** सूर्यसमानत्वचम् **अकृणोः** अकरोः । कल्याणतमरूपभाजमकरोरित्यर्थः शाट्यायनकब्राह्मणे स्पष्टमभिहितः- ‘ तां खे रथस्यात्यबृहत्सा   गोधाभवत्तां खेऽनसोऽत्यबृहत्सा संश्लिष्टकाभवत्तदेषाभ्यनूच्यते खे रथस्य खेऽनस इति । तस्यै ह यत्कल्याणतमं रूपाणां तद्रूपमास' इति । त्वग्दोषापनयनाथ अक्षादिद्वारेष्वतिकर्षणमिति। यस्त्वग्दोषदूषितः सन्नेतत्सूक्तं पठति तस्य त्वग्दोषमपगमय्य सूर्यसदृशकान्तिमिन्द्रः करोतीति सूक्तं प्रशस्यते ॥ ॥ १४ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- सोम
+- आत्मा
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (शतक्रतो) हे सैकड़ोंप्रकार की बुद्धियों वा कर्मोंवाले ! (इन्द्र) हे बड़े ऐश्वर्यवाले [पति !] (रथस्य) रथ [रथरूप शरीर] के (खे) गमन [चेष्टा] में, (अनसः) जीवन के (खे) गमन [उपाय] मेंऔर (युगस्य) योग [ध्यान] के (खे) गमन [चलने] में (अपालाम्=अपाराम्)अपार गुणवाली [ब्रह्मवादिनी पत्नी] को (त्रिः) तीन बार [कर्म, उपासना और ज्ञानसे] (पूत्वा) शोधकर (सूर्यत्वचम्) सूर्य के समान तेजवाली (अकृणोः) तू कर ॥४१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  बुद्धिमान् विद्वान्पति प्रयत्न करे कि विदुषी पत्नी वेदज्ञान से शुद्ध होकर शरीर को उचित चेष्टामें, जीवन को सुन्दर उपाय में, और मन को ईश्वरभक्ति में लगाकर संसार में कीर्तिपावे ॥४१॥यह मन्त्र कुछ भेद से ऋग्वेद में है-सायणभाष्य ८१।८०।७ और अजमेरवैदिकयन्त्रालय पुस्तक ८।९१।७ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४१−(खे) खर्व गतौ-ड। गमने। चेष्टने। उपाये (रथस्य) रथरूपस्य शरीरस्य (खे) उपाये (अनसः) अन जीवने-असुन्। जीवनस्य (खे) गतौ (युगस्य) योगस्य। ध्यानस्य (शतक्रतो) हे बहुप्रज्ञ। बहुकर्मन् (अपालाम्) रस्यलः। अपाराम्। अपारगुणवतीं ब्रह्मवादिनीं पत्नीम् (इन्द्र) हे परमैश्वर्यवन् पते (त्रिः) त्रिवारं कर्मोपासनाज्ञानैः (पूत्वा) शोधयित्वा (अकृणोः) त्वं कुर्याः (सूर्यत्वचम्) त्वच संवरणे-असुन्। सूर्यवत्तेजस्विनीम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -220,7 +267,10 @@ The next three hymns, 92–94, should be grouped together, according to Oldenber
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/091/05-07.md">
 <details><summary><h2>05-07 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 On the connection between hair growth and skin disease, see Jamison 1991: 146-70.
+</details>
 </details>
 </div>
 
@@ -233,6 +283,25 @@ Cleansing Apala, Indra! thrice, thou gavest sunlike skin to her,
 <details><summary>Geldner</summary>
 
 In dem Nabenloch des Streitwagens, in dem Nabenloch des Karrens, in des Joches Loche hast du ratreicher Indra die Apala dreimal gereinigt und ihr eine sonnengleiche Haut gegeben.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+41. In the hole of the chariot, in the hole of the cart, in the hole of  
+the yoke, O thou of a hundred activities, having thrice purified Apālā,  
+O Indra, thou didst make her sun-skinned.
+
+### Notes
+The verse is RV. viii. 80 (91). 7, which has for sole variant *pūtvī́* in  
+**c**. Prāt. ii. 64 prescribes the combination *triṣ p-*, but part of  
+our mss. (O.R.K.) read *triḥ*. The Āpast. version (Wint., p. 43 ⌊MP. i.  
+1. 9⌋) is quite corrupt. ⌊Cf. MGS. i. 8. 11 and p. 149.⌋ In Ppp. the  
+verse is not found among the marriage verses, but in book iv., ⌊and  
+without variant⌋. ⌊For a careful treatment of the Apālā story, see H.  
+Oertel, in JAOS. xviii.¹ 26.⌋ ⌊The MP. version of this verse furnishes  
+Böhtlingk occasion for some interesting general critical remarks,  
+*Berichte der sächsischen Gesellschaft*, Feb. 5, 1898, p. 4.⌋
 </details>
 
 <details><summary>Grassmann</summary>

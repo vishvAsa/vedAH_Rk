@@ -86,10 +86,21 @@ yát ← yá- (pronoun)
 शु॒क्राव॑न॒ड्वाहा॑वास्तां॒ यदया॑त्सू॒र्या गृ॒हम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+मनो॑ अस्या॒ अन॑आसी॒द्द्यौरा॑सीदु॒त च्छ॒दिः।  
+शु॒क्राव॑न॒ड्वाहा॑वास्तां॒ यदया॑त्सू॒र्या पति॑म्॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 मनः॑ । अ॒स्याः॒ । अनः॑ । आ॒सी॒त् । द्यौः । आ॒सी॒त् । उ॒त । छ॒दिः ।  
 शु॒क्रौ । अ॒न॒ड्वाहौ॑ । आ॒स्ता॒म् । यत् । अया॑त् । सू॒र्या । गृ॒हम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+मनः॑। अ॒स्याः॒। अनः॑। आ॒सी॒त्। द्यौः। आ॒सी॒त्। उ॒त। छ॒दिः। शु॒क्रौ। अ॒न॒ड्वाहौ॑। आ॒स्ता॒म्। यत्। अया॑त्। सू॒र्या। पति॑म्। १.१०।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -200,6 +211,34 @@ _________
 **अस्याः** सूर्यायाः पत्युर्गृहं गच्छन्त्याः **अनः** रथः **मनः** **आसीत्** । या पतिगृहं त्वया गच्छामीति मतिरस्ति सा अन आसीत् । **उत** अपि च तस्या अनसः **द्यौः** द्युलोकः **छदिः** उपर्यपिधानम् **आसीत्** । शुक्रौ दीप्तौ सूर्याचन्द्रमसौ **अनड्वाहौ** रथस्य वोढारौ **आस्ताम्** अभवताम् । **यत्** यदा **सूर्या** गृहं सोमम् अयात् अगात् ॥ ॥ २१ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अनुष्टुप्
+- आत्मा
+- सवित्री, सूर्या
+- विवाह प्रकरण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विवाह संस्कार का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (मनः) मन (अस्याः) इस [ब्रह्मचारिणी] का (अनः) रथ [समान] (आसीत्) होवे, (उत) और (द्यौः) सूर्य काप्रकाश (छदिः) छत्तर [समान] (आसीत्) होवे। (शुक्रौ) दोनों वीर्यवान् [वधूवर] (अनड्वाहौ) रथ चलानेवाले दो बैल [के समान] (आस्ताम्) होवें, (यत्) जब (सूर्या)प्रेरणा करनेवाली [वा सूर्य की चमक के समान तेजवाली] कन्या (पतिम्) पति को (अयात्) प्राप्त होवे ॥१०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जब कन्या वेद आदिशास्त्र पढ़कर, मननशील, ताप आदि सहने योग्य हो और जब वैसा ही सुयोग्य पति हो, तबगृहाश्रम के चलाने में समर्थ होकर दोनों प्रीतिपूर्वक विवाह करें ॥१०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १०−(मनः)मननम्। अन्तःकरणम् (अस्याः) कन्यायाः (अनः) रथः (आसीत्) स्यात् (द्यौः)सूर्यप्रकाशः (आसीत्) (उत) अपि (छदिः) छत्रम्। आतपत्रम् (शुक्रौ) शुक्र-अर्शआद्यच्। वीर्यवन्तौ दम्पती (अनड्वाहौ) रथवाहकौ वृषभौ यथा (आस्ताम्) स्याताम्।अन्यद्-गतम्-म० ६ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -228,6 +267,21 @@ Her spirit was the bridal car; the covering thereof was heaven:
 <details><summary>Geldner</summary>
 
 Geist war ihr Wagen, und der Himmel war das Wagendach. Die beiden Lichter waren die Zugtiere, als Surya nach dem Hause des Soma verzog.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+10. Mind was her cart; heaven also was \[its\] canopy; the two  
+draft-oxen were white (*śukrá*), when Sūryā went to her husband.
+
+### Notes
+RV. (x. 85. 10) has at end *gṛhám* instead of *pátim*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Her spirit was the bridal car, the canopy thereof was heaven: Two radiant oxen formed the team when Surya came unto her lord.
 </details>
 
 <details><summary>Grassmann</summary>

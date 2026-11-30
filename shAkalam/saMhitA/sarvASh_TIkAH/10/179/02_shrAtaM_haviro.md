@@ -104,10 +104,21 @@ vrājápatim ← vrājápati- (nominal stem)
 परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॒जप॑तिं॒ चर॑न्तम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+श्रा॒तं ह॒विरो ष्वि॑न्द्र॒ प्र या॑हि ज॒गाम॒ सूरो॒ अध्व॑नो॒ वि मध्य॑म्।  
+परि॑ त्वासते नि॒धिभिः॒ सखा॑यः कुल॒पा न व्रा॑जप॒त चर॑न्तम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 श्रा॒तम् । ह॒विः । ओ इति॑ । सु । इ॒न्द्र॒ । प्र । या॒हि॒ । ज॒गाम॑ । सूरः॑ । अध्व॑नः । विऽम॑ध्यम् ।  
 परि॑ । त्वा॒ । आ॒स॒ते॒ । नि॒धिऽभिः॑ । सखा॑यः । कु॒ल॒ऽपाः । न । व्रा॒जऽप॑तिम् । चर॑न्तम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+श्रा॒तम्। ह॒विः। ओ इति॑। सु। इ॒न्द्र॒। प्र। या॒हि॒। ज॒गाम॑। सूरः॑। अध्व॑नः। वि। मध्य॑म्। परि॑। त्वा॒। आ॒स॒ते॒। नि॒धिऽभिः॑। सखा॑यः। कु॒ल॒ऽपाः। न। व्रा॒ज॒ऽप॒तिम्। चर॑न्तम्। ७५.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -263,6 +274,34 @@ _________
 हे **इन्द्र** **हविः** दधिघर्माख्यं त्वदीयं **श्रातं** पक्वम् ॥  ‘ श्रीञ् पाके' इत्यस्मान्निष्टायाम्  ‘ अपस्पृधेथाम्' इत्यादौ श्राभावो निपात्यते । **ओ** अ उ **सु** सुष्ठु **प्र** **याहि** प्रकर्षेण शीघ्रमागच्छ । **सूरः** सूर्यः **अध्वनः** गन्तव्यस्य मार्गस्य **विमध्यं** विकल मध्यमीषदूनं मध्यभागं **जगाम** गतवान् । तव यागार्थं मध्याह्नो जात इत्यर्थः । **सखायः** समानख्याना ऋत्विजश्च **निधिभिः** निहितैः अभिन्यासादितैः सोमैः सार्धं **त्वा** त्वां **परि** **आसते** पर्युपासते । तत्र दृष्टान्तः । **कुलपा** **न** कुलस्य वंशस्य रक्षकाः पुत्रा यथा **व्राजपतिम्** । व्राजा गन्तव्या गृहाः। तेषां पतिं **चरन्तं** गच्छन्तमुपासते तथेत्यर्थः ॥  ‘ व्रज गतौ । अस्मात्कर्मणि घञ् । 'अजिव्रज्योश्च' (पा. सू. ७.३.६०) । इति कुत्वनिषेधः । ‘कर्षांत्वतः” इत्यन्तोदात्तत्वे  ‘ पत्यावैश्वर्ये ' इति पूर्वपदप्रकृतिस्वरत्वम् ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अथर्वा
+- त्रिष्टुप्
+- इन्द्र सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+पुरुषार्थ करने का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे परम ऐश्वर्यवान् मनुष्य ! (श्रातम्) परिपक्व [निश्चित] (हविः) ग्राह्यकर्म को (ओ) अवश्य (सु) भले प्रकार से (प्र याहि) प्राप्त हो, [जैसे] (सूरः) सूर्य (अध्वनः) अपने मार्ग के (मध्यम्) मध्य भाग को (वि) विशेष करके (जगाम) प्राप्त हुआ है। (सखायः) सब मित्र (निधिभिः) अनेक निधियों के साथ (त्वा) तेरे (परि आसते) चारों ओर बैठते हैं, (न) जैसे (कुलपाः) कुलरक्षक लोग (चरन्तम्) चलते फिरते (व्राजपतिम्) घर के स्वामी को ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य दुपहर के सूर्य के समान तेजस्वी होकर अपने कर्तव्य को पूरा करें, पुरुषार्थी मनुष्य के ही अन्य सब लोग सहायक होते हैं ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(श्रातम्) म० १। पक्वम्। निश्चितम् (हविः) ग्राह्यं कर्म (ओ) अवश्यम् (सु) सुष्ठु (प्र याहि) प्राप्नुहि (जगाम) प्राप (सूरः) अ० ४।२।४। लोकप्रेरकः सूर्यः (अध्वनः) अ० १।४।१। मार्गस्य (वि) विशेषेण (मध्यम्) मध्याह्नकालम् (परि) व्याप्य (त्वा) इन्द्रम् (आसते) उपविशन्ति (निधिभिः) धनकोषैः (सखायः) सुहृदः (कुलपाः) वंशरक्षकाः (न) इव (व्राजपतिम्) व्रज गतौ-घञ्। गृहस्वामिनं प्रधानम् (चरन्तम्) गच्छन्तम्। उद्योगिनम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -294,6 +333,26 @@ Oblation is prepared: come to us, Indra; the Sun hath travelled over half his jo
 <details><summary>Geldner</summary>
 
 Die Opferspende ist gar, komm fein, Indra! Die Sonne ist in die Mitte ihres Weges gelangt. Auf dich warten die Genossen mit ihren Auftischungen wie eine Haushüterin auf den ausziehenden Wanderhäuptling.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. The oblation \[is\] cooked; hither, O Indra, please come forward; the  
+sun hath gone to the mid-point of his way; \[thy\] companions wait upon  
+(*pari-ās*) thee with treasures (*nidhí*), as heads of families on a  
+chieftain (*vrājapatí*) as he goes about.
+
+### Notes
+RV. reads in **b** *vímadhyam*, for which our text is only a corruption,  
+and accents ⌊cf. *Gram*. § 1267 a⌋ *vrājápatim* in **d**. The comm.  
+explains *vimadhyam* as *vikalam madhyam, īṣadūnam madhyabhāgam;* he  
+calls the offering referred to the *dadhigharma* (as Vāit.).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Libation is prepared. Come to us, Indra: the Sun hath travelled over half his journey. Friends with their treasures sit around thee, waiting like heads of houses for their wandering chieftain.
 </details>
 
 <details><summary>Grassmann</summary>

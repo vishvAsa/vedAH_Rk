@@ -72,10 +72,21 @@ viśvákarmā ← viśvákarman- (nominal stem)
 वि॒श्वक॑र्मा वि॒श्वदे॑वो म॒हाँ अ॑सि ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+त्वमि॑न्द्राभि॒भूर॑सि॒ त्वं सूर्य॑मरोचयः।  
+वि॒श्वक॑र्मा वि॒श्वदे॑वो म॒हाँ अ॑सि ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 त्वम् । इ॒न्द्र॒ । अ॒भि॒ऽभूः । अ॒सि॒ । त्वम् । सूर्य॑म् । अ॒रो॒च॒यः॒ ।  
 वि॒श्वऽक॑र्मा । वि॒श्वऽदे॑वः । म॒हान् । अ॒सि॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+त्वम्। इ॒न्द्र॒। अ॒भि॒ऽभूः। अ॒सि॒। त्वम्। सूर्य॑म्। अ॒रो॒च॒यः॒। वि॒श्वऽक॑र्मा। वि॒श्वऽदे॑वः। म॒हान्। अ॒सि॒। ६२.६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -170,6 +181,34 @@ _________
 हे **इन्द्र** **त्वम्** **अभिभूः** शत्रूणामभिभविता **असि** भवसि । किंच **त्वं** **सूर्यम्** आदित्यम् **अरोचयः** तेजोभिरदीपयः । किंच **विश्वकर्मा** विश्वस्य कर्ता **असि** **विश्वदेवः** सर्वदेवश्चासि । तथा च यजुर्ब्राह्मणम्- अग्निं वा अन्वन्या देवता इन्द्रमन्वन्याः ' (तै. ब्रा. ३. ७. १. ८) इति । अतो **महान्** सर्वाधिकोऽसि ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- नृमेधः
+- उष्णिक्
+- सूक्त-६२
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मन्त्र -१० परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे इन्द्र ! [बड़े ऐश्वर्यवाले परमात्मन्] (त्वम्) तू (अभिभूः) विजयी (असि) है, (त्वम्) तूने (सूर्यम्) सूर्य को (अरोचयः) चमक दी है। तू (विश्वकर्मा) विश्वकर्मा [सबका बनानेवाला], (विश्वदेवः) विश्वदेव [सबका पूजनीय] और (महान्) महान् [अति प्रबल] (असि) है ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य उस महाबली परमात्मा की उपासना से अपने आत्मा को बलवान् करें ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(त्वम्) (इन्द्र) परमैश्वर्यवन् परमात्मन् (अभिभूः) अभिभविता। विजेता (असि) (त्वम्) (सूर्यम्) रविमण्डलम् (अरोचयः) अदीपयः (विश्वकर्मा) सर्वस्य कर्ता (विश्वदेवः) सर्वैः स्तुत्यः (महान्) अतिप्रबलः (असि) ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -188,6 +227,8 @@ Accomplishing all deeds, controlling all the gods, you are great.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/098/02-03.md">
 <details><summary><h2>02-03 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Parts of these two verses reappear, verbatim or slightly modified, in X.170.4, a hymn to Sūrya: 3ab = X.170.4ab, while the first two words of 2c nom. sg.
 
 viśvákarmā viśvádevaḥ correspond to the inst. sg. phrase viśvákarmaṇā viśvádevyāvatā in X.170.4d. In our hymn the subject of 3ab is Indra, who is also the referent of the nom. sg. phrase in 2c; in X.170.4 the referent in both cases is Sūrya.
@@ -197,6 +238,7 @@ Because of the verbatim correspondence of 3ab and X.170.4ab save for the identit
 Geldner by contrast takes svàr in our 3a also as an accusative of goal, parallel to rocanám: “Im Licht erstrahlend gingst du zur Sonne, zum Himmelslicht,” whereas in X.170.4 he takes them both as nominatives: “Im Licht erstahlend kamst du als Sonne als Himmelslicht…” Although of course nothing forbids different interpretations of identical phaseology in different contexts, in situtations where identical interpretations are possible (as here) it seems best not to vary the translations.
 
 The bahuvrīhi epithet of Indra viśvákarmā (2c) is of course a play on the divine figure of the same name, whereas the bahuvrīhi viśvádeva- (also 2c) makes reference to the corporate entity the All Gods (víśve devā́ḥ). The former is simply applied directly to Sūrya in X.170.4d, whereas viśvádeva- has gone through some derivational shenanigans, producing a doubly (or triply) marked viśvádevyi yā-vant-.
+</details>
 
 </details>
 </div>

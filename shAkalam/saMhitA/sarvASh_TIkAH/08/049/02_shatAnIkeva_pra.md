@@ -89,10 +89,21 @@ purubhójasaḥ ← purubhójas- (nominal stem)
 गि॒रेरि॑व॒ प्र रसा॑ अस्य पिन्विरे॒ दत्रा॑णि पुरु॒भोज॑सः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+श॒तानी॑केव॒ प्र जि॑गाति धृष्णु॒या ह॑न्ति वृ॒त्राणि॑ दा॒शुषे॑।  
+गि॒रेरि॑व॒ प्र रसा॑ अस्य पिन्विरे॒ दत्रा॑णि पुरु॒भोज॑सः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 श॒तानी॑काऽइव । प्र । जि॒गा॒ति॒ । धृ॒ष्णु॒ऽया । हन्ति॑ । वृ॒त्राणि॑ । दा॒शुषे॑ ।  
 गि॒रेःऽइ॑व । प्र । रसाः॑ । अ॒स्य॒ । पि॒न्वि॒रे॒ । दत्रा॑णि । पु॒रु॒ऽभोज॑सः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+श॒तानी॑काऽइव। प्र। जि॒ग॒ति॒। धृ॒ष्णु॒ऽया। हन्ति॑। वृ॒त्राणि॑। दा॒शुषे॑। गि॒रेःऽइ॑व। प्र। रसाः॑। अ॒स्य॒। पि॒न्वि॒रे॒। दत्रा॑णि। पु॒रु॒ऽभोज॑सः। ५१.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -222,6 +233,34 @@ _________
 Sayana bhashya empty
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- प्रस्कण्वः
+- प्रगाथः
+- सूक्त-५१
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (शतानीका इव) सैकड़ों सेनावाले [सेनापति] के समान (धृष्णुया) निर्भय [परमेश्वर] (प्र जिगाति) आगे बढ़ता है और (वृत्राणि) शत्रुओं को (दाशुषे) दाता [आत्मदानी उपासक] के लिये (हन्ति) मारता है। (गिरेः) पहाड़ से (रसाः इव) जलों के समान (अस्य) इस (पुरुभोजसः) बहुत भोजनवाले [परमेश्वर] के (दत्राणि) दानों को (प्र पिन्विरे) सींचते रहते हैं ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमात्मा में आत्मसमर्पण करके धन-धान्य आदि बढ़ाकर आनन्द भोगें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(शतानीका) विभक्तेराकारः। शतान्यनेकानि सेनादलानि यस्य स शतानीकः सेनापतिः (इव) यथा (प्र) (जिगाति) गच्छति-निघ० २।१४। (धृष्णुया) सुपां सुलुक्। पा० ७।१।३९। विभक्तेर्याच्। धृष्णुः। निर्भयः परमेश्वरः (हन्ति) नाशयति (वृत्राणि) आवरकान्। शत्रून् (दाशुषे) आत्मसमर्पकाय जनाय (गिरेः) पर्वतात् (इव) यथा (प्र) (रसाः) जलानि (अस्य) (पिन्विरे) पिवि प्रीणने सेचने च-लडर्थे लिट्। सिञ्चन्ति (दत्राणि) अमिचिमिशसिभ्यः क्त्रः। उ० ४।१६४। डुदाञ् दाने-क्त्र। दो दद् घोः। पा० ७।४।४६। इति दद्भावः, यद्वा। दद दाने-क्त्र। दानानि (पुरुभोजसः) बहुभोजनयुक्तस्य ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -240,6 +279,11 @@ Like the juices [=streams] of a much-nourishing mountain his gifts  swell forth.
 <details><summary>Geldner</summary>
 
 Wie ein Pfeil mit hundert Spitzen dringt er kühnlich vor, er erschlägt die Feinde für den Opferspender. Wie die Säfte des Berges, so quellen seine Gaben hervor, der viele erquickt.
+</details>
+
+<details><summary>Griffith</summary>
+
+As with a hundred hosts he rushes boldly on, and for the offerer slays his foes. As from a mountain flow the water-brooks, thus flow his gifts who feedeth many a one.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -75,10 +75,21 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्र यद्भन्दि॑ष्ठ एषां॒ प्रास्माका॑सश्च सू॒रयः॑।  
+अप॑ नः॒ शोशु॑चद॒घम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्र । यत् । भन्दि॑ष्ठः । ए॒षा॒म् । प्र । अ॒स्माका॑सः । च॒ । सू॒रयः॑ ।  
 अप॑ । नः॒ । शोशु॑चत् । अ॒घम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्र। यत्। भन्दि॑ष्ठः। ए॒षा॒म्। प्र। अ॒स्माका॑सः। च॒। सू॒रयः॑। अप॑। नः॒। शोशु॑चत्। अ॒घम्। ३३.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -166,6 +177,51 @@ _________
 **यत्** यथा **एषां** स्तोतॄणां मध्येऽयं कुत्सः **प्र** **भन्दिष्ठः** प्रकर्षेण स्तोतृतमः एवम् **अस्माकासः** आस्माकीनाः **सूरयः** स्तोतारः **च** प्रकर्षेण स्तोतृतमा भवन्ति । अन्यत् समानम् ॥ भन्दिष्ठः । भन्दतिः स्तुतिकर्मा । भदि कल्याणे सुखे च ' इति तु धातुः । अस्मात् तृजन्तात् ‘तुश्छन्दसि ' इति इष्ठन् । तुरिष्ठेमेयःसु ' इति तृलोपः । अस्माकासः । अस्माकं संबन्धिनः आस्माकाः । तस्मिन्नणि च युष्माकास्माकौ ' ( पा. सू. ४. ३. २ ) इति आस्माकादेशः । छान्दसोऽण्प्रत्ययस्य लोपः । संज्ञापूर्वकस्य विधेरनित्यत्वात् वृद्ध्यभावः। आजसेरसुक्' स्थानिवदादेशेऽपि मकारात् परस्य आकारस्य उदात्तत्वम् । यद्वा । षष्ठीबहुवचनेऽस्माकंशब्दस्य मध्योदात्तस्य दृष्टत्वात् स एव आचार्येण अतिदिश्यते ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- ब्रह्मा
+- गायत्री
+- पापनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सब प्रकार की रक्षा का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यत्) जिस प्रकार से (एषाम्) इन प्राणियों के मध्य (भन्दिष्ठः) अत्यन्त सुखी होकर (प्र) प्रकृष्ट [होजाऊँ] (च) और (अस्माकासः) हमारे (सूरयः) विद्वान् लोग (प्र) प्रकृष्ट [होवें] [उसी प्रकार से] (नः) हमारा (अघम्) पाप (अप शोशुचत्) दूर धुल जावे ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य शुभ कर्मों में प्रवृत्त होकर दरिद्रता आदि दुःखों को मिटावें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(प्र) प्रकर्षेण भवानि (यत्) यथा (भन्दिष्ठः) भदि कल्याणे सुखे स्तुतौ च-तृच्, इष्ठन्। तुरिष्ठेमेयःसु। पा० ६।४।१५४। इति तृ लोपः। भन्दना भन्दतेः स्तुतिकर्मणः-निरु० ५।२। स्तोतृतमः सुखितमः (एषाम्) मनुष्यादिप्राणिनां मध्ये (प्र) प्रकर्षेण भवन्तु (अस्माकासः) तस्येदम्। पा० ४।३।१२०। इति अस्मद्-अण्। तस्मिन्नणि च युष्माकास्माकौ। पा० ४।३।२। इति अस्माकादेशः। अणि वृद्ध्यभावश्छान्दसः। असुगागमश्च। आस्माकः। अस्मदीयाः (च) (सूरयः) अ० २।११।४। विद्वांसः। अन्यत् पूर्ववत् ॥
+</details>
+
+<details><summary>त्रिभुवनः</summary>
+
+When there comes the most auspicious (power) of these relatives and the brave offsprings of ours; then may (the fire) shine taking away our sin.
+</details>
+
+<details><summary>भट्टभास्कर-टीका</summary>
+
+प्र यदिति ॥ पुल्लिङ्गेऽपि 'सुपां सुलुक्' इत्यादिना सोर्लुक् । योऽहं प्रभन्दिष्ठः । भन्दतिर् अर्चतिकर्मा । प्रकर्षण स्तोता । कस्य? एषां पूर्वनिर्दिष्टस्य अग्नेर् अयं प्रतिनिर्देशः । व्यत्ययेन बहुवचनम् । अस्य अग्नेर् ये च अस्माकासो ऽस्माकं सम्बन्धिनः सूरयः मेधाविनः । प्रशब्दश्रुतेर् भन्दिष्ठ इत्येतद्वचनात् परिणामेन अपेक्ष्यते । ये अस्मदीयाः सूरयः प्रभन्दिष्टास् तेषां सर्वेषां नः पापम् अपनय ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+अथ तृतीयाम् आह -
+
+यद् यदैषां ज्ञातीनां भन्दिष्ठो ऽतिशयेन भद्रः पुरुषार्थः प्राप्यते, तदानीम् आस्माकासो ऽस्मत्-संबन्धिनः सूरयश् च विद्वांसो ऽपि पुत्र-पौत्रादयः प्राप्यन्ताम्।
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -184,7 +240,10 @@ So that the most fortunate one of these (would become) preeminent, and  preemine
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/097/03-05.md">
 <details><summary><h2>03-05 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 These three middle verses, before the refrain becomes reintegrated into the verse, begin identically: prá yát, though the sense of yád in 3-4 differs from that in 5.
+</details>
 
 </details>
 </div>
@@ -203,6 +262,20 @@ Best praiser of all these be he; foremost, our chiefs who sacrifice.
 <details><summary>Geldner</summary>
 
 Auf daß der Beste unter ihnen und alle unsere Lohngeber den Vorrang haben - sei das Übel von uns hinwegflammend!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+3. In order that the most excellent of them, and in order that our  
+patrons (*sūrí*)—gleaming away our evil—
+
+### Notes
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Best praiser of all these be he, and foremost be our noble chiefs. His lustre flash our pain away!
 </details>
 
 <details><summary>Grassmann</summary>

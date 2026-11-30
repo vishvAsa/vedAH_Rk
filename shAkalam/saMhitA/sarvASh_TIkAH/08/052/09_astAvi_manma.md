@@ -80,10 +80,21 @@ stotúḥ ← stotár- (nominal stem)
 पू॒र्वीरृ॒तस्य॑ बृह॒तीर॑नूषत स्तो॒तुर्मे॒धा अ॑सृक्षत ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+अस्ता॑वि॒ मन्म॑ पू॒र्व्यं ब्रह्मेन्द्रा॑य वोचत।  
+पू॒र्वीरृ॒तस्य॑ बृह॒तीर॑नूषत स्तो॒तुर्मे॒धा अ॑सृक्षत ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अस्ता॑वि । मन्म॑ । पू॒र्व्यम् । ब्रह्म॑ । इन्द्रा॑य । वो॒च॒त॒ ।  
 पू॒र्वीः । ऋ॒तस्य॑ । बृ॒ह॒तीः । अ॒नू॒ष॒त॒ । स्तो॒तुः । मे॒धाः । अ॒सृ॒क्ष॒त॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अस्ता॑वि। मन्म॑। पू॒र्व्यम्। ब्रह्म॑। इन्द्रा॑य। वो॒च॒त॒। पू॒र्वीः। ऋ॒तस्य॑। बृ॒ह॒तीः। अ॒नू॒ष॒त॒। स्तो॒तुः। मे॒धाः। अ॒सृ॒क्ष॒त॒। ११९.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -184,6 +195,34 @@ _________
 Sayana bhashya empty
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- आयुः
+- प्रगाथः
+- सूक्त-११९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की स्तुति का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (पूर्व्यम्) पुराना (मन्म) ज्ञान (अस्तावि) स्तुति किया गया है, (इन्द्राय) इन्द्र [बड़े ऐश्वर्यवाले परमात्मा] के पाने के लिये (ब्रह्म) वेदवचन को (वोचत) तुम बोलो। (ऋतस्य) सत्य ज्ञान की (पूर्वीः) पहिली (बृहतीः) बढ़ती हुई वाणियों की (अनूषत) उन्होंने [ऋषियों ने] स्तुति की है और (स्तोतुः) स्तुति करनेवाले विद्वान् की (मेधाः) धारणावती बुद्धियाँ (असृक्षत) दी हैं ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिन वेदवाणियों को विचारकर ऋषि लोग सदा ज्ञानी होते हैं, उन्हीं वेदवाणियों को विचारकर मनुष्य अपना ज्ञान बढ़ावें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह मन्त्र ऋग्वेद में है-८।२।९ [सायणभाष्य, अवशिष्ट, बालखिल्य, सू० ४ म० ९] सामवेद, उ० ८।२।७ ॥  १−(अस्तावि) स्तुतम् (मन्म) ज्ञानम् (पूर्व्यम्) पुरातनम् (ब्रह्म) वेदवचनम् (इन्द्राय) परमेश्वरप्राप्तये (वोचत्) लोडर्थे लुङ्। ब्रूत यूयम् (पूर्वीः) पूर्वकालीनाः (ऋतस्य) सत्यज्ञानस्य (बृहतीः) वर्धमाना वाणीः (अनूषत) अ० २०।१७।१। अस्तुवन् ते ऋषयः (स्तोतुः) स्तुतिं कुर्वतः पुरुषस्य (मेधाः) धारणावतीर्बुद्धीः (असृक्षत) सृज विसर्गे। दत्तवन्तः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -207,6 +246,11 @@ The verse deploys a number of words for verbal offerings: mánma (a), bráhma (b
 <details><summary>Geldner</summary>
 
 Das allererste Gedicht ist gesungen; sprechet dem Indra den Segen! Viele hohe Worte der Wahrheit ertönten; die Eingebungen des Lobsängers haben sich ergossen.
+</details>
+
+<details><summary>Griffith</summary>
+
+An ancient praise-song hath been sung: to Indra have ye said the prayer. They have sung many a Brihati of sacrifice, poured forth th, worshipper's many thoughts.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -109,6 +109,12 @@ vŕ̥ṣṇyā ← vŕ̥ṣṇya- (nominal stem)
 प्र शत्रूणां मघवन् वृष्णिया रुज ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+व॒यं ज॑येम॒ त्वया॑ यु॒जा वृत॑म॒स्माक॒मंश॒मुद॑वा॒ भरे॑भरे।  
+अ॒स्मभ्य॑मिन्द्र॒ वरी॑यः सु॒गं कृ॑धि॒ प्र शत्रू॑णां मघव॒न्वृष्ण्या॑ रुज ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 व॒यम् । ज॒ये॒म॒ । त्वया॑ । यु॒जा । वृत॑म् । अ॒स्माक॑म् । अंश॑म् । उत् । अ॒व॒ । भरे॑ऽभरे ।  
@@ -140,6 +146,11 @@ vŕ̥ṣṇyā ← vŕ̥ṣṇya- (nominal stem)
 - वृ᳓ष्णि (*RV*-3/9, *AV*-2/6, *SB-M*-2/5, *SB-K*-1/2, *VS-M*-1, *VS-K*-2, *MS*-0/1)
 - या᳓ (*TS*-96/3401, *RV*-159/4011, *TB*-41/1608, *TK*-1/227, *AV*-105/3120, *SB-M*-260/8331, *SB-K*-228/8549, *VS-M*-37/651, *VS-K*-29/599, *KS*-53/602, *MS*-165/3602)
 - रुज
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+व॒यम्। ज॒ये॒म॒। त्वया॑। यु॒जा। वृत॑म्। अ॒स्माक॑म्। अंश॑म्। उत्। अ॒व॒। भरे॑ऽभरे। अ॒स्मभ्य॑म्। इ॒न्द्र॒। वरी॑यः। सु॒ऽगम्। कृ॒धि॒। प्र। शत्रू॑णाम्। म॒घ॒ऽव॒न्। वृष्ण्या॑। रु॒ज॒। ५२.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -298,6 +309,34 @@ _________
 हे इन्द्र **युजा** अस्माभिर्युक्तेन सहायभूतेन **त्वया** **वृतं** आवृण्वन्तं शत्रुं **वयं** स्तोतारः **जयेम** अभिभवेम । अपि च **भरेभरे** संग्रामेसंग्रामे **अस्माकम्** **अंशम्** अस्मदीयं भागम् **उदव** शत्रुकृतपीडापरिहारेणोत्कृष्टं रक्ष । तथा हे **इन्द्र** **वरिवः** धनम् **अस्मभ्यं** **सुगं** सुगमं सुप्रापं **कृधि** कुरु । तथा हे **मघवन्** **शत्रूणाम्** अस्मदुपद्रवकारिणां **वृष्ण्या** वृष्ण्यानि वीर्याणि **प्र** **रुज** प्रभङ्न्धि बाधस्वेत्यर्थः ॥ वृतम् ।' वृञ् वरणे'।' क्विप् च ' इति क्विप् । तुगागमः । सुगम् । सुदुरोरधिकरणे ' इति गमेः डप्रत्ययः । कृधि । ' श्रुशृणुपॄकृवृभ्यः' इति हेर्धिः । रुज । ' रुजो भङ्गे' । तौदादिकः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अङ्गिराः
+- जगती
+- विजय सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्यों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे सम्पूर्ण ऐश्वर्ययुक्त इन्द्र राजन् ! (त्वया) तुझ (युजा) सहायक वा ध्यानी के साथ (वयम्) हम लोग (वृतम्) घेरनेवाले शत्रु को (जयेम) जीत लेवें, (अस्माकम्) हमारे (अंशम्) भाग को (भरेभरे) प्रत्येक संग्राम में (उत्) उत्तमता से (अव) रख। (अस्मभ्यम्) हमारे लिये (वरीयः) विस्तीर्ण देश को (सुगम्) सुगम (कृधि) कर दे, (मघवन्) हे बड़े धनी ! (शत्रूणाम्) शत्रुओं के (वृष्ण्या) साहसों को (प्र रुज) तोड़ दे ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  सब योधा लोग सेनापति की सहायता लेकर अपने धन जन आदि की रक्षा करके शत्रुओं को जीतें ॥४॥ यह मन्त्र कुछ भेद से ऋग्वेद में है-१।१०२।४ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(वयम्) योद्धारः (जयेम) अभिभवेम (त्वया) (युजा) सहायेन ध्यानिना वा (वृतम्) वृणोतेः-क्विप्। आवरकं शत्रुम् (अस्माकम्) (अंशम्) धनजनविभागम् (उत्) उत्कर्षेण (अव) रक्ष (भरेभरे) सर्वस्मिन् संग्रामे (इन्द्र) हे परमैश्वर्यवन् राजन् (वरीयः) उरु-ईयसुन्, वरादेशः। उरुतरम्। विस्तीर्णतरं देशम् (सुगम्) सुगमम् (कृधि) कुरु (प्र) (शत्रूणाम्) (मघवन्) हे बहुधनवन् (वृष्ण्या) वृष्णि भवानि। सामर्थ्यानि (रुज) रुजो भङ्गे। भङ्ग्धि ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -327,6 +366,25 @@ Encourage thou our side in every fight: may we, with thee for our ally, conquer 
 <details><summary>Geldner</summary>
 
 Wir möchten mit dir im Bunde das feindliche Heer besiegen. Laß unseren Einsatz in jedem Kampf gewinne! Mach uns, Indra, frei Bahn, gute Fahrt! Zerbrich der Feinde Kräfte, du Gabenreicher!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+4. May we, with thee as ally, conquer the troop (? *vṛt*) do thou help  
+upward our side in every conflict; for us, O Indra, make thou wide  
+space, easy-going; do thou break up the virilities of our foes, O  
+bounteous one.
+
+### Notes
+The verse is RV. i. 102. 4, where *várivas* is read in **c** instead of  
+*várīyas*. The comm. explains *vṛt* as antagonist at play, *aṅśa* as  
+victory (*jayalakṣaṇa*), and *bhara* as the contest with dice.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+With thee to aid us may we win the treasure: do thou assist our side in every battle. Give us wide room and easy way, O Indra; break down, O Maghavan, the foemen's valour.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -78,10 +78,21 @@ yát ← yá- (pronoun)
 यत्सी॒मुप॒ श्रव॒द्गिरः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+न घा॒ वसु॒र्नि य॑मते दा॒नं वाज॑स्य॒ गोम॑तः।  
+यत्सी॒मुप॒ श्रव॒द्गिरः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 न । घ॒ । वसुः॑ । नि । य॒म॒ते॒ । दा॒नम् । वाज॑स्य । गोऽम॑तः ।  
 यत् । सी॒म् । उप॑ । श्रव॑त् । गिरः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+न। च॒। वसुः॑। नि। य॒म॒ते॒। दा॒नम्। वाज॑स्य। गोऽम॑तः। यत्। सी॒म्। उप॑। श्रव॑त्। गिरः॑। ७८.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -175,6 +186,34 @@ _________
 **वसुः** वासयिता स इन्द्रः **गोमतः** बहुभिर्गोभिर्युक्तस्य **वाजस्य** अन्नस्य बलस्य वा **दानं** प्रदानं **न** **घ** न खलु **नि** **यमते** नियच्छति उपरतं करोति । **यत्** यदि **सीम्** इमाः **गिरः** अस्मदीयाः स्तुतीः **उप** **श्रवत्** उपशृणुयात् । स्तोत्रश्रवणे सति सर्वदा ददातीत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- शंयुः
+- गायत्री
+- सूक्त-७८
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के वर्ताव का उपदेश ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वसुः) बसानेवाला राजा (गोमतः) उत्तम विद्या से युक्त (वाजस्य) बल के (दानम्) दान को (न घ) कभी नहीं (नि यमते) रोके, (यत्) जब कि वह (गिरः) हमारी वाणियों को (सीम्) सब प्रकार (उप श्रवत्) सुन लेवे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा प्रजा के क्लेशों को ध्यान में रखकर उत्तम विद्या देकर उनका बल बढ़ावे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(न) निषेधे (घ) एव (वसुः) वासयिता (नि) नितराम् (यमते) यमु उपरमे। उपरतं निरुद्धं कुर्यात् (दानम्) (वाजस्य) बलस्य (गोमतः) प्रशस्तविद्यायुक्तस्य (यत्) यदा (सीम्) सर्वतः (उप) समीपे (श्रवत्) शृणुयात् (गिरः) वाणीः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -192,7 +231,10 @@ The good one will not hold back his gift of a prize of cattle when he will hear 
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/045/22-24.md">
 <details><summary><h2>22-24 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 This tṛca concerns itself with cows, picking up gómadbhir gopate from the end of the preceding tṛca (21c). In particular 23b vā́jasya gómataḥ “prize of cows” reprises 21bc vā́jebhiḥ … gómadbhiḥ and is then echoed by vrajáṃ gómantam “enclosure of cows” in 24ab.
+</details>
 
 </details>
 </div>

@@ -82,10 +82,21 @@ aṅgá ← aṅgá (invariable)
 उ॒ग्रं तत्प॑त्यते॒ शव॒ इन्द्रो॑ अ॒ङ्ग ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यश्चि॒द्धि त्वा॑ ब॒हुभ्य॒ आ सु॒तावाँ॑ आ॒विवा॑सति।  
+उ॒ग्रं तत्प॑त्यते॒ शव॒ इन्द्रो॑ अ॒ङ्ग ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यः । चि॒त् । हि । त्वा॒ । ब॒हुऽभ्यः॑ । आ । सु॒तऽवा॑न् । आ॒ऽविवा॑सति ।  
 उ॒ग्रम् । तत् । प॒त्य॒ते॒ । शवः॑ । इन्द्रः॑ । अ॒ङ्ग ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। चि॒त्। हि। त्वा॒। ब॒हुऽभ्यः॑। आ। सु॒तऽवा॑न्। आ॒विवा॑सति। उ॒ग्रम्। तत्। प॒त्य॒ते॒। शवः॑। इन्द्रः॑। अ॒ङ्ग। ६३.६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -188,6 +199,34 @@ _________
 **बहुभ्यः** मनुष्येभ्यः सकाशात् **यश्चिद्धि** य एव खलु यजमानः **सुतावान्** अभिषुतसोमयुक्तः सन् हे इन्द्र **त्वा** त्वाम् **आविवासति** परिचरति । विवासतिः परिचरणकर्मा । **तत्** तस्मै यजमानाय यत् **उग्रम्** उद्गूर्णं **शवः** बलम् **इन्द्रः** **अङ्ग** क्षिप्रं **पत्यते** पातयति प्रापयति ॥ तत् ।  ‘ सुपां सुलुक्° ' इति चतुर्थ्याः लुक् । पत्यते । पत्लृ गतौ ' । अस्मात् अन्तर्भावितण्यर्थात् व्यत्ययेन श्यन् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- गोतमः
+- उष्णिक्
+- सूक्त-६३
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+१-६ राजा और प्रजा के धर्म का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे प्रजागण !] (बहुभ्यः) बहुतों में से (यः चित् हि) जो कोई भी (सुतवान्) तत्त्वरस-वाला [मनुष्य] (त्वा) तुझको (आ) निश्चय करके (आविवासति) भले प्रकार सेवा करता है, (तत) उसी से (अङ्ग) हे मित्र ! (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला सभापति] (उग्रम्) भारी (श्रवः) बल (पत्यते) पाता है ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य प्रजा की सेवा करता है, वही बलवान् होकर ऐश्वर्य प्राप्त करता है ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(यः चित्) यः कश्चित् (हि) एव (त्वा) त्वाम्। प्रजागणम् (बहुभ्यः) बहुमनुष्येभ्यः सकाशात् (आ) अवधारणे (सुतवान्) तत्त्वरसेन युक्तः (आविवासति) समन्तात् परिचरति (उग्रम्) प्रचण्डम् (तत्) तस्मात् कारणात् (पत्यते) प्राप्नोति (शवः) बलम् (इन्द्रः) परमैश्वर्यवान् सभापतिः (अङ्ग) हे मित्र ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -205,7 +244,10 @@ He has control of powerful strength – Indra indeed!
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/01/084/07-09.md">
 <details><summary><h2>07-09 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Bloomfield (Rig-Veda Repetitions, ad I.7.8) suggests that each of these three verses reads like a brahmodya, with the last two words (the four-syllable tag índro aṅgá, which he considers to be prose “quite out of the metre”) serving as the answer. This analysis words best for vs. 7, but his separation of the two-word tag from the rest of the verse is clearly correct for all three verses -- though I do not think we need to consider índro aṅgá “simple prose.”
+</details>
 </details>
 </div>
 

@@ -83,10 +83,21 @@ kāṇvásya ← kāṇvá- (nominal stem)
 यद्वा॒ वाणी॑भिरश्विने॒वेत्का॒ण्वस्य॑ बोधतम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यद॒द्य वां॑ नासत्यो॒क्थैरा॑चुच्युवी॒महि॑।  
+यद्वा॒ वाणी॑भिरश्विने॒वेत्का॒ण्वस्य॑ बोधतम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यत् । अ॒द्य । वा॒म् । ना॒स॒त्या॒ । उ॒क्थैः । आ॒ऽचु॒च्यु॒वी॒महि॑ ।  
 यत् । वा॒ । वाणी॑भिः । अ॒श्वि॒ना॒ । ए॒व । इत् । का॒ण्वस्य॑ । बो॒ध॒त॒म् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यत्। अ॒द्य। वा॒म्। ना॒स॒त्या॒। उ॒क्थैः। आ॒ऽचु॒च्यु॒वी॒महि॑। यत्। वा॒। वाणी॑भिः। अ॒श्वि॒ना॒। ए॒व। इत्। का॒ण्वस्य॑। बो॒ध॒त॒म्। १४०.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -185,6 +196,34 @@ _________
 हे नासत्यौ **अद्य** इदानीम् **उक्थैः** शस्त्रैः **यत्** यथा येन प्रकारेण **वां** युवाम् **आचुच्युवीमहि** आगमयेम हे अश्विनौ **यद्वा** यथा **वाणीभिः** उक्थव्यतिरिक्ताभिरपि वाग्भिः स्तुतिभिः युवामागमयेम **एवेत्** एवमेव तथैव **काण्वस्य** मम तदुक्थादिकं **बोधतम्** अवगच्छतम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अश्विनौ
+- शशकर्णः
+- अनुष्टुप्
+- सूक्त १४०
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+दिन और रात्रि के उत्तम प्रयोग का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (नासत्या) हे सदा सत्य स्वभाववाले दोनों ! [दिन-राति] (अद्य) आज [यत्] जैसे (उक्थैः) कहने योग्य शास्त्रों से, (वा) अथवा (यत्) जैसे (वाणीभिः) अपनी वाणियों से (वाम्) तुम दोनों को (आचुच्युवीमहि) हम लावें, (अश्विना) हे दोनों अश्वी ! [व्यापक दिन-राति] (एव इत्) वैसे ही (काण्वस्य) बुद्धिमान् के किये कर्म का (बोधतम्) तुम दोनों ज्ञान करो ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य शीघ्र शास्त्रों में प्रवीण होकर अपने वचन के पक्के होवें और प्राप्त अवसर का यथावत् प्रयोग करें ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(यत्) यथा (अद्य) अस्मिन् दिने (वाम्) युवाम् (नासत्या) म० १। हे सदा सत्यस्वभावौ (उक्थैः) कथनीयशास्त्रैः (आचुच्युवीमहि) आगमयेम (यत्) यथा (वा) अथवा (वाणीभिः) वाग्भिः (अश्विना) म० २। हे व्यापकौ। अहोरात्रौ। अन्यद् गतम्-१३९।३ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -208,11 +247,14 @@ of Kaṇva.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/009/08-09.md">
 <details><summary><h2>08-09 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 With Kümmel (181-82), I assign the curious paired reduplicated med. opt.
 
 forms (ā́…) cucyavīrata (8) and ācucyuvīmáhi (9) to the caus. reduplicated aorist, which is otherwise only active. I have no explanation for the difference in the grade of the root syllable (-cyav- vs. -cyuv-); no morphological or metrical factors can explain the variation between these two almost adjacent forms. Possibly the 3rd pl.
 
 has full grade in some kind of imitation of the full grade of act. 3rd pl. imperfects to redupl. presents (type ájuhavur vs. ájuhuma), but that is found only in the active voice and not in the optative, so it would be a bizarre and tenuous imitation indeed.
+</details>
 
 </details>
 </div>

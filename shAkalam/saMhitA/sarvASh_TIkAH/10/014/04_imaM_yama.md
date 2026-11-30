@@ -107,9 +107,52 @@ rājan ← rā́jan- (nominal stem)
 आ त्वा॒ मन्त्राः॑ कविश॒स्ता व॑हन्त्वे॒ना रा॑जन्ह॒विषा॑ मादयस्व ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इ॒मं य॑मप्रस्त॒रमा हि रोहाङ्गि॑रोभिः पि॒तृभिः॑ संविदा॒नः।  
+आ त्वा॒ मन्त्राः॑कविश॒स्ता व॑हन्त्वे॒ना रा॑जन्ह॒विषो॑ मादयस्व ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इमं यम प्रस्तरम् आ हि सीद-  
+-अङ्गिरोभिः पितृभिः संविदानः ।  
+आ त्वा मन्त्राः कविशस्ता वहन्त्य्  
+एना राजन् हविषो मादयस्व ॥
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इ॒मम् । य॒म॒ । प्र॒स्त॒रमिति॑ प्र-स्त॒रम् । एति॑ । हि । सीद॑ । अङ्गि॑रोभि॒रित्यङ्गि॑रः-भिः॒ । पि॒तृभि॒रिति॑ पि॒तृ-भिः॒ । स॒व्ँवि॒दा॒न इति॑ सम्-वि॒दा॒नः ॥ एति॑ । त्वा॒ । मन्त्राः॑ । क॒वि॒श॒स्ता इति॑ कवि-श॒स्ताः । व॒ह॒न्तु॒ । ए॒ना । रा॒ज॒न् । ह॒विषा॑ । मा॒द॒य॒स्व॒ ॥ 2।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इ॒मम्। य॒म॒। प्र॒ऽस्त॒रम्। आ। हि। रोह॑। अङ्गि॑रःऽभिः। पि॒तृऽभिः॑। स॒म्ऽवि॒दा॒नः। आ। त्वा॒। मन्त्राः॑। क॒वि॒ऽश॒स्ताः। व॒ह॒न्तु॒। ए॒ना। रा॒ज॒न्। ह॒विषः॑। मा॒द॒य॒स्व॒। १.६०।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.14.4)
+
+- इम᳓म्
+- यम
+- प्र-स्तर᳓म्
+- आ᳓
+- हि᳓
+- सी᳓द
+- अ᳓ङ्गिरोभिः (*TS*-5/34, *RV*-9/40, *TB*-0/10, *TK*-0/3, *AV*-5/27, *SB-M*-0/21, *SB-K*-0/20, *VS-M*-0/4, *VS-K*-0/3, *KS*-0/8, *MS*-2/16)
+- पितृ᳓भिः
+- सम्-विदानः᳓
+- आ᳓
+- त्वा
+- म᳓न्त्राः
+- कवि-शस्ताः᳓
+- वहन्ति (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-14, *TB*-5, *AV*-15, *SB-M*-25, *SB-K*-32, *KS*-1, *MS*-6)
+- एनाः᳓ (समानान्तर-पाठः (AV), *TB*-2/3, *SB-M*-0/2, *SB-K*-0/22, *VS-M*-0/1, *VS-K*-0/1, *KS*-2/4, *MS*-8)
+- राजन्
+- हवि᳓षः
+- मादयस्व
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -251,6 +294,34 @@ _________
 15इममिति ॥ हे पितृराज इमे **प्रस्तरं** प्रस्तीर्णमाश्रमं आसीद **अङ्गिरोभिः** पितृविशेषैः **संविदानः** ऐकमत्यं गच्छन् । तत आसीदन्तं त्वां **कविशस्ताः** कविभिर्मेधाविभिः आस्माकीनैः ऋत्विग्भिः शस्ताः मन्त्राः **आ वहन्तु** प्राप्नुवन्तु । ततः **एना** अनेन हविषा **राजन् **राजनशील मादयस्व । मद तृप्तियोगे, चौरादिकः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+पितरों और सन्तानों के कर्त्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यम) हे संयमी पुरुष ! (अङ्गिरोभिः) महाविज्ञानी (पितृभिः) पितरों [रक्षक लोगों] से (हि) ही (संविदानः) मिला हुआ तू (इमम्) इस (प्रस्तरम्) विस्तीर्ण आसन पर (आ रोह) ऊँचाहो। (त्वा) तुझे (मन्त्राः) मन्त्रकुशल [बड़े विचारशील] (कविशस्ताः) विद्वानामें श्रेष्ठ पुरुष (आ वहन्तु) बुलावें (राजन्) हे ऐश्वर्यवान् पुरुष ! (एना) इस (हविषः=हविषा) भक्तिदान से (मादयस्व) [हमें] प्रसन्न कर ॥६०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जितेन्द्रियब्रह्मचारी पुरुष विद्वानों के मेल से उच्च पद प्राप्त करें और अपने शुभ गुण औरपराक्रम से सब प्रजा को सदा प्रसन्न रक्खें ॥६०॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६०−(इमम्) (यम) हे संयमिन् पुरुष (प्रस्तरम्) विस्तीर्णमासनम् (हि) निश्चयेन (आ रोह) आरूढो भव (अङ्गिरोभिः)महाविज्ञानिभिः (पितृभिः) पालकैः (संविदानः) संगच्छमानः (त्वा) शूरम् (मन्त्राः)मन्त्र-अर्शआद्यच्। मन्त्रकुशलाः। महाविचारशीलाः (कविशस्ताः) मेधाविनः प्रशस्ताः (आ वहन्तु) आनयन्तु (एना) एनेन। अनेन (राजन्) ऐश्वर्यवन् (हविषः) तृतीयार्थेषष्ठी। हविषा। भक्तिदानेन (मादयस्व) अस्मान् प्रसादय ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -292,6 +363,25 @@ Upon this sacred grass sit down, O Yama, Uniting with the Aṅgiras, our fathers
 <details><summary>Geldner</summary>
 
 Setze dich, Yama, darum auf diesen Grasbüschel in Eintracht mit den Angiras´, den Vätern! Die von den Sehern vorgetragenen Dichterworte sollen dich herführen. Ergötze dich an diesem Opfer, o König!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+60. Ascend thou, O Yama, this cushion (*prastará*), in concord with the  
+An̄giras Fathers; let the sacred utterances (*mántra*) made in praise by  
+the poets bring thee; then (*enā́*), O king, revel thou in the oblation.
+
+### Notes
+This verse also is found as RV. x. 14. 4, and in TS. ii. 6. 12⁶ and MS.  
+iv. 14. 16, all of which have *sī́da* for *róha* in **a**, and *havíṣā*  
+for *-ṣas* in **d**. The comm., too, reads *sīda*. The only one of our  
+mss. that accents *róha* is Op., and our reading the word with an accent  
+was an emendation; SPP. gives the same, on the authority of most of his  
+mss. ⌊The comm. calls *hí* an expletive.⌋ Kāuś. 84. 2 uses the verse  
+with an offering to Yama in the ceremony of interment of the bones; and  
+the comment appears to quote the same rule under 45. 14, in the  
+*vaśāśamana* rite.
 </details>
 
 <details><summary>Grassmann</summary>

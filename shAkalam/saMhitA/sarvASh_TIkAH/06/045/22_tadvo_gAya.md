@@ -75,10 +75,21 @@ yát ← yá- (pronoun)
 शं यद्गवे॒ न शा॒किने॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+तद्वो॑ गाय सु॒ते सचा॑ पुरुहू॒ताय॒ सत्व॑ने।  
+शं यद्गवे॒ न शा॒किने॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 तत् । वः॒ । गा॒य॒ । सु॒ते । सचा॑ । पु॒रु॒ऽहू॒ताय॑ । सत्व॑ने ।  
 शम् । यत् । गवे॑ । न । शा॒किने॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+तत्। वः॒। गा॒य॒। सु॒ते। सचा॑। पु॒रु॒ऽहू॒ताय॑। सत्व॑ने। शम्। यत्। गवे॑। न। शा॒किने॑। ७८.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -169,6 +180,34 @@ _________
 हे स्तोतारः **वः** यूयं **सुते** अभिषुते सोमे सति **पुरुहूताय** बहुभिर्यजमानैराहूताय **सत्वने** शत्रूणां सादयित्रे धनानां वा सनित्रे दात्रे इन्द्राय **तत्** स्तोत्रं **सचा** सह संहता भूत्वा **गाय** गायत । **यत्** स्तोत्रं **शाकिने** शक्तिमते इन्द्राय **शं** सुखकरं भवति **गवे** **न** । यथा गवे यवसं सुखकरं तद्वदित्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- शंयुः
+- गायत्री
+- सूक्त-७८
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के वर्ताव का उपदेश ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे विद्वानो !] (वः) अपने लिये (सुते) उत्पन्न संसार के बीच (सचा) नित्य मिलाप के साथ (पुरुहूताय) बहुतों से बुलाये गये, (शाकिने) शक्तिमान् (सत्वने) वीर राजा के लिये (तत्) उस कर्म को (गाय) तुम गाओ, (यत्) जो (न) अब (गवे) भूमि के लिये (शम्) सुखदायक [होवे] ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  विद्वान् लोग पुरुषार्थी राजा का उत्साह सर्वहितकारी काम करने के लिये बढ़ाते रहें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह तृच ऋग्वेद में है-६।४।२२-२४ सामवेद-उ० ८।२। तृच ४। मन्त्र १ साम० पू० २।३।१ ॥  १−(तत्) प्रसिद्धं कर्म (वः) युष्मभ्यम् (गाय) गायत यूयम् (सुते) उत्पन्ने जगति (सचा) नित्यसम्बन्धेन (पुरुहूताय) बहुविधाहूताय (सत्वने) अ० ।२०।८। वीराय राज्ञे (शम्) सुखप्रदम् (यत्) कर्म (गवे) भूम्यै (न) सम्प्रति (शाकिने) शक्तिमते ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -185,7 +224,10 @@ Sing this at the pressing to the warrior called upon by many, (this) that is wea
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/045/22-24.md">
 <details><summary><h2>22-24 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 This tṛca concerns itself with cows, picking up gómadbhir gopate from the end of the preceding tṛca (21c). In particular 23b vā́jasya gómataḥ “prize of cows” reprises 21bc vā́jebhiḥ … gómadbhiḥ and is then echoed by vrajáṃ gómantam “enclosure of cows” in 24ab.
+</details>
 
 </details>
 </div>
@@ -199,6 +241,11 @@ This tṛca concerns itself with cows, picking up gómadbhir gopate from the end
 <details><summary>Geldner</summary>
 
 Das singe bei dem Somasaft eurem vielgerufenen Krieger, was ihm wohltut, der kräftig wie ein Stier ist!
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Sing this, what time the juice is pressed, to him your Hero much-invoked, To please him as a mighty, Bull.
 </details>
 
 <details><summary>Grassmann</summary>

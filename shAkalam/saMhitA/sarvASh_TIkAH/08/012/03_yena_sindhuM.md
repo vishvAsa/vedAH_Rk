@@ -76,10 +76,21 @@ tám ← sá- ~ tá- (pronoun)
 पन्था॑मृ॒तस्य॒ यात॑वे॒ तमी॑महे ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+येन॒ सिन्धुं॑ म॒हीर॒पो रथाँ॑ इव प्रचो॒दयः॑।  
+पन्था॑मृ॒तस्य॒ यात॑वे॒ तमी॑महे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 येन॑ । सिन्धु॑म् । म॒हीः । अ॒पः । रथा॑न्ऽइव । प्र॒ऽचो॒दयः॑ ।  
 पन्था॑म् । ऋ॒तस्य॑ । यात॑वे । तम् । ई॒म॒हे॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+येन॑। सिन्धु॑म्। म॒हीः। अ॒पः। रथा॑न्ऽइव। प्र॒ऽचो॒दयः॑। पन्था॑म्। ऋ॒तस्य॑। यात॑वे। तम्। ई॒म॒हे॒। ६३.९।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -170,6 +181,34 @@ _________
 हे इन्द्र **महीः** महतीः **अपः** वृष्ट्युदकानि **सिन्धुं** स्यन्दनशीलां नदीं समुद्रं वा प्रति **येन** सोमपानजन्येन मदेन **प्रचोदयः** प्रेरयसि । तत्र दृष्टान्तः । **रथानिव** । यथा रथिनो रथान् स्वाभिलषितदेशगमनाय प्रेरयन्ति तद्वत् । **ऋतस्य** यज्ञस्य **पन्थां** पन्थानं मार्गं **यातवे** यातुं प्राप्तुं **तं** मदम् **ईमहे** याचामहे ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- पर्वतः
+- उष्णिक्
+- सूक्त-६३
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+७-९ परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे जगदीश्वर !] (येन) जिस [नियम] से (सिन्धुम्) समुद्र में (महीः) भारी (अपः) जलों को (रथान् इव) रथों के समान (प्रचोदयः) तूने चलाया है, (ऋतस्य) सत्य के (पन्थाम्) मार्ग पर (यातवे) चलने के लिये (तम्) उस [नियम] को (ईमहे) हम माँगते हैं ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस प्रकार नियम से परमात्मा अन्तरिक्ष और पृथिवी के समुद्र में जगत् के उपकार के लिये जल भरता और रीता करता है, वैसे ही परमेश्वर की उपासना के साथ हम नियमपूर्वक पुरुषार्थी होकर उपकार करें ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ९−(येन) नियमेन (सिन्धुम्) अन्तरिक्षपृथिवीस्थसमुद्रं प्रति (मही) महतीः (अपः) जलानि (रथान्) (इव) यथा (प्रचोदयः) लुङि रूपम्। प्रेरितवानसि (पन्थाम्) पन्थानम् (ऋतस्य) सत्यस्य (यातवे) यातुम्। गन्तुम्। अन्यत् पूर्ववत् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -188,7 +227,10 @@ to travel the path of truth—for that we beg.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/012/01-03.md">
 <details><summary><h2>01-03 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 This tṛca is unified by a series of relative clauses (mostly introduced by yéna) whose antecedent in the main clause is the tám that opens the refrain. The presumed referent of all the relative pronouns (and the tám’s) is mádaḥ in 1b, although it could be any power or capacity of Indra’s that comes to mind.
+</details>
 
 </details>
 </div>

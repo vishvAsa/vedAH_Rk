@@ -92,10 +92,21 @@ snéhitīḥ ← snéhiti- (nominal stem)
 आव॒त्तमिन्द्रः॒ शच्या॒ धम॑न्त॒मप॒ स्नेहि॑तीर्नृ॒मणा॑ अधत्त ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+अव॑ द्र॒प्सो अं॑शु॒मती॑मतिष्ठदिया॒नः कृ॒ष्णो द॒शभिः॑ स॒हस्रैः॑।  
+आव॒त्तमिन्द्रः॒ शच्या॒ धम॑न्त॒मप॒ स्नेहि॑तीर्नृ॒मणा॑ अधत्त ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अव॑ । द्र॒प्सः । अं॒शु॒ऽमती॑म् । अ॒ति॒ष्ठ॒त् । इ॒या॒नः । कृ॒ष्णः । द॒शऽभिः॑ । स॒हस्रैः॑ ।  
 आव॑त् । तम् । इन्द्रः॑ । शच्या॑ । धम॑न्तम् । अप॑ । स्नेहि॑तीः । नृ॒ऽमनाः॑ । अ॒ध॒त्त॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+अव॑। द्र॒प्सः। अं॒शु॒ऽमती॑म्। अ॒ति॒ष्ठ॒त्। इ॒या॒नः। कृ॒ष्णः। द॒शऽभिः॑। स॒हस्रैः॑। आव॑त्। तम्। इन्द्रः॑। शच्या॑। धम॑न्तम्। अप॑। स्नेहि॑तीः। नृ॒ऽमनाः॑। अ॒ध॒त्त॒। १३७.७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -264,6 +275,34 @@ _________
 तस्यानुचरान् हत्वा तं द्रुतं गच्छन्तम् असुरं **अपाधत्त** हतवान् ॥ १३ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- तिरश्चीराङ्गिरसो द्युतानो वा
+- त्रिष्टुप्
+- सूक्त १३७
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (द्रप्सः) घमण्डी, (कृष्णः) कौवा [के समान निन्दित लुटेरा शत्रु] (दशभिः सहस्रैः) दस सहस्र [बड़ी सेना] के साथ (इयानः) चलता हुआ (अंशुमतीम्) विभागवाली [सीमावाली नदी-म० ८] पर (अव अतिष्ठत्) ठहरा है। (नृमणाः) नरों के समान मनवाले (इन्द्रः) इन्द्र [बड़े प्रतापी शूर] ने (तम् धमन्तम्) उस हाँफते हुए को (शच्या) बुद्धि से (आवत्) बचाया है और (स्नेहितीः) अपनी मारू सेनाओं को (अप अधत्त) हटा लिया है ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो शत्रु चढ़ाई करे और थककर हार मान लेवे, वीर राजा जीवित छोड़कर उसे मित्र बनावे और यथोचित प्रबन्ध करके अपनी सेना हटा लेवे ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   मन्त्र ७-११ ऋग्वेद में हैं-८।९६ [सायणभाष्य ८]। १३-१७ मन्त्र ७ सामवेद-पू० ४।४।१ ॥  ७−(द्रप्सः) वृतॄवदिवचि०। उ० ३।६२। दृप हर्षमोहनयोः, उत्क्लेशे, गर्वे च-सप्रत्ययः। गर्ववान् (अंशुमतीम्) मृगय्वादयश्च। उ० १।३७। अंश विभाजने-कु। विभागवतीं सीमायुक्तां नदीम् (अव अतिष्ठत्) अवस्थितवान् (इयानः) इण् गतौ-कानच्। गच्छन् (कृष्णः) अ० ७।६४।१। श्वा काक इति कुत्सायाम्-निरु० ३।१८। काक इव निन्दितो दस्युः शत्रुः (दशभिः सहस्रैः) बहुभिः सेनाभिः (आवत्) रक्षितवान् (तम्) शत्रुम् (इन्द्रः) महाप्रतापी शूरः (शच्या) प्रज्ञया-निघ० ३।९। (धमन्तम्) उच्छ्वसन्तम्। पराभवेन दीर्घं श्वसन्तम् (स्नेहितीः) स्नेहतिः स्नेहतिर्वधकर्मा-निघ० २।१९। स्वकीया मारणशीलाः सेनाः (नृमणाः) नेतृतुल्यमनस्कः (अप अधत्त) दूरे धारितवान् निवर्तितवान् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -283,6 +322,8 @@ The manly minded one repelled the “blizzards” (of attacking warriors?).
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/096/13-15.md">
 <details><summary><h2>13-15 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 As indicated in the introduction, the identity of the ‘droplet’ (drapsá-) and the purport of this tṛca are quite unclear. Geldner takes both drapsá- and kṛṣṇá- (‘black’) as PNs and the tṛca as their “saga.” Since such a saga is otherwise unknown and both words have lexical meaning, such an approach does not seem to gain us much. 
 
 Oldenberg’s discussion is, as usual, very sharp, but his own interpretation, that Indra is helping an embryonic version of Bṛhaspati, in the form of a drop of semen, to come to birth, also does not convince. 
@@ -290,6 +331,7 @@ Oldenberg’s discussion is, as usual, very sharp, but his own interpretation, t
 Schmidt (1968: 112-13) rejects Oldenberg’s interpretation and suggests that it describes in mystical fashion the freeing of the soma-drop in the form of the sun, but declines to tr. the tṛca because of the many uncertainties. 
 
 I am inclined to see it as a treatment of the ritual step of rinsing the soma in water, as I said in the published introduction, though much remains murky.
+</details>
 </details>
 </div>
 

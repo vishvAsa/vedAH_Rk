@@ -98,10 +98,21 @@ yáḥ ← yá- (pronoun)
 इन्द्रा॑सोमा दु॒ष्कृते॒ मा सु॒गं भू॒द्यो नः॑ क॒दा चि॑दभि॒दास॑ति द्रु॒हा ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रति॑ स्मरेथां तु॒जय॑द्भि॒रेवै॑र्ह॒तं द्रु॒हो र॒क्षसो॑ भङ्गु॒राव॑तः।  
+इन्द्रा॑सोमा दु॒ष्कृते॒ मा सु॒गं भू॒द्यो मा॑ क॒दा चि॑दभि॒दास॑ति द्रु॒हुः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्रति॑ । स्म॒रे॒था॒म् । तु॒जय॑त्ऽभिः । एवैः॑ । ह॒तम् । द्रु॒हः । र॒क्षसः॑ । भ॒ङ्गु॒रऽव॑तः ।  
 इन्द्रा॑सोमा । दुः॒ऽकृते॑ । मा । सु॒ऽगम् । भू॒त् । यः । नः॒ । क॒दा । चि॒त् । अ॒भि॒ऽदास॑ति । द्रु॒हा ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रति॑। स्म॒रे॒था॒म्। तु॒जय॑त्ऽभिः। एवैः॑। ह॒तम्। द्रु॒हः। र॒क्षसः॑। भ॒ङ्गु॒रऽव॑तः। इन्द्रा॑सोमा। दुः॒ऽकृते॑। मा। सु॒ऽगम्। भू॒त्। यः। मा॒। क॒दा। चि॒त्। अ॒भि॒ऽदास॑ति। द्रु॒हुः। ४.७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -234,6 +245,14 @@ _________
 हे इन्द्रासोमौ **तुजयद्भिः** त्वरमाणैः **एवैः** गन्तृभिरश्वैः **प्रति** **स्मरेथाम्** अभिगच्छतम् । उपसर्गवशेन स्मरतिरत्रार्थान्तरे वर्तते । यथा प्रस्मरणं प्रस्थानमिति । अभिगत्य च **द्रुहः** द्रोग्धॄन् **भङ्गुरावतः** भञ्जनकर्मवतः **रक्षसः** राक्षसान् **हतं** हिंस्तम् । हे इन्द्रासोमौ **दुष्कृते** पापकारिणे राक्षसाय **सुगं** सुखं **मा** **भूत्** मा भवतु । **द्रुहा** द्रोहेण युक्तः **यः** **नः** अस्मान् **कदा** **चित्** अपि **अभिदासति** अभिहन्ति तस्मै दुष्कृत इत्यन्वयः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रासोमौ, अर्यमा
+- चातनः
+- जगती
+- शत्रुदमन सूक्त
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -270,6 +289,21 @@ In your impetuous manner think ye both thereon: destroy these evil beings, slay 
 <details><summary>Geldner</summary>
 
 Gedenket daran; in fliegender Eile erschlaget die Tückebolde, die hinterlistigen Unholde! Indra und Soma, nicht soll es dem Übeltäter gut ergehen, wer uns jemals mit Tücke nachstellt.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+7. Remember ye with \[your\] rapid courses; smite the haters, the  
+destructive demoniacs; O Indra-and-Soma, let there not be ease (*sugá*)  
+for the evil-doer, the hater that at any time vexes me.
+
+### Notes
+RV. reads, in **d**, *nas* for *mā*, and *druhā́* for *druhús*. Ppp. ends  
+with (for *abhi*...) *api kā cid ud ūhuḥ*. The retention of dental *s*  
+in *práti smar-* is by Prāt. ii. 102; the passage is there quoted in the  
+commentary. Our comm. glosses *tujayadbhis* with *balavadbhis*, and  
+attenuates the difficult *prati smarethām* to *prati gacchatam*.
 </details>
 
 <details><summary>Grassmann</summary>

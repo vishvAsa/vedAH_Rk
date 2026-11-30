@@ -98,10 +98,21 @@ yám ← yá- (pronoun)
 स॒द्यः सो अ॑स्य महि॒मा न सं॒नशे॒ यं क्षो॒णीर॑नुचक्र॒दे ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+येना॑ समु॒द्रमसृ॑जो म॒हीर॒पस्तदि॑न्द्र॒ वृष्णि॑ ते॒ शवः॑।  
+स॒द्यः सो अ॑स्य महि॒मा न सं॒नशे॒ यं क्षो॒णीर॑नुचक्र॒दे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 येन॑ । स॒मु॒द्रम् । असृ॑जः । म॒हीः । अ॒पः । तत् । इ॒न्द्र॒ । वृष्णि॑ । ते॒ । शवः॑ ।  
 स॒द्यः । सः । अ॒स्य॒ । म॒हि॒मा । न । स॒म्ऽनशे॑ । यम् । क्षो॒णीः । अ॒नु॒ऽच॒क्र॒दे ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+येन॑। स॒मु॒द्रम्। असृ॑जः। म॒हीः। अ॒पः। तत्। इ॒न्द्र॒। वृष्णि॑। ते॒। शवः॑। स॒द्यः। सः। अ॒स्य॒। म॒हि॒मा। न। स॒म्ऽनशे॑। यम्। क्षो॒णीः। अ॒नु॒ऽच॒क्र॒दे। ९.४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -235,6 +246,35 @@ _________
 हे **इन्द्र** **येन** आत्मीयेन बलेन **समुद्रम्** अब्धिं प्रति **महीः** महतीः **अपः** उदकानि **असृजः** व्यसृजः । महान् समुद्रो यावद्भिर्जलैः पूर्यते तावन्ति जलानि पुरा त्वं सृष्टवानित्यर्थः । **ते** त्वदीयं **तत्** **शवः** बलं **वृष्णि[१]** वर्षकम् । अभीष्टफलदमित्यर्थः । **अस्य** इन्द्रस्य **सः** **महिमा** **न** **संनशे** न सम्यगापनीयः । परैरप्रधृष्य इत्यर्थः। नशेः कृत्यार्थे केन्प्रत्ययः । **यं** महिमानं **क्षोणीः** क्षोणी पृथिवी **अनुचक्रदे** अनुगच्छति । क्रदिरत्र गत्यर्थः । यदधीना वर्तत इत्यर्थः ॥ ॥२६॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- मेध्यातिथिः
+- प्रगाथः
+- सूक्त-९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर की उपासना का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (येन) जिस [बल] से (समुद्रम्) समुद्र में (महीः) शक्तिशाली (अपः) जलों को (असृजः) तूने उत्पन्न किया है, (इन्द्रः) हे इन्द्र ! [परम ऐश्वर्यवान् जगदीश्वर] (तत्) वह (ते) तेरा (वृष्णि) पराक्रमयुक्त (शवः) बल है। (सद्यः) अब भी (अस्य) उस [परमात्मा] की (सः) वह (महिमा) महिमा [हमसे] (न) नहीं (संनशे) पाने योग्य है, (यम्) जिस [परमात्मा] को (क्षोणीः) लोकों ने (अनुचक्रदे) निरन्तर पुकारा है ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस परमात्मा ने मेघमण्डल में और पृथिवी पर जल आदि पदार्थ और सब लोकों को उत्पन्न करके अपने वश में रक्खा है, उसकी महिमा की सीमा को सृष्टि में कोई भी नहीं पा सकता है ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(येन) शवसा। बलेन (समुद्रम्) जलौघम् (असृजः) त्वं सृष्टवान् (महीः) महतीः। शक्तिशालिनीः (अपः) जलानि (तत्) तादृक् (इन्द्र) हे परमैश्वर्यवन् जगदीश्वर (वृष्णि) पराक्रमयुक्तम् (ते) तव (शवः) बलम् (सद्यः) इदानीमपि (सः) (अस्य) इन्द्रस्य। परमेश्वरस्य (महिमा) महत्त्वम् (न) निषेधे (संनशे) नशत्, व्याप्तिकर्मा-निघ० २।१८। कृत्यार्थे तवैकेन्केन्यत्वनः। पा० ३।४।१४। नश व्याप्तौ-केन् प्रत्ययः। सम्यक् प्रापणीयः (यम्) इन्द्रम् (क्षोणीः) वीज्याज्वरिभ्यो निः। उ० ४।४८। टुक्षु शब्दे-नि, ङीप्। क्षोणी पृथिवीनाम-निघ० १।१। क्षोण्यः। पृथिव्यः। लोकाः (अनुचक्रदे) निरन्तरं क्रन्दन्ति स्म ॥  
+टिप्पणी:   ४-७−एते मन्त्रा व्याख्याताः-अ० २०।९।१-४ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -257,11 +297,14 @@ In a single day that greatness of his cannot be fully attained, toward  which th
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/003/09-10.md">
 <details><summary><h2>09-10 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Although Geldner takes the second hemistich as dependent on the first, because of the parallel yénā clause opening vs. 10, I prefer to take 9cd and 10a as dependent on 10b, with the yénā’s of 9c, 9d, and 10a all referring to śávaḥ in 10b.
 
 But this sequence can also be seen as a type of modulation: the hearer is invited to assume that the yénā’s of 9c and 9d have 9b bráhma as their antecedent, but the opening of the next verse can cause reanalysis and a refocusing on śávaḥ in 10b.
 
 In 9c a verb needs to be supplied. Although the sentiment seems to be essentially identical to 9d (“you helped X”), the root √av ‘help’ does not take a dative recipient. I therefore supply a form of √as or √bhū with the meaning “be there for…” Geldner rather “zu Hilfe kamst.”
+</details>
 
 </details>
 </div>

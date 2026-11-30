@@ -83,10 +83,21 @@ suvānā́saḥ ← √su- (root)
 अ॒स्मे र॒यिः प॑प्रथे॒ वृष्ण्यं॒ शवो॒ऽस्मे सु॑वा॒नास॒ इन्द॑वः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+तु॑र॒ण्यवो॒ मधु॑मन्तं घृत॒श्चुतं॒ विप्रा॑सो अ॒र्कमा॑नृचुः।  
+अ॒स्मे र॒यिः प॑प्रथे॒ वृष्ण्यं॒ शवो॒ऽस्मे सु॑वा॒नास॒ इन्द॑वः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 तु॒र॒ण्यवः॑ । मधु॑ऽमन्तम् । घृ॒त॒ऽश्चुत॑म् । विप्रा॑सः । अ॒र्कम् । आ॒नृ॒चुः॒ ।  
 अ॒स्मे इति॑ । र॒यिः । प॒प्र॒थे॒ । वृष्ण्य॑म् । शवः॑ । अ॒स्मे इति॑ । सु॒वा॒नासः॑ । इन्द॑वः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+तु॒र॒ण्यवः॑। मधु॑ऽमन्तम्। घृ॒त॒ऽश्चुत॑म्। विप्रा॑सः। अ॒र्कम्। आ॒नृ॒चुः॒। अ॒स्मे इति॑। र॒यिः। प॒प्र॒थे॒। वृष्ण्य॑म्। शवः॑। अ॒स्मे इति॑। सु॒वा॒नासः॑। इन्द॑वः। ११९.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -187,6 +198,34 @@ _________
 Sayana bhashya empty
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- श्रुष्टिगुः
+- प्रगाथः
+- सूक्त-११९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर की स्तुति का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (तुरण्यवः) फुरतीले (विप्रासः) बुद्धिमानों ने (मधुमन्तम्) मधु [वेदविद्या] वाले (घृतश्चुतम्) प्रकाश के बरसानेवाले (अर्कम्) पूजनीय परमात्मा को (आनृचुः) पूजा है। (अस्मे) हमारे लिये (रयिः) धन, और (वृष्ण्यम्) वीर के योग्य (शवः) बल (पप्रथे) फैल रहा है, (अस्मे) हमारे लिये (स्तुवानासः) उत्पन्न होते हुए (इन्दवः) ऐश्वर्य हैं ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य सर्वपूजनीय परमात्मा की महिमा विचारकर धनवान्, बलवान् और ऐश्वर्यवान् होवें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह मन्त्र ऋग्वेद में है-८।१।१० [सायणभाष्य, अवशिष्ट, बालखिल्य सू० ३ म० १०] सामवेद उ० ७।३।१९ ॥  २−(तुरण्यवः) पॄभिदिव्यधि०। उ० १।२३। त्वरणं त्वरायाम्, कण्ड्वादिः-कुप्रत्ययः। वेगशीलाः (मधुमन्तम्) वेदज्ञानवन्तम् (घृतश्चुतम्) अ० १०।६।६। श्चुतिर् क्षरणे-क्विप्। श्चोततिर्गतिकर्मा-निघ० २।१४। प्रकाशवर्षकम् (विप्रासः) मेधाविनः (अर्कम्) पूजनीयं परमात्मानम् (आनृचुः) अ० १२।१।३९। पूजितवन्तः (अस्मे) अस्मभ्यम् (रयिः) धनम् (पप्रथे) विस्तृतं वर्तते (वृष्ण्यम्) वृष्णे बलवते हितम् (शवः) बलम् (अस्मे) अस्मभ्यम्। अन्यद् गतम्-अ० २०।११८।४ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -209,6 +248,11 @@ arkám ānṛcuḥ matches the same expression in 4a, where it had cosmogonic im
 <details><summary>Geldner</summary>
 
 Die Redekundigen haben eilig den vom Süßtrank begleiteten, schmalztriefenden Preisgesang angestimmt. Bei uns hat sich der Reichtum, die bullenhafte Stärke ausgebreitet; bei uns sind die Somasäfte ausgepreßt.
+</details>
+
+<details><summary>Griffith</summary>
+
+In zealous haste the singers have sung forth a song distilling oil and rich in sweets. Riches have spread among us, and heroic strength; with us are flowing Soma drops.
 </details>
 
 <details><summary>Grassmann</summary>

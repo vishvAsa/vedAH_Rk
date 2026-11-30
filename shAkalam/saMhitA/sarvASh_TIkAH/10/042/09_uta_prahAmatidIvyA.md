@@ -101,10 +101,21 @@ tám ← sá- ~ tá- (pronoun)
 यो दे॒वका॑मो॒ न धना॑ रुणद्धि॒ समित्तं रा॒या सृ॑जति स्व॒धावा॑न् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उ॒त प्र॒हामति॑दीवा जयति कृ॒तमि॑व श्व॒घ्नी वि चि॑नोति का॒ले।  
+यो दे॒वका॑मो॒ न धनं॑ रु॒णद्धि॒ समित्तं रा॒यः सृ॑जति स्व॒धाभिः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उ॒त । प्र॒ऽहाम् । अ॒ति॒ऽदीव्य॑ । ज॒या॒ति॒ । कृ॒तम् । यत् । श्व॒ऽघ्नी । वि॒ऽचि॒नोति॑ । का॒ले ।  
 यः । दे॒वऽका॑मः । न । धना॑ । रु॒ण॒द्धि॒ । सम् । इत् । तम् । रा॒या । सृ॒ज॒ति॒ । स्व॒धाऽवा॑न् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उ॒त। प्र॒ऽहाम्। अति॑ऽदीवा। ज॒य॒ति॒। कृ॒तम्ऽइ॑व। श्व॒ऽघ्नी। वि। चि॒नो॒ति॒। का॒ले। यः। दे॒वऽका॑मः। न। धन॑म्। रु॒णध्दि॑। सम्। इत्। तम्। रा॒यः। सृ॒ज॒ति॒। स्व॒धाभिः॑। ५२.६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -263,6 +274,40 @@ _________
 **उत** अपि चेन्द्रः **प्रहां** प्रहन्तारम् **अतिदीव्य** । अतिरभिपूजितार्थे वर्तते । दीव्यतिर्गत्यर्थे । अभिपूजितं गमयित्वा **जयाति** जयति । किंच **यत्** यथा । अत्र प्रकारवचनप्रत्ययस्य लोपो द्रष्टव्यः। **श्वघ्नी** कितवः **कृतं** कृतसमयं प्रतिकितवं कितवानां मध्ये **विचिनोति** परीक्ष्य गृह्णाति तद्वदिन्द्रः **काले** युद्धकाले बलवन्तं शत्रुं परीक्ष्य वधार्थं गृह्णातीत्यर्थः । किंच **यः** मनुष्यः **देवकामः** देवान् यष्टुं स्तोतुं वा अभिलाषवान् भवति तस्यार्थाय **धना** धनानि **न** **रुणद्धि** नावृणोति । नाच्छादयतीत्यर्थः । किंतु **स्वधावान्** बलवानिन्द्रः **तं** देवकामं **राया** धनेन **सं** **सृजति** संयोजयत्येव ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अङ्गिराः
+- भुरिक्त्रिष्टुप्
+- विजय सूक्त  
+- इन्द्रः
+- कृष्णः
+- त्रिष्टुप्
+- सूक्त-८९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मनुष्यों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत्) और (अतिदीवा) बड़ा व्यवहारकुशल पुरुष (प्रहाम्) उपद्रवी शत्रु को (जयति) जीत लेता है, (श्वघ्नी) धन नाश करनेवाला जुआरी (काले) [हार के] समय पर (इव) ही (कृतम्) अपने काम का (वि चिनोति) विवेक करता है। (यः) जो (देवकामः) शुभगुणों का चाहनेवाला (धनम्) धन को [शुभ काम में] (न) नहीं (रुणद्धि) रोकता है, (रायः) अनेक धन (तम्) उसको (इत्) ही (स्वधाभिः) आत्मधारण शक्तियों के साथ (सम् सृजति) मिलते हैं ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  प्रतापी पुरुष दुष्ट को जीतकर उसे उसके दोष का निश्चय करा देता है, शुभगुण चाहनेवाला उदारचित्त मनुष्य अनेक धन और आत्मबल पाता है ॥६॥ मन्त्र ६, ७ कुछ भेद से ऋग्वेद में हैं-१०।४२।९, १० ॥  
+भावार्थभाषाः -  प्रतापी पुरुष दुष्ट को जीतकर उसे उसके दोष का निश्चय करा देता है, शुभ गुण चाहनेवाला उदारचित्त मनुष्य अनेक धन और आत्मबल पाता है ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(उत) अपि च (प्रहाम्) जनसनखन०। पा० ३।२।६७। इति बाहुलकात् हन्तेर्विट्। विड्वनोरनुनासिकस्यात्। पा० ६।४।४१। नस्य आत्वम्। प्रहन्तारम्। उपद्रविणम् (अतिदीवा) कनिन् युवृषितक्षि०। उ० १।१५६। दिवु क्रीडाव्यवहारादिषु-कनिन्, दीर्घश्च। अतिव्यवहारकुशलः (जयति) (कृतम्) कर्म (इव) अवधारणे (श्वघ्नी) अ० ४।१६।५। धनहन्ता कितवः (वि चिनोति) विवेकेन प्राप्नोति (काले) पराजयकाले (यः) (देवकामः) शुभगुणान् कामयमानः (न) निषेधे (धनम्) (रुणद्धि) वर्जयति (इत्) एव (तम्) देवकामम् (रायः) धनानि (सम् सृजति) बहुवचनस्यैकवचनम्। सं सृजन्ति। संयोजयन्ति (स्वधाभिः) आत्मधारणशक्तिभिः ॥  
+टिप्पणी:   मन्त्र ९, १० आ चुके हैं-अ० ७।०।६।७ ॥  ९−मन्त्रौ ९, १० व्याख्यातौ-अ० ७।०।६, ७ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -286,6 +331,32 @@ Yea, by superior play he wins advantage, when he, a gambler, piles his gains in 
 <details><summary>Geldner</summary>
 
 Und den Vorsprung des Gegners überspielend wird er gewinnen, indem er wie der Spieler, wenn er an der Reihe ist, der verschließt seine Schätze nicht. Der Eigenmächtige macht ihn des Reichtums teilhaft.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+6. Also, a superior player, he wins the advance (?); he divides in time  
+the winnings like a gambler; he who, a god-lover, obstructs not  
+riches—him verily he unites with wealth at pleasure (?).
+
+### Notes
+The verse is full of technical gambling expressions, not understood by  
+us. It is RV. x. 42. 9, with variants: RV. reads *atidī́vya jayāti* in  
+**a**; in **b**, *yát* for *iva*, and hence *vicinóti;* in **c**, *dhánā  
+ruṇaddhi;* in **d**, *rāyā́* (which the translation given above follows:  
+the comm. reads it) and *svadhā́vān*. The comm. also has *jayāti*, as  
+demanded by the meter, in **a**. He explains *prahām* by *akṣāiḥ  
+prahantāram pratikitavam*, and *vi cinoti* this time by *mṛgayate*. With  
+*ná dhánam ruṇáddhi* compare the gambler's vow, *ná dhánā ruṇadhmi*, in  
+RV. x. 34. 12; the comm. says *dyūtalabdhaṁ dhanaṁ na vyarthaṁ  
+sthāpayati kiṁ tu devatārthaṁ viniyun̄kte*. The Anukr. distinctly refuses  
+the contraction to *kṛtaṁ ’va* in **b**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Yea, by superior play one gains advantage: in time he piles his spoil as doth a gambler. He overwhelms with wealth's inherent powers the devotee who keeps not back his riches.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -72,10 +72,21 @@ vr̥trā́ṇi ← vr̥trá- (nominal stem)
 वृ॒त्राणि॑ वृत्रहञ्जहि ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्र॒ प्रेहि॑ पु॒रस्त्वं विश्व॒स्येशा॑न॒ ओज॑सा।  
+वृ॒त्राणि॑ वृत्रहं जहि ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑ । प्र । इ॒हि॒ । पु॒रः । त्वम् । विश्व॑स्य । ईशा॑नः । ओज॑सा ।  
 वृ॒त्राणि॑ । वृ॒त्र॒ऽह॒न् । ज॒हि॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑। प्र। इ॒हि॒। पु॒रः। त्वम्। विश्व॑स्य। ईशा॑नः। ओज॑सा। वृ॒त्राणि॑। वृ॒त्र॒ऽह॒न्। ज॒हि॒। ५.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -155,6 +166,34 @@ _________
 हे **इन्द्र** **ओजसा** बलेन **विश्वस्य** सर्वस्य जगतः **ईशानः** स्वामी भवन् **त्वं** **पुरः** अस्माकं पुरस्तात् **प्रेहि** प्रगच्छ प्राप्नुहि । हे **वृत्रहन्** वृत्राणामावरकाणां शत्रूणां हन्तः **वृत्राणि** अस्मदीयानि शत्रुजातानि **जहि** विनाशय ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- इरिम्बिठिः
+- गायत्री
+- सूक्त-५
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सोम रस के सेवन का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे इन्द्र ! [परम ऐश्वर्यवाले राजन् !] (ओजसा) अपने बल से (विश्वस्य) सबका (ईशानः) स्वामी (त्वम्) तू (पुरः) सामने से (प्र इहि) आगे बढ़। (वृत्रहन्) हे वैरियों के नाश करनेवाले ! (वृत्राणि) वैरियों को (जहि) नाश कर ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य महाबली होकर आगे बढ़ता हुआ सब विघ्नों को मिटावे ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(इन्द्र) (प्र) प्रकर्षेण (इहि) गच्छ (पुरः) अग्रतः (त्वम्) (विश्वस्य) सर्वस्य (ईशानः) स्वामी (ओजसा) स्वबलेन (वृत्राणि) शत्रून् (वृत्रहन्) हे शत्रुनाशक (जहि) नाशय ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -178,6 +217,11 @@ O Indra, go thou forward, thou who rulest over all by might:
 <details><summary>Geldner</summary>
 
 Indra, geh du voran, der du mit Kraft über alles herrschest, erschlage die Feinde, du Feindetöter!
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Indra, advance, go forward thou who by thy might art Lord of all. Slay, Vritra-slayer slay thy foes.
 </details>
 
 <details><summary>Grassmann</summary>

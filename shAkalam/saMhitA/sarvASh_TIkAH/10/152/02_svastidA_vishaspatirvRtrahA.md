@@ -80,10 +80,21 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषेन्द्रः॑ पु॒र ए॑तु नः सोम॒पा अ॑भयङ्क॒रः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
+वृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 स्व॒स्ति॒ऽदाः । वि॒शः । पतिः॑ । वृ॒त्र॒ऽहा । वि॒ऽमृ॒धः । व॒शी ।  
 वृषा॑ । इन्द्रः॑ । पु॒रः । ए॒तु॒ । नः॒ । सो॒म॒ऽपाः । अ॒भ॒य॒म्ऽक॒रः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+स्व॒स्ति॒ऽदाः। वि॒शाम्। पतिः॑। वृ॒त्र॒ऽहा। वि॒ऽमृ॒धः। व॒शी। वृषा॑। इन्द्रः॑। पु॒रः। ए॒तु॒। नः॒। सो॒म॒ऽपाः। अ॒भ॒य॒म्ऽक॒रः।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -217,6 +228,34 @@ _________
 अभयंकरो भयनिवृत्तेः कर्ता ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अथर्वा
+- अनुष्टुप्
+- शत्रुनिवारण सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजनीति और शान्तिस्थापन का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (स्वस्तिदाः) मङ्गल का देनहारा, (विशाम्) प्रजाओं का (पतिः) पालनेहारा (वृत्रहा) अन्धकार मिटानेहारा (विमृधः) शत्रुओं को (वशी) वश में करनेहारा (वृषा) महा बलवान् (सोमपाः) अमृत रस का पीनेहारा (अभयंकरः) अभय दान करनेहारा (इन्द्रः) बड़े ऐश्वर्यवाला राजा (नः) हमारे (पुरः) आगे-आगे (एतु) चले ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य उपर्युक्त गुणों से युक्त राजा को अपना अगुआ बनाते हैं, वे अपने सब कामों में विजय पाते हैं। २−वह जगदीश्वर सब राजा-महाराजाओं का लोकाधिपति है, उसको अपना अगुआ समझकर सब मनुष्य जितेन्द्रिय हों ॥१॥  इस सूक्त में ऋग्वेद १०।१५२। मन्त्र−२-५ कुछ भेद के साथ हैं।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−स्वस्तिदाः। सावसेः। उ० ४।१८१। इति सु+अस सत्तायाम् ति प्रत्ययः। ततः। क्विप् च। पा० ३।२।७६। इति डुदाञ् दाने−क्विप्। समासस्य। पा० ६।१।२२३। इति अन्तोदात्तः। क्षेमप्रदः। विशाम्। विश प्रवेशे−क्विप्। विशः, मनुष्याः−निघ० २।३। प्रजानाम् मनुष्याणाम्। पतिः। १।१।१। पालकः, स्वामी। वृत्र-हा। स्फायितञ्चिवञ्चि०। उ० २।१३। इति वृत वर्तने-रक्। इति वृत्रः, अन्धकारः। शत्रुः। ब्रह्मभ्रूणवृत्रेषु क्विप्। पा० ३।२।८७। इति हन हिंसागत्योः−क्विप्। शत्रुनाशकः। अन्धकारनिवारकः। वि-मृधः। वि+मृध हिंसायाम्−क्विप्। विशेषेण हिंसकान्। शत्रून्। अकेनोर्भविष्यदाधमर्ण्ययोः। पा० २।३।७०। इति (वशी) शब्देन सह द्वितीया, यथा (मां कामिन्यसः) १।३४।५। वशी। वशोऽस्त्यस्य। अत इनिठनौ। पा० ५।२।११५। इति वश आयत्तत्वे, स्पृहायाम्−इनि। वशयिता। वृषा। १।१२।१। सुखस्य वर्षयिता, महाबली। इन्द्रः। १।७।३। परमेश्वरः। राजा। जीवः। पुरः। पुरस्तात्, अग्रे। एतु। इण्−गतौ। गच्छतु, अग्रगामी भवतु। सोम-पाः। आतो मनिन्क्वनिब्वनिपश्च। पा० ३।२।७४। सोम+पा पाने-विच्। सोमस्य अमृतरसस्य पानशीलः। अभयम्-करः। मेघर्त्तिभयेषु कृञः। पा० ३।२।४३। उपपदविधौ भयादिग्रहणं तदन्तविधिं प्रयोजयति। इति वार्त्तिकेन। अभय+कृञ्-खच्। अरुर्द्विषदजन्तस्य मुम्। पा० ६।३।६७। इति मुम् आगमः। अभयस्य रक्षणस्य जयस्य कर्ता ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -242,6 +281,27 @@ Lord of the clan, who brings us bliss, Strong, Warrior, Slayer of the fiend,
 <details><summary>Geldner</summary>
 
 Der heilspendende Clanherr, der Vritratöter, der die Verächter vertreibt, der Gebieter, der Bulle Indra soll uns vorangehen, der Somatrinker, der Sicherheit schafft.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+1. Giver of well-being, lord of the people (*víś*), Vṛtra-slayer,  
+remover of scorners, controlling, let the bull Indra go before us,  
+soma-drinker, producing fearlessness.
+
+### Notes
+The comm. renders *vimṛdhás* by *viśeṣeṇa mardhayitā śatrūṇām*, although  
+he explains *mṛ́dhas* in vss. 2, 3 by *saṁgrāmān;* the word is plainly a  
+possessive compound ⌊accent! no genitive⌋, expressing in form of epithet  
+the action of 2 **a** and 3 **a**. RV. reads in a *viśás pátis*. The  
+verse occurs further in TB. (iii. 7. 11⁴) and TA. (x. 1. 9); both have  
+*viśás*, and, in **d**, *svastidā́s* for *somapā́s*.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Lord of the clans, giver of bliss, fiend-slayer, mighty o'er the foe, May Indra, Soma-drinker, go before us, Bull, who brings us peace.
 </details>
 
 <details><summary>Grassmann</summary>

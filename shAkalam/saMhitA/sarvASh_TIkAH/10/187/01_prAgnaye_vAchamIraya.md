@@ -72,10 +72,21 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्राग्नये॒ वाच॑मीरय वृष॒भाय॑ क्षिती॒नाम्।  
+स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्र । अ॒ग्नये॑ । वाच॑म् । ई॒र॒य॒ । वृ॒ष॒भाय॑ । क्षि॒ती॒नाम् ।  
 सः । नः॒ । प॒र्ष॒त् । अति॑ । द्विषः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्र। अ॒ग्नये॑। वाच॑म्। ई॒र॒य॒। वृ॒ष॒भाय॑। क्षि॒ती॒नाम्। सः। नः॒। प॒र्ष॒त्। अति॑। द्विषः॑। ३४.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -165,6 +176,34 @@ _________
 हे स्तोतः **अग्नये** स्तुतिरूपां **वाचं** **प्र** **ईरय** उच्चारय । कथंभूताय । **क्षितीनां** मनुष्याणां यजमानानां **वृषभाय** कामानां वर्षित्रे । किं प्रयोजनमिति चेत् । **सः** अग्निः **नः** अस्मान् **द्विषः** द्वेष्टॄन् **अति** **पर्षत्** अतिपारयेत् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- चातन
+- गायत्री
+- शत्रुनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+शत्रुओं के नाश का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  [हे विद्वान् !] (क्षितीनाम्) पृथिवी आदि लोकों के बीच (वृषभाय) महाबली (अग्नये) ज्ञानस्वरूप परमेश्वर के लिये (वाचम्) वाणी (प्र ईरय) अच्छे प्रकार उच्चारण कर, (सः) वह (द्विषः) वैरियों को (अति=अतीत्य) उलाँघ कर (नः) हमें (पर्षत्) पाले ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमेश्वर की स्तुतिपूर्वक पुरुषार्थ करके दरिद्रता आदि दुःखों को हटावें ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(अग्नये) ज्ञानस्वरूपाय परमेश्वराय (वाचम्) वाणीम्। स्तुतिम् (प्र ईरय) उच्चारय (वृषभाय) अ० ४।५।१। बलिष्ठाय (क्षितीनाम्) वसेस्तिः। उ० ४।१८०। क्षि निवासगत्योः−ति। क्षितिः। पृथिवीनाम−निघ० १।१। पृथिव्यादिलोकानां मध्ये (सः) अग्निः (नः) अस्मान् (पर्षत्) पॄ पालनपूरणयोः−लेटि अडागमः। सिब् बहुलं लेटि। पा० ३।१।३४। इति सिप्। पालयेत्। पूर्णान् कुर्य्यात् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -188,6 +227,20 @@ To Agni send I forth my song, to him the Bull of all the folk:
 <details><summary>Geldner</summary>
 
 Auf Agni heb die Rede an, auf den Bullen der Stämme; er helfe uns über die Feinde hinweg!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+1. Send thou forth the voice for Agni, bull of people (*kṣití*): may he  
+pass us over our haters.
+
+### Notes
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Send forth thy voice to Agni, to the manly hero of our homes, So may he bear us past our foes.
 </details>
 
 <details><summary>Grassmann</summary>

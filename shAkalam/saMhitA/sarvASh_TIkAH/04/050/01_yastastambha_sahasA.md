@@ -92,10 +92,27 @@ víprāḥ ← vípra- (nominal stem)
 तं प्र॒त्नास॒ ऋष॑यो॒ दीध्या॑नाः पु॒रो विप्रा॑ दधिरे म॒न्द्रजि॑ह्वम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यस्त॒स्तम्भ॒ सह॑सा॒ वि ज्मो अन्ता॒न्बृह॒स्पति॑स्त्रिषध॒स्थो रवे॑ण।  
+तं प्र॒त्नास॒ ऋष॑यो॒ दीध्या॑नाः पु॒रो विप्रा॑ दधिरे म॒न्द्रजि॑ह्वम् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+य᳓स्तस्त᳓म्भ स᳓हसा वि᳓ ज्मो᳓ अ᳓न्तान्बृ᳓हस्प᳓तिस्त्रिषधस्थो᳓ र᳓वेण।  
+तं᳓ प्रत्ना᳓स ऋृ᳓षयो दी᳓ध्यानाः पुरो᳓ वि᳓प्रा दधिरे मन्द्र᳓जिह्वम्
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यः । त॒स्तम्भ॑ । सह॑सा । वि । ज्मः । अन्ता॑न् । बृह॒स्पतिः॑ । त्रि॒ऽस॒ध॒स्थः । रवे॑ण ।  
 तम् । प्र॒त्नासः॑ । ऋष॑यः । दीध्या॑नाः । पु॒रः । विप्राः॑ । द॒धि॒रे॒ । म॒न्द्रऽजि॑ह्वम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यः। त॒स्तम्भ॑। सह॑सा। वि। ज्मः। अन्ता॑न्। बृह॒स्पतिः॑। त्रि॒ऽस॒ध॒स्थः। रवे॑ण। तम्। प्र॒त्नासः॑। ऋष॑यः। दीध्या॑नाः। पु॒रः। विप्रा॑। द॒धि॒रे॒। म॒न्द्रऽजि॑ह्वम्। ८८.१।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -224,6 +241,34 @@ _________
 यः **बृहस्पतिः** बृहतो देवस्य यज्ञस्य वा पालयिता देवः **सहसा** बलेन **ज्मः** पृथिव्याः **अन्तान्** । दश दिश इत्यर्थः । तान् **वि** **तस्तम्भ** विविधं स्तम्भितवान् नियमितवान् । **त्रिषधस्थः** त्रिषु स्थानेषु वर्तमानः **रवेण** एवं तिष्ठतेत्यनेन शब्देन **तं** देवं **प्रत्नासः** पुराणाः **ऋषयः** अतीन्द्रियद्रष्टारः **दीध्यानाः** दीप्यमानाः **विप्राः** मेधाविनो यजमानादयः **पुरः** **दधिरे** पुरस्तात् स्थापितवन्तः स्तुत्यादिना । **मन्द्रजिह्वं** मादनजिह्वं मोदनजिह्वम् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- बृहस्पतिः
+- वामदेवः
+- त्रिष्टुप्
+- सूक्त-८८
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यः) जिस (त्रिषधस्थः) तीन [कर्म, उपासना, ज्ञान] के साथ स्थित (बृहस्पतिः) बृहस्पति [बड़ी वेदविद्याओं के रक्षक पुरुष] ने (सहसा) अपने बल से और (रवेण) उपदेश से (ज्मः) पृथिवी के (अन्तान्) अन्तों [सीमाओं] को (वि) विविध प्रकार (तस्तम्भ) दृढ़ किया है। (तम्) उस (मन्द्रजिह्वम्) आनन्द देनेवाली जिह्वावाले विद्वान् को (प्रत्नासः) प्राचीन, (दीध्यानाः) प्रकाशमान [तेजस्वी], (विप्राः) बुद्धिमान् (ऋषयः) ऋषियों [वेदों के अर्थ जाननेवालों] ने (पुरः) आगे (दधिरे) धरा है ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य कर्म, उपासना, ज्ञान में तत्पर होकर पृथिवी भर को आनन्द देता है, ऋषि लोग उस सत्यवादी को मुखिया करते हैं ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह सूक्त ऋग्वेद में है-४।०।१-६ ॥  १−(यः) विद्वान् दृढीकृतवान् (सहसा) बलेन (वि) विविधम् (ज्मः) जमतिर्गतिकर्मा-निघ० २।१४। श्वन्नुक्षन्पूषन्प्लीहन्। उ० १।१९। जमु अदने गतौ च-कनिन्, अकारलोपः। डाबुभाभ्यामन्यतस्याम्। पा० ४।१।१३। इति ङीप्। ज्मा पृथिवीनाम-निघ० १।१-निरु० १२।४३। आतो धातोः। पा० ६।४।१४०। इत्यत्र आत इति योगविभागादाकारलोपः। पृथिव्याः (अन्तान्) सीमाः। दिग्देशान् (बृहस्पतिः) बृहतीनां विद्यानां पालकः पुरुषः (त्रिषधस्थः) त्रिभिः कर्मोपासनाज्ञानैः सह स्थितः (रवेण) उपदेशेन (तम्) (प्रत्नासः) प्राचीनाः (ऋषयः) वेदार्थवेत्तारः (दीध्यानाः) अ० २।३४।३। दीधीङ् दीप्तिदेवनयोः-शानच्। दीप्यमानाः (पुरः) पुरस्तात्। अग्रे (विप्राः) मेधाविनः (दधिरे) धारितवन्तः (मन्द्रजिह्वम्) आनन्दप्रदजिह्वायुक्तम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -246,7 +291,10 @@ him with the gladdening tongue did the seers of old, the inspired poets  in medi
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/04/050/01-06.md">
 <details><summary><h2>01-06 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 As indicated in the published introduction, this section concerns the unitary figure (Indra-)Bṛhaspati, here insistently identified as Bṛhaspati: there are 7 occurrences of the name in 6 vss., one in each save for two in vs. 2.
+</details>
 
 </details>
 </div>
@@ -265,6 +313,12 @@ Bṛhaspati, in his three seats with thunder Who mightily has propped apart eart
 <details><summary>Geldner</summary>
 
 Brihaspati, der mit Gewalt die Grenzen der Erde unter Gebrüll auseinander gestemmt hat, der an drei Sitzen Wohnende, ihn mit der wohllautenden Zunge haben die vormaligen Rishi´s, die redekundigen, unter tiefem Nachdenken an ihre Spitze gestellt:
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+He who by his might propped apart the ends of the earth, Bṛhaspati who has three seats, with his roar,  
+him the ancient sages, meditating, the wise, have set in front, sweet-tongued.
 </details>
 
 <details><summary>Grassmann</summary>

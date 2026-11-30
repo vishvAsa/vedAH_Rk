@@ -83,10 +83,47 @@ yāváya ← √yu- 2 (root)
 छ॒र्दिर्य॑च्छ म॒घव॑द्भ्यश्च॒ मह्यं॑ च या॒वया॑ दि॒द्युमे॑भ्यः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्र॑ त्रि॒धातु॑ शर॒णं त्रि॒वरू॑थं स्वस्ति॒मत्।  
+छ॒र्दिर्य॑च्छ म॒घव॑द्भ्यश्च॒ मह्यं॑ च या॒वया॑ दि॒द्युमे॑भ्यः ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+इ᳓न्द्र त्रिधा᳓तु शरणं᳓ त्रिवि᳓रूथँ स्वस्तिम᳓त्।  
+छर्दिर्यच्छ मध᳓वद्मश्च म᳓ह्यं च याव᳓या दिद्यु᳓मेभ्यः
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्र॑ । त्रि॒ऽधातु॑ । श॒र॒णम् । त्रि॒ऽवरू॑थम् । स्व॒स्ति॒ऽमत् ।  
 छ॒र्दिः । य॒च्छ॒ । म॒घव॑त्ऽभ्यः । च॒ । मह्य॑म् । च॒ । य॒वय॑ । दि॒द्युम् । ए॒भ्यः॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्र॑। त्रि॒ऽधातु॑। श॒र॒णम्। त्रि॒ऽवरू॑थम्। स्व॒स्ति॒ऽमत्। छ॒र्दिः। य॒च्छ॒। म॒घव॑त्ऽभ्यः। च॒। मह्य॑म्। च॒। य॒वय॑। दि॒द्युम्। ए॒भ्यः॒। ८३.१।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/14 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-6.46.9)
+
+- इ᳓न्द्र
+- त्रि-धा᳓तु
+- शरण᳓म्
+- त्रि-व᳓रूथम्
+- स्वस्तिम᳓त्
+- छर्दिः → **छर्दिः᳓** (स्वर-लोपः, *MS*-1/4, *TS*-0/3, *RV*-18/19, *TB*-2, *AV*-4, *SB-M*-3/6, *SB-K*-3/6, *VS-M*-0/3, *VS-K*-0/3)
+- यच्छ
+- मघ᳓वद्भ्यः (*RV*-3/33, *AV*-1/5; काठके मधवद्मः लिपिदोषः)
+- च
+- म᳓ह्यम्
+- च
+- याव᳓या (*TS*-0/1)
+- दिद्यु᳓म्
+- एभ्यः
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -201,6 +238,39 @@ _________
 हे **इन्द्र** **त्रिधातु** त्रिप्रकारं त्रिभूमिकं **त्रिवरूथं** त्रयाणां शीतातपवर्षाणां वारकं **स्वस्तिमत** अविनाशयुक्तं **छर्दिः** छदिष्मत् आच्छादनयुक्तमेवंगुणविशिष्टं **शरणं** गृहं **मघवद्भ्यश्च** । मघं हविर्लक्षणं धनम् । तद्वद्भ्यश्चास्मदीयेभ्यः **मह्यं** भरद्वाजाय **च** **यच्छ** देहि । अपि च **एभ्यः** सकाशात् **दिद्युं** शत्रुप्रेरितं द्योतमानमायुधं **यवय** पृथक्कुरु ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- शंयुः
+- प्रगाथः
+- सूक्त-८३
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे इन्द्र ! [बड़े ऐश्वर्यवाले राजन्] (त्रिधातु) तीन [सोना, चाँदी, लोहे] धातुओंवाला, (त्रिवरूथम्) तीन [शीत, ताप और वर्षा ऋतुओं] में उत्तम, (शरणम्) शरण [आश्रय] के योग्य और (स्वस्तिमत्) बहुत सुखवाला (छर्दिः) घर (मघवद्भ्यः) धनवालों को (च) और (मह्यम्) मुझको [अर्थात् एक-एक को] (यच्छ) दे, (च) और (एभ्यः) इन सबके लिये (दिद्युम्) प्रकाश को (यवय) संयुक्त कर ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा का कर्तव्य है कि मनुष्यों के निवासस्थान और सभास्थान आदि ऐसे उत्तम बनवावे कि जिनमें सबको मिलकर और प्रत्येक पुरुष को आवश्यक पदार्थ सुरक्षित रहने से सब ऋतुओं में सुख मिले और स्वास्थ्य बढ़ने से धन की वृद्धि होवे ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह सूक्त ऋग्वेद में है-६।४६।९, १०। मन्त्र १ सामवेद-पू० ३।८।४ ॥  १−(इन्द्र) परमैश्वर्यवन् राजन् (त्रिधातु) त्रिभिः सुवर्णरजतलोहधातुभिर्युक्तम् (शरणम्) आश्रययोग्यम् (त्रिवरूथम्) जॄवृञ्भ्यामूथन्। उ० २।६। वृञ् वरणे-ऊथन्। त्रिषु शीततापवर्षासु वरणीयमुत्तमम् (स्वस्तिमत्) बहुसुखयुक्तम् (छर्दिः) अर्चिशुचिहुसृपिछादिछर्दिभ्य इसिः। २।१०८। छर्द सन्दीपने वमने च-इसि। गृहम्-निघ० ३।४। (यच्छ) देहि (मघवद्भ्यः) धनयुक्तेभ्यः (च) (मह्यम्) राजभक्ताय (च) (यवय) संयोजय (दिद्युम्) अ० १।२।३। द्युत दीप्तौ-क्विप्, तलोपः। प्रकाशम् (एभ्यः) सर्वेभ्यः ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[125_2]** D कर्मिर्यच्छ
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -220,7 +290,10 @@ that protection hold out to our benefactors and to me. Keep the arrow  away from
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/06/046/09-10.md">
 <details><summary><h2>09-10 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 The unity of this pragātha is required by the fact that the rel. cl. of 10ab must depend on the imperatival cl. of 9d, with initial yé (10a) picking up the last word of 9, ebhyaḥ ‘from those’.
+</details>
 
 </details>
 </div>
@@ -234,6 +307,12 @@ O Indra, grant a happy home, a triple refuge triply strong.
 <details><summary>Geldner</summary>
 
 Indra! Deinen dreifachen, schirmenden, dreimal schützenden heilvollen Schild halte über den Gönnern und mir! Halte von ihnen das Geschoß fern,
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Indra, grant threefold, triple-protecting, auspicious shelter  
+and defense to the generous patrons and to me, and keep away the missile from them!
 </details>
 
 <details><summary>Grassmann</summary>

@@ -95,10 +95,21 @@ yáḥ ← yá- (pronoun)
 यो विश्व॑स्य प्रति॒मानं॑ ब॒भूव॒ यो अ॑च्युत॒च्युत्स ज॑नास॒ इन्द्रः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यस्मा॒न्न ऋ॒ते वि॒जय॑न्ते॒ जना॑सो॒ यं युध्य॑माना॒ अव॑से॒ हव॑न्ते।  
+यो विश्व॑स्य प्रति॒मानं॑ ब॒भूव॒ यो अ॑च्युत॒च्युत्स ज॑नास॒ इन्द्रः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यस्मा॑त् । न । ऋ॒ते । वि॒ऽजय॑न्ते । जना॑सः । यम् । युध्य॑मानाः । अव॑से । हव॑न्ते ।  
 यः । विश्व॑स्य । प्र॒ति॒ऽमान॑म् । ब॒भूव॑ । यः । अ॒च्यु॒त॒ऽच्युत् । सः । ज॒ना॒सः॒ । इन्द्रः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यस्मा॑त्। न। ऋ॒ते। वि॒ऽजय॑न्ते। जना॑सः। यम्। युध्य॑मानाः। अव॑से। हव॑न्ते। यः। विश्व॑स्य। प्र॒ति॒ऽमान॑म्। ब॒भूव॑। यः। अ॒च्यु॒त॒ऽच्युत्। सः। ज॒ना॒सः॒। इन्द्रः॑। ३४.९।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -237,6 +248,34 @@ _________
 यस्मादृते जनासोजनाः नविजयन्ते विजयन्नप्राप्नुवन्ति अतः युध्यमानायुद्धङ्कुर्वाणाजनाअवसे- स्वरक्षणायंइन्द्रं हवन्तेआह्वयन्ति यश्चविश्वस्यसर्वस्यजगतः प्रतिमानम्प्रतिनिधिर्बभुव यश्चाच्युत- च्युत् अच्युतानाङ्क्षयरहितानाम्पर्वतादीनाञ्च्यावयितासइन्द्रइत्यादिप्रसिद्धम् ॥ ९ ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- गृत्समदः
+- त्रिष्टुप्
+- सूक्त-३४
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (यस्मात् ऋते) जिसके बिना (जनासः) मनुष्य (न) नहीं (विजयन्ते) विजय पाते हैं, (यम्) जिसको (युध्यमानाः) लड़ते हुए लोग (अवसे) रक्षा के लिये (हवन्ते) पुकारते हैं। (यः) जो (विश्वस्य) संसार का (प्रतिमानम्) प्रत्यक्ष नापने का साधन और (यः) जो (अच्युतच्युत्) नहीं हिलनेवालों का हिलानेवाला (बभूव) है, (जनासः) हे मनुष्यो ! (सः) वह (इन्द्रः) इन्द्र [बड़े ऐश्वर्यवाला परमेश्वर] है ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जिस जगदीश्वर की उपासना से ही मनुष्य युद्ध में जय पाते हैं, जो सब संसार को ठीक-ठीक जानता और जो अत्यन्त से अत्यन्त दृढ़ स्वभाववालों को वश में रखता है, उसकी उपासना सब करें ॥९॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ९−(यस्मात्) परमेश्वरात् (न) निषेधे (ऋते) विना (विजयन्ते) विजयं प्राप्नुवन्ति (जनासः) मनुष्याः (यम्) (युध्यमानाः) युद्धं कुर्वाणाः (अवसे) रक्षणाय (हवन्ते) आह्वयन्ति (यः) (विश्वस्य) संसारस्य (प्रतिमानम्) प्रत्यक्षमानसाधनम् (बभूव) लडर्थे लिट्। भवति (यः) (अच्युतच्युत्) अच्युतानाम्, अच्यावयितव्यानां स्थावरादीनां च्यावयिता प्रेरयिता। अन्यद् गतम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -256,7 +295,10 @@ immovable – he, o peoples, is Indra.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/02/012/09-11.md">
 <details><summary><h2>09-11 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Note the phonological sequence, with several different interlocking repetitions: 9c yó víśvasya 10a yáḥ śaśvato … śaru vā 10c yáḥ śardhate … śṛdhyā́m 11a yáḥ śambaram … śarádi
+</details>
 
 </details>
 </div>
@@ -275,6 +317,11 @@ Without whose aid men conquer not in battle, Whom fighting ever they invoke for 
 <details><summary>Geldner</summary>
 
 Ohne den die Völker nicht siegen, den die Kämpfenden um Beistand rufen, der sich jedem gewachsen zeigt, der das Unbewegte bewegt - der, ihr Leute, ist Indra.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+He, without whom men conquer not in battle, whom, warring, they invoke for help and succour; He, all this universe's type and image, who shakes what never shook, He, men, is Indra.
 </details>
 
 <details><summary>Grassmann</summary>

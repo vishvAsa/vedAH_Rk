@@ -92,10 +92,21 @@ vidyāt ← √vid- 2 (root)
 वि॒द्युर्मे॑ अस्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+सं मा॑ग्ने॒ वर्च॑सा सृज॒ सं प्र॒जया॒ समायु॑षा।  
+वि॒द्युर्मे॑ अ॒स्य दे॒वा इन्द्रो॑ विद्यात्स॒ह ऋषि॑भिः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सम् । मा॒ । अ॒ग्ने॒ । वर्च॑सा । सृ॒ज॒ । सम् । प्र॒ऽजया॑ । सम् । आयु॑षा ।  
 वि॒द्युः । मे॒ । अ॒स्य॒ । दे॒वाः । इन्द्रः॑ । वि॒द्या॒त् । स॒ह । ऋषि॑ऽभिः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सम्। मा॒। अ॒ग्ने॒। वर्च॑सा। सृ॒ज॒। सम्। प्र॒ऽजया॑। सम्। आयु॑षा। वि॒द्युः। मे॒। अ॒स्य। दे॒वाः। इन्द्रः॑। वि॒द्या॒त्। स॒ह। ऋषि॑ऽभिः। ९४.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -223,6 +234,48 @@ _________
 हे **अग्ने** वर्चःप्रजायुर्भिः मां संयोजय । **देवाः** सोमपातारः **अस्य** **मे** यजमानस्य **विद्युः** अनुष्ठानं जानीयुः । किंच **इन्द्रः** च ऋषिगणैः सह ममानुष्ठानं **विद्यात्** जानीयात् ॥ विद्युः ।  ‘ विद ज्ञाने'। लिङि झेर्जुस्' ( पा सू. ३. ४. १०८ ) । यासुट् ।  ‘ लिङः सलोपः' इति सकारलोपः ।  ‘ उस्यपदान्तात् ' ( पा. सू. ६. १. ९६ ) इति पररूपत्वम् । यासुट उदात्तत्वेन एकादेश उकारोऽपि उदात्तः । अस्य । इदमोऽन्वादेशे° ' इति अशनुदात्तः । विभक्तिरपि सुप्त्वेन अनुदात्ता । सह ऋषिभिः इत्यत्र ‘ऋत्यकः' (पा. सू. ६. १. १२८) इति प्रकृतिभावः ॥ ॥१२॥ ॥५॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- सिन्धुद्वीपः
+- त्रिपदा निचृत्परोष्णिक्
+- दिव्यआपः सूक्त  
+- मधु, अश्विनौ
+- अथर्वा
+- अनुष्टुप्
+- मधु विद्या सूक्त  
+- प्रजापतिः
+- सिन्धुद्वीपः
+- अनुष्टुप्
+- विजय प्राप्ति सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+विद्वानों की संगति का उपदेश।  
+ब्रह्म की प्राप्ति का उपदेश।  
+शत्रुओं के नाश का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अग्ने) हे विद्वान् ! (मा) मुझको (वर्चसा) [ब्रह्म विद्या के] तेज से (सम्) अच्छे प्रकार (प्रजया) प्रजा से (सम्) अच्छे प्रकार और (आयुषा) जीवन से (सम् सृज) अच्छी प्रकार संयुक्त कर। (देवाः) विद्वान् लोग (अस्य) इस (मे) मुझको (विद्युः) जानें, (इन्द्रः) ऐश्वर्यवान् आचार्य (ऋषिभिः सह) ऋषियों के साथ [मुझे] (विद्यात्) जानें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरु जनों में प्रतिष्ठा पावें ॥२॥  
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरु जनों में प्रतिष्ठा पावें ॥१५॥ यह मन्त्र ऋग्वेद में है−१।२३।२४। और पहिले आ चुका है-अ० ७।८९।२ ॥  
+भावार्थभाषाः -  मनुष्य उत्तम विद्या पाकर संसार के सुधार से अपना जीवन सफल करके विद्वानों और गुरुजनों में प्रतिष्ठा पावें ॥४७॥  यह मन्त्र आचुका है-अ० ७।८९।२ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(सम्) सम्यक् (मा) माम् (अग्ने) विद्वन् (वर्चसा) वेदाध्ययनादितेजसा (सृज) संयोजय (सम्) (प्रजया) (सम्) (आयुषा) जीवनेन (विद्युः) जानीयुः (मे) द्वितीयार्थे षष्ठी। माम् (अस्य) एनम् (देवाः) विद्वांसः (इन्द्रः) ऐश्वर्यवान्। आचार्यः (विद्यात्) जानीयात् (ऋषिभिः) अ० २।६।१। आप्तैः। मुनिभिः ॥  
+टिप्पणी:   १५-अयं मन्त्रो व्याख्यातः-अ० ७।८९।२ ॥  
+टिप्पणी:   ४७−अयं मन्त्रो व्याख्यातः-अ० ७।८९।२ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -258,6 +311,43 @@ Fill me with splendour, Agni; give offspring and length of days; the Gods
 <details><summary>Geldner</summary>
 
 Begab mich, Agni, mit Ansehen, mit Nachkommenschaft und langem Leben! Die Götter mögen mir dessen Zeuge sein, Indra möge mit den Rishi´s Zeuge sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. Unite me, O Agni, with splendor, with progeny, with life-time; may  
+the gods know me as such; may Indra know, together with the seers  
+(*ṛ́ṣi*).
+
+### Notes
+The verse is repeated below as ix. i. 15 and x. 5. 47. It is RV. i. 23.  
+24; RV. reads, in **c**, *asya* unaccented, as the comm. also defines  
+our word to be; and one or two of our mss. (Bp.K.R.s.m.) so give it. The  
+comm. explains *me asya* by *enam mām* (supplying *pūtam*), or,  
+alternatively, *etādṛśasya me* (supplying *abhimataphalaṁ sādhayitum*).  
+Ppp. reads, for **b**, *prajayā ca bahuṁ kṛdhi*, and combines in **d**  
+*saharṣ-*. ⌊Perhaps the Anukr. scans **c, d** as 7 + 9.⌋  
+### Translation
+15. Unite me, O Agni, with splendor, with progeny, with life-time; may  
+the gods know me as such; may Indra know, together with the seers.
+
+### Notes
+We had the verse above, as vii. 89. 2.  
+### Translation
+47. Unite me, O Agni, with splendor, with progeny, with life-time; may  
+the gods know me as such; may Indra know, together with the seers.
+
+### Notes
+These two verses we had above, as vii. 89. 1, 2. Neither they nor the  
+two that follow are found in Ppp. here.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Endow me with the gift of strength, with children, and a length- ened life. May the Gods mark this prayer of mine, may Indra with the Rishis mark.  
+Grant me, O Agni, splendid strength, and progeny, and length- ened life. May the Gods know me as I am, may Indra with the Rishis know.  
+Give me the boon of splendid strength; give, Agni! progeny and life. May the Gods know this prayer of mine, may Indra with the Rishis know.
 </details>
 
 <details><summary>Grassmann</summary>

@@ -63,10 +63,21 @@ abhimātiṣā́hye ← abhimātiṣā́hya- (nominal stem)
 इन्द्रा॑भिमाति॒षाह्ये॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+नामा॑नि ते शतक्रतो॒ विश्वा॑भिर्गी॒र्भिरी॑महे।  
+इन्द्रा॑भिमाति॒षाह्ये॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 नामा॑नि । ते॒ । श॒त॒क्र॒तो॒ इति॑ शतऽक्रतो । विश्वा॑भिः । गीः॒ऽभिः । ई॒म॒हे॒ ।  
 इन्द्र॑ । अ॒भि॒मा॒ति॒ऽसह्ये॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+नामा॑नि। ते॒। श॒त॒क्र॒तो॒ इति॑ शतऽक्रतो। विश्वा॑भिः। गी॒ऽभिः। ई॒म॒हे॒। इन्द्र॑। अ॒भि॒मा॒ति॒ऽसह्ये॑। १९.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -133,6 +144,34 @@ _________
 **शतक्रतो** हे **इन्द्र** अभिमातिषाह्ये । मातिर्मानो गर्वः । अभितो मानो येषां तेऽभिमातयः शत्रवः । तेषां सहनमेव सह्यम् । तस्मिन् युद्धे अस्माकमुपस्थिते सति **ते** तव **नामानि** शक्रवज्रहस्तादीनि नामधेयानि यद्वा तदुपलक्षितानि बलानि **विश्वाभिर्गीभिः** सर्वाभिः स्तुतिलक्षणाभिर्वाग्भिः **ईमहे** वयं याचामहे ॥ ईमहे । ई कान्त्यादिषु । व्यत्ययेनात्मनेपदम् । अदादित्वाच्छपो लुक् । निघातः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- विश्वामित्रः
+- गायत्री
+- सूक्त-१९
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+राजा और प्रजा के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (शतक्रतो) हे सैकड़ों कर्मों वा बुद्धियोंवाले (इन्द्र) इन्द्र ! [परम ऐश्वर्यवाले राजन्] (ते) तेरे (नामानि) नामों को (विश्वाभिः) सम्पूर्ण (गीर्भिः) स्तुतियों के साथ (अभिमातिषाह्ये) अभिमानी शत्रुओं के हराने में (ईमहे) हम माँगते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो राजा अपने गुणों से नरपति अर्थात् मनुष्यों का पालनेवाला, और भूपाल अर्थात् भूमि की रक्षा करनेवाला इत्यादि नामोंवाला होवे, वही शत्रुओं पर विजय पाता है ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(नामानि) नरपतिभूपालादिसंज्ञाः (ते) तव (शतक्रतो) बहुकर्मन्। बहुप्रज्ञ (विश्वाभिः) सर्वाभिः (गीर्भिः) स्तुतयो गिरो गृणातेः-निरु० १।१०। स्तुतिभिः (ईमहे) याचामहे (इन्द्र) हे परमैश्वर्यवन् राजन् (अभिमातिषाह्ये) अभिमातीनाम्, अभिमानिनां शत्रूणां सह्ये सहने पराजये ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -151,7 +190,10 @@ Indra of a hundred resolves—in vanquishing hostility.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/03/037/03-04.md">
 <details><summary><h2>03-04 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 As Geldner also suggests, Indra’s names (nā́māni) in vs. 3 form a complementary pair with his hundred dhā́man- ‘forms, embodiments’ in 4.
+</details>
 
 </details>
 </div>
@@ -165,6 +207,12 @@ O Indra, Lord of Hundred Powers, with all our songs we invocate
 <details><summary>Geldner</summary>
 
 Wir beschwören mit allen Lobesworten deine Namen, du ratreicher Indra, wenn es gilt, der Anschläge Meister zu werden.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+We seek thy names, O thou of a hundred resolves, with all our songs,  
+for Indra's overcoming of enemies.
 </details>
 
 <details><summary>Grassmann</summary>

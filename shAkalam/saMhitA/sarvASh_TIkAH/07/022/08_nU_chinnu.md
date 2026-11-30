@@ -87,10 +87,21 @@ vīryàm ← vīryà- (nominal stem)
 न वी॒र्य॑मिन्द्र ते॒ न राधः॑ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+नू चि॒न्नु ते॒ मन्य॑मानस्य द॒स्मोद॑श्नुवन्ति महि॒मान॑मुग्र।  
+न वी॒र्य᳡मिन्द्र ते॒ न राधः॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 नु । चि॒त् । नु । ते॒ । मन्य॑मानस्य । द॒स्म॒ । उत् । अ॒श्नु॒व॒न्ति॒ । म॒हि॒मान॑म् । उ॒ग्र॒ ।  
 न । वी॒र्य॑म् । इ॒न्द्र॒ । ते॒ । न । राधः॑ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+नु। चि॒त्। नु। ते॒। मन्य॑मानस्य। द॒स्म॒। उत्। अ॒श्नु॒व॒न्ति॒। म॒हि॒मान॑म्। उ॒ग्र॒। न। वी॒र्य॑म्। इ॒न्द्र॒। ते॒। न। राधः॑। ७३.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -208,6 +219,34 @@ _________
 हे **दस्म** दर्शनीय **मन्यमानस्य** स्तूयमानस्य **ते** तव **महिमानम्** । नू चिदिति प्रतिषेधार्थः । **नु** क्षिप्रं **नू** **चित्** **उदश्नुवन्ति** केचन न प्राप्नुवन्ति । हे **उग्र** उद्गूर्ण **ते** तव **राधः** धनं **न** उदश्नुवन्ति ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- वसिष्ठः
+- त्रिपदा विराडनुष्टुप्
+- सूक्त-७३
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सेनापति के लक्षण का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (दस्म) हे दर्शनीय ! (उग्र) हे तेजस्वी (इन्द्र) इन्द्र ! [राजन्] (मन्यमानस्य ते) तुझ महाज्ञानी की (न) न तो (महिमानम्) महिमा को और (न) न (ते) तेरे (वीर्यम्) पराक्रम और (राधः) धन को वे [अन्य पुरुषों] (नु चित्) कभी भी (नु) किसी प्रकार (उत्) अधिकता से (अश्नुवन्ति) पहुँचते हैं ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य महिमा और विद्या आदि शुभ गुणों, पराक्रम और धन में अधिक होवे, वह सभापति राजा होवे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(नु चित्) कदापि (नु) निश्चयेन (ते) तव (मन्यमानस्य) मन ज्ञाने-शानच्। विदुषः पुरुषस्य (दस्म) अ० २०।१७।२। हे दर्शनीय (उत) आधिक्ये (अश्नुवन्ति) प्राप्नुवन्ति (महिमानम्) महत्त्वम् (उग्र) तेजस्विन् (न) निषेधे (वीर्यम्) पराक्रमम् (इन्द्र) परमैश्वर्ययुक्त राजन् (ते) तव (न) निषेधे (राधः) धनम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -225,7 +264,10 @@ nor to your heroism, Indra, nor to your generosity—
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/022/08-09.md">
 <details><summary><h2>08-09 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 The subject of the verb in 8b, úd aśnuvanti, is not specified. In my view the subject is postponed to 9ab: neither the older nor the younger poets are capable of expressing all of Indra’s powers in their formulations. Although this interpretation requires enjambment over a verse boundary, the main clause in 9c to which 9ab is supposedly subordinate has no appropriate referent for the relative pronoun (asmé works awkwardly at best), whereas 9ab neatly completes the thought of vs. 8.
+</details>
 
 </details>
 </div>

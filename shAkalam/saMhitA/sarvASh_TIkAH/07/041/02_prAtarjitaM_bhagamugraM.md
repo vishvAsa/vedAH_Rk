@@ -113,6 +113,12 @@ yám ← yá- (pronoun)
 आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द् राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥३५ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रा॑त॒र्जितं॒ भग॑मु॒ग्रं ह॑वामहे व॒यं पु॒त्रमदि॑ते॒र्यो वि॑ध॒र्ता।  
+आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द्राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्रा॒तः॒ऽजित॑म् । भग॑म् । उ॒ग्रम् । हु॒वे॒म॒ । व॒यम् । पु॒त्रम् । अदि॑तेः । यः । वि॒ऽध॒र्ता ।  
@@ -122,6 +128,11 @@ yám ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 प्रा॒त॒र्जित॒मिति॑ प्रातः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। हु॒वे॒म॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ध॒र्त्तेति॑ विऽध॒र्त्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। ३५।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रा॒तः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। ह॒वा॒म॒हे॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ऽध॒र्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। १६.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -403,6 +414,34 @@ _______________
 आध्रोऽपि त्वरमाणो ऽपि राजापि **मन्यमानः** जानानश्चेत् यं **भगं** इत्थमाह । कथम्? **भगं भक्षि** भगं भजेयेति जानानः सर्वं एवं यस्य भक्ततामाशास्ते इत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- भगः, आदित्याः
+- अथर्वा
+- त्रिष्टुप्
+- कल्याणार्थप्रार्थना
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वयम्) हम (प्रातर्जितम्) प्रातःकाल में [अन्धकारादि को] जीतनेवाले (भगम्) सूर्य [समान] (उग्रम्) तेजस्वी (पुत्रम्) पवित्र, अथवा बहुविधि से रक्षा करनेवाले, अथवा नरक से बचानेवाले [परमेश्वर] को (हवामहे) बुलाते हैं, (यः) जो [परमेश्वर] (अदितेः) प्रकृति वा भूमि का (विधर्त्ता) धारण करनेवाला और (यम्) जिस [परमेश्वर] को (मन्यमानः) पूजता हुआ (आध्रः) सब प्रकार धारण योग्य कंगाल, (चित्) भी, और (तुरः) शीघ्रकारी बलवान् (चित्) भी, और (राजा) ऐश्वर्यवान् राजा (चित्) भी (इति) इस प्रकार (आह) कहता है,(यम्) यश और (भगम्) धन को (भक्षि=अहं भक्षीय) मैं सेवूँ ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे सूर्य प्रातःकाल अन्धकार, आलस्यादि मिटाकर जीवों में नयी शक्ति देता है, ऐसे ही सब छोटे बड़े जीव और पृथिवी आदि लोक भी परमात्मा की शक्ति से अपनी अपनी शक्ति बढ़ाते हैं, उसीका धन्यवाद हम सब पिता पुत्रादि मिलकर गावें ॥२॥ हवामहे के स्थान पर ऋग्वेद और यजुर्वेद में हुवेम पद है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(प्रातर्जितम्) सत्सूद्विष०। पा० ३।२।६१। इति प्रातर्+जि जये-क्विप्, तुक्। प्रातःकाले जयशीलम् अन्धकारादिकस्य। (भगम्) सूर्यं यथा। (उग्रम्) तेजस्विनम् (हवामहे) म० १। (पुत्रम्) अ० १।११।५। पूङ् शोधे क्त्र। यद्वा। पुरु यद्वा, पुत्+त्रैङ् रक्षणे-ड। पवित्रं बहुत्रातारं पुंतो नरकात् त्रातारं वा परमेश्वरम्। (अदितेः) अ० २।२८।४। प्रकृतेः पृथिव्या वा। (विधर्ता) विविधं धारकः पोषकः। (आध्रः) आङ्+धृञ्-क। आधारयितव्यो दरिद्रः। (चित्) अपि च। (यम्) परमेश्वरम्। (मन्यमानः) मन्यते, अर्चतिकर्मा-निघ० ३।१४। अर्चन्। पूजयन्। स्तुवन्। (तुरः) तुर वेगे, इगुपधलक्षणः कः। त्वरमाणः बलवान्। (राजा) अ० १।१०।२। ऐश्वर्यवान् पुरुषः। (यम्) या गतौ, यज देवपूजने, वा, यम परिवेषणे-ड। यशः। कीर्तिम्। (भगम्) धनम्, निघ० २।१०। (भक्षि) भज सेवायाम्, आत्मनेपदस्य आशीर्लिङि उत्तमैकवचने छान्दसं रूपम्। अहं भक्षीय। सेवेय। (इति) अनेन प्रकारेण। (आह) ब्रूञ् व्यक्तायां वाचि-लट्। ब्रवीति। प्रार्थयते, आध्रादीनां प्रत्येकम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -446,6 +485,27 @@ We will invoke strong, early-conquering Bhaga, the Son of Aditi, the great suppo
 <details><summary>Geldner</summary>
 
 Bhaga, den mächtigen Sieger am Morgen, wollen wir rufen, der Aditi Sohn, der der Verteiler ist, zu dem auch wer sich für schwach hält, und auch der Mächtige, zu dem selbst der König sagt: Ich möchte des Glückes, des Bhaga, teilhaft werden.
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. The early-conquering formidable Bhaga do we call, the son of Aditi  
+who is disposer (*vidhartár*), to whom every one that thinks himself  
+weak \[or\] strong, ⌊to whom even the king⌋ says: "apportion \[me\] a  
+portion."
+
+### Notes
+*Bhakṣi* in **d** might also be 1st sing. mid. of the *s*-aorist, 'may I  
+obtain' (so Weber, etc.); the comm. explains it both ways. Again all the  
+other texts, including Ppp., have *huvema* for *havāmahe* in **a**; the  
+Anukr. ignores the metrical irregularity caused by our reading. ⌊Note  
+the play on the god's name: 'portion' is *bhága*.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+We all strong Bhaga, conqueror in the morning, the son of Aditi, the great Disposer, Whom each who deems himself poor, strong and mighty, a king, addresses thus, Grant thou my portion!
 </details>
 
 <details><summary>Grassmann</summary>

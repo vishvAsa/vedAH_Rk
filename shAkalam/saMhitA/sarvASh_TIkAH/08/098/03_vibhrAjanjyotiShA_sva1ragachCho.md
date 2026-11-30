@@ -72,10 +72,21 @@ yemire ← √yam- (root)
 दे॒वास्त॑ इन्द्र स॒ख्याय॑ येमिरे ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+वि॒भ्राजं॒ ज्योति॑षा॒ स्व१॒॑रग॑च्छो रोच॒नं दि॒वः।  
+दे॒वास्त॑ इन्द्र स॒ख्याय॑ येमिरे ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 वि॒ऽभ्राज॑न् । ज्योति॑षा । स्वः॑ । अग॑च्छः । रो॒च॒नम् । दि॒वः ।  
 दे॒वाः । ते॒ । इ॒न्द्र॒ । स॒ख्याय॑ । ये॒मि॒रे॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+वि॒ऽभ्राज॑न्। ज्योति॑षा। स्वः॑। अग॑च्छ। रो॒च॒नम्। दि॒वः। दे॒वाः। ते॒। इ॒न्द्र॒। स॒ख्याय॑। ये॒मि॒रे॒। ६२.७।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -162,6 +173,34 @@ _________
 हे **इन्द्र** त्वं **ज्योतिषा** तेजसा **दिवः** आदित्यस्य **रोचनं** प्रकाशकमधिकरणत्वेन **स्वः** स्वर्गं **विभ्राजन्** प्रकाशयन् **अगच्छः** प्राप्नोः । किंच **देवाः** सर्वे **ते** तव **सख्याय** मित्रत्वाय **येमिरे** स्वं स्वमात्मानं नियमितवन्तः । अस्माकमिन्द्रः सखा यथा स्यादिति सर्वे देवाः प्रयत्नमकार्षुरित्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- नृमेधः
+- उष्णिक्
+- सूक्त-६२
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+मन्त्र -१० परमेश्वर के गुणों का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्र) हे इन्द्र ! [बड़े ऐश्वर्यवाले परमात्मन्] (ज्योतिषा) अपनी ज्योति से (विभ्राजन्) चमकता हुआ तू (दिवः) सूर्य के, (रोचनम्) चमकानेवाले (स्वः) अपने आनन्दस्वरूप को (अगच्छः) प्राप्त हुआ है, (देवाः) विद्वानों ने (ते) तेरी (सख्याय) मित्रता के लिये (येमिरे) उद्योग किया है ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो प्रकाशस्वरूप परमात्मा अपनी महिमा से प्रत्येक वस्तु में चमकता है, उसकी उपासना से हम अपने आत्मा में प्रकाश करें ॥७॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ७−(विभ्राजन्) विविधं प्रकाशमानः (ज्योतिषा) स्वतेजसा (स्वः) स्वकीयं सुखस्वरूपम् (अगच्छः) प्राप्तवानसि (रोचनम्) प्रकाशकम् (दिवः) सूर्यस्य (देवाः) विद्वांसः (ते) तव (इन्द्र) हे परमैश्वर्यवन् परमात्मन् (सख्याय) मित्रत्वाय (येमिरे) नियमितवन्तः। उद्यतवन्तः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -185,6 +224,8 @@ The gods yielded themselves to partnership with you, Indra.
 <div class="js_include" includetitle="true" newlevelforh1="2" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/08/098/02-03.md">
 <details><summary><h2>02-03 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 Parts of these two verses reappear, verbatim or slightly modified, in X.170.4, a hymn to Sūrya: 3ab = X.170.4ab, while the first two words of 2c nom. sg.
 
 viśvákarmā viśvádevaḥ correspond to the inst. sg. phrase viśvákarmaṇā viśvádevyāvatā in X.170.4d. In our hymn the subject of 3ab is Indra, who is also the referent of the nom. sg. phrase in 2c; in X.170.4 the referent in both cases is Sūrya.
@@ -194,6 +235,7 @@ Because of the verbatim correspondence of 3ab and X.170.4ab save for the identit
 Geldner by contrast takes svàr in our 3a also as an accusative of goal, parallel to rocanám: “Im Licht erstrahlend gingst du zur Sonne, zum Himmelslicht,” whereas in X.170.4 he takes them both as nominatives: “Im Licht erstahlend kamst du als Sonne als Himmelslicht…” Although of course nothing forbids different interpretations of identical phaseology in different contexts, in situtations where identical interpretations are possible (as here) it seems best not to vary the translations.
 
 The bahuvrīhi epithet of Indra viśvákarmā (2c) is of course a play on the divine figure of the same name, whereas the bahuvrīhi viśvádeva- (also 2c) makes reference to the corporate entity the All Gods (víśve devā́ḥ). The former is simply applied directly to Sūrya in X.170.4d, whereas viśvádeva- has gone through some derivational shenanigans, producing a doubly (or triply) marked viśvádevyi yā-vant-.
+</details>
 
 </details>
 </div>

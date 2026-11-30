@@ -89,10 +89,52 @@ yéna ← yá- (pronoun)
 उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+इन्द्रा॑सोमा व॒र्तय॑तं दि॒वो व॒धं सं पृ॑थि॒व्या अ॒घशं॑साय॒ तर्ह॑णम्।  
+उत्त॑क्षतं स्व॒र्यं१॒॑ पर्व॑तेभ्यो॒ येन॒ रक्षो॑ वावृधा॒नं नि॒जूर्व॑थः ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इन्द्रासोमा प्र हरतं दिवो वधं  
+सं पृथिव्या अघशंसाय तर्हणम् ।  
+उत् तक्षतं स्वर्यं पर्वतेभ्यो  
+येन रक्षो ववृधानं निजूर्वथः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 इन्द्रा॑सोमा । व॒र्तय॑तम् । दि॒वः । व॒धम् । सम् । पृ॒थि॒व्याः । अ॒घऽशं॑साय । तर्ह॑णम् ।  
 उत् । त॒क्ष॒त॒म् । स्व॒र्य॑म् । पर्व॑तेभ्यः । येन॑ । रक्षः॑ । व॒वृ॒धा॒नम् । नि॒ऽजूर्व॑थः ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+इन्द्रा॑सोमा। व॒र्तय॑तम्। दि॒वः। व॒धम्। सम्। पृ॒थि॒व्याः। अ॒घऽशं॑साय। तर्ह॑णम्। उत्। त॒क्ष॒त॒म्। स्व॒र्य᳡म्। पर्व॑तेभ्यः। येन॑। रक्षः॑। व॒वृ॒धा॒नम्। नि॒ऽजूर्व॑थः। ४.४।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-7.104.4)
+
+- इ᳓न्द्रासोमा
+- प्र᳓ (*TS*-780, *RV*-1193, *TB*-368, *TK*-34, *AV*-568, *SB-M*-1530, *SB-K*-1608, *VS-M*-203, *VS-K*-195, *KS*-144, *MS*-798)
+- हरतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- दिवः᳓
+- वध᳓म्
+- स᳓म्
+- पृथिव्याः᳓
+- अघ᳓-शंसाय
+- त᳓र्हणम्
+- उ᳓त्
+- तक्षतम्
+- स्वर्य᳙म्
+- प᳓र्वतेभ्यः
+- ये᳓न
+- र᳓क्षः
+- ववृधान᳓म्
+- नि-जू᳓र्वथः
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -213,6 +255,34 @@ _________
 हे इन्द्रासोमौ **दिवः** अन्तरिक्षात् द्युलोकाद्वा **वधं** हननसाधनमायुधं **सं** **वर्तयतम्** उत्पादयतम् । **पृथिव्याः** अस्मादपि लोकात् **तर्हणं** हिंसकमायुधम् **अघशंसाय** अघशंसमनर्थस्याशंसकं राक्षसं हन्तुमुत्पादयतम् । तथा **पर्वतेभ्यः** पर्ववद्भ्यो मेघेभ्यः सकाशात् स्वर्यम्। ‘स्वृ शब्दोपतापयोः'। उपतापकमशनिम् **उत्तक्षतम्** उद्धृतं कुरुतम् । **येन** अशनिना **वावृधानं** वर्धमानं प्रवृद्धं वा **रक्षः** राक्षसं निजूर्वथः निहथः। ‘जुर्वी हिंसायाम् । तमशनिमुत्तक्षतमित्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रासोमौ, अर्यमा
+- चातनः
+- जगती
+- शत्रुदमन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+हथियार बनाने का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (इन्द्रासोमा) हे सूर्य और चन्द्र [समान राजा और मन्त्री !] तुम दोनों (दिवः) आकाश से और (पृथिव्याः) पृथिवी से (वधम्) मारू हथियार (सम् वर्तयतम्) लुढ़कवाओ, [जिससे] (अघशंसाय) बुरा चीतनेवाले के लिये (तर्हणम्) मरण [होवे]। ((स्वर्यम्) धड़ाकेवाला वा तपा देनेवाला [हथियार] (पर्वतेभ्यः) पहाड़ों से (उत् तक्षतम्) ढलवाओ, (येन) जिस से (वावृधानम्) बढ़ते हुए (रक्षः) राक्षस को (निजूर्वथः) तुम दोनों मार गिराओ ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  राजा और मन्त्री ऐसे-ऐसे हथियार बनवायें, जिनके द्वारा शत्रुओं को आकाश, भूमि, पहाड़ों और गढ़ की भीतों आदि से मार सकें ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(इन्द्रासोमा) म० १। (वर्तयतम्) वर्तनेन प्रेरयतम् (दिवः) आकाशात् (वधम्) हननसाधनमायुधम् (सम्) सम्यक् (पृथिव्याः) भूमेः सकाशात् (अघशंसाय) अनिष्टचिन्तकाय (तर्हणम्) बृह हिंसायाम्-ल्युट्। मरणम् (उत्) उत्कर्षेण (तक्षतम्) तनूकुरुतम् (स्वर्यम्) अ० २।५।६। स्वृ शब्दोपतापयोः। शब्दकारकं प्रतापकं वा युधम् (पर्वतेभ्यः) शैलेभ्यः। दुर्गशिखरेभ्यः (येन) वधेन (रक्षः) राक्षसजातिम् (वावृधानम्) वर्धमानम् (निजूर्वथः) जुर्वी हिंसायाम्। निहथः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -241,6 +311,24 @@ Indra and Soma, hurl your deadly crushing bolt down on the wicked fiend from hea
 <details><summary>Geldner</summary>
 
 Indra und Soma! Schleudert gemeinsam die zermalmende Waffe vom Himmel, von der Erde auf den Bösredenden. Meißelt aus den Bergen den sausenden Schleuderstein heraus, mit dem ihr den erstarkten bösen Geist vertilget!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+4. O Indra-and-Soma, cause to roll (*vṛt*) from the sky the deadly  
+weapon, from the earth also, a shattering for the evil-plotter; shape  
+out from the mountains (*párvata*) the noisy one, wherewith ye burn down  
+the increasing demon.
+
+### Notes
+The comm. glosses *svaryà* with *svaraṇārha*. Ppp. has the easier  
+reading *pra harataṁ* for *vartayatam* in **a**.
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Indra and Soma, hurl your deadly crushing bolt down on the wicked fiend from heaven and from the earth. Yea, fashion from the big clouds your celestial dart wherewith ye burn to death the waxing demon race.
 </details>
 
 <details><summary>Grassmann</summary>

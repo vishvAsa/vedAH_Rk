@@ -101,6 +101,26 @@ tiṣṭha ← √sthā- (root)
 अ॒भिवी॑रो अ॒भिस॑त्वा सहो॒जा जै॑त्रमिन्द्र॒ रथ॒माति॑ष्ठ गो॒वित् ॥५॥ ३७
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+ब॑लविज्ञा॒यः स्थवि॑रः॒ प्रवी॑रः॒ सह॑स्वान्वा॒जी सह॑मान उ॒ग्रः।  
+अ॒भिवी॑रो अ॒भिष॑त्वा सहो॒जिज्जैत्र॑मिन्द्र॒ रथ॒मा ति॑ष्ठ गो॒विद॑म् ॥
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+बलविज्ञाय᳓स्स्थ᳓विरः प्रवीरस्स᳓हस्वान्वाजी᳓ स᳓हमान उग्रः᳓।  
+अभि᳓वीरो अभि᳓षत्वा सहोजि᳓ज्जै᳓त्रायणो र᳓थमा᳓तिष्ठ गोवि᳓त्
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+बलविज्ञायः स्थविरः प्रवीरः  
+सहस्वान् वाजी सहमान उग्रः ।  
+अभिवीरो अभिषत्वा सहोजिज्  
+जैत्रायेन्द्र रथम् आ तिष्ठ गोविदम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 ब॒ल॒ऽवि॒ज्ञा॒यः । स्थवि॑रः । प्रऽवी॑रः । सह॑स्वान् । वा॒जी । सह॑मानः । उ॒ग्रः ।  
@@ -115,6 +135,55 @@ tiṣṭha ← √sthā- (root)
 <details><summary>पदपाठः - काण्वः</summary>
 
 ब॒ल॒वि॒ज्ञा॒य इति॑ बलऽविज्ञा॒यः। स्थवि॑रः। प्रवी॑र॒ इति॒ प्रऽवी॑रः। सह॑स्वान्। वा॒जी। सह॑मानः। उ॒ग्रः। अ॒भिवी॑र॒। इत्य॒भिऽवी॑रः। अ॒भिस॒त्वेत्य॒भिऽस॑त्वा। स॒हो॒जा इति॑ सहः॒ऽजाः। जैत्र॑म्। इ॒न्द्र॒। रथ॑म्। आ। ति॒ष्ठ॒। गो॒विदिति॑ गो॒ऽवित्। ५।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+ब॒ल॒ऽवि॒ज्ञा॒यः। स्थवि॑रः। प्रऽवी॑रः। सह॑स्वान्। वा॒जी। सह॑मानः। उ॒ग्रः। अ॒भिऽवी॑रः। अ॒भिऽस॑त्वा। स॒हः॒ऽजित्। जैत्र॑म्। इ॒न्द्र॒। रथ॑म्। आ। ति॒ष्ठ॒। गो॒ऽविद॑न्। १३.५।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/16 व्यत्यस्त-स्वराः)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.103.5)
+
+- बल-विज्ञायः᳓
+- स्थ᳓विरः
+- प्र-वीरः → **प्र᳓-वीरः** (स्वर-लोपः, *MS*-1, *TS*-1, *RV*-1, *AV*-1, *VS-M*-1, *VS-K*-1)
+- स᳓हस्वान्
+- वाजी᳓
+- स᳓हमानः
+- उग्रः᳓
+- अभि᳓-वीरः
+- अभि᳓-सत्वा
+- सहः-जि᳓त्
+- जै᳓त्राय (*MS*-0/2, *TS*-0/2, *RV*-2/7, *TB*-2, *AV*-0/1, *SB-M*-0/1, *SB-K*-0/1, *VS-M*-1/3, *VS-K*-0/2)
+- नः (अनुदात्तम्, पा॰ ८.१.१८, *MS*-616, *TS*-587, *RV*-2404, *AV*-1014)
+- र᳓थम्
+- आ᳓
+- तिष्ठ
+- गो-वि᳓त्
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-19.13.5)
+
+- बल-विज्ञायः᳓
+- स्थ᳓विरः
+- प्र᳓-वीरः
+- स᳓हस्वान्
+- वाजी᳓
+- स᳓हमानः
+- उग्रः᳓
+- अभि᳓-वीरः
+- अभि-स᳓त्वा (*AV*-1, *GR* अभिषत्वा)
+- सहः-जि᳓त्
+- जैत्राय᳓ (*AV*-1)
+- इन्द्र
+- र᳓थम्
+- आ᳓
+- तिष्ठ
+- गो-वि᳓दम् (*TS*-1/2, *RV*-3/6, *AV*-1, *VS-M*-1/2, *VS-K*-1/2, *KS*-1, *MS*-1/2)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -330,6 +399,39 @@ _______________
 अनु
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अप्रतिरथः
+- भुरिक्त्रिष्टुप्
+- एकवीर सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सेनापति के कर्तव्य का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (बलविज्ञायः) बल का जाननेहारा (स्थविरः) पुष्टाङ्ग [वा वृद्ध अर्थात् अनुभवी], (प्रवीरः) बड़ा वीर, (सहस्वान्) बड़ा बली, (वाजी) बड़ा ज्ञानी [वा अन्नवाला], (सहमानः) हरानेवाला, (उग्रः) प्रचण्ड, (अभिवीरः) सब ओर वीरों को रखनेवाला, (अभिसत्वा) सब ओर युद्धकुशल विद्वानों को रखनेवाला, (सहोजित्) बल से जीतनेवाला, (गोविदन्) पृथिवी के देशों [वा वाणियों] को जाननेवाला होकर, (इन्द्रः) हे इन्द्र ! [महाप्रतापी सेनापति] (जैत्रम्) विजयी (रथम्) रथ पर (आ तिष्ठ) बैठ ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  अपने और शत्रु के बल को जाननेवाला सेनाध्यक्ष अपने युद्धकुशल वीरों और युद्ध सामग्री के साथ चढ़ाई करे ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   यह मन्त्र कुछ भेद से ऋग्वेद में है−१०।१०३।५, यजुर्वेद १७।३५ और सामवेद−उ० ९।३।२ ॥ ५−(बलविज्ञायः) कर्मण्यण्। पा० ३।२।१। इत्यण्। आतो युक् चिण्कृतोः। पा० ७।३।३३। इति युगागमः। बलस्य ज्ञाता (स्थविरः) म० १। पुष्टाङ्गः। बलविद्यावृद्धः (प्रवीरः) प्रकृष्टो वीरः शूरः (सहस्वान्) महाबली (वाजी) ज्ञानवान्। अन्नवान् (सहमानः) अभिभवनशीलः (उग्रः) तीव्रतेजाः (अभिवीरः) अभितो वीरा यस्य सः (अभिसत्वा) अ० ५।२०।८। अन्येभ्योऽपि दृश्यन्ते। पा० ३।२।७५। षद्लृ विशरणगत्यवसादनेषु-क्वनिप्, दस्य तः। अभितः सत्वानो युद्धविद्वांसो यस्य सः (सहोजित्) बलेन जेता (जैत्रम्) जेतृ-अण् प्रज्ञादिः। जेतारम्। विजयिनम् (इन्द्र) हे महाप्रतापिन् सेनापते (रथम्) युद्धयानम् (आ तिष्ठ) आरोह (गोविदन्) गाः पृथिवीदेशान् वाचो वा जानन् सन् ॥
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[266_14]** T1 und Brl जे᳓त्रायनो; desgl. D, ohne Accent; Kap. S. 28, 5 जैत्रमिन्द्र रथमा° (T1 and Brl जे᳓त्रायनो; likewise D, without accent; Kap. S. 28, 5 जैत्रमिन्द्र रथमा°)
+</details>
+
 <details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
 
 फिर भी उसी विषय को अगले मन्त्र में कहा है ॥
@@ -403,6 +505,39 @@ Do thou, winning kine, mount, O Indra, thy victorious car.
 <details><summary>Geldner</summary>
 
 An seiner Stärke zu erkennen, standfest, ein hervorragender Held, überlegen, siegreich, bezwingend, gewaltig, jedem Helden über, jedem Krieger über, kraftgeboren, rinderfindend besteige du, Indra, den siegreichen Wagen!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+5. To be known by his strength, stout, foremost hero, powerful, vigorous  
+(*vājín*), overpowering, formidable, excelling heroes, excelling  
+warriors, conquering with power—mount, O Indra, the victorious  
+kine-winning chariot.
+
+### Notes
+  
+  
+  
+  
+  
+The fourth verse of the RV. hymn is transposed ⌊in the AV. text so as⌋  
+to follow our vs. 7, and vs. 5 AV. is vs. 5 RV. The other texts ⌊RV.  
+etc.⌋ all read at the end *govít;* and all except MS. have in **c**  
+*sahojā́s*. SPP. retains in **a** the *visarga* before *stháv-*, with the  
+majority of the mss.; he also accepts in **c** *abhíṣatvā*, with half  
+the mss., but against all the parallel texts, apparently because the  
+comm. has *ṣ*. Ppp. reads for **d** *jāitrāyāi ā ratham ā tiṣṭha  
+kovidam*. ⌊The *govídam* of the Berlin text seems to be an emendation.  
+Nearly all the authorities of W. and of SPP., and SPP's text as well,  
+and the comm., have *govídan;* but one or two have *govít*, with RV.  
+etc.⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Recognizable by strength, old, heroic, mighty, vigorous, overcoming, fierce,  
+warrior-surpassing, overcoming men, winning by might, of victorious course, mount the chariot, O finder of cows.
 </details>
 
 <details><summary>Grassmann</summary>

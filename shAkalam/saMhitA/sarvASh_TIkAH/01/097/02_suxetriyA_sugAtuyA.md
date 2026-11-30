@@ -66,10 +66,21 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+सु॑क्षेत्रि॒या सु॑गातु॒या व॑सू॒या च॑ यजामहे।  
+अप॑ नः॒ शोशु॑चद॒घम् ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सु॒ऽक्षे॒त्रि॒या । सु॒गा॒तु॒ऽया । व॒सु॒ऽया । च॒ । य॒जा॒म॒हे॒ ।  
 अप॑ । नः॒ । शोशु॑चत् । अ॒घम् ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सु॒ऽक्षे॒त्रि॒या। सु॒ऽगा॒तु॒या। व॒सु॒ऽया। च॒। य॒जा॒म॒हे॒। अप॑। नः॒। शोशु॑चत्। अ॒घम्। ३३.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -153,6 +164,34 @@ We sacrifice by the oblation of good field, good singing and good wealth; may (t
 सु-क्षेत्रिया शोभन-क्षेत्र-योग्यया सु-गातुया शोभन-गति-योग्यया वसूया च धन-प्राप्ति-हेतु-भूतयाप्य् अनयाहुत्या यजामहे पूजयामः। "अप न" इत्यादि पूर्ववत्।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः
+- ब्रह्मा
+- गायत्री
+- पापनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+सब प्रकार की रक्षा का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (सुक्षेत्रिया) उत्तम खेत के लिये, (सुगातुया) उत्तम भूमि के लिये (च) और (वसुया) धनके लिये (यजामहे) हम [परमेश्वर को] पूजते हैं। (नः) हमारा (अघम्) पाप (अप शोशुचत्) दूर धुल जावे ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमेश्वर की महिमा जानकर अनिष्टों को मिटाकर पुरुषार्थ से अपनी प्रभुता बढ़ावें ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(सुक्षेत्रिया) इयाडियाजीकाराणामुपसंख्यानम्। वा० पा० ७।१।३९। इति ङेर्डियाजादेशः। चित्त्वादन्तोदात्तः शोभनाय क्षेत्राय (सुगातुया)। सुपां सुलुक्०। पा० ७।१।३९। इति ङेर्याच्। गातुः−पृथिवीनाम-निघ० १।१। शोभनभूमिप्राप्तये (वसुया) पूर्वसूत्रेण ङेर्याच्। वसुने धनाय (च) समुच्चये (यजामहे) परमेश्वरं पूजयामः। अन्यत्पूर्ववत् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -181,6 +220,15 @@ Longing for rich fields, for a free path, and for wealth, we sacrifice—driving
 <details><summary>Geldner</summary>
 
 Um Gutes Feld, um guten Weg und um Gut bringen wir Opfer - sei das Übel von uns hinwegflammend!
+</details>
+
+<details><summary>Whitney</summary>
+
+### Translation
+2. With desire of pleasant fields, of welfare, of good things, we  
+sacrifice—gleaming away our evil—
+
+### Notes
 </details>
 
 <details><summary>Grassmann</summary>
