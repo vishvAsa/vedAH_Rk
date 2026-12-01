@@ -1,4 +1,4 @@
 +++
-title = "+२"
+title = "+०५"
 unicode_script = "devanagari"
 +++

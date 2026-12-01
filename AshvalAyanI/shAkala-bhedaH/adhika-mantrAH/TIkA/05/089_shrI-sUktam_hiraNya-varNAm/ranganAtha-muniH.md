@@ -420,7 +420,7 @@ The Bhashya on the seventh Rik is not found in any of the Mss. which merely read
 
 एषां च श्री-सूक्त-भाष्य-प्रणेतृत्वं श्रीमति च सार-शास्त्रे सिद्धोपाय-शोधने
 
-> श्रीसूग्तपाष्यत्तिले पॆरिय जीयरुम् अपेक्षितार्त् तङ्कळै यॆल्लाम् उपपातित्तार् [[??]]
+> श्रीसूक्तभाष्यत्तिले पॆरिय जीयरुम् अपेक्षितार्थङ्गळै यॆल्लाम् उपपादित्तार् । (ஸ்ரீஸூக்தபாஷ்யத்திலே பெரிய ஜீயரும் அபேக்ஷிதார்த்தங்களை யெல்லாம் உபபாதித்தார்)
 
 इति वाक्येनावगम्यते । चरम-श्लोकाधिकारे (पॆरियजीयरुम्) 'श्री-पराशर-भट्टार्य-चरणौ संश्रयेमहि'
 
@@ -582,7 +582,7 @@ The Vedantin was startled and asked him immediately if he was Bhattar of Srirang
 
 Ranganatha -- we shall hereafter refer to the Vedantin by this name -- remained at Kangora for some time; but drawn towards his master and longing to be always near him, he became a Sannyasin with the name of Narayana Muni; (for they assume a new name in that asrama ); and taking a part of his wealth as Gurudakshina, came to Sriranga and prostrated at the feet of his master. Bhattar was greatly delighted to see his learned disciple and lifted him with joy exclaiming "O, Our Saint!"[^1_xxix] (Nam Jiyar!) Ever since he is known in the Vaishnava hierarchy as 'Nanjiyar' in their Tamil works, and 'Narayana muni' in their Sanskrit works. It is just possible that when he referred to himself, he did so by his dasya-name, Ranganatha, as in the colophon of the Sri Sukta Bhashya.[^2_xxix] Being a devoted disciple of Bhattar, he always attended on him, and the enlightening conversations that the learned master and the scholarly disciple had, are handed down to us as 'aitihyam' in the Bhagavad vishaya literature. So we find that Ranganatha, Narayana, and Nanjiyar are the names of the Vedantin who was also known as Madhavasuri. 
 
-[^1_xxix]: 'नञ्जीयरो'[[??]] jiyar is the term in Tamil for the Vaishnava Sannyasin
+[^1_xxix]: 'नम्-जीयरो !' (நம்ஜீயரோ!) — Jiyar is the term in Tamil for the Vaishnava Sannyasin.
 
 [^2_xxix]: (श्री-रङ्ग-नाथ-मुनि-विरचितं श्री-सूक्त-भाष्यं समाप्तम् । )
 
@@ -995,7 +995,9 @@ A. SRINIVASA RAGHAVAN
 
 [[8]]
 
-वाक्-सूक्तं पृथिवी-सूक्तम् इत्य्-आदिकम् अपि अत्र द्रष्टव्यम् । वाक्-सूक्ते तु विशेषः [^१_९]'मेधा श्रद्धा सरस्वती' इति सरस्वती-शब्दस्य लक्ष्मी-नामत्वेन परिगणनात् तत्-पर्याय-वाक्-छब्द-वाच्याया लक्ष्म्या [^२_९]'अनन्तामन्तादि'त्य् अनेन देशतः कालतो वस्तुतः परिच्छेद-रहितत्वम् । [^३_९]'वाचं देवा उपजीवन्ति' इत्य्-आदिना देवादि-सर्व-चेतनोपजीव्यत्वम् । [^४_९]वाचीमा विश्वे'त्य् अनेन सकल-भुवनाधारत्वम् । '[ इन्द्र-पत्नीत्य्]' अनेन 'इदि परमैश्वर्य' इति धातूत्पन्नेन्द्र-शब्द-वाच्य-परमैश्वर्य-विशिष्ट-विष्णु-पत्नीत्वम् । '[अमृतस्य नाभिर्]' इत्य् अनेन मुक्त्य्-उपायत्वम् । '[ अवन्ती देवीत्य्] अनेन सर्व-रक्षकत्वम् । '[यामृषय ]' इत्य्-आदिना सर्वोपास्यत्वं च सुस्पष्टम् अवगतम् । 
+वाक्-सूक्तं पृथिवी-सूक्तम् इत्य्-आदिकम् अपि अत्र द्रष्टव्यम् । 
+
+वाक्-सूक्ते तु विशेषः [^१_९]'मेधा श्रद्धा सरस्वती' इति सरस्वती-शब्दस्य लक्ष्मी-नामत्वेन परिगणनात् तत्-पर्याय-वाक्-छब्द-वाच्याया लक्ष्म्या [^२_९]'अनन्तामन्तादि'त्य् अनेन देशतः कालतो वस्तुतः परिच्छेद-रहितत्वम् । [^३_९]'वाचं देवा उपजीवन्ति' इत्य्-आदिना देवादि-सर्व-चेतनोपजीव्यत्वम् । [^४_९]वाचीमा विश्वे'त्य् अनेन सकल-भुवनाधारत्वम् । '[ इन्द्र-पत्नीत्य्]' अनेन 'इदि परमैश्वर्य' इति धातूत्पन्नेन्द्र-शब्द-वाच्य-परमैश्वर्य-विशिष्ट-विष्णु-पत्नीत्वम् । '[अमृतस्य नाभिर्]' इत्य् अनेन मुक्त्य्-उपायत्वम् । '[ अवन्ती देवीत्य्] अनेन सर्व-रक्षकत्वम् । '[यामृषय ]' इत्य्-आदिना सर्वोपास्यत्वं च सुस्पष्टम् अवगतम् । 
 
 भू-सक्ते ऽपि तद्-विभूति-भूत-भूमि-प्रतिपादके [^५_९]'[इन्द्र-पत्नी व्यापिनी ]' इति सर्व-व्यापित्वं भूम्या अवगतम् । तत् गुणतो व्याप्ति-परं : 
 
@@ -1014,7 +1016,7 @@ A. SRINIVASA RAGHAVAN
 
 [^५_९]: भू-सूक्ते.
 
-[^६_९]: [[??]]
+[^६_९]: विष्वक्सेन-संहिता ।
 
 [^७_९]: तै. उ. २
 
@@ -1150,7 +1152,7 @@ A. SRINIVASA RAGHAVAN
 
 अत्रा ऽपि तस्य स्व-रूप--रूप-गुण-विभवादिकं शक्ति-चक्र-नायिकात्वं, भगवतः सर्वेश्वरस्येव सर्व-व्यापन-भरण-नियमनादिकं सुस्पष्टं प्रपञ्च्योपसंहृतम् । श्रीमद्-वैष्णव-पुराणवद् अत्राप्य् अस्मद्-अपेक्षितं सुभिक्षम् ॥ 
 
-लैङ्गे क्षुप-स्तोत्रे[[??]] – 
+लैङ्गे क्षुप-स्तोत्रे – 
 
 >  प्रजया तस्य सन्तुष्टो भगवान् पुरुषोत्तमः ।  
 श्री-भूमि-सहितः श्रीमान् शङ्ख-चक्र-गदा-धरः ॥ 
@@ -1287,9 +1289,9 @@ A. SRINIVASA RAGHAVAN
 
 ---
 
-# INDEXES
+## INDEXES
 
-## ऋक्सूची
+### ऋक्सूची
 
 *   ३ अश्व-पूर्वां [[P26]]
 *   ६ आदित्य-वर्णे [[P36]]
@@ -1307,7 +1309,7 @@ A. SRINIVASA RAGHAVAN
 *   १० मनसः कामम् [[P61]]
 *   १ हिरण्य-वर्णां [[P19]]
 
-## भाष्यकारश्लोकसूची
+### भाष्यकारश्लोकसूची
 
 *   अन्तिमेनाद्य [[P65]]
 *   अलक्ष्म्य्-आदीन् [[P41]]
@@ -1338,7 +1340,7 @@ A. SRINIVASA RAGHAVAN
 *   संस्तूय नामभिः [[P29]]
 *   हिरण्य-गर्भः [[P16]]
 
-## भाष्यनिर्दिष्टनामसूची
+### भाष्यनिर्दिष्टनामसूची
 
 *   अहिर्बुद्ध्न्य [[P52]]
 *   अनन्त [[P11, P33]]
@@ -1399,7 +1401,7 @@ A. SRINIVASA RAGHAVAN
 
 [[P70]]
 
-# भाष्योपात्त-ग्रन्थ-नाम-सूची
+## भाष्योपात्त-ग्रन्थ-नाम-सूची
 
 *   अदिति-सूक्तं [[P7]]
 *   अहिर्बुध्न्य-संहिता [[P34, P52]]
