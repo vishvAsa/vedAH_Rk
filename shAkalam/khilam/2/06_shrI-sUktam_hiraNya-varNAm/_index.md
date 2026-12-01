@@ -3,6 +3,9 @@ title = "+०६ श्री-सूक्तम्"
 unicode_script = "devanagari"
 
 +++
+
+मूलम् — [आश्वलायनी ५/८८](/vedAH_Rk/AshvalAyanI/shAkala-bhedaH/adhika-mantrAH/sarva-prastutiH/05/088_shrI-sUktam_hiraNya-varNAm/) / [शाकल-खिलम् २/६](/vedAH_Rk/shAkalam/khilam/sarva-prastutiH/2/06/) ।
+
 <details><summary>मानसतरङ्गिणीकृत्-परिचयः</summary>
 
 The celebrated shrI sUkta has spread widely beyond its original role in the vedic gR^ihya liturgy and prayoga-s of the vedic vidhAna-s. Its earliest occurrences are seen in the khila of the R^igveda and the bodhAyana and vaikhAnasa mantra pATha-s of the kR^iShNa yajur veda. It is also related to the ShaShThI sUkta of the mAnava gR^ihya sUtra. The tantric literature also mentions it—the most prominent mention is in the lakShmI tantra (LT 36.121-140 and LT 50.1-237). LT50.1-2367 gives a detailed account of the pA~ncharatric prayoga of the shrI sUkta in worshiping lakShmI. The lakShmI-ratna kosha is another text providing its deployment in the worship of shrI. In the kAdividyA stream of shrI-kula tradition a saMpuTikaraNa of the sUkta and the pa~nchadashI (and other bIja-s like mAya, shrI, kAma, vANI and tripurashekharAnta) is a favored mode of deployment. The shrI sUkta has even been retained by the bauddha nAstika-s and this tradition was until recently alive in Nepal and Bhutan.
