@@ -100,6 +100,7 @@ várṣiṣṭham ← várṣiṣṭha- (nominal stem)
 - अ᳓र्यमन्
 - व᳓र्षिष्ठम् (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 - क्षत्र᳓म्
+- आशाथे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

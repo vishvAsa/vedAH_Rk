@@ -194,6 +194,7 @@ hantā́ram ← hantár- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - भेत्ता᳓रम् (तृच् प्रत्ययस्वरः पा॰ ३.१.३)
+- भङ्गुर᳓-वतः (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

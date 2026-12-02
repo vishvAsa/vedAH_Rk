@@ -161,6 +161,7 @@ víṣvak ← víṣvañc- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- आशुया᳓
 - त᳓पूँषि (नब्विषयस्यानिसन्तस्य फि॰ २.३)
 </details>
 
@@ -171,8 +172,8 @@ víṣvak ← víṣvañc- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- आशुया᳓
 - त᳓पूँषि (नब्विषयस्यानिसन्तस्य फि॰ २.३)
-- अ᳓सन्दित
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

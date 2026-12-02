@@ -112,6 +112,7 @@ tríbhiḥ ← trí- (nominal stem)
 - साप्ते᳓भिः
 - अवतम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - शुभः
+- पती (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

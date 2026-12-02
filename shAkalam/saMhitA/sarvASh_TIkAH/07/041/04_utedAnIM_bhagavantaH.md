@@ -156,7 +156,6 @@ vayám ← ahám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- मघवन्नि᳓ति मघ-वन्
 - सू᳓र्य्यस्य
 </details>
 

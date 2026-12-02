@@ -160,7 +160,6 @@ yachata ← √yam- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उप᳓स्थ
 - धत्त᳓ (पा॰ ३.१.३)
 - ऊ᳓र्ज्जम्
 </details>

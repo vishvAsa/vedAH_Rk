@@ -172,7 +172,6 @@ sisrate ← √sr̥- 2 (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - उषा᳓सम्
-- उज्जि᳓हाना
 </details>
 
 <details><summary>Hellwig Grammar</summary>

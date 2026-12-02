@@ -98,6 +98,11 @@ sumr̥ḷīkā́n ← sumr̥ḷīká- (nominal stem)
 त्यान् । नु । क्ष॒त्रियान्॑ । अवः॑ । आ॒दि॒त्यान् । या॒चि॒षा॒म॒हे॒ ॥ सु॒मृ॒डी॒कामिति॑ सु-मृ॒डी॒काम् । अ॒भिष्ट॑ये ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- सु-मृडीका᳓म् (नञ्सुभ्याम् पा॰ ६.२.१७२)
+</details>
+
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
 
 (Non-differing pada-s from the almost identical RV-8.67.1)

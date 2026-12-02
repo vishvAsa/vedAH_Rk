@@ -141,6 +141,7 @@ sahasrambharáḥ ← sahasrambhará- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - होतृष᳓दने
+- होतृस᳓दने
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -151,6 +152,7 @@ sahasrambharáḥ ← sahasrambhará- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - होतृष᳓दने
+- होतृस᳓दने
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
@@ -161,6 +163,7 @@ sahasrambharáḥ ← sahasrambhará- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - दीदिवा᳓न् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
+- सहस्रं-भरः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

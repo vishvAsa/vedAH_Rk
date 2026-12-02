@@ -141,7 +141,6 @@ tanvā̀ ← tanū́- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - म᳓र्य्य-श्रीः
-- अभिमृ᳓श
 </details>
 
 <details><summary>Hellwig Grammar</summary>

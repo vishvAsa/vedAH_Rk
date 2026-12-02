@@ -120,6 +120,7 @@ ví ← ví (invariable)
 - पु᳓रः
 - जरिमा᳓
 - वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- दर्दः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

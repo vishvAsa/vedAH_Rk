@@ -152,7 +152,7 @@ pathíbhiḥ ← pánthā- ~ path- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- इ᳓न्द्राविष्णू इ᳓ती᳓न्द्रा-विष्णू
+- इ᳓न्द्रा-विष्णू (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

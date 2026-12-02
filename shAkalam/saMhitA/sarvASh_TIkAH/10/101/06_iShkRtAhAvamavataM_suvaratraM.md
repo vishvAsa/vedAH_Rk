@@ -90,6 +90,7 @@ udríṇam ← udrín- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- नि᳓ष्कृत-आहावम्
 - अवट᳓म्
 </details>
 

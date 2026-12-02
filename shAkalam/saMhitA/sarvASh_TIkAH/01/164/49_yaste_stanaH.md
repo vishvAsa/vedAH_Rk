@@ -128,7 +128,7 @@ tám ← sá- ~ tá- (pronoun)
 - त᳓म्
 - इह᳓
 - धा᳓तवे (उणा॰ १.६९ तुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- कः᳓
+- कः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

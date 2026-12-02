@@ -150,7 +150,6 @@ ráthānām ← rátha- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- अपबा᳓धमान
 - एधि᳓ (पा॰ ३.१.३)
 </details>
 

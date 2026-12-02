@@ -108,6 +108,7 @@ vedátā ← vedátā- (nominal stem)
 - अभि᳓ष्टये
 - मेद᳓ताम्
 - वेद᳓ता
+- वसो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

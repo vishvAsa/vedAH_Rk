@@ -105,6 +105,7 @@ mahī́ḥ ← máh- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - प्रावणे᳓भिः
+- प्र-वणे᳓भिः
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

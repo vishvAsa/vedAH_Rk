@@ -138,6 +138,7 @@ pītvā́ ← √pā- 2 (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - शौनकः</summary>
 
+- शिप्रे
 - हर्यत᳓स्य
 </details>
 

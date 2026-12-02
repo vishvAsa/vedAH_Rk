@@ -127,6 +127,7 @@ sárvasmāt ← sárva- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - प᳓ड्वीशात्
+- देव-किल्विषा᳓त् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

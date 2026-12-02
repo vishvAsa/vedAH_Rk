@@ -144,6 +144,7 @@ ukṣata ← √ukṣ- (root)
 
 - व᳓यः
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
+- म᳓धु-वर्णम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -142,7 +142,6 @@ marutaḥ ← marút- (nominal stem)
 
 - बुध्नि᳓याः
 - म᳓हाँसि (उणा॰ ४.१८८ असुन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
-- प्र᳓-यज्यवः (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

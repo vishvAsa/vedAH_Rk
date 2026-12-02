@@ -74,6 +74,7 @@ krátum ← krátu- (nominal stem)
 - ऋत-स्पृशा (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - क्र᳓तुम्
 - बृह᳓न्तम्
+- आशाथे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

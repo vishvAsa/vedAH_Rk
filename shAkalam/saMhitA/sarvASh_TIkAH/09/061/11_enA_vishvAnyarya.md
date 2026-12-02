@@ -89,6 +89,7 @@ vanāmahe ← √vanⁱ- (root)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - सि᳓षासन्तः (अभ्यस्तानामादिः पा॰ ६.१.१८९)
+- सि᳓सा-सन्तः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

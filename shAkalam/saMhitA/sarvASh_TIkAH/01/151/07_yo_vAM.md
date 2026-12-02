@@ -132,6 +132,7 @@ sumatím ← sumatí- (nominal stem)
 - गि᳓रः
 - सु-मति᳓म् (ह्रस्वनुड्भ्यां मतुप् पा॰ ६.१.१७६)
 - गन्तम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+- अस्म-यू᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -167,6 +167,7 @@ nā́bhiḥ ← nā́bhi- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - अँशु᳓ना
+- अमृतत्व᳓म् (त्व पा॰ ५.१.११९, प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -177,6 +178,7 @@ nā́bhiḥ ← nā́bhi- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - अँशु᳓ना
+- अमृतत्व᳓म् (त्व पा॰ ५.१.११९, प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/19 व्यत्यस्त-स्वराः)</summary>

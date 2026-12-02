@@ -112,7 +112,7 @@ púnaḥ-punar ← púnar (invariable)
 - पु᳓नः-पुनः (पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
 - मात᳓रा
 - न᳓व्यसी
-- कः᳓
+- कः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

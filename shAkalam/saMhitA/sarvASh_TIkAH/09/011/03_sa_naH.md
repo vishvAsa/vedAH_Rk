@@ -108,6 +108,11 @@ rājan ← rā́jan- (nominal stem)
 सः । नः॒ । प॒व॒स्व॒ । शम् । गवे॑ । शम् । जना॑य । शम् । अर्व॑ते । शम् । रा॒ज॒न् । ओष॑धीभ्य॒ इत्योष॑धि-भ्यः॒ ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- ओ᳓षधि-भ्यः
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *sa* ← *tad*

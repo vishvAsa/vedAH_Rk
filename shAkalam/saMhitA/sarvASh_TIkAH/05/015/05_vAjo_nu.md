@@ -132,7 +132,7 @@ rāyé ← rayí- ~ rāy- (nominal stem)
 - राये᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१)
 - चित᳓यन्
 - अ᳓त्रिम्
-- अस्परि᳓त्यस्पः
+- अस्पः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

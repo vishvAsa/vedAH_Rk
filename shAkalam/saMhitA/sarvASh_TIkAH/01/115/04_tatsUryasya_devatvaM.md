@@ -170,6 +170,7 @@ vā́saḥ ← vā́sas- (nominal stem)
 
 - सू᳓र्य्यस्य
 - क᳓र्त्तोः
+- सध᳓-स्थात
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -181,6 +182,7 @@ vā́saḥ ← vā́sas- (nominal stem)
 
 - सू᳓र्य्यस्य
 - क᳓र्त्तोः
+- सध᳓-स्थात
 </details>
 
 <details><summary>Hellwig Grammar</summary>

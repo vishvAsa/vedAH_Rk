@@ -118,6 +118,7 @@ vittám ← √vid- 2 (root)
 - वित्त᳓म् (पा॰ ३.१.३)
 - मे (अनुदात्तम्, पा॰ ८.१.२२)
 - अस्य᳓
+- रोदसी (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

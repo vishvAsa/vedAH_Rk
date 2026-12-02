@@ -110,6 +110,11 @@ yajñám ← yajñá- (nominal stem)
 इन्द्र॑म्। इत्। हरी॒ऽइति॒ हरी॑। व॒ह॒तः॒। अप्र॑तिधृष्टशवस॒मिति॒ अप्र॑तिऽधृष्टशवसम्। ऋषी॑णाम्। च॒। स्तु॒तीः। उप॑। य॒ज्ञम्। च॒। मानु॑षाणाम्।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अ᳓प्रति-धृष्टशवसम्
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *indram* ← *indra*

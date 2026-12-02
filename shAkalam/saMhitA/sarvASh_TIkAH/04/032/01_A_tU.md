@@ -110,7 +110,6 @@ mahī́bhiḥ ← máh- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- वृत्रहन्नि᳓ति वृत्र-हन्
 - अर्द्ध᳓म्
 </details>
 

@@ -166,6 +166,7 @@ vardháyanti ← √vr̥dh- (root)
 - स्व᳓सारौ (उनर्वन्नन्तानाम् फि॰ २.९)
 - मातरि᳓भ्वरी
 - अरिप्रे᳓
+- एने (अन्वादेशे अनुदात्तम्, पा॰ २.४.३४)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

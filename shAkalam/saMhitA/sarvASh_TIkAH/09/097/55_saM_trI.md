@@ -120,6 +120,7 @@ maghávadbhyaḥ ← maghávan- (nominal stem)
 - अ᳓सि (पा॰ ६.१.१८६)
 - मघ᳓-वा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - मघ᳓वत्-भ्यः
+- इन्दो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -112,6 +112,7 @@ vaso ← vásu- (nominal stem)
 - भार᳓म्
 - अ᳓यजः (पा॰ ६.४.७१)
 - महः᳓
+- वसो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

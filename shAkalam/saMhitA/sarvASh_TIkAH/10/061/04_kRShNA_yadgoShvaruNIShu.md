@@ -132,6 +132,7 @@ vavanvā́ṁsā ← √vanⁱ- (root)
 - ववन्वां᳓सा
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - इ᳓षम्
+- अ᳓स्मृत-ध्रू
 </details>
 
 <details><summary>Hellwig Grammar</summary>

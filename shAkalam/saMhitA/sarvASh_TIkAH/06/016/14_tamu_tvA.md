@@ -108,7 +108,7 @@ vr̥traháṇam ← vr̥trahán- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त᳓म्
-- ऊं᳓
+- ऊं
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)
 - दध्य᳓ङ्
 - ऋ᳓षिः
@@ -126,7 +126,7 @@ vr̥traháṇam ← vr̥trahán- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- ऊ इ᳓त्यूँ
+- ऊँ
 - वृत्रह᳓णम्
 </details>
 
@@ -151,6 +151,7 @@ vr̥traháṇam ← vr̥trahán- (nominal stem)
 
 - उ (अनुदात्तम्, पा॰ ८.१.१८)
 - दध्य᳓ङ्ङ्
+- पुरं-दर᳓म् (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

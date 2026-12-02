@@ -111,6 +111,7 @@ yuṣmā́ka ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - सा᳓म्-तपनाः
+- रिश-अदसः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>

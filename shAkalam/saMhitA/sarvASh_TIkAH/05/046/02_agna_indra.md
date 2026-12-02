@@ -131,6 +131,7 @@ sárasvati ← sárasvant- (nominal stem)
 - यन्त (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - मा᳓रुत (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८)
 - उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- विष्णो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - उभा᳓
 - ना᳓सत्या
 - रुद्रः᳓
@@ -150,7 +151,6 @@ sárasvati ← sárasvant- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - श᳓र्द्धः
-- विष्णो-इ᳓ति विष्णो
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -161,7 +161,6 @@ sárasvati ← sárasvant- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - श᳓र्द्धः
-- विष्णो-इ᳓ति विष्णो
 </details>
 
 <details><summary>Hellwig Grammar</summary>

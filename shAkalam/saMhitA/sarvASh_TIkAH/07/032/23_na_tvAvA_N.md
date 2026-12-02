@@ -139,7 +139,6 @@ tvā ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - अश्वाय᳓न्तः
-- मघवन्नि᳓ति मघ-वन्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -150,8 +149,6 @@ tvā ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - अश्वाय᳓न्तः
-- अश्वय᳓न्त
-- मघवन्नि᳓ति मघ-वन्
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>

@@ -86,7 +86,7 @@ viśvácarṣaṇim ← viśvácarṣaṇi- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
 - त्य᳓म्
-- ऊं᳓
+- ऊं
 - वः (अनुदात्तम्, पा॰ ८.१.२१)
 - अ᳓प्र-हनम्
 - गृणीषे᳓

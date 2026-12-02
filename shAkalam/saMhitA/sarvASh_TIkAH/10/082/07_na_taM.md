@@ -136,9 +136,7 @@ ukthaśā́saḥ ← ukthaśás- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- असुतृ᳓प
 - उक्थशा᳓सः
-- उक्थश᳓स
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -144,6 +144,8 @@ vidvā́n ← √vid- 2 (root)
 
 - हँसैः᳓
 - इव (अनुदात्तम्, पा॰ ८.१.१८)
+- अश्मन्न्-म᳓यानि (मयट् प्रत्ययस्वरः पा॰ ३.१.३)
+- वि-अ᳓स्यन्न्
 </details>
 
 <details><summary>Hellwig Grammar</summary>

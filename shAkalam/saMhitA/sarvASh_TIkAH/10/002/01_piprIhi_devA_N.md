@@ -159,7 +159,6 @@ tvám ← tvám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- ऋतुपत इ᳓त्यृतु-पते
 - हो᳓तृणाम्
 </details>
 

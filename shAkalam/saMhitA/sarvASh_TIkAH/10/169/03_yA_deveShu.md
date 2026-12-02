@@ -139,6 +139,7 @@ rirīhi ← √rā- 1 (root)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - तनु᳓वम्
+- अस्म᳓-भ्यम् (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

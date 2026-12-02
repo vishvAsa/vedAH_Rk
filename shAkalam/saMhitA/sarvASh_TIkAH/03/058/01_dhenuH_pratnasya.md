@@ -112,6 +112,7 @@ uṣásaḥ ← uṣás- (nominal stem)
 - उष᳓सः
 - स्तो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - अश्वि᳓नौ
+- अजीगः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

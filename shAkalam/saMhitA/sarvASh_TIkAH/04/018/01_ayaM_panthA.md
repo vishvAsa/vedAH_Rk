@@ -120,7 +120,7 @@ páttave ← √pad- (root)
 - मात᳓रम्
 - अमुया᳓
 - प᳓त्तवे
-- कः᳓
+- कः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

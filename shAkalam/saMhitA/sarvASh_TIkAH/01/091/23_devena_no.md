@@ -150,7 +150,6 @@ ubháyebhyaḥ ← ubháya- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- सहसावन्नि᳓ति सहसा-वन्
 - वीर्य्य᳙स्य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 </details>
 
@@ -161,7 +160,6 @@ ubháyebhyaḥ ← ubháya- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- सहसावन्नि᳓ति सहसा-वन्
 - वीर्य्य᳙स्य (यत् तित्स्वरितम् पा॰ ६.१.१८५)
 </details>
 

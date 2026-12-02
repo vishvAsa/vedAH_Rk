@@ -162,6 +162,7 @@ yaviṣṭha ← yáviṣṭha- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- प्र-तरा᳓म् (समासस्य पा॰ ६.१.२२३)
 - द्युम्न᳓म्
 </details>
 

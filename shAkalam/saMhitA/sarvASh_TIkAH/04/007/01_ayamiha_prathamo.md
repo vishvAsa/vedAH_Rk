@@ -140,7 +140,8 @@ viśé-viśe ← víś- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- विभ्व᳙मिति वि-भ्वम्
+- वि-भ्वम्
+- विभ्व᳙म्
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -150,7 +151,7 @@ viśé-viśe ← víś- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- विभ्व᳙मिति वि-भ्वम्
+- वि-भ्वम्
 </details>
 
 <details><summary>Hellwig Grammar</summary>

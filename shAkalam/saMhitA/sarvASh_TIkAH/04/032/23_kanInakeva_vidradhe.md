@@ -81,6 +81,7 @@ yā́meṣu ← yā́ma- (nominal stem)
 - अर्भके᳓
 - बभ्रू᳓
 - या᳓मेषु (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- शोभेते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

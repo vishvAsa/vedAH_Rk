@@ -110,7 +110,6 @@ utá ← utá (invariable)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - नः᳓
-- आ᳓हुत (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

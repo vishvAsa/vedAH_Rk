@@ -132,7 +132,7 @@ yahvī́ḥ ← yahvī́- (nominal stem)
 - यह्वीः᳓
 - असृजत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - स᳓र्तवै᳓ (अन्तश्च तवै युगपत् पा॰ ६.१.२००)
-- ऊं᳓
+- ऊं
 </details>
 
 <details><summary>Hellwig Grammar</summary>

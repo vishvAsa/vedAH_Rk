@@ -128,6 +128,7 @@ ripáve ← ripú- (nominal stem)
 - म᳓र्ताय (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - रिप᳓वे
 - नि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- दीधः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

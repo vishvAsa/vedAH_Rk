@@ -163,6 +163,7 @@ te ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - निष᳓दनम्
+- वि-व᳓र्त्तनम्
 - प᳓ड्वीशम्
 </details>
 
@@ -174,6 +175,7 @@ te ← tvám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - निष᳓दनम्
+- वि-व᳓र्त्तनम्
 - प᳓ड्वीशम्
 </details>
 

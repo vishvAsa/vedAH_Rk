@@ -143,7 +143,6 @@ stutā́ḥ ← √stu- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - ऋतावृ᳓धः
-- ऋतवृ᳓ध
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -128,6 +128,7 @@ tvám ← tvám (pronoun)
 - तु᳓जिम्
 - गृण᳓न्तम्
 - इन्द्र (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- तूतोः (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

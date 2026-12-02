@@ -160,6 +160,7 @@ víśvam ← víśva- (nominal stem)
 
 - अवसा᳓
 - नः᳓
+- अस्मै᳓
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

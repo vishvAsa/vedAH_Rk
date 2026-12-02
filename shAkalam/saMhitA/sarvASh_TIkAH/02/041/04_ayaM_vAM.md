@@ -107,7 +107,6 @@ máma ← ahám (pronoun)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - वा᳓म्
-- ऋ᳓त-वृधा
 </details>
 
 <details><summary>Hellwig Grammar</summary>

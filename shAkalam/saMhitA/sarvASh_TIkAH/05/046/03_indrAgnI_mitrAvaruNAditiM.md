@@ -140,7 +140,6 @@ savitā́ram ← savitár- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- इ᳓न्द्राग्नी᳓
 - शँ᳓सम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 
@@ -151,7 +150,6 @@ savitā́ram ← savitár- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- इ᳓न्द्राग्नी᳓
 - शँ᳓सम् (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
 </details>
 

@@ -132,7 +132,7 @@ tát ← sá- ~ tá- (pronoun)
 - सु᳓-ग्रथितम् (गतिरनन्तरः पा॰ ६.२.४९)
 - त᳓त्
 - आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
-- अदरि᳓त्यदः
+- अदः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

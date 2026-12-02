@@ -114,6 +114,7 @@ jā́gr̥vi ← jā́gr̥vi- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- वृत्रह᳓न्-तमम् (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 - ऋतावृ᳓धः
 </details>
 
@@ -124,8 +125,8 @@ jā́gr̥vi ← jā́gr̥vi- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- वृत्रह᳓न्-तमम् (तमप् पित् अनुदात्तः पा॰ ३.१.४)
 - ऋतावृ᳓धः
-- ऋतवृ᳓ध
 </details>
 
 <details><summary>Hellwig Grammar</summary>

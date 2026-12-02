@@ -102,7 +102,6 @@ ca ← ca (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उपप्रय᳓न्त
 - शृण्वन्ते᳓
 </details>
 

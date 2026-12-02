@@ -181,6 +181,7 @@ yátas ← yátas (invariable)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - स᳓द्म
+- वि᳓-भृतम् (गतिरनन्तरः पा॰ ६.२.४९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

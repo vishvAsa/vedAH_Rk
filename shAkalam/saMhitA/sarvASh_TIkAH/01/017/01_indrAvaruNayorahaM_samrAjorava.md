@@ -106,6 +106,11 @@ tā́ ← sá- ~ tá- (pronoun)
 इन्द्रा॒वरु॑णयो॒रितीन्द्रा॑-वरु॑णयोः । अ॒हम् । स॒म्राजो॒रिति॑ सम्-राजोः॑ । अवः॑ । एति॑ । वृ॒णे॒ ॥ ता । नः॒ । मृ॒डा॒तः॒ । ई॒दृशे॑ ॥
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- इ᳓न्द्रा-व᳓रुणयोः (देवताद्वन्द्वे च पा॰ ६.२.१४१)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *indrāvaruṇayor* ← *indrāvaruṇayoḥ* ← *indrāvaruṇa*

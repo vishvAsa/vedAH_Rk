@@ -164,7 +164,9 @@ sám ← sám (invariable)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- अभिच᳓क्षे
 - सू᳓र्य्यः
+- उप᳓स्थे
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>

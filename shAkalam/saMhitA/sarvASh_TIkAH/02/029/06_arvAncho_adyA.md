@@ -130,6 +130,7 @@ yajatrāḥ ← yájatra- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
+- निजु᳓रः
 - कर्त्ता᳓त्
 </details>
 
@@ -140,8 +141,8 @@ yajatrāḥ ← yájatra- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- निजु᳓रः
 - कर्त्ता᳓त्
-- अवप᳓द
 </details>
 
 <details><summary>Hellwig Grammar</summary>

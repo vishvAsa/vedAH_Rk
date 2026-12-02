@@ -171,6 +171,7 @@ upastútyam ← upastútya- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- उ᳓प-स्तुतम् (गतिरनन्तरः पा॰ ६.२.४९)
 - ज᳓निम
 - त᳓त्
 </details>

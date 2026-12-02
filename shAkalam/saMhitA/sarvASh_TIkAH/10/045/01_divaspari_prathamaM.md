@@ -176,7 +176,7 @@ svādhī́ḥ ← svādhī́- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
-- अप्स्वि᳓त्यप्-सु
+- स्व-धीः᳓ (समासस्य पा॰ ६.१.२२३)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>

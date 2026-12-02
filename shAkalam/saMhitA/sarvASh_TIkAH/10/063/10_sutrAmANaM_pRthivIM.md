@@ -171,6 +171,7 @@ svastáye ← svastí- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
+- सु-श᳓माणम्
 - सुप्र᳓णीतिम्
 - अ᳓स्रवन्तम्
 </details>

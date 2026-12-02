@@ -110,7 +110,7 @@ maghavan ← maghávan- (nominal stem)
 - अस्म᳓त्
 - मघ-वन् (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 - ज्यो᳓क्
-- कः᳓
+- कः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

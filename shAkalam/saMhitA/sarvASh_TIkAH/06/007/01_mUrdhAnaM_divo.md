@@ -148,6 +148,7 @@ pā́tram ← pā́tra- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - मूर्द्धा᳓नम्
+- सम्-रा᳓जम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -158,6 +159,7 @@ pā́tram ← pā́tra- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - मूर्द्धा᳓नम्
+- सम्-रा᳓जम् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/18 व्यत्यस्त-स्वराः)</summary>

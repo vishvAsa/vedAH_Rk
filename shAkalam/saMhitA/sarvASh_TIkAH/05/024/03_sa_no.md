@@ -142,6 +142,11 @@ uruṣyá ← √uruṣy- (root)
 सः। नः॒। बो॒धि॒। श्रु॒धि। हव॑म्। उ॒रु॒ष्य। नः॒। अ॒घा॒य॒त इत्य॑घऽयतः। स॒म॒स्मा॒त्। २६।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- अघ-यतः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *sa* ← *tad*

@@ -123,7 +123,7 @@ yuvatíḥ ← yuvatí- (nominal stem)
 - ज्यो᳓तिः (उणा॰ २.११० इसिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - युवतिः᳓
 - पूर्व᳓-था (थाल् लिति पा॰ ६.१.१९३)
-- अकरि᳓त्यकः
+- अकः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

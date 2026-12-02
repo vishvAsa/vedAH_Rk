@@ -163,6 +163,7 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
+- सु-पाणिः᳓ (नञ्सुभ्याम् पा॰ ६.२.१७२)
 - विश्प᳓त्नियै
 </details>
 

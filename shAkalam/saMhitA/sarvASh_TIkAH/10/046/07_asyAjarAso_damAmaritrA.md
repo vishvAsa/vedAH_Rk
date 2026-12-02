@@ -144,7 +144,6 @@ vāyávaḥ ← vāyú- (nominal stem)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- अर्च᳓द्धूमास
 - वनर्ष᳓दः
 </details>
 

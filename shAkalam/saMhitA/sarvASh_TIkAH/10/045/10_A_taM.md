@@ -168,7 +168,6 @@ jāténa ← √janⁱ- (root)
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
 - सौश्रवसे᳓षु
-- उक्थ᳓उक्थ
 </details>
 
 <details><summary>पदपाठः - तैत्तिरीयः</summary>

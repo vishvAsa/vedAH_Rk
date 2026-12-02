@@ -90,7 +90,7 @@ púraḥ ← púr- (nominal stem)
 - अ᳓रुजः (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - पु᳓रः
 - दा᳓सीः
-- अभि-इ᳓त्य (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९)
+- अ
 </details>
 
 <details><summary>Hellwig Grammar</summary>

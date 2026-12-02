@@ -123,6 +123,7 @@ vákvarī ← vákvan- (nominal stem)
 - हिरण्य᳓यी
 - व᳓क्वरी
 - बर्हिः᳓
+- आशाते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

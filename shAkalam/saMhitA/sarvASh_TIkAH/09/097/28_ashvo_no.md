@@ -124,6 +124,7 @@ saumanasám ← saumanasá- (nominal stem)
 - पवस्व (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - सौमनस᳓म्
 - नः (अनुदात्तम्, पा॰ ८.१.२१)
+- इन्दो (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
 </details>
 
 <details><summary>Hellwig Grammar</summary>

@@ -153,6 +153,11 @@ vidhatáḥ ← √vidh- (root)
 त्वम् । वातैः॑ । अ॒रु॒णैः । या॒सि॒ । श॒ङ्ग॒य इति॑ शम्-ग॒यः । त्वम् । पू॒षा । वि॒ध॒त इति॑ वि-ध॒तः । पा॒सि॒ । नु । त्मना॑ ॥ 2B ।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- वि-धतः᳓ (समासस्य पा॰ ६.१.२२३)
+</details>
+
 <details><summary>Hellwig Grammar</summary>
 
 -   *tvam* ← *tvad*

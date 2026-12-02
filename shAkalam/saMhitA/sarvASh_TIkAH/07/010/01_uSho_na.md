@@ -124,6 +124,7 @@ uśatī́ḥ ← √vaś- (root)
 - धि᳓यः
 - हिन्वानः᳓
 - उशतीः᳓
+- अजीगः
 </details>
 
 <details><summary>Hellwig Grammar</summary>

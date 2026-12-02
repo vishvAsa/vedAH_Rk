@@ -159,6 +159,7 @@ viṣvadryàk ← viṣvadryàñc- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
 
 - बाहुवोः᳓
+- विष्व-द्रि᳓यक्
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम् - 1/20 व्यत्यस्त-स्वराः)</summary>

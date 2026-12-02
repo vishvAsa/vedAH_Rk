@@ -120,11 +120,6 @@ rakṣohā́ ← rakṣohán- (nominal stem)
 यत्र॑। ओष॑धीः। स॒मग्म॒तेति॑ स॒म्ऽअग्मत्। राजा॑नः। समि॑तावि॒वेति॒ समि॑तौऽइव। विप्रः॑। सः। उ॒च्य॒ते॒। भि॒षक्। र॒क्षो॒हेति॑ रक्षः॒ऽहा। अ॒मी॒व॒चात॑न॒। इत्य॑मीव॒ऽचात॑नः। ६।
 </details>
 
-<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
-
-- अमीवचा᳓तन
-</details>
-
 <details><summary>Hellwig Grammar</summary>
 
 -   *yatrauṣadhīḥ* ← *yatrā* ← *yatra*
