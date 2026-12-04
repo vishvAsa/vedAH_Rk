@@ -454,3 +454,48 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 - निचृदनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्मादश्वा अजायन्त। ये के चोभयादतः।  
+गावो ह जज्ञिरे तस्मात्। तस्माज्जाता अजावयः॥ ११॥  
+tasmAtaSvA ajAyanta । ye ke cobhayAdataH ।  
+gAvo ha jaj~nire tasmAt । tasmAjjAtA ajAvayaH ॥ 11 ॥  
+
+Word for word meanings: tasmAt aSvA ajAyanta ‐ from that yajn~am arose horses.
+
+ye ke ca ubhayAdataH jaj~nire ‐ from that Yajn~am arose animals with one row of teeth and the two (upper and lower) rows of teeth emerged.
+
+gAvaH tasmAt jaj~nire ‐ The cows came out of this yajn~am. tasmAt ajAH, AvayaH jAtAH ‐ out of this sarvahut yaj~nam came the goats (ajAH) and sheep (ajAvayaH) veLLADus (ajA) and semmaRiyADus (ajAvayaH) arose from this yaj~nam. The 12th to 15th mantrams:
+
+यत्पुरुषं व्यदधुः। कतिधा व्यकल्पयन्।  
+मुखं किमस्य कौ बाहू। कावूरू पादावुच्येते॥ १२॥  
+[[P17]] yatpurusham vyadadhuH । katidhA vyakalpayan ।  
+mukham kimasya kau bAhU । kAvUrU pAdAvucyate ॥ 12 ॥  
+ब्राह्मणोऽस्य मुखमासीत्। बाहू राजन्यः कृतः।  
+ऊरू तदस्य यद्वैश्यः। पद्भ्या‡ शूद्रो अजायत॥ १३॥  
+brahmaNo'sya mukhamAIt । bAhU rAjanyaH krtaH ।  
+UrU tadasya yadvaiSyaH । padbhyAgum SUdro ajAyata ॥ 13 ॥  
+चन्द्रमा मनसो जातः। चक्षोः सूर्यो अजायत।  
+मुखादिन्द्रश्चाग्निश्च। प्राणाद्वायुरजायत॥ १४॥  
+candramA manaso jAtaH । caksho sUryo ajAyata ।  
+mukhAdindraScAgniSca । prANAt vAyurajAyata ॥ 14 ॥  
+नाभ्या आसीदन्तरिक्षम्। शीर्ष्णो द्यौः समवर्तत।  
+पद्भ्यां भूमिर्दिशः श्रोत्रात्। तथा लोका‡ अकल्पयन्॥ १५॥  
+nAbhyA AsIt antariksham । SIrshNo dyauH samavartata ।  
+padbhyAm bhUmirdiSa: SrotrAt । tathA lokAgum akalpayan ॥ 15 ॥  
+
+Introduction and word by word meanings for mantram 12 to 15: SaayaNa’s overall observation on “yatpurusham vyadadhuH” is in the form of question and answer, the creation of BrahmaNAs and others. The BrahmavAdins experience a doubt here: At what stage (when) did the devAs, who are the prANa rUpam of PrajApati created VirAD Purushan through their sankalpam? (prajApateH praNarUpA devA yat yadA purusham virAD rUpam vyadadhuH? sankalpenotpAtivantaH tadAnIm katidhA gatibhiH prAkArair‐vyakalpayat vividham kalpitavantaH, esha sAmAnya rUpaH praSnaH mukham kimityAdayo viSesha praSnaH”). Word by word meaning of mantram 12 yat ‐ When yat purusham vyadadhuH? ‐ When did the devAs of the form of prANan created the VirAD Purushan through their sankalpam?
+
+(tat) katidhA vyakalpayan? ‐ at that time, what are the forms in which they created Him (His limbs)? asya mukham kim AsIt? ‐ What form did the face of this Purushan take? bAhU kau ucyate? ‐ Who are described as His arms?
+
+UrU pAdau kau ucyate? ‐ Who are His thighs and feet?
+
+[[P18]] Word by word meaning of mantram 13 asya mukham brAhmaNaH AsIt ‐ VirAD Purushan’s (His) face became BrahmaNa jAti bAhU rAjanyaH krtaH ‐ His hands were made to become the Kshatriya jAti asya UrU yat tat vaiSya: ‐ His thighs became the VaiSya jAti padbhyAm SUdrO ajAyata ‐ From His feet arose the SUdra jAti Word by word meaning of mantram 14 manasaH ‐from the mind, candramA jAtaH ‐ the Moon was born.
+
+cakshoH: sUrya ajAyata ‐ from the eyes arose sUryan.
+
+mukhAt indraH agniSca ‐ from the face were born Indran and Agni. prANAt vAyuH ajAyata ‐ from the PrANan (life breath), vAyu manifested. Word by word meaning of mantram 15 nAbhyAH antariksham AsIt ‐ from the navel, interstellar space (antariksham) appeared. SIrshNaH dyau samavartata ‐ from the head, the svarga lokam got established well. padbhyAm bUmiH ‐ from the feet, the earth arose.
+
+SrotrAt diSaH ‐ from the ears of the VirAD Purushan, the directions came to be. tathA lokAn akalpayan ‐ In this manner of mere sanklapam, all the nAma rUpa prapancam were created.
+</details>

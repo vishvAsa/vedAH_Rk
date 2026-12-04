@@ -529,3 +529,66 @@ Tausendköpfig war der Urmensch, tausendäugig, tausendfüssig; nachdem er die E
 
 पदार्थान्वयभाषाः -  (पुरुषः) विश्वस्मिन् जगति पूरणः परमात्मा (सहस्रशीर्षा) असंख्यातशिरस्कोऽनन्तज्ञानशक्तिमान् (सहस्राक्षः) असंख्यात-चक्षुष्मान्-अनन्तदर्शनशक्तिमान् (सहस्रपात्) असंख्यातगतिको विभुगतिमान् (सः) स खलु (भूमिं-विश्वतः-वृत्वा) भुवनं ब्रह्माण्डं सर्वतो व्याप्य (दशाङ्गुलम्-अत्यतिष्ठत्) दशभिरङ्गुलिभिर्मातव्यं स्थूलसूक्ष्मभूतदशकान्वितं यद्वा पादमात्रदशाङ्गुलपरिमितं ब्रह्माण्डं यथोक्तम्−“पादोऽस्य विश्वा भूतानि” तदतिक्रम्यातिष्ठद् वर्तमानोऽस्ति ॥१॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+हरिः ओं।  
+सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।  
+स भूमिं विश्वतो वृत्वा। अत्यतिष्ठद्दशाङ्गुलम्॥ १॥  
+hari: om ।  
+sahasraSIrshA purushaH sahasrAkshaH sahasrapAt ।  
+sa bhUmim viSvato vrtvA । atyatishThat daSAngulam ॥ 1 ॥  
+
+Word by word Meaning: sahasra‐SIrshAH ‐ Parama purushar has thousands of Heads.
+
+sahsrAkashaH ‐ Parama Purushar has thousands of Eyes.
+
+sahasrapAt ‐ He has thousands of Feet.
+
+saH bhUmim viSvata: vrtvA ‐ He pervades (vrtvA) the Earth (bhUmi) everywhere (viSvato) and daSAngulam atyatishThat ‐ He manifests and stands as One who is beyond the arithmetic of calculating with ten fingers.
+
+Comments: sahasra SIrshAH purushaH ‐ The MahA Purushan is visualized by Arjuna in the form of ViSvarUpa darSanam described in SrImat Bhagavad GitA in the 16th Slokam of the 11th chapter:
+
+अनेकबाहूदरवक्त्रनेत्रं  
+पश्यामि त्वां सरवतोऽनन्तरूपम्।  
+नान्तं न मध्यं न पुनस्तवादिं  
+पश्यामि विश्वेश्वर विश्वरूप॥  
+
+aneka‐bAhu udara‐vaktra‐netram
+
+paSyAmi tvAm saravato‐anantarUpam ।  
+
+nAntam na madhyam na punas‐tavAdim
+
+paSyAmi viSveSvara viSvarUpa ॥  
+
+Oh Lord of the Universe! Oh Thou who art of the Universal Form! “With manifold arms, stomachs, mouths and eyes, I Behold Your infinite form on all sides. I see no end, no middle nor the beginning too of You!" Arjuna goes on to say:
+
+सनातनस्त्वं पुरुषो मतो मे sanAtanastvam purusho mato me  
+
+I know You are the Supreme Person, who is everlasting.
+
+द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः  
+
+dyAvA‐prthivyoridamantaram hi vyAptam tvayaikena diSaSca sarvAH describes Arjuna now.
+
+The frightened Arjuna says here: “Oh MahAtman! You alone have pervaded the interspace between heaven and earth, and all the quarters”. sahasra‐SIrshA purusha ‐ SaayaNa bhAshyam explains the tattvam behind this VirAD Purushan: sarva prANi‐samashTi‐rUpo‐brahmANDa‐deho‐virADAkhyo yaH purushaH so'ayam sahasra SIrshAH .... daSAngulam ityupalakshaNam, brahmANDAt‐bahirapi sarvato vyApya avastitaH ityarthaH atyatishtaThat daSAngulam ‐ A passage from Padma PurANam is cited here to remind us that this VirAD Purushan is beyond the rules of counting taught to us by the arithmetics. daSa‐damSnAnantayoH akhila koTi yojanayoH, prapancat‐Urdhvam ananta yojanAn atItya atitishThatyuktam
+
+bhavati । yojanAnAm anantvAt daSAngulam idam vidhuH ।  
+
+The immensity of this Universal Form of the Supreme Purushan is indicated here as being under the control of any ordinary counting methods.
+
+purushaH ‐ Who is this Purushan? He is the one inside the SarIram (body) known as puram is one explanation. This Purushan appears in two forms (mahatvena, aNutvena), immense form and minute forms. In Purusha sUktam, the immense form is celebrated (aNutvena mahatvena dvitA tishThati keSavaH, atra paurusha sUktena tanmahatvam prapancitam). In the chAndogyam’s dahara vidyA section, the aNutvam of the Lord is addressed. The ViraD Purushan beyond all changes is saluted by the Vedams: “On Him the worlds do rest; and no one goes beyond Him (kaushitika Upanishat: V.8). SrI bhAshyam 4.4.19 (vikAravarti ca tathA hi sthitimAha) salutes this Supreme Brahman, who is changeless, who is opposed to all evel and is the only abode of all auspicious attributes and is Bliss Absolute. In the 15th chapter of SrImad Bhagavat GitA, GeetAcAryan Himself reveals the identity of the Supreme Purushan (Purushottaman):
+
+उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः।  
+यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः॥  
+uttamaH purushastvanyaH paramAtmetyudAhrtaH ।  
+yo lokatrayamAviSya bibhartyavyaya ISvaraH ॥ ‐‐‐ GitA 15.17  
+Meaning:  
+
+There is the Supreme Person other than these (kshara and akshara ‐ bound and liberated Self). He is named the Supreme Self (Permanent) in all the VedAs. He, who, as the Immutable One and Lord (ISvaran), entering the threefold world, supports it. "mAdhva bhAshyam of brahmasUtrams" salutes this Purushottaman as: “pUraNAt sadanAcchiva tato'sau purushottamaH”. 'sadanam' means here a place of residence. VishNu sahasra nAmam salutes this Purushottaman (24th nAmA) as “avikArAya SuddhAya” (Changeless and Pure), “paraH parANAm paramaH” (The Supreme, the greatest among the Great). The etymological definition for the word “purushA” from ashTAdyAyI is “puru bahu sanoti”. “puru” means plenty, and “sanoti”, the verb signifies the act of giving. He is the grantor of all Bliss and His attributes and vaibhavam are beyond the range of words and minds.
+
+We will cover the second mantram next.
+
+In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the Mathematical rules of counting on ten fingers.
+</details>

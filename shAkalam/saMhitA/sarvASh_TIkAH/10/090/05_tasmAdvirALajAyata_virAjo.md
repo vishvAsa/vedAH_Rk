@@ -321,3 +321,36 @@ Von ihm ward der Allherrscher [virâj] geboren und vom Allherrscher der Urmensch
 
 पदार्थान्वयभाषाः -  (ततः-विराट्-अजायत) ततः-परमात्मनः सकाशात्-विविधपदार्थैः सह राजमानः संसार उत्पन्नः (विराजः-अधि पूरुषः) विविधतया राजमानस्य संसारस्योपरि-अधिष्ठाता पुरुषः परमात्मा “अधि-उपरि अधिष्ठाता” [दयानन्दः] पश्चात् (सः-जगतः) पश्चात् स विराट् प्रकटीभूतः सन् परमात्मनोऽधिष्ठातृत्वे (भूमिम्-अथ पुरः-अति अरिच्यत) भवन्ति भूतानि यस्मिन् तदुत्पत्तिस्थानं लोकमनन्तरं देहपुरश्च व्यक्तीकरोति “रिचिर् विरेचने” [रुधादि०] ॥५॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्विराडजायत। विराजो अधि पूरुषः।  
+स जातो अत्यरिच्यत। पश्चाद्भƒमिमथो पुरः॥ ५॥  
+tasmAdvirADajAyata । virAjo adhi pUrushaH ।  
+sa jAto atyaricyata । paScAdbhUmimatho pura ॥ 5 ॥  
+
+Word by word meaning: tasmAt ‐ from that Adi Purushan virAD ajAyata ‐ the uniquely resplendent brahmANDam arose. virAjo adhi purusha: jAtA ‐ Seeking the support and protection (ASrayaNam) of that brahmANDam, the abhimAna Purushan with the name of BrahmA manifested from there. paSchAt saH bhUmim ‐ After that, BrahmA created this earth (bhUmi) athaH puraH ‐ thereafter, he created SarIram for the jIva rAsis (sentient). Comments: SaayaNar’s definition of 'virAD' is: “vivitam rAjante vastUn iti virAD”. It is that, where all the different entities are shining with unique splendour. He is “the first progeny of Brahman”, the Supreme Purushan.
+
+SaayaNar continues: “tasmAt adhi purushAt virADajAyata brahmANDa deha utpannaH”. From that primordial Purushan, virAD with a gigantic form (body) manifested.
+
+“paScAt purataSca sarvatra atipravrtta kAyo'bhavat”. In front, behind and everywhere this VirAD purushan spread with a gigantic body.
+
+“yo'yam sarva‐vedAnta vedyaH paramAtmA sa eva svakIyayA mAyayA deham brahmANDam srshTvA tatra jIvarUpeNa praviSya virAD brahmANDAbhimAnI devatAtmA jIvo abhavat”. This ParamAtmA known by the Vedams and Upanishats created through His own mAyA, a super‐gigantic body and entered in to it as a jIvan, which became the abhimAni of the brahmANDa deham shining in splendour.
+
+sa jAto atyaricyata ‐ Thus manifested BrahmA seeking the VirAD purushan as his ASrayaNam (protection and succour) created bhUmi and then bodies to the sentient and created the nAma rUpa prapancam. [[P13]] SaayaNar comments on “sa jAto atyaricyata” this way: “virAD vyatirikto deva‐tiryang‐manushyAdi rUpobhUt”. BrahmA created the devAs, animals and humans from that VirAD SarIram. paScAt bhUmimatho puraH ‐ First was the creation of the bhUmi. After that the devAs, animals and humans with SarIrams (puraH) were created by Brahman. "puraH SarIram" is the one characterized by the even dhAtus.
+
+mantrams 6:
+
+यत्पुरुषेण हविषा। देवा यज्ञमतन्वत।  
+वसन्तो अस्यासीदाज्यम्। ग्रीष्म इध्मश्शरद्धविः॥ ६॥  
+yatpurusheNa havishA । devA yaj~namatanvata ।  
+vasanto asyAsIdAjyam । grIshma idhmaH SaraddhaviH ॥ 6 ॥  
+
+Introduction to mantram 6 from Purusha sUkta samhitai in Saakalya BrAhmaNam: ViraD Purushan with a gigantic form stayed inert now (atiprvrttakAyaH san purushas tUshNImAsa). aniruddha nArAyaNan questioned this VirAD Purushan: Oh BrahmA! why are you actionless (brahman! kim tUshNIm bhAvasIti)?
+
+BrahmA answered: It is because of my aj~nAnam (nescience). aniruddha nArAyaNan responded: Please perform a yaj~nam for the purpose of Creation (brahman! srshTartham kancana yaj~nam kuru). By performing that yaj~nam, You will develop the power to create all sentient (tathaH sarvabhUtAni srashTum samartho bhavishyasi). In that Cosmic yaj~nam, make Your indriya devatAs, the priests, transform your SarIram as the offering (havis) and meditate on Me as the enjoyer of that havis, place your mind in Me and enter in to Me, who is in the form of Agni (tatra yaj~ne tavendriyANi devAn rtvijaH krtvA, tvadIyam ca kale param haviH krtvA, mAm ca havirbhujam dhyAtvA, manmanA bhUtvA, mayyagnau niveSaya). Once you come in to contact with My limbs, Your body in the form of the koSams will expand and become gigantic (madhanga‐sparSamAtreNa, jagat koSa bhutas‐tvat kAyo bruhmishyate). From that giant body will arise sentient beings/PrANi vargams of every kind as in the previous act of creation by You and You will become the Creator again (tasmAt bhUtAni prANi jAtAni yatA puram nirmAya srashTA bhavishyasi). One who comprehends the subtelty of this srshTi yAgam becomes liberated even in this life/janmam. Word by word meaning of the sixth mantram: purusheNa ‐ With the havis embodied by VirAD purushan and Him serving as the yaj~na paSu (caturmukhAkhyena paSu havishA)
+
+devAH ‐ devAs staying as the indriyams of the VirAD Purushan performed the yaj~nam (devAH sAdhyAkhyAH tadindriyANi vA dhyAnamayam yaj~nam atanvata)
+
+havishA yat (yaj~nam) atanvata ‐ With that havis, the devAs performed this mAnasa yaj~nam (tasya yaj~nasya) vasantaH Ajyam AsIt ‐ For that yaj~nam, the vasanta rutu became the Ajyam (ghee) [[P14]] (tasya yaj~nasya) grIshmaH idhma AsIt ‐ the summer (grIshma) rtu became the samidh (sacrificial twigs) (tasya yaj~nasya) Sarad haviH AsIt ‐ the autumn (Sarad) kAlam became the offering (havis). SaayaNar describes this mAnasa yaj~nam done by the devAs this way: yat‐purusheNa havishA–bAhya dravyasyApayanishpannatena havirantarA sambhavAt purusha svarUpameva manasA havishtvena sankalpya tena purushAkhyena havishA yat yadA mAnasam yaj~nm akurvaka Padma purANa vacanam provides context to this mantram: During the winter season, the grass is shriveled / burnt down and during the spring, the grass is green and healthy. The cows graze the grass during the spring and yield lot of milk. During the summer, the sages assemble palaSa samidhs and are ready for performing year long satra yAgams.
+</details>

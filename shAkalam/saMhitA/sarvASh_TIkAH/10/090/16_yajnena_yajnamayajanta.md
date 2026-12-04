@@ -405,3 +405,31 @@ Durch Opfer opferten die Götter das Opfer; das waren die ersten Bräuche; sie, 
 
 पदार्थान्वयभाषाः -  (देवाः) आदिविद्वांसः परमर्षयः (यज्ञेन-यज्ञम्-अयजन्त) अध्यात्मयज्ञेन यजनीयं सङ्गमनीयं परमात्मानं स्वस्मिन् सङ्गमयन्ति (तानि धर्माणि प्रथमानि-आसन्) तानि ध्यानसमाधिरूपाणि कर्माणि प्राथमिकानि खल्वासन् (ते ह नाकं महिमानः सचन्त) ते जीवन्मुक्तात्मानः नितान्तसुखं मोक्षं सेवन्ते (यत्र साध्याः देवाः सन्ति) यत्र साधनासिद्धा आत्मानः सन्ति ॥१६॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+वेदाहमेतं पुरुषं महान्तम्। आदित्यवर्णं तमसस्तु पारे।  
+सर्वाणि रूपाणि विचित्य धीरः। नामानि कृत्वाऽभिवदन् यदास्ते॥ १६॥  
+vedAhametam purusham mahAntam ।  
+AdityavaraNam tamasastu pAre ।  
+sarvANi rUpANi vicitya dhIraH ।  
+nAmAni krtvAbhivadan yadAste ॥ 16 ॥  
+Introduction:  
+
+vedAhametam ‐ According to SaayaNa, the mantra drashTA, the seer, who visualized this mantram articulates his dhyAna‐janita‐anubhavam (mantradrashtA svakIyam dhyAnAnubhavam prakaTayati). He [[P19]] salutes this radiant and gigantic Purushan beyond all guNams and who has the hue of Adityan and states that he knows this Purushan (etam purusham virAjam mahAntam sarvaguNairadikam Aditya varNam, Adityavat prakASamAnam, vedAham jAnAmi, sarvatA anubhavAmI ityartha:). That Purushan exists on the other side of tamas (i.e.), He is Suddha satvamayan (sa ca purushas‐tamas pAre aj~nAnAt parastAt vardhate). Without the SAstropadeSam from an AcAryan, the ignorant ones are incapable of experiencing this Purushan (ato guru SAstropadeSa‐rahitair‐mUDhaiH anubhavitumaSakhya ityarthaH). tamasastu pAreH dhIraH nAmAni krtvA abhivadan Aste – SrI Ranganatha Muni observes: By the 'tamas' Sabdam, prakrti is invoked. With his intellect/mind, enjoying the the creation of the nAma rUpa prapancam, this heroic One exists (tamaH Sabdena prakrtirucyate; dhiyA ramamANaH san nAmAni krtvA‐abhivadan‐yadAste).
+
+SrImat RaamAyaNam refers to this Parama Purushan, who is Lord Raamacandran at two KaaNDams, once through the word of Sage ViSvAmitrar and next through the words of Mandodari, the wife of RaavaNan:
+
+अहं वेद्मि महात्मानं रामं सत्यपराक्रमम्।  
+वसिष्ठोऽपि महातेजो ये चे इमे तपसि स्थिताः॥  
+aham vedmi mahAtmAnam rAmam satyaparAkramam ।  
+vasishTho'api mahAtejo ye ce me tapasi sthitAH ॥ ‐‐‐Sage ViswAmitrA  
+तमसः परमो धाता शङ्खचक्रगदाधरः।  
+श्रीवत्सवक्ष्ाा नित्यश्रीरजय्यः शाश्वतो ध्रुवः॥  
+tamasaH paramo dhAtA sankha‐cakra gadAdharaH ।  
+SrIvatsavakshA nitya SrIrajayyaH SASvato dhruvaH ॥  
+
+‐‐‐ Queen MaNDodhari Word by word meaning of the mantram: sarvANi rUpANi vicitya ‐ creating all rUpams (forms/rUpa prapancam) nAmAni krtvA abhivadan ‐ and providing them names (nAma prapancam), enters in to them and commands them from with in, yat dhIraH Aste, etam dhIram purusham aham veda ‐ I know that heroic Purushan performing all of the above vyavahArams (abhivadan)
+
+etam dhIram, mahAntam, Aditya varNam tamasastu pAre purusham aham veda ‐ That glorious and heroic Purushan shining like the Adityan and who is beyond the tamo guNam, Him I know.
+</details>

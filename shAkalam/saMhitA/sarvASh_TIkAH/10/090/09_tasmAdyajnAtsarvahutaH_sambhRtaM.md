@@ -575,3 +575,15 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 
 पदार्थान्वयभाषाः -  (तस्मात् सर्वहुतः-यज्ञात्) तस्मात् पूर्वोक्तात् सर्वहुतः सङ्गमनीयात् परमात्मनः (ऋचः सामानि-जज्ञिरे) ऋग्वेदमन्त्राः-सामवेदमन्त्राः-उत्पन्नाः-प्रादुर्भूताः। (तस्मात्-छन्दांसि जज्ञिरे) तस्मादेव-अथर्ववेदमन्त्राः प्रादुर्भूताः “यदिदं किञ्च ऋचो यजूंषि सामानि-छन्दांसि [बृह० १।२।५] (तस्मात्-यजुः-अजायत) तस्मात् परमात्मनो यजुर्वेदः प्रादुर्भूतः ॥९॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। संभृतं पृषदाज्यम्।  
+पशू‡स्ता~ श्चक्रे वायव्यान्। आरण्यान्ग्राम्याश्च ये॥ ९॥  
+tasmAt yaj~nAt sarvahutaH । sambhrtam prshadAjyam ।  
+paSugumstAgum cakre vAyavyAn । AraNyAn grAmyAmSca ye ॥ 9 ॥  
+
+Word by word meanings and comments: sarvahutaH tasmAt yaj~nAt prshadAjyam sambhrtam ‐ From that sarvahut yaj~nam, arose curd with ghee . tAn paSUn, vAyavyAn, AraNyAan ye grAmyASca, cakre ‐ then, BrahmA created the animals (paSUn), which are fit for the yaj~nam. He created the birds that move in the air (vAyavyAn). He created the animals that live in the forests (AraNyAn). He created also the animals that roam in the villages (grAmyASca ye). srshTi yaj~na prakAram is described here. Here, the word 'yajn~am' refers to the havis that is offered in the yaj~nam. 'barhis' is the term used to refer to prakrti. According to SrI RanganAtha Muni, Yoga Ratnam states that VirAD, barhis and prakrti have the same meaning. The sAdhya devAs place the first born yAga paSu on the prakrti pITham named 'barhis' and perform prokshaNa samskArams. After that, they used the Purusha paSu as havis and performed the dhyAna yaj~nam. The homam was done in the aniruddha nArAyaNa agni. srshTi yaj~na prakAram is thus outlined.
+
+SrI Ranganatha Muni continues commenting on 'sambhrtam prshadAjyam'. The amalgam of curd with ghee used in the homams is generally known as 'prushadAjyam'. What is being referred to here as 'prshadhAjyam' is the "vicitra varNa vIryam” as per Yoga Ratnam text. After the prshadAjyam was assembled, BrahmA created the birds traveling in the air, the lion roaming in the forest and the domesticated cats. sarvahutaH ‐ SaayaNa bhAshyam comments on this srshTi from the mAnasa yAgam this way: sarvAtmakaH purushaH asmin yaj~ne hUyate (worshipped). soyam sarvahutas‐tAdrSAt pUrvoktAta mAnasAt [[P16]] yaj~nAt prshadAjyam ‐‐dadhiSAjyam ca ityevamAdi bhogya jAtam sampAditam ityarthaH; vAyavyAn ‐ vAyudevatAkAn lokaprasiddhAn; AraNyAn paSUn ‐ paSUnAm antarikshadhvArA vAyudevatyatvam (vAyavastetyAha vai paSavaH vAyavaH evainAn paridadhAti
+</details>

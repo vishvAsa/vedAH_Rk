@@ -489,3 +489,15 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 - अनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। ऋचः सामानि जज्ञिरे।  
+छन्दा‡सि जज्ञिरे तस्मात्। यजुस्तस्मादजायत॥ १०॥  
+tasmAt yaj~nAt sarvahutaH । rcaH sAmAni jaj~nire ।  
+chandAgumsi jaj~nire tasmAt । yajustasmAt ajAyata ॥ 10 ॥  
+
+Word by word Meanings: sarvahutaH tasmAt yaj~nAt rcaH sAmAni jaj~nire ‐ from that yaj~nam named 'sarvahut', rg Veda mantrams and sAma Veda mantrams arose.
+
+tasmAt chandAgumsi jaj~nire ‐ out of that sarvahut homam, the chandas like GaayatrI manifested. tasmAt yajuH ajAyata ‐ from that yaj~nam, yajur Vedam came to be.
+</details>

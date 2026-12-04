@@ -469,3 +469,36 @@ Mit drei Vierteln ging der Urmensch oben hinauf, ein Viertel von ihm erschien wi
 
 पदार्थान्वयभाषाः -  (त्रिपात्-पुरुषः) पूर्वोक्तः सोऽमृतरूपपादत्रययुक्तः पुरुषः परमात्मा (ऊर्ध्वः-उदैत्) नश्वर-संसारत उपरि स्थितः (अस्य पादः) अस्य पादः संसाररूपः (इह पुनः-अभवत्) ऐहिकः पुनः पुनः भवति (ततः) पश्चात् (साशनानशने अभि) सभोगं जीवात्मानं तथा खल्वभोगं जडं तदुभयं च (विष्वक्-व्यक्रामत्) विविधतया विविधगुणवत्तया व्याप्नोति ॥४॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+त्रिपादूर्ध्व उदैत्पुरुषः। पादोऽस्येहाऽऽभवात्पुनः।  
+ततो विश्वङœव्यक्रामत्। साशनानशने अभि॥ ४॥  
+tripAdUrdhva udait purushaH । pAdo'syehAbhavAt punaH ।  
+tato vishvang vyakrAmat । sASanAnaSane abhi ॥ 4 ॥  
+
+Word by word meaning: tripAd purushaH ‐ the Parama purushan of the three fourth dimension urdhvaH udait ‐ He shines above the (nAma rUpa) prapancam asya pAdaH ‐ His one fourth portion iha punaH abhavAt (abhavat) ‐ manifests in this prapancam again and again. tataH ‐ from that sASana‐anaSena (vishvak abhi vyakrAmat) ‐ it manifests outwardly in all sentient that live by eating food and the insentient that do not need annam for their sustenance. vishvak abhi vyakrAmat ‐ in all the sentient and the insentient of the nAma rUpa prapancam, it manifests externally.
+
+Comments: pAdo‐asyehAbhavAt punaH ‐ GitA Slokam 10.42 describes this VirAD purushan bearing and sustainining this nAma rUpa prapancam with a small portion of His yoga sakti ‐
+
+विष्टाभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्  
+
+vishTAbhyAhamidam krtsnam ekAmSena sthito jagat Bhagavat RaamAnuja comments on this GitA Slokam this way based on the VishNu PurANa Vacanam (1.9.53 ‐
+
+यस्यायुतायुतांशांशे विश्वशक्तिरियं स्थिता yasyAyutAyutAmSAmSe viSvaSaktiriyam sthitA):  
+इदं चिदचिदात्मकं कृत्स्नं जगत् कार्यावस्थं कारणावस्थं स्थूलं च सूक्ष्मं च स्वरूपसद्भावे स्थितौ प्रवृत्तिभेदे च यथा  
+मत्संकल्पं न अतिवर्तेत तथा मम महिम्नः अयुतांशेन विष्टभ्य अहम् अवस्थितः।  
+
+idam cidacidAtmakam krtsnam jagat kAryAvastham kAraNAvastham sthUlam ca sUkshmam ca svarUpasadbhAve sthitau pravrttibhede ca yathA matsankalpam na ativarteta tathA mama mahimnaH
+
+[[P11]] ayutAmSena vishTabhya aham avasthitaH । ‐‐ SrI RaamAnuja bhAshyam on GitA 10.42  
+Meaning:  
+
+I sustain this universe with an infinitesimal fraction of My power – this universe consisting of sentient and insentient entities, whether in effect or causal condition, whether gross or subtle – in such a manner that it does not violate My will in preserving its proper form, existence and various activities. pancadaSI is authored by the advaitic Scholar VidyAraNya tirthar of Sringeri and he was a contemporary of swAmi Desikan. He comments on ”pAdo'syehAbhavAtpunaH” in pancadaSI 2.55: pAdo'sya sarvA bhUtAni tripAdasti svayamprabhaH, ityekadeSa vrttitvam mAyayA vadati SrtiH Leaving discussions on mAyA aside, the passage means: For the ParamAtmA, all the entities of the Prapancam are one part and the rest of the three parts are self‐ luminous indicating the uniqueness of “mAyA.” The important point here is the one fourth, three fourth division and not so much about the uniqueness of mAyA.
+
+Commentators have referred to the distribution of the Sakti of Parama Purushan as one third in the Prapancam and the three fourth in the region above this prapancam using a cAndogya upanishat passage. The upadeSam is through the four kinds of vAk (speech) and how it originates inside and moves up inside and is heard ultimately outside the body. Speech is recognized as made up of four parts: 1) parA, 2) paSyantI, 3) madhyamA and 4) vaikari In the mUlAdhAra cakram, vAk originates and it rises as paSyantI in svAdishTAna cakram; at the anAhata cakram at the chest level, it climbs up further as madhyamA vAk and at the viSuddhi cakram, it comes out to be heard as vaikari vAk. While the three divisions of vAk are hidden inside the body (trINi padA nihitA guhAsu), the last (one fourth part) alone is heard as external speech. Thus one fourth of the Sakti of the Supreme Purushan is seen as the nAma rUpa prapancam.
+
+SrI RanganAtha Muni eloquently comments on the passage “tripAUrdhva udaitpurusha” in his BhAshyam: "esha tripAdaH purusham UrdhvaH prakrti maNDalAdUrdhvam udait udagacchat; tameva tripAdam purusham durj~nAna‐sakala‐ceshTAmacintya‐vibhavodatim‐ananta Saktim‐sarveSvaram‐adhyanta SUnyam– vrtti‐kshaya‐vivarjita vigraham svAdhIna nikhila ceshTam‐jagadudaya vibhava laya lIlA vilAsinam svAtmArAmam sva‐trptam jyotirmayam aprameyam sarva pramANAgocaram Sesha‐jagadeka kAraNam vAngmanasAdeta vaibhavam stotum aSaktA: srtayaH ‐ “tvameva tvAm vettayo'si so'si, ko attA veda ka iha pravocat, so anga veda yati vA na veda” ityAti vadanti”.
+
+Meaning of the above passage: This “three fourths Purushan” resides above prakrti maNDalam. He is the performer of many incredible deeds. He is an ocean of Vaibhavam/glories that could not be comprehended. He has immeasurable powers. He is the Lord of all. He is full of Bliss. He is knower of every thing (sarvaj~nan). He is the friend/anukuLan for all. He is the foundation/AdhAram for all. He has no beginning or end. He has a body that has no vikArams (growth or diminution). He is the controller/niyantA of all acts. He is in charge of creation, sustenance and dissolution of the nAma rUpa prapancam. He is contented in Himself and is blissful (svAtmArAmam‐ svatrptam). He is of the form of jyoti. He is immeasurable (aprameyam). He cannot be reached by all pramANams since He is beyond them (sarva pramAna agocaran). He is the sole cause of the universe without any claimants for that title (jagadeka kAraNan). He has the glory of not being reached by mind and speech. [[P12]] Oh tripAd purushA! How can anyone think that they can describe you being this way or that way? You alone know clearly Your attribute. Srutis express their incapability and give up and wonder whether even He knows the vastness of His guNAdiSayams”.
+</details>

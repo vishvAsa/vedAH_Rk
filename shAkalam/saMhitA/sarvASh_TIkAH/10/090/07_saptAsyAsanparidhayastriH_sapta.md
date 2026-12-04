@@ -456,3 +456,15 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 
 पदार्थान्वयभाषाः -  (अग्रतः-जातं तं यज्ञं पुरुषम्) पूर्वतः प्रसिद्धं तं यजनीयं सङ्गमनीयं परमात्मानं (बर्हिषि-प्र औक्षन्) हृदयाकाशे-“बर्हिः-अन्तरिक्षनाम” [निघं० १।३] आर्द्रभावनाभिः सिञ्चन्ति-प्रसादयन्ति (च) तथा (तेन) पुरुषेण परमात्मना-तं लक्षयित्वा (देवाः) अन्यविद्वांसः (ये) ये खलु (साध्याः-ऋषयः) साधनापरायणाः-मन्त्रद्रष्टारः (अयजन्त) अध्यात्मयज्ञं कृतवन्तः ॥७॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सप्तास्यासन्परिधयः। त्रिः सप्त समिधः कृताः।  
+देवा यद्यज्ञं तन्वानाः। अबध्नन्पुरुषं पशुम्॥ ७॥  
+saptAsyAsan paridhayaH । trissapta samidhaH krtAH ।  
+devA yadyaj~nam tanvAnAH । abaghnan purusham paSum ॥ 7 ॥  
+
+Word by word meaning: saptAsyAsan paridhayaH ‐ For this srshTi yaj~nam, the seven chandas like GaayatrI serve as paridhayaH. Because they are placed around the agni, they are named 'paridhi‐s". The Satapata BrahmaNam describes what these seven paridhis are: There are three in uttara vedhi; three more are around the AhavanIyAgni. Adityan is the seventh paridhi. In MaitrAyaNi upanishat, the seven paridhi‐s are: 1) prthvI, 2) appu, 3) teyu, 4) vAyu, 5) AkASam, 6) ahankAram, and 7) buddhi triH sapta ‐ The twenty one samidhs are identified in Paingi BrahmaNam as panca bhUtams, five tanmAtrais, five j~nAnedriyams, five karmendriyams and antaH karaNam (4x5+1=21). devAH (yadyaj~nam tanvAnaH) ‐ The devAs performed the yaj~nam. The devAs referred to here are those in SrI VaikuNTham. The other name for this group of devAs residing in SrI VaikunTham is 'sAdhyA‐s". SrI RanganAtha Muni identifies another class of devAs, who reside at svargam. sAdhyAs alone are referred to in this mantram by the deva padam.
+
+abaghnan purusham paSum ‐ during the process of performing the yaj~nam, the devAs tied up the Purushan described as BrahmA as the homa PaSu.
+</details>

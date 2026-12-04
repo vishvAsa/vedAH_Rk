@@ -408,3 +408,13 @@ Aus diesem vollständig dargebrachten Opfer sammelte sich das triefende Opfersch
 
 पदार्थान्वयभाषाः -  (तस्मात् सर्वहुतः-यज्ञात्) तस्मात् सर्वं यस्मिन् हुतं भवति यद्वा सर्वैर्हूयमानो गृह्यमाणः पुरुषः परमात्मा तस्मात् यजनीयात् (पृषदाज्यं सम्भृतम्) अन्नमदनीयमोषधिवनस्पत्यादिकम् “अन्नं हि पृषदाज्यम्” [श० ९।८।४।८] “रस आज्यम्” [श० ३।७।१।१३] निष्पन्नं (तान् पशून् वायव्यान् चक्रे) तान् पशून् गवादीन् तथा पक्षिणश्च स परमात्मा जनयामास (च) तथा (ये-आरण्याः-ग्राम्याः) ये वन्या ग्राम्याः पशुपक्षिणः सन्ति तान् सर्वान् जनयाञ्चकार ॥८॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तं यज्ञं बर्हिषि प्रौक्षन्। पुरुषं जातमग्रतः।  
+तेन देवा अयजन्त। साध्या ऋषयश्च ये॥ ८॥  
+[[P15]] tam yaj~nam barhishi praukshan । purusham jAtamagrataH ।  
+tena devA ayajanta । sAdhyA rshayaSca ye ॥ 8 ॥  
+
+Word by word meaning: agrataH jAtam ‐ of the One that was first born tam purusham ‐ that Purushan, who was appropriate for this srshTi yaj~nam (mAnasa yaj~nam) barhishiH praukshan ‐ the rtviks sprinkled that Purushan with sacred water to consecrate him tena sAdhyAH devAH rshayaH ye ayajanta ‐ by that act of prokshaNam, the sAdhyAs from SrI VaikuNTham, the devAs from svargam and the sages performed the srshTi yaj~nam. The sAdhyAs, the devAs and the mantra drashTA rshis have srshTi‐sAdhana yogyatai (qualifications). After prokshaNa samskAram, the yajn~a was conducted with paSu as havis in that yaj~nam. This yaj~nam is called the sarvahut yaj~nam and the next two mantrams focus on additional details of the sarvahut yaj~nam done for cosmic srshTi.
+</details>

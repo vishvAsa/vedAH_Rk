@@ -524,3 +524,33 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 
 पदार्थान्वयभाषाः -  (एतावान्-महिमा-अस्य) एतावान् जडजङ्गमरूपः प्रसारः संसारो वाऽस्य परमपुरुषस्य परमात्मनो महिमा महत्त्वसूचको व्यापारः (अतः-ज्यायान् पूरुषः) अस्माज्ज्येष्ठः स परमात्मा (विश्वा-भूतानि-अस्य पादः) सर्वाणि भूतानि जडजङ्गमानि वस्तूनि खल्वस्य पाद एव (अस्य त्रिपात्-दिवि-अमृतम्) अस्य परमात्मनस्त्रिपाद्रूपं द्योतनात्मके स्वरूपेऽमृतं विद्यते ॥३॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+एतावानस्य महिमा। अतो ज्याया~श्च पूरुषः।  
+पादोऽस्य विश्वा भूतानि। त्रिपादस्यामृतं दिवि॥ ३॥  
+etAvAnasya mahimA । ato jyAyAgumSca pUrushaH ।  
+pAdo'sya viSvA bhUtAni । tripAdasyAmrtam divi ॥ 3 ॥  
+
+Word by word meaning: etAvAn ‐ whatever is seen here, asya mahimA ‐ all are His mahAtmyam/Vaibhavam.
+
+ataH purushaSca jyAyAn ‐ Beyond all that is seen, the Purushan is much more. viSvA bhUtAni asya pAdaH ‐ whatever in this world that has been created is one fourth of this Parama Purushan (i.e.), the nAma rUpa prapancam is one fourth in dimension. asya tripAd amrtam divi ‐ The three fourth of this Parama Purushan’s wealth (vibhUti) stays immortal and
+
+changeless in His Supreme abode.The three parts (pAdams) referred to here are sat (सत्), cit (चित् ) and  
+
+Ananadam (sacchidAnanda mayam). sat is comprehended by all. cit is grasped by the viveki alone and Anandam is experienced only by the yogi, who is fully awake and has pUrNa bodham (knolwdge, perception). The passage in the adhyAtma kANDam of Satapata brAhmaNam salutes the vaibhavam and mystery of this Parama Purushan by reconciling the mutually contradictory attributes and displays agaDita gaTanA [[P9]] sAmarthyam (reference is to swAmi NammAzhvAr’s pAsurams on TiruviNNagarappan). He stays both as the gigantic one as well as the atomic sized one in vyApti (yatA ayam nArAyaNAkhyaH purusho mahAn bhavati, tadAnImevANur bhavati); He pervades everywhere as well as limits Himself to a finite, small place/ hrdayAkASam (yatAyam vyApto bhavati tadaiva prAdeSiko bhavati); He occupies the Supreme abode just as He occupies this earth (yadaiva bhUmau tadaiva parame vyomni bhavati); He stays singular and at the same time remains as many (yadAyam eko bhavati, tadAnImeva aneko bhavati); He stays as prakrti made up of panca bhUtams and at the same time displays His state of not being bound by prakrti (yadaiva prAkrti bhavati, tadaiva aprAkrto bhavati); He gets separated from the prapancam while staying united with it (yatA prapancAt bhinno bhavati, tadaiva abhinno bhavati); He stays bound while also staying liberated (yadaiva bandhako bhavati, tadaiva mokshako bhavati); whatever that is of dual and opposing in nature, all of these are completely absorbed in Him (tasmAt yAni viruddha‐svabhAvAni, tAni sarvANi tadAnImeva tasmin lInAni bhavati). Therefore, He is beyond calibration as of this kind or the other and is beyond comprehension, description or meditation (tasmAt ayamIdrSa iti durj~nAno, durvacano, durdhyAnaH). From this we conclude that His superiority/primacy is beyond one’s speech and mind (tasmAdasya jyaishTyam vAngmanasAgocaram).
+
+In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the mathematical rules of counting on ten fingers. In the second mantram, it was revealed that all that was seen in the past and those seen now and the ones to be seen in the future are all this eternal Parama Purushan. The annamaya paryAya of taittirIrya samhitA’s Anandavalli passage overlays this insight on the first mantram and extends it to the second mantram. The appropriate passage from Anandavalli section is:
+
+स वा एष पुरुषोऽन्नरसमयः। .... अयमात्मा .... अन्नाद्वै प्रजाः प्रजायन्ते .... अन्न‡ हि भूतानां ज्येष्ठम् ....  
+अन्नाद्भƒतानि जायन्ते.... जातान्यन्नेन वर्धन्ते। अद्यतेऽत्ति च भूतानि। तस्मादन्नं तदुच्यत इति।  
+sa vA esha prusho'nnarasamayaH । .... ayamAtmA .... annAdvai prajAH prajAyante .... annagum hi bhUtAnAm  
+jyeshTham .... annAdbhUtAni jAyante ... jAtAnyannena vardhante । adyate'tti ca bhUtAni । tasmAdannam  
+taducyata iti ।  
+
+Meaning according to Dr. NSA swAmi: That body, such as it is, is the product of the essence of Food ‐‐ This is the Self (chief Part) ‐‐ All people that are on earth are born from food ‐‐ that food is verily the greatest of all creatures ‐‐ Beings are born of Food ‐‐ Those that are born grow by Food. It is eaten and it eats the creatures. Therefore it is called Food. The second Purusha sUkta mantram instructs us: purusha evedam sarvam – utA amrutatvasya ISAnaH, yat annena atirohati ‐in this context celebrating annamaya Purushan.
+
+In the third mantram, the distinctions between nAma rUpa prapancam and the rest of the three fourths of the brahma svarUpam are pointed out.
+
+SaayaNa’s commentary is: “tripAd svarUpam amrtam, vinASa rahitam, sat, divi‐dyotamAnAtmake svaprakASa‐rUpe'vatishThate, jagaditam brahma svarUpApekSayA –atyalpam iti vivakshitayA pAdatvopanyAsaH” [[P10]] The fourth mantram celebrates this Parama Purushan pervading the region above Prapancam and His reoccurence in the Prapancam as His one fourth form. In the fifth mantram, the creation of every thing from from BrahmANDam, Brahmaa, BhUmi and the jIva rAsis from that virAD Purushan are covered.
+</details>

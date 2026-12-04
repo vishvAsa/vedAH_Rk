@@ -451,3 +451,21 @@ Der Urmensch ist alles dies, was gewesen ist, und was sein wird; er gebietet üb
 
 पदार्थान्वयभाषाः -  (पुरुषः-एव) परमपुरुषः परमात्मैव (अमृतत्वस्य-ईशानः) मोक्षस्य स्वामी तथाऽधिष्ठाताऽस्ति “अमृतत्वस्यापि मोक्षस्यापि-ईशानः” [यजुः उव्वटः] (उत) अपि च (इदं सर्वं यत्-भूतं यत्-च भव्यम्) एतत् सर्वं यद् भूतं गतं यच्च भवितव्यं जगत् तथा (यत्-अन्नेन-अतिरोहति) यच्च भोजनेन वर्धते “जीवजातमन्नेनातिरोहति-उत्पद्यते तस्य सर्वस्य चैवेशानः” [यजु० महीधरः] तस्यापि परमपुरुषः परमात्मा स्वामी ह्यस्ति ॥२॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+पुरुष एवेद~ सर्वम्। यद्भƒतं यच्च भव्यम्।  
+उतामृतत्वस्येशानः। यदन्नेनातिरोहति॥ २॥  
+purusha evedagum sarvam । yat bhutam yacca bhavyam ।  
+utAmrtatvasyeSAnaH । yadannenAtirohati ॥ 2 ॥  
+
+Word by word meaning: yat bhUtam ‐ What was there before yaccha bhavyam ‐ whatever that is going to appear in the future idam ‐ whatever is seen currently sarvam purusha eva ca ‐ All of these are indeed this Parama Purushan! uta ‐ further, amrtatvasya ‐ For the state of being eternal, for being in a state of not encountering death ever, ISAnaH ‐ He, the Parama Purushan is indeed the Lord of that immortal state. yat annena atirohati (saH purusha eva) ‐ That which manifests itself from behind in this annamaya prapancam is also the same Parama Purushan!
+
+Comments: “amrtatvasya” ‐ Here, the word 'amrtam' refers to moksham. The learned ones comprehend amrtam as the everlasting, deathless state of existence (mokshe nitye amrte daive kIrtitam tvamrtam budaiH). 'amrtatvam' is linked to 'devatvam'.
+
+annena ‐ prANinAm bhogyenAnnena ‐ In this world that is filled with delectable annam (annamaya prapancam)
+
+(yadannena) atirohati ‐ Sruti states: annAt bhUtAni jAyante Out of annam are born the bhUtams (beings). The kArya prapancam grows beyond the kAraNam through the annam says SrI RanganAtha Muni.
+
+SaayaNar says in this context: “bhogyAnnena svakIya kAraNAvastAm atikramya paridrSyamAnAm jagadavastAm prApnoti”
+</details>
