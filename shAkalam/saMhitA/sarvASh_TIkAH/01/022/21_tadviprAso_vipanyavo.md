@@ -355,3 +355,112 @@ Und diesen Tritt des Vischnu, der der höchste ist, entzünden stets, Die Priest
 
 टिप्पणी:   यापुढे सायण व विल्सन इत्यादीविषयी जी सूक्ताच्या शेवटी खंडन दर्शविणारी ओळ लिहिलेली आहे ती लिहिली जाणार नाही. कारण ते सर्वथा अशुद्ध आहे. ते वारंवार लिहिणे पुनरुक्त व निरर्थक आहे. जेथे लिहिण्यायोग्य असेल तेथे लिहिले जाईलच; परंतु इतके लिहिण्याने हे अवश्य जाणावे की या टीका वेदांच्या व्याख्या तर नाहीत; परंतु त्यांना दूषित करणाऱ्या आहेत. ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P19]] तद्विप्रासो विपन्यवो जागृवाग्ं सस्समिन्धते।  
+विष्णार्यत्परमं पदम्॥  
+
+tad viprAsO vipanyavO jAgruvAgum sasamindhatE vishNOr yat paramam padam --Rg Vedam : I.22.21
+
+**MEANING**
+
+By transcendental meditation and pious acts, the vigilant seeker of truth realizes the all-pervading God within the innermost cavity, the supreme abode of the Lord. The other interpretation is: The nithyasooris eulogize the ThirumEni of Parama Padha Naathan, the reward of MukthAs with Jn~Ana vikAsam (fully blossomed Jn~Anam) and enjoy that Lord without interruption (ParipoorNa BrahmAnandham). Paripoorna brahmaanandham
+
+[[P20]] THE FIRST WORD OF SRI VISHNU SOOKTHAM  
+
+The word Visvam (Cosmos) occurs as the first word in Sri VishNu sooktham as well as Sri VishNu sahasra Naamam. Viswam is a word with profound Vedic meanings. adiyEn will elaborate on those Mantrams of Rg Vedam that start with the word "Visvam". Each word of the VishNu sooktha mantrams can be elaborated upon . For the sake of brevity, adiyEn will only elaborate on the multiple links of the first word of Sri VishNu Sooktham.
+
+The word Visvam is saluted NINETY times in the Rg Veda Rks. Here are some examples from each of the Khandams. Such references are illustrative rather than being exhaustive and are intended to encourage you to get closer to the Veda manthrams of our Vaidhika Matham. The ten manthraas from each of the ten Khandams are: 1. Visvasya hi prANanam ---1.48.10 2. Visvam satyam magavAnA -- 2.24.12 3. VisvadhEthE janimA -- 3.54.8 4. VisvA rhOdhAmsi pravathasccha -- 4.22.4 5. visvasya hi prachEthasA -- 5.71.2 6. VisvE yaddhAm mamhanA --6.67.5 7. Visvam pratheechee saprathA --7.77.2 8. Visvam pasyanthO bibhruthA --8.20.26 9. Visvasya rAjA pavathE --9.76.4 10. VisvakarmA vimanA --10. 82.2 Some of the beautiful Rks(1.48.8,10, 12) dealing with Dawn (Ushas) also include references to Visvam. The first Khandam -- the oldest section of the oldest Vedam -has the largest number of references to "Visvam" (17 out of 90 salutations).
+
+[[P21]] FIRST KHANDAM: RK 1.100.19  
+
+visvAhEndrO adhivakthA nO asthva parihvritA: sunuyAma vAjam I tannO MithrO VaruNO mAmahanthAmadhithi: sindhu: pruthvee utha dhyou: II Here, the prayer is in Trishtubh Chandas. It is addressed to the resplendent Lord of the Universe (Visvendra:). The Rishis offering the prayer are six in number (VaaRshAgirar, Rujraswar, Ambareeshar, Sahadevar, Bhaya mAnar and SurAdasar. IndrA is the DevathA.
+
+The Lord pervading the Universe is requested to be our guide each day. The prayer is for the benediction of total surrender (SaraNAgathi) to Him and for the enjoyment of food in the manner recommended by the first manthram of IsAvAsya Upanishad (tEna tyaktEna BhunjithA: --the renounced, thou shouldst enjoy). The prayer continues: "May the venerable, INDIVISIBLE, mighty God and the natural bounties of Ocean, Earth and Heaven (His visva Rupa manifestations) grant us favours".
+
+SECOND KHANDAM: RK 2.13.10  
+
+visvedh anu rodhanA asya poumsyam dhadhurasmai dadhirE krutnavE dhanam I shalastabhnA vishtira: pancha samdrusa: pari parO abhava: sAsyuthya: II Sownaka and Gruthsamadha are the twin rishis for this manthram; Indra continues to be the DevathA and the chandas is Trishtubh. The omnipotence, the omnipresence of the Lord is saluted here. The manthram acknowledges that all the obstacles (for spiritual advancement) yield to His manly strength. It goes on to the Visva sAmrAt aspect of the Lord this way: "All the virtuous people lay before You, the emperor, ALL of their possessions ". You are the door (entrance gate) of mighty deeds (efforts) and uphold (pervade) the regions of the six extensions or cardinal points and offer protection to the five classes of men, who look upto you for spiritual guidance. May all of our praises be to You and You alone!
+
+Sayana interprets the Six extensions or cardinal points of the Lord as Heaven, Earth, [[P22]] Day, Night, Waters and Oushadhis (life giving and medicinal plants). The five classes of people are considered to belong to the four VarNAs and Nishadaas. These five classes of people have also been associated with the five cognitive organs.
+
+THIRD KHANDAM: RK 3.54.8  
+
+The Rishi for this manthram is PrajApathi, DevathA is VisvE devAs and the chandas is Trishtubh.
+
+visvEdh yEthE janimA vivikthO mahO dEvAn bibhrathi na vyaThEthE I yejad dhruvam patyathE VISVAMEKAM charath patathri VishuNam vi jAtham II Here, the Rk salutes the ONE BASE on which all entities rest (i.e), the VisvAthman. This prayer starts with the focus on the two entities (Earth and Heaven) and states that these two keep all born (created) things discrete. It points out that these two comprehending Nature's great bounties are not themselves distressed (affected). The Rk firmly states that all the moving (ChEthanAs) and stationary (AchEthanAs) beings of His Universe rest upon ONE BASE (HIM), be they animals, birds, humans or creatures of various kinds. His VisvAdharathvam is saluted throughout this Rk.
+
+FOURTH KHANDAM: RK 4.22.4  
+
+The Rishis for this manthram are Goudhama and VaamaDeva. Indra is the DevathA and Trishtubh is the Chandas.
+
+The Rk is: visvA rhodhAmsi pravathasccha purvir dhyaour rshvAj janimAn rEjatha kshA: I aa mAtharA bharathi sukshmyA ghOr nrivath parijman nOnuvantha vAthA: II The pervasiveness of the Lord in all the things that He created as Visvarupi and VisvAthmA and Visva Saakshi is saluted in this manthram.
+
+It recognizes that His sankalpam (ordainment) pulsates ALL of His creation with His [[P23]] presence and Energy and make them vibrant with vigour. All the Hills, flooded (overflowing, bounteous) rivers, Heaven and Earth start oscillating with energy and power. The Lord not only pervades them and energizes them at the start, but, He as the mighty, caring and determined parent of all of His creation sustains both Heaven, Earth and all that is in between. The Cosmic winds (VaathA:) raise their voices in loud salutations like a crowd of men in mid-region. The unity between the Creator, Created and their resonances are being saluted by the two Manthra DhrushTAs in this Rk.
+
+FIFTH KHANDAM: RK - 5.81.2  
+
+The Rishis (Manthra DhrushTAs) of this Rk are AthrEya and SyAvana. Savitha is the DevathA and the chandas is Jagadhi.
+
+The Rk itself is: visvA roopANi prathi munjathE kavi: prAsAveedh bhadram dvipadEh chathushpadEh I vi nAkam akhyath SavithA varENyOnu prayANamushasO vi rAjathi II kavi: visvaaroopaani prathi munjateh (The all knowing, omniscient Creator as the supreme Enlightenment pervades and presents Himself in ALL forms of His creation.
+
+dvipadeh chathushpadeh bhadram praasaaveedh (He blesses, brings forth the humans and the four-footed all auspiciousness). varenya: vi naakam akhyath savitha anu prayaanam ushaso vi raajathi (The celebrated, illustrious Creator illumines the heaven's high vault and continues to illumine even after the setting of Ushas (the first awakening / flashes of the inner conscience).
+
+RG VEDAM: SIXTH KHAANDAM --6. 48.8  
+
+This subchapter (6.48) has 22 manthrams set in distinctly different Chandas (metres) and different devathAs and Rishis.
+
+[[P24]] The 8th manthram is set in the long sathobruhathi chandas: visvAsAm gruhapathir visam asi tvamgnE mAnusheeNAm satham purbhir yavishta pahy amhasah sameddhAram satham himA: sthotribhyO yE cha dadhathi I Here the supreme Lord is invoked as Agni, as is wont in many of the Rg Vedic ManthrAs. The Visvamurthy is recognized as the Lord of all households and the Lord of the entire human race. The Rk prays: "May Thou, when kindled, protect me. O forever-young fire -divine, you have limitless defenses against iniquity. May Thou grant me hundred winters as well as to those, who liberally give to the singers of Your glory".
+
+Satham HimA: means the hundred winters or hundred years of Life on this earth (Veda PrAyam).
+
+SEVENTH KHANDAM: RK --7.1.7  
+
+MaithrA VaruNirvasishta, Agni and Trishtup are the Rishi, DevathA and Chandas for this Rk respectively.
+
+Here a prayer is offered to the Lord Agni as the supreme Lord. He is requested to burn down all the evils of the one, who prays, with His strong flames. He is asked to drive away all the debilitating diseases with His powerful JwAlAs. The Rk is as follows: visvA AgnEapa daharAtheer yebhis tapObhir adhahO jarootham I pra nisvaram chAthayasvAmeevAm II Jarootham means either aged, dry wood or old worn-out things.
+
+KHANDAM 8: RK 8.62.7  
+
+visvE ta Indra veeryam dEvA anu krathum dadhu: I bhuvO visvasya gopathi: purushtutha bhadrA Indrasya raathaya: II O Lord adored by all! O resplendent Lord! May Thou be the guardian of all the chethanAs and the AchethanAs of your Universe! Blessed are the rewards that you [[P25]] grant us! All nature's bounties (Creations) accept you as their supreme leader endowed with unmatched strength and wisdom.
+
+KHANDAM 9: RK 76.4  
+
+This Rk has Bhargava Kavi Rishi, PavamAna Soma DevathA and Jagathee chandas. This is a beautiful prayer to the Sovereign of all the creatures that see the light of life with His blessings.
+
+The Rk is as follows: visvasya rAjA pavathE svadarsa ritasya dheethim rishishALaveevasath I ya: SuryasyAsirENa mrujyathE pithA mateenAm asamashtakAvya: II The prayer starts with an acknowledgement of the divine bliss that flows from the sovereign of all the creatures that see the light. He is next acknowledged as the supreme Lord of all the righteous (seers and saints), who sing His praise at the SomA sacrifices. This supreme Lord is visualized as being embellished by the rays of the sun. He is recognized as the content of all the hymns of eulogy of the Veda manthrAs and He is understood as one, whose wisdom is beyond our ken.
+
+TENTH KHANDAM: RKS 45.6, 81.3, 81.6 AND 82.2  
+
+These are four magnificient Rks pregnant with the meanings about the Visvamoorthy. Hence, I will cover them in this concluding section related to the Lord saluted as "Om VisvAya Nama:" by Sri VishNu Sahasra Naamam.
+
+Rk 45.6: BhAlandanO Vatsapri Rishi, Agni Devatha and Trishtup chandas. Rks 81.3, 81.6 and 82.2: BhovanO VisvakarmA Rishi, VisvakarmA DevathA and Trishtup chandas Rk 45.6: visvasya kethur bhuvanasya garbha aa rOdhasee apruNAj jAyamAna: I veeLum chid adhrim abhinathparAyan janA yadh Agnim ayajantha pancha II [[P26]] He is the Kethu: of the Visvam. The foremost of the world! He is the Garbha: of the Bhuvanam. He is the seed germ of the World and its beings He is the sign/stamp of all created entities. As He is manifested, He fills the heaven and earth with His resplendent light. He cuts asunder even the solid cloud, as He advances. All the five classes of men salute Him. The five classes of men can be understood as the four VarNAs and the NishAdas. In another interpretation, the five classes of men are associated with the performance of the Yajnam: the four chief priests (BrahmA, HotA, UdgAthA and Adhvaryu) and the fifth, the YajamAnA.
+
+Rks 81.3 and 81.6 visvathaschakshurutha visvathOmukhO visvathObAhurutha visvathaspAth I sam bAhubhyAm dhamathi sam patatrair dhyAvAbhumi janayandhaEva yekha: II ---- Rk 81.3 The forging of the world at the time of creation is visualized here. The mighty Lord alone with eyes spanning the universe, mouths all around, arms all around and feet spreading over the entire universe creates heaven and earth and forges them into order with His winged arms.
+
+The activities of the Universal architect (VisvakarmA, our Lord) continues to be covered in the Rk 81.6: visvakarman havishA vAvrudhAna: svayam yajasva prithiveem utha dhyAm I muhyanthvanyE abhithO janAsa ihAsmAkam maghavA surir asthu II O Universal Architect! May thou, exalted/pleased by our offerings, engage in the performance of sacrifice (Yajnam) for the well-being of this earth and heaven! May our enemies all around be stupefied and May Thou as our bounteous Lord be our guide on this earth! May Thou be our pala prErakan (boon giver)!
+
+[[P27]] RK 82.2 CELEBRATING THE UNIVERSAL ARCHITECT  
+
+visvakarmA vimanA adh vihAya dhAthA vidhAthA paramOtha samdhruk I teshAm ishtAni samishA madhanthi yathrA saptharishin para ekam aahu: II The Universal Architect (Visvakarma) / creator cum designer is of unsurpassed intellect. He is the all-pervading sustainer, who creates, superbly powered by His supreme faculty of observation. In Him during the activities of creation, all the sensual desires are fed with proper nourishment. They (His devotees) call Him as the supreme one beyond the seven seers (i.e., the five sense organs of sight, hearing, smell, taste and touch, and mind and intellect).
+
+The mighty creator, the self-effulgent (svayam Jyothi) Lord, the Omniscient and all pervasive VisvakarmA saluted by the VedAs through the "Visva" sabdham is the Visvathomukhan referred to by the first Sri VishNu Sahasra Naamam. To conclude with a powerful statement form the tenth Khandam of the ancient Rg Vedam (X. 82.3): yO na: pithA janithA yO vidhAthA dhAmAni veda bhuvanAni VISVAA I yO devAnAm namadhA yekham yeva tam samprasnam bhuvanA yanthyanyA II This Rk recognizes the Lord saluted as "Om VisvAya Nama:" as our Father (PithA), our begetter (JanithA), our Creator, and the knower of all the beings (created) and their abodes. He is the name -giver of the DevAs (yO devAnAm nAmadhA) and yet He, although known by many names given by Him to the various divinities, He is the ONE (aadhAra purushan) and the only ONE that stands out as the Ucchishta Brahmam. All other beings (divinities) approach Him with inquisitiveness. [[P28]] adiyEn will now conclude this posting on Vishnu Sooktham with a salutation to Sri VaikuntanAthan (ThiruviNNagarappan) By KurEsar in his Sri Vaikunta Sthavam:
+
+यत् वैष्णवं हि परमं पदमामनन्ति  
+खं वा यदेव परमं तमसः परस्तात्।  
+तेजोमयं परमसत्त्वमयं ध्रुवं यत्  
+आनन्दकन्दं अतिसुन्दरं अद्भुतं यत्॥  
+
+yad vasihNavam hi paramam padam aamananti
+
+kham vaa yadEva paramam tamasa: parastAt ।  
+
+tEjO-mayam parama sattva-mayam dhruvam yad Aanandakandam atisundaram adbhutam yat --Sri Vaikunta Stavam: SlOkam 41
+
+**MEANING**
+
+The ancients describe the place named as Sri VaikuNTham as your permanent abode that is saluted as the Supreme abode of VishNu; it is the same Supreme abode of the Lord and is the ParamAkAsam beyond tamas known otherwise as Moola Prakruthi; it is the place which is full of lustre and is Suddha Satthvamayam (free from any admixture of RajO or tamO guNams); it is eternal, the basis of all bliss, the most beautiful and wondrous.
+
+namO bhagavatE vaasudevAya dAsan Oppliappan Koli VaradhAchAri SaThakopan
+</details>

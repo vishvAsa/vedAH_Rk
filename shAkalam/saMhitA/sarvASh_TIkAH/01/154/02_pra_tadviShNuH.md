@@ -545,3 +545,17 @@ Gerühmt wird Vischnu wegen dieser Grossthat, gleich wildem Löwen, der durch Be
 
 भावार्थभाषाः -  कोणताही पदार्थ ईश्वर व सृष्टीच्या नियमाचे उल्लंघन करू शकत नाही, जो धार्मिक लोकांना मित्राप्रमाणे आनंद देणारा, दुष्टांना सिंहाप्रमाणे भयभीत करविणारा न्याय इत्यादी गुणांना धारण करणारा परमेश्वर आहे, तोच सर्वांचा अधिष्ठाता, न्यायाधीश आहे हे जाणले पाहिजे. ॥ २ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P8]] विष्णो रराटमसि विष्णोः पृष्टमसि विष्णोः îप्त्रेस्थो।  
+विष्णोः स्यूरसि विष्णोर्ध्रुवमसि वैष्णवमसि विष्णवे त्वा॥  
+vishNO: rarATamasi vishNO: prushTamasi vishNO: snaptrEsthO ।  
+vishNO: syUrasi vishNOrdhruvamasi vaishnavamasi VishNavE tvA ॥  
+
+**MEANING**
+
+Oh my Mind! You serve as the face of the Lord. You are the seat for the Lord. You have become the instrument to know our Lord. You serve as the firm seat made up of the stitching of nerves on both sides to hold Him firm. You have become the permanent place of residence of the Lord of infinite glories. Oh my mind! You are the property of the Lord. adiyEn presents you to Your Swami, the Owner. “adiyEn presents you to Your Swami, the Owner”
+
+(Thanks Sow. Chithralekha)
+</details>

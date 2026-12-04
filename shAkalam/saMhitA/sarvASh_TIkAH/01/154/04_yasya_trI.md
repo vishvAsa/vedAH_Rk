@@ -357,3 +357,15 @@ Von Honig triefen seiner Füsse Spuren, und unvergänglich sprudeln sie von Wonn
 
 भावार्थभाषाः -  जो अनादि कारणांपासून प्रकाशमान सूर्य, पृथ्वीला उत्पन्न करून संपूर्ण भोग्य पदार्थांबरोबर संयोग करून आनंदित करतो त्याच्या गुण, कर्म, उपासनेने सर्वांचा आनंद वाढविला पाहिजे. ॥ ४ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P11]] परो मात्रया तनुवा वृधान न ते महित्वमन्वîुवन्ति।  
+उभे ते विद्म रजसी पृथिव्याः विष्णो देव त्वं परमस्य विथ्से॥  
+
+parO mAtrayA tanuvA vrudhAna na tE mahitvamanvasnuvanti ubhE tE vidma rajasI pruthivyA: vishNO dEva tvam paramasya vithsE ---Rg vedam 7.99.1
+
+**MEANING**
+
+Oh Lord ThrivikramA of many mysteries! You grew into a gigantic form never seen before to measure the universe with Your three strides! Nobody fully comprehends Your infinite glories. Therefore You are the Supreme Lord (Parama Purushan / PurushOtthaman). You measured this enchanting BhU Lokam with one of Your stride and the upper Svarga lOkam with another stride. This we know of; however, You alone know about the greatness of Your Parama Padham. You begged for three steps of land with Your small feet as Vaamanan at MahA Bali’s Yaaga Saalai. You had in mind two measures for striding over the earth and Upper lOkam. In that case, You did not then need the third measure at all. That was our understanding. You had some thing else however in mind. You wanted to place that third step of Your Thiruvadi on the head of MahA Bali, who was born in the vamsam of a great BhaagavathA like PrahlAdhan. You begged MahA Bali therefore for the third measure of land to confer Your supreme anugraham. You alone were privy to this plan. We learnt about it (your purpose) later.
+</details>

@@ -479,3 +479,21 @@ Des Vischnu Thaten schauet an, durch die die Ordnungen er sah, Des Indra eng ver
 
 भावार्थभाषाः -  ज्या कारणांपासून (प्रकृतीपासून) सर्वांचा मित्र असलेल्या जगदीश्वराने पृथ्वी इत्यादी लोक तसेच जीवांच्या साधनांसह शरीरे उत्पन्न केलेली आहेत, त्याद्वारे सर्व प्राणी आपापले कार्य करण्यास समर्थ होतात. ॥ १९ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P17]] विष्णोः कर्माणि पश्यत यतो व्रतानि पस्पशे।  
+इन्द्रस्य युज्यः सखा॥  
+vishNO: karmANi paSyata yatO vratAni paspaSE ।  
+indrasya yujya: sakhA ॥  
+
+--Rg Vedam: I.22.19
+
+**MEANING**
+
+“Behold the marvelous creations of the Omnipresent Lord, who fulfils our noble aspirations. He is a true friend of the Soul (Jeevan)”.
+
+The Other interpretation is: Oh People of the World! Enjoy witnessing the divine activities of the Lord. Through these divine acts, the Lord facilitates the initiation of vrathams done by the humans without fear. This Thrivikraman is an inseparable friend and helper of Indhran.
+
+Thirukovalur Ayan (Thanks SrI Gopal (gopalramanuja@gmail.com)
+</details>

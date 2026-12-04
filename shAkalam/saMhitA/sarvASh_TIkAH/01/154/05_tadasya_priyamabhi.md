@@ -372,3 +372,21 @@ O möcht' ich seinen lieben Sitz erreichen, in dem die frommen Männer selig leb
 
 भावार्थभाषाः -  या मंत्रात उपमा व वाचकलुप्तोपमालंकार आहेत. जे परमेश्वराने वेदाद्वारे दिलेल्या आज्ञेप्रमाणे वागतात ते मोक्षसुख प्राप्त करतात. जसे लोक बंधूकडून साह्य प्राप्त करतात किंवा तृषार्त लोक विहिरीद्वारे मधुर जल प्राप्त करून तृप्त होतात तसे ते परमेश्वराला प्राप्त करून आनंद भोगतात. ॥ ५ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P9]] तदस्य प्रियमभि पाथो अश्याम्। नरो यत्र देवयवो मदन्ति।  
+उरुक्रमस्य स हि बन्धुरित्था। विष्णोः पदे परमे मध्व उत्सः॥  
+
+tadasya priyamapi pAthO aSyAm narO yatra dEvayavO madanti urukramasya sa hi bandhuritthA
+
+vishNO: padE paramE madhva uthsa: ॥  
+
+--Rg Vedam I.154.5
+
+**MEANING**
+
+Therefore adiyEn will partake the holy water flowing from the sacred feet of Thrivikraman that is dear to all. Those devotees, who never ever want to be separated from the Lord partake this SripAdha Theertham and feel mentally fulfilled. That Lord, who grew quickly to stride over the Universes binds these devotees to Himself and stays at His Supreme Abode of SriVaikuNTham conferring bliss to all MukthAs and Nithyasooris.
+
+Sripaada Theertham Ganga at Badrinath (Thanks SrI Padmanabhan - aazhwar@gmail.com)
+</details>

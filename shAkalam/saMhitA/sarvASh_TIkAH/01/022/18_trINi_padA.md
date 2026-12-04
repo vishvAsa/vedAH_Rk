@@ -419,3 +419,23 @@ Drei Schritte hat durchschritten er, Vischnu, der nie getäuschte Hirt, Die Stü
 
 भावार्थभाषाः -  ईश्वराने धारण केल्याशिवाय कोणत्याही पदार्थाचे अस्तित्त्व टिकू शकत नाही. त्याच्या रक्षणाखेरीज कुणाच्याही व्यवहाराची सिद्धी होऊ शकत नाही. ॥ १८ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P16]] त्रीणि पदा विचक्रमे विष्णुर्गोपा अदाभ्यः।  
+ततो धर्माणि धारयन्॥  
+trINi padA vicakramE vishNurgOpA adAbhya: ।  
+tatO dharmANi dhArayan ॥  
+
+-- Rg Vedam: I.22.18
+
+**MEANING**
+
+“The Omnipresent Lord, the preserver of the indomitable, created all the three regions, Earth, the mid-region and the celestial. He sustains and preserves the sanctity of all vital functions that keep life pulsating”.
+
+The other interpretation is: Our Lord Thrivikraman, who can not be subdued by anyone, took back from MahA Bali the Universe through the ruse of request of three steps of land as dhAnam and saved the world from his excesses.
+
+He could then let the dEvAs receive the Havis and through that anugraham protected the dharmams based on Yaagams.
+
+“Took back the universe”
+</details>

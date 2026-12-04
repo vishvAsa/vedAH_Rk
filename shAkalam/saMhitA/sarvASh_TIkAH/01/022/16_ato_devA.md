@@ -261,3 +261,19 @@ Von dort her mögen schützen uns die Götter, von wo Vischnu durch Der Erde sie
 
 टिप्पणी:   युरोपियन विल्सनसाहेबांनी ‘पृथ्वी त्या खंडाच्या अवयवाने व विष्णूच्या साह्याने देवतेने आमचे रक्षण करावे’ हा या मंत्राचा अर्थ विपरीत केलेला आहे, हे ओळखावे. ॥ १६ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P14]] अतो देवा अवन्तु नो यतो विष्णुर्विचक्रमे।  
+पृथिव्याः सप्तधामभिः॥  
+atO dEvA avantu nO yatO vishNurvicakramE ।  
+pruthivyA: saptadhAmabhi: ॥  
+
+--TaittirIya Samhithai:1.2.25 & Rg Vedam :1.22.16
+
+**MEANING**
+
+“May the Omnipresent Lord, along with nature’s bounties, preserve us on that part of the Earth whence the Lord measured the seven regions! (This refers to that part of the earth on which the divine revelations came to men through seven metres of the Vedic verses).”
+
+The word “sapta dhAmabhi:” has been interpreted in number of ways by Veda BhAshyakArALs. Swamy DayanandhA identifies these seven forms as casual matter, atom, virAt or MahAn, air, fire, water and Earth. These seven forms can be those of the seven Vedic metres like Gayathri, ushnik, thrishtup etc. These seven forms have also been interpreted as the seven kinds of Samiths used in Yaagams on this Earth measured by the Lord Thrivikraman (arasu, Purasu, atthi, Vahni, vikantham, asanihatham, lotus petals).
+</details>

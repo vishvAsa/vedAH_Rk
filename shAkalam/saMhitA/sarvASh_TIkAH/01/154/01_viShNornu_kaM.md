@@ -545,3 +545,17 @@ Des Vischnu grosse Thaten will ich preisen, der weit durchmessen hat der Erde R�
 
 भावार्थभाषाः -  जसा सूर्य आपल्या आकर्षणशक्तीने संपूर्ण भूगोलाला धारण करतो तसे सूर्य इत्यादी लोक, कारण व जीव यांना जगदीश्वर धारण करीत आहे. जो या असंख्य लोकांना निर्माण करतो, ज्याच्यात प्रलय होतो त्याचीच सर्वांनी उपासना केली पाहिजे. ॥ १ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P6]] विष्णोर्नुकं वीर्याणि प्रवोचं यः पार्थिवानि विममे रजाग्ंसि।  
+यो अस्कभायदुत्तरग्ं सधस्थं विचक्रमाणस्रेधोरुगायः॥  
+
+vishNOrnukam veeryANi pravOcam ya: paarthivAni vimamE rajAgumsi yO askabhayaduttaragum sadhastham vicakramANastrEdhOrugAya: --TaitthirIya Samhithai: 1.2.27 & Rg.vedam 1.154.1
+
+**MEANING**
+
+With reverence, adiyEn will describe now the brave, divine and wondrous deeds of the Lord Thrivikraman. He measured the Universes with three steps. He is the One eulogized profoundly by the sages, who had the bhAgyam to witness this great performance. This amazing Lord set in order the Earth and the other worlds, which in dimensions are like dust specks from His Thiruvadi. He stabilized the upper regions like Svargam and made them stay firm through His power.
+
+[[P7]] Lord Thrivikraman
+</details>

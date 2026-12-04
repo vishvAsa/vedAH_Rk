@@ -354,3 +354,23 @@ Dreimal schritt aus der Gott mit seiner Grösse, durch diese Erd' die hundertfac
 
 पदार्थान्वयभाषाः -  (देवः) दिव्यशक्तिः परमात्मा (एताम्) इमां (पृथिवीम्) भुवं (त्रिः) त्रेधा (विचक्रमे) रचयामास (शतर्चसम्) यस्यां शतधा ज्वालाः (महित्वा) यातिविस्तृता (अस्य, स्थविरस्य, विष्णुः, नाम) अस्य प्राचो नाम विष्णुरिति यतः (तवसः, तवीयान्) अयं ते स्वामी यद्वा व्यापकः ॥३॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P13]] त्रिर्देवः पृथिवीमेएष एताम् विचक्रमे शतर्चसं महित्वा।  
+प्र विष्णुरस्तु तवसस्तवीयान् त्वेषगं् ह्यस्य स्थविरस्य नाम॥  
+trir dEva: pruthvImEsha yEthAm vicakramE Satarcasam mahitvA ।  
+pra vishNurastu tavasas tavIyAn tvEshagum hy asya sthavirasya nAma ॥  
+
+--Rg vedam 7.100.3
+
+**MEANING**
+
+In all His majesty, the Lord (Thrivikraman) strides in three steps over this earth that is resplendent with hundred splendours. May this all-pervading VishNu naarAyaNan, the most powerful among powerful, rule over us. Sacred and unmatched in glory is the name of this eternal Lord (aksharan)!
+
+The three words in the Manthram that need comments are: tridEva: - the deity, Thrivikraman, who took three steps to measure the earth and the sky Satarcasam radiant with hundreds of splendours asya sthavirasya nAma - The name of this One, who lives forever without decay or dissolution. This radiant Lord measured the Earth with three steps so that people can live happily in hundreds of ways. He is DevarAjan and His name shines brightly forever.
+
+“Shines brightly forever”
+
+Thanks SrI Gopal (gopalramanuja@gmail.com)
+</details>

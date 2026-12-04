@@ -354,3 +354,25 @@ Zu Vischnu dringe kräftig vor das Preislied, dem Stier des Berges, welcher weit
 
 भावार्थभाषाः -  अनन्त पराक्रमी जगदीश्वराशिवाय कुणीही या विचित्र जगाची रचना, धारणा व प्रलय करण्यास समर्थ बनू शकत नाही, त्यामुळे त्याला सोडून इतराची उपासना कुणीही करू नये. ॥ ३ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P10]] प्र तद्विष्णुः स्तवते वीर्याय मृगो न भीमः कुचरो गिरिष्ठाः।  
+यस्योरुषु त्रिषु विक्रमणेषु अधिक्षियन्ति भुवनानि विश्वा॥  
+
+pra tadvishNu: stavatE veeryAya
+
+mrughO na bheema: kucarO girishThA: ।  
+
+yasyOrushu trishu vikramaNEshU
+
+adhikshayanti bhuvanAni viSvA ॥  
+
+— Rg Vedam I.154.2
+
+**MEANING**
+
+The all-pervading Thrivikraman dominates by His prowess like a powerful mountain lion. Within His three extended strides, all His creations rest (find their home). Just as an extraordinarily powerful lion strutting at the foot of the mountain jumps and reaches in a flash the top of the mountain, Our Lord extended His feet to measure the entire Universe. Every one who wishes to attain glory eulogizes the Lord in this way.
+
+The Mountain Lion - Ugranarasimhar of Ahobilam
+</details>

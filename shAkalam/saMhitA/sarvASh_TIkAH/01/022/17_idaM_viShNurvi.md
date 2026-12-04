@@ -394,3 +394,19 @@ Vischnu durchschritt die ganze Welt, trat dreimal nieder mit dem Fuss, An seinem
 
 टिप्पणी:   यापैकी आकाशात राहणारे वायूच्या आधारे कारणरूप आहेत. तेच पृथ्वी व सूर्य इत्यादींना वाढविणारे आहे. ईश्वराखेरीज कोणीही हे जग उत्पन्न करण्यास समथ नाही, कारण असे कुणाचेच सामर्थ्य नाही. ॥ १७ ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P15]] इदं विष्णुर्विचक्रमे त्रेधा निदधे पदम्।  
+समूढमस्य पाग्ंसुरे॥  
+idam vishNurvihakramE thrEdhA nidadhE padam ।  
+samUDhamasya paagumsurE ॥  
+
+--Rg Vedam: I.22.17
+
+**MEANING**
+
+“The Omnipresent and the all-powerful Lord dominates over all the three regions, earth, mid-region and the celestial. His one step is deeply rooted in the deep dark mystery, beyond the knowledge of mankind.”
+
+The Lord used three steps to measure the Universe at every level (trEdhA nidadhE padam). This earth filled with dust is brilliantly administered by the Lord. “SamUDhamasya paagumsurE (enveloped in dust)”: Here, niruktham says that the usage is metaphorical (i.e.), the foot steps of the Lord are not visible, as if they are enveloped in dust.
+</details>

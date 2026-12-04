@@ -353,3 +353,25 @@ Hinschreitend ging durch diese Erde Vischnu, der Gott dem Menschen sie zur Wohnu
 
 पदार्थान्वयभाषाः -  (विष्णुः) व्यापक ईश्वरः (मनुषे, क्षेत्राय, दशस्यन्) मनुष्याय क्षेत्रं दित्सन् (पृथिवीम्, एताम्, विचक्रमे) इमां भुवं कृतवान्, यतः (अस्य) अस्य परमात्मनः (कीरयः) स्तोतारः (जनासः) भक्ताः (ध्रुवासः) दृढा अभवन् यतः (उरुक्षितिम्) विस्तृतां पृथिवीं (सुजनिमा) सर्वाङ्गशोभनां (चकार) कृतवान् ॥४॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P12]] विचक्रमे पृथिवीमेष एताम् क्षेत्राय विष्णुर्मनुषे दशस्यन्।  
+ध्रुवासो अस्य कीरयो जनासः उरुक्षितिग्ं सुजनिमाचकार॥  
+vichakramE pruthvImEsha yEtAm kshEtrAya vishNurmanushE dasasyan ।  
+dhruvAsO asya kIrayO janAsa: urukshithigum sujanimA-cakAra ॥  
+
+--Rg Vedam 7.100.4
+
+**MEANING**
+
+“With an object of giving a home to every man, the allpervading Lord (VishNu)
+
+traverses the earth in one mighty step.
+
+In His benevolence, the humble people repose their confidence for safety. He, who is the noble progenitor, has made spacious dwelling (for His people)”. Those people who eulogize Him out of gratefulness for His dayA live blessed lives here.
+
+(Vedam identifies these noble ones, who sing about the glories of the Lord and meditate on Him as Sujanima or nobly born).
+
+“One mighty step”
+</details>

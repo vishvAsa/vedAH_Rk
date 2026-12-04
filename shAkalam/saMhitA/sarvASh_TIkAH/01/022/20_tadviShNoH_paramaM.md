@@ -555,3 +555,19 @@ Auf ihn, des Vischnu höchsten Tritt; der wie des Himmels Auge glänzt, Schaun f
 
 टिप्पणी:   या मंत्रात ‘परमम्’ पदम् या पदाचा अर्थ युरोपियन विल्सन साहेबांनी स्वर्ग होऊ शकत नाही, असे म्हटले आहे. हा त्यांचा भ्रम आहे. कारण परमपदाचा अर्थ स्वर्गच आहे. ॥ २० ॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+[[P18]] तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः।  
+दिवीव चक्षुराततम्॥  
+tad vishNO: paramam padam sadA pasyanti sooraya: ।  
+divIva cakshurAtatam ॥  
+
+--Rg Vedam: I.22.20
+
+**MEANING**
+
+“The wise and true seekers realize the Lord through meditation within their own self; they see Him vividly as the eye ranges over the sky”.
+
+antaryAmi (thanks madhavapriya devidAsi)
+</details>
