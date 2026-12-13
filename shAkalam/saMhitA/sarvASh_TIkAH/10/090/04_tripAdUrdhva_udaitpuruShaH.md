@@ -502,3 +502,54 @@ SrI RanganAtha Muni eloquently comments on the passage “tripAUrdhva udaitpurus
 
 Meaning of the above passage: This “three fourths Purushan” resides above prakrti maNDalam. He is the performer of many incredible deeds. He is an ocean of Vaibhavam/glories that could not be comprehended. He has immeasurable powers. He is the Lord of all. He is full of Bliss. He is knower of every thing (sarvaj~nan). He is the friend/anukuLan for all. He is the foundation/AdhAram for all. He has no beginning or end. He has a body that has no vikArams (growth or diminution). He is the controller/niyantA of all acts. He is in charge of creation, sustenance and dissolution of the nAma rUpa prapancam. He is contented in Himself and is blissful (svAtmArAmam‐ svatrptam). He is of the form of jyoti. He is immeasurable (aprameyam). He cannot be reached by all pramANams since He is beyond them (sarva pramAna agocaran). He is the sole cause of the universe without any claimants for that title (jagadeka kAraNan). He has the glory of not being reached by mind and speech. [[P12]] Oh tripAd purushA! How can anyone think that they can describe you being this way or that way? You alone know clearly Your attribute. Srutis express their incapability and give up and wonder whether even He knows the vastness of His guNAdiSayams”.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P14]] The MANIFEST and the UN MANIFEST (vyaktAvyaktam)
+
+tri-pA -dUr-dhva u-dait-pu-ru
+
+-SHa-ha ।  
+
+pA-dO-O -syE-hA-bha -vAt -pu-na
+
+-ha ।  
+
+ta-tO vi-shvaN^ vya
+
+-krA-ma-t~ ।  
+sA-sha-nA-na-sha-nE a-bhi ॥4॥  
+
+tri-pA-t (three qurters)
+
+Ur-dhva (above)
+
+u-dait (remained)
+
+pu-ru-SHa-ha (puruSHa)।  
+
+pA-dah (one quarter)
+
+a-sya (of His)
+
+i-ha (is here)
+
+a-bha-vAt (manifested)
+
+pu-na-ha (again) ।  
+
+ta-tah (with that)
+
+vi-shvam [pronounced as vi-shvaN^] (different forms; world)
+
+vya-krA-mat (pervaded) ।  
+
+sA-sha-nah (that which eat)
+
+a-na-sha-nah (that which does not eat)
+
+a-bhi (come forth) ॥4॥  
+
+Three parts of him remain above. One part of him has manifested here. He pervades the whole world including the living and the non-living. (Mantra 4)
+
+</details>

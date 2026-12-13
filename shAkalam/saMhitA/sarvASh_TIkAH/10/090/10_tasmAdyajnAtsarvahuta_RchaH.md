@@ -501,3 +501,48 @@ Word by word Meanings: sarvahutaH tasmAt yaj~nAt rcaH sAmAni jaj~nire ‐ from t
 
 tasmAt chandAgumsi jaj~nire ‐ out of that sarvahut homam, the chandas like GaayatrI manifested. tasmAt yajuH ajAyata ‐ from that yaj~nam, yajur Vedam came to be.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P20]] ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+R~-chas-sA-mA-ni
+
+Ja-gn^i-rE ।  
+
+cHan-dA-g~m -si Ja-gn^i -rE
+
+ta-s-mA-A-t~ ।  
+ya-Jus-tas-mA-da-JA-ya-ta ॥10॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every A-hu-ti or offerings)।  
+
+R~chah (the R~g-vE-da)
+
+sA-mA-ni (sA-ma-vE-da)
+
+Ja-gn^i-rE (come forth)।  
+
+cHan-dA-msi (meters too)
+
+Ja-gn^i -rE (come forth)
+
+tas-mAt (from that)।  
+
+ya-Juh (ya-Jur-vE-da)
+
+tas-mAt (from that)
+
+a-JA- ya-ta (was born) ॥10॥  
+
+After everything was consumed (sarvAhut), R~g, sAma, YaJur and the poetic meters arose from that sacred rite (yagn^ya). [Note: Of the vEdAs, the R~g concerns itself with recited hymns, in praise of nature and its deities, such as agni, indra, the AdityAs, the maruts, and so on. The sAma chants are those of song, the basis of music; yaJur, the vEda of the adhvaryu priests, is that of the methods, and formulas for the rite. Along with these come forth cHa-n-das, the meter or rhythm of hymning. The poetic meters include: gAyatree, triSHTup, bR~hatee, pankti, uSHNuk, anushtup, and Jagatee. The mantras 1-15, and 22-23 of the puruSHa sUktam are in the anushtup meter, whereas the mantras 16-21 are in the triSHTup].
+
+(Mantra 10)
+
+</details>

@@ -592,3 +592,59 @@ We will cover the second mantram next.
 
 In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the Mathematical rules of counting on ten fingers.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**PART I: The Lord manifests the universe**
+
+[[P11]] UNLIMITED MANIFESTATIONS (anantam)
+
+Om sa-has-ra -shee-r~-SHA pu-ru
+
+-SHa-ha ।  
+
+sa-has-rA-xahs-sa-has-ra
+
+pAt~ ।  
+
+sa bhU-mim vish-va-tO
+
+vR~-tvA ।  
+
+at-ya
+
+-tiSH-Thad-da-shAn-gu-lam ॥1॥  
+
+sa-has-ra (thousand)
+
+shee-r-SHAh (heads)
+
+pu-ru-SHa-ha (puruSHa)।  
+
+sa-has-ra (thousand)
+
+a-xah (eyes)
+
+sa-has-ra (thousand)
+
+pAt [pronounced as pAt~] (feet)।  
+
+sah (he)
+
+bhU-mim (Earth)
+
+vish-va-tah (entirety)
+
+vR~ -tvA (pervades) ।  
+
+at-ya-tiSH-That (extends)
+
+da-shAn-gu-lam (ten inches) ॥1॥  
+
+With countless number of heads, eyes, and feet, the puruSHa pervades the Earth and extends far beyond.
+
+[Note: puruSHa is the all encompassing spirit or the life principle. And since everything emanates from puruSHa (as we shall see), all heads are his heads, all eyes are his eyes, all feet are his feet]
+
+(Mantra 1)
+
+</details>

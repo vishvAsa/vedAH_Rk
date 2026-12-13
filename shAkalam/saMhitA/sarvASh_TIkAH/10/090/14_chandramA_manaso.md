@@ -347,3 +347,57 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 
 पदार्थान्वयभाषाः -  (नाभ्याः-अन्तरिक्षम्-आसीत्) तस्य परमात्मनोऽवकाशसामर्थ्यात् खल्वन्तरिक्षं प्रादुरभवत् अन्तरिक्षं दृष्ट्वा तस्यावकाशप्रदानशक्तिं जानीयात् (शीर्ष्णः-द्यौः-सम् अवर्तत) तस्य शिरोवदुत्कृष्टसामर्थ्यात् द्युलोकः सम्यग्वर्त्तमानो जातः, द्युलोकं दृष्ट्वा तस्योत्कृष्टशक्तिर्विज्ञेया (पद्भ्यां-भूमिः) पादस्थानीयस्थिरत्वसामर्थ्याद्भूमिरुत्पन्ना, भूमिं दृष्ट्वा तस्य स्थिरत्वकारणशक्तिं जानीयात् (श्रोत्रात्-दिशः-तथा लोकान्-अकल्पयन्) तस्यावकाशसामर्थ्यात्-लोकान् दिशश्च मनसि धारितवन्तः, लोकान् दिशश्च दृष्ट्वा तस्य महती व्यापकताऽनुभूता ॥१४॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P24]] FATHOMING OF THE UNIVERSE  
+
+chan-dra-mA ma-na
+
+-sO JA- ta-ha ।  
+
+cha-xOs-sUr-yO
+
+a-JA-ya-ta ।  
+
+mu-khA-dind-rash -chA-gnish-cha
+
+।  
+
+prA-NAd-vA-yu-ra
+
+-JA-ya-ta ॥14॥  
+
+chan-dra-mA (the Moon)
+
+ma-na-sah (from mind)
+
+JA-ta-ha (was born) ।  
+
+cha-xOh (from eyes)
+
+sUr-yah (the Sun)
+
+a-JA-ya-ta (born) ।  
+
+mu-khAt (from mouth)
+
+in-drah (indra)
+
+cha (and)
+
+a-gnih (the fire)
+
+cha (also) ।  
+
+prA-NAt (from vital breath)
+
+vA-yuh (the breeze)
+
+a-JA-ya-ta (was born) ॥14॥  
+
+The moon proceeded from his mind, and from the eyes the Sun arose. in-d-ra and fire came forth from the mouth. The breeze emanated from the vital breath.
+
+(Mantra 14)
+
+</details>

@@ -494,3 +494,59 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 - निचृदनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**Part III: The primordial differentiation**
+
+[[P22]] yat-pu-ru -SHam vya
+
+-da-dhu-hu ।  
+
+ka-ti -dhA vya
+
+-kal-pa-yann~ ।  
+
+mu-khan^ ki-mas
+
+-ya kau bA-hU ।  
+
+kA-vU-rU pA-dA
+
+-vu-chyE-tE ॥12॥  
+
+yat (that)
+
+pu-ru-SHam (PuruSHa)
+
+vya-da-dhu-hu (when they divided)।  
+
+ka-ti-dhA (how many ways)
+
+vya-kal-pa-yan (did they imagine) ।  
+
+mu-kham [pronounced as mu-khan^](Mouth)
+
+kim (what)
+
+as-ya (His)
+
+kau (what are?)
+
+bA-hU (arms)।  
+
+kAh (what)
+
+vU-rU (thighs)
+
+pA-dAh (feet)
+
+u-chyE-tE (call them now) ॥12॥  
+
+How many ways did they envision to dismember (divide) the puruSHa? What came of his mouth? What did the arms become?
+
+What became of His thighs and feet?
+
+(Mantra 12)
+
+</details>

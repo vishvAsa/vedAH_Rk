@@ -462,3 +462,59 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 
 पदार्थान्वयभाषाः -  (यत्) यदा (देवाः) सृष्टेरारम्भे वेदप्रकाशकाः परमर्षयोऽग्निप्रभृतयः (पुरुषेण हविषा यज्ञम्-अतन्वत) निजात्मनि धारयितुं योग्येन परमात्मना मानसं यज्ञमन्वतिष्ठन् (अस्य) एतस्य यज्ञस्य (वसन्तः-आज्यम्-आसीत्) वसन्तर्तुर्धृतमासीत्-वसन्ते खल्वोषधय उत्पद्यन्तेऽतोऽध्यात्मयज्ञं प्रबोधयन्ति (ग्रीष्मः-इध्मः) ग्रीष्मर्तुरिन्धनमासीत्-यतो ग्रीष्मे वनस्पतयो वर्धन्ते (शरत्-हविः) शरदृतुर्हव्यद्रव्यमासीत्-शरदि वनस्पतयः समृध्यन्ते तस्मादध्यात्म-यज्ञस्य समृद्धिकारणं भवति शरत् ॥६॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**PART II: The Sacrifice of the puruSHa**
+
+[[P16]] POST CREATION (uttara sR~ SHTi)
+
+yat-pu-ru -SHE-Na
+
+ha-vi-SHA-A ।  
+
+dE-vA ya-gn^ya-ma-tan
+
+-va-ta ।  
+
+va-san-tO a -syA-see-dA-Jyam-m~
+
+।  
+
+gree-sh-ma
+
+i-dh-ma-shsha-rad-dha-vi-hi ॥ 6॥  
+
+yat (That)
+
+pu-ru-SHE-Na (with puruSHa)
+
+ha-vi-SHAh (as havis; oblation)।  
+
+dE-vAh (celestials)
+
+ya-gn^yam (yagn^ya)
+
+a-tan-va-ta (performed)।  
+
+va-san-tah (Spring)
+
+a-sya (its)
+
+A-seet (became)
+
+A- Jyam (ghee)।  
+
+gree-SH-ma (Summer)
+
+i-dh-mah (fuel sticks, fire wood)
+
+sha -radah (Autumn)
+
+ha-vi-hi (burnt offering, oblation) ॥6॥  
+
+The dEvAs (celestials) performed a Yagn^ya using puruSHa as the offering, in which Spring was the ghee, Summer the fire wood and Autumn the oblation.
+
+[Note: Ghee is poured on the fire to make it burn brighter. Fire speeds towards heaven carrying with it the offerings. Spring brightens creation as the ghee brightens fire. Twigs of samit (palASH, “flame of the forest”) are fed to the fire, to make it hotter (summer). Autumn with its brilliant hues was offered into the fire as the offering (havis). Every offering is concluded with the phrase: “idam na ma-ma”, meaning “this is not mine” thus imbibing the spirit of letting go gracefully just as the trees shed their leaves gracefully in autumn] [Note: Milk is plentiful in the spring season (best time to prepare ghee for later use as well), trees are strong and lush in Summer (best time to harvest fire wood), and Autumn is time for harvest (best time for giving)] (Mantra 6)
+
+</details>

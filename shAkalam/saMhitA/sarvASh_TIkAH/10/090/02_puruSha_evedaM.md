@@ -469,3 +469,61 @@ annena ‐ prANinAm bhogyenAnnena ‐ In this world that is filled with delectab
 
 SaayaNar says in this context: “bhogyAnnena svakIya kAraNAvastAm atikramya paridrSyamAnAm jagadavastAm prApnoti”
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P12]] OMNIPRESENCE (vishvamayam)
+
+pu-ru -SHa E-vE-da-gm~ sar-vam-m~
+
+।  
+
+yad-bhU-taN^ yach-cha bha-vyam-m~
+
+।  
+
+u-tAm-R~
+
+-ta-tvas-yE-shA-na-ha ।  
+
+ya-dan-nE-nA-ti-rO-ha
+
+-ti ॥2॥  
+
+pu-ru-SHa (puruSHa)
+
+E-va (this)
+
+i-dam (is)
+
+sar-vam (all) ।  
+
+yat (that)
+
+bhU-tam [pronounced as bhU-taN^] (which was)
+
+yat (that)
+
+cha (and)
+
+bha-vyam (to be) ।  
+
+u-tah (moreover)
+
+am-R~ -ta-tvas-ya (of immortality; of eternity)
+
+ee-shA-na-ha (master or owner) ।  
+
+yat (that)
+
+an-nE-na (through food)
+
+a-ti-rO-ha-ti (shows itself; appears; flourishes) ॥2॥  
+
+Whatever was, and is to be, is all puruSHa. He is the master of eternity. All that flourishes through food is also puruSHa.
+
+[Note: Creation feeds on itself. It requires food to grow, to flourish. What is food but other life? Life feeds on life, be it plant, or animal life. This is why we say the world grows on food; the world is full of food (a-n-na-ma-yam Ja-ga-t)]
+
+(Mantra 2)
+
+</details>

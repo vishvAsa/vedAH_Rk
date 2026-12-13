@@ -354,3 +354,57 @@ devAH ‐ devAs staying as the indriyams of the VirAD Purushan performed the yaj
 
 havishA yat (yaj~nam) atanvata ‐ With that havis, the devAs performed this mAnasa yaj~nam (tasya yaj~nasya) vasantaH Ajyam AsIt ‐ For that yaj~nam, the vasanta rutu became the Ajyam (ghee) [[P14]] (tasya yaj~nasya) grIshmaH idhma AsIt ‐ the summer (grIshma) rtu became the samidh (sacrificial twigs) (tasya yaj~nasya) Sarad haviH AsIt ‐ the autumn (Sarad) kAlam became the offering (havis). SaayaNar describes this mAnasa yaj~nam done by the devAs this way: yat‐purusheNa havishA–bAhya dravyasyApayanishpannatena havirantarA sambhavAt purusha svarUpameva manasA havishtvena sankalpya tena purushAkhyena havishA yat yadA mAnasam yaj~nm akurvaka Padma purANa vacanam provides context to this mantram: During the winter season, the grass is shriveled / burnt down and during the spring, the grass is green and healthy. The cows graze the grass during the spring and yield lot of milk. During the summer, the sages assemble palaSa samidhs and are ready for performing year long satra yAgams.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P15]] PRE CREATION (pUrva sR~ SHTi)
+
+ta-smA-Ad -vi-rA-Da
+
+-JA-ya-ta ।  
+
+vi-rA-JO a-dhi pU-ru
+
+-SHa-ha ।  
+
+sa JA-tO at-ya
+
+-rich-ya-ta ।  
+
+pash-chAd-bhU-mi-ma-thO
+
+pu-ra-ha ॥5॥  
+
+ta-smAt (from that)
+
+vi-rAt (variety)
+
+a-JA-ya-ta (come forth) ।  
+
+vi -rA-Jah (Variations)
+
+a-dhi (from within)
+
+pU-ru-SHa-ha (puruSHa)।  
+
+sah (He)
+
+JA-tah (was born)
+
+ati (very)
+
+a-rich-ya-ta (grew large)।  
+
+pash-chAt (from behind)
+
+bhU-mih(of the Earth)
+
+a-thah (and then)
+
+pu-ra-ha (in front) ॥5॥  
+
+Variations came forth from puruSHa. Thus, from within He assumed multiple forms. He grew immensely fathoming the entire cosmos (brahmANDa). [Note: From pu-ru-SHa came forth the universe. His creative aspect, namely bra-h-ma, came forth, and grew to include everything within himself. This is why the universe is called brah-mANDa (the egg or sphere of brah-ma). brahmANDa is also an adjective indicating great dimension]
+
+(Mantra 5)
+
+</details>

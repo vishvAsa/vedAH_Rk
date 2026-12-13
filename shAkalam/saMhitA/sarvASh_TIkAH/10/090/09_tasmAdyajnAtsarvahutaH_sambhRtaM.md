@@ -587,3 +587,53 @@ Word by word meanings and comments: sarvahutaH tasmAt yaj~nAt prshadAjyam sambhr
 
 SrI Ranganatha Muni continues commenting on 'sambhrtam prshadAjyam'. The amalgam of curd with ghee used in the homams is generally known as 'prushadAjyam'. What is being referred to here as 'prshadhAjyam' is the "vicitra varNa vIryam” as per Yoga Ratnam text. After the prshadAjyam was assembled, BrahmA created the birds traveling in the air, the lion roaming in the forest and the domesticated cats. sarvahutaH ‐ SaayaNa bhAshyam comments on this srshTi from the mAnasa yAgam this way: sarvAtmakaH purushaH asmin yaj~ne hUyate (worshipped). soyam sarvahutas‐tAdrSAt pUrvoktAta mAnasAt [[P16]] yaj~nAt prshadAjyam ‐‐dadhiSAjyam ca ityevamAdi bhogya jAtam sampAditam ityarthaH; vAyavyAn ‐ vAyudevatAkAn lokaprasiddhAn; AraNyAn paSUn ‐ paSUnAm antarikshadhvArA vAyudevatyatvam (vAyavastetyAha vai paSavaH vAyavaH evainAn paridadhAti
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P19]] ONE THAT BECAME “ONE and ALL” (EkAnEka)
+
+ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+sam-bhR~
+
+-tam pR~ -SHa-dA- Jyam ।  
+
+pa-shU-g~-stA-g~-shcha -krE vA-ya-vyA -n~
+
+।  
+
+A-raN-yAn grAm-yAsh-cha
+
+yE ॥9॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every Ahuti or offerings)।  
+
+sam-bhR~-tam (was earned)
+
+pR~-SHa-dA-Jyam (ghee mixed with yogurt) ।  
+
+pa-shUm-sta (beasts)
+
+cha (and, too)
+
+cha-krE (created)
+
+vA-ya –vyAn (of the air) ।  
+
+A-raN-yAn (of the forest )
+
+grAm-yAt (of domestic)
+
+cha (also)
+
+yE (who are) ॥9॥  
+
+After everything was consumed (sarvAhut), butter, curds, birds, forest and domestic animals emerged from that sacred fire ceremony (yagn^ya). [Note: sarvahut is the yagn^ya in which puruSHa, the soul of all, is offered] (Mantra 9)
+
+</details>

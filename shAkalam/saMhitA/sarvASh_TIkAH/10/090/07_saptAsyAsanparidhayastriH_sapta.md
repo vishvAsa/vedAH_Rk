@@ -468,3 +468,55 @@ Word by word meaning: saptAsyAsan paridhayaH ‐ For this srshTi yaj~nam, the se
 
 abaghnan purusham paSum ‐ during the process of performing the yaj~nam, the devAs tied up the Purushan described as BrahmA as the homa PaSu.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P17]] YAGNYA METAPHOR (yagn^ya rUpakam)
+
+sa-ptAs-yA-san pa-ri -dha-ya
+
+-ha ।  
+
+tri-ssa-pta sa-mi-dhah
+
+kR~-tA-ha ।  
+
+dE-vA yad-ya-gn^yan tan
+
+-vA-nA-ha ।  
+
+a-badh -nan pu-ru
+
+-SHam pa-shum ॥7॥  
+
+sa-ptah (seven)
+
+a-sya (its)
+
+a-san (became)
+
+pa-ri-dha-ya-ha (boundary, borders)।  
+
+trih (thrice)
+
+sa-ptah (seven)
+
+sa-mi-dhah (fuel sticks)
+
+kR~ -tA-ha (made) ।  
+
+dE-vAh (celestials)
+
+yat + ya-gn^yam [pronounced as ya-gn^yan] (for the yagn^ya)
+
+tan-vA-nA-ha (as performers)।  
+
+a-badh-nan (bound)
+
+pu-ru-SHam (puruSHa)
+
+pa-shum [(sacrificial) animal, offering] ॥7॥  
+
+dEvAs (celestials) as performers of yagn^ya bound puruSHa as the offering. For the yagn^ya, a seven sided altar and 21 fuel sticks were assigned. [Note: The 7 sided boundary includes the 5 elements (pancha bhUta), day and night. The 5 ements are: bhUmi (earth), Apa (water), agni (fire), vAyu (wind), and AkAsha (space). The 21 fuel sticks represent 5 sense organs [(gnAnEndriya): Eye, nose, mouth, ear and skin], 5 organs of work [(karmEndriya): Speech, grasping, walking, reproductive, and excretory functions], 5 vital breaths [(pancha prANa): prANa, apAna, vyAna, udAna, and samAna], 4 sub-stratums [(antahkaraNa): manah (mind), buddhih (intellect), chitta (conscience), ahamkAra (ego)], 2 motivations: dharma (right/good) and adharma (wrong/bad). Interestingly, these are the 7 outer & 21 inner limits within which we lead our own life yagn^ya]. (Mantra 7)
+
+</details>

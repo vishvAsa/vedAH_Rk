@@ -495,3 +495,50 @@ Sieben Umschlusshölzer waren ihm, dreimal sieben Schichten des Brennholzes wurd
 
 पदार्थान्वयभाषाः -  (अस्य) अस्य मानसयज्ञस्य यद्वा अध्यात्मयज्ञस्य (सप्त परिधयः-आसन्) “भूः भुवः स्वः महः जनः तपः सत्यम्, इति सप्त लोकाः परिधयः सन्ति” “इमे वै लोकाः परिधयः” [तै० ३।८।१८।४] एषां विवेचने यज्ञोऽयं प्रवर्त्तते, एषामन्तरे प्रवेशात्-खलु यजनीयदेवस्य परमात्मनः साक्षात्कारो भवति (त्रिः सप्त समिधः कृताः) त्रिगुणीकृतसप्तसंख्याका-एकविंशतिः कृताः समिधः प्राणादयो दश प्राणाः-इन्द्रियाणि वा दश, “प्राणा वै समिधः” [श० ९।२।३।४९] “प्राणा इन्द्रियाणि” [तां० २।१४।२] मनश्चेत्येकविंशतिः (समिध्यन्ते) हूयन्ते तस्मात् समिधः (यत्) यतः (देवाः-यज्ञं तन्वानाः) विद्वांसोऽध्यात्मयज्ञमनुतिष्ठन्तः (पशुं पुरुषम्-अबध्नन्) सर्वद्रष्टारं परमात्मानं स्वात्मनि बध्नन्ति धारयन्ति “बन्ध बन्धने” [क्र्यादि०] ॥१५॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P25]] nAbh-yA A-see-dan-ta-ri
+
+-xam~ ।  
+
+sheer -SHNO dyaus-sa-ma
+
+-var-ta-ta ।  
+pad-bhyAm bhU-mir-di-sha-sh-shrO-trA-A-t~।  
+
+ta-thA lO-kA-g~m a
+
+-kal-pa-yann~ ॥15॥  
+
+nAbh-yAh (from navel)
+
+A-seet (appear)
+
+a-n-ta-ri-xam (space) ।  
+
+sheer-SH-Nah (from head)
+
+dyauh (heaven)
+
+sa-ma-var-ta-ta (fashioned, put together) ।  
+
+pad-bhyAm (from feet)
+
+bhU-mih (the Earth or ground)
+
+di-shah (the directions)
+
+shrO-trAt (from ears)।  
+
+ta-thA (thus)
+
+lO-kAn [pronounced as lo-kAg~m] (all the realms)
+
+a-kal-pa-yann (established) ॥15॥  
+
+From (the puruSHa’s) navel the space emerged, from his head the heavens arose, the Earth was fashioned from the feet, and the cardinal directions from the ears. Thus all the realms were established.
+
+(Mantra 15)
+
+</details>

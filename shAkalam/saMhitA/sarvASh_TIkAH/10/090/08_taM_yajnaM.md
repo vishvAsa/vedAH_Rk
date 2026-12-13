@@ -418,3 +418,52 @@ tena devA ayajanta । sAdhyA rshayaSca ye ॥ 8 ॥
 
 Word by word meaning: agrataH jAtam ‐ of the One that was first born tam purusham ‐ that Purushan, who was appropriate for this srshTi yaj~nam (mAnasa yaj~nam) barhishiH praukshan ‐ the rtviks sprinkled that Purushan with sacred water to consecrate him tena sAdhyAH devAH rshayaH ye ayajanta ‐ by that act of prokshaNam, the sAdhyAs from SrI VaikuNTham, the devAs from svargam and the sages performed the srshTi yaj~nam. The sAdhyAs, the devAs and the mantra drashTA rshis have srshTi‐sAdhana yogyatai (qualifications). After prokshaNa samskAram, the yajn~a was conducted with paSu as havis in that yaj~nam. This yaj~nam is called the sarvahut yaj~nam and the next two mantrams focus on additional details of the sarvahut yaj~nam done for cosmic srshTi.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P18]] taN^ ya-gn^yam ba-r~-hi-SHi prau-xan-n~
+
+।  
+
+pu-ru -SHam JA-ta-ma
+
+-gra-ta-ha ।  
+
+tE-na dE-vA a-ya
+
+-Jan-ta ।  
+sA-dh-yA R~-SHa-yash-cha-yE ॥8॥  
+
+tam [pronounced taN^] (that)
+
+ya-gn^yam (yagn^ya)
+
+ba-r-hi-SHi (kusha or dharbha grass mat)
+
+prau-xann [sprinkled (with water)]।  
+
+pu-ru-SHam (puruSHa)
+
+JA-tam (who was)
+
+a-gra-ta-ha (in the beginning)।  
+
+tE-na (by this means)
+
+dE-vAh (celestials)
+
+a-ya-Jan-ta (performed yagn^ya)।  
+
+sA-dh-yAh (sAdhyAs; achievers)
+
+R~ SHa-yah (seers, sages)
+
+cha (and)
+
+yE (who were)॥8॥  
+
+The primordial puruSHa was sanctified by sAdhyAs, dEvAs (celestials) and other sages by placing him on holy (kusha or darbha) grass and Sprinkling water over him.
+
+[Note: Here the puruSHa himself is bound as the offering for yagn^ya. The offering typically is presented on a bed of sacred straw (kusha or dharbha grass) and sprinkled with holy water. The words barhis and prakR~ti (nature) are synonyms. Nature is the altar and puruSHa the offering, together represent the interplay of Mother Earth (prakR~ti) and Father God (puru-SHa). sAdhyAs are a brand of liberated Sages who are not bound by time]. (Mantra 8)
+
+</details>

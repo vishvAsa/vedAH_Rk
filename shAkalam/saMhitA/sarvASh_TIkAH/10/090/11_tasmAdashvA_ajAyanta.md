@@ -499,3 +499,53 @@ mukhAt indraH agniSca ‐ from the face were born Indran and Agni. prANAt vAyuH 
 
 SrotrAt diSaH ‐ from the ears of the VirAD Purushan, the directions came to be. tathA lokAn akalpayan ‐ In this manner of mere sanklapam, all the nAma rUpa prapancam were created.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P21]] tas-mA-da-sh-vA
+
+a-JA-yan-ta ।  
+
+yE kE chO -bha-yA-da
+
+-ta-ha ।  
+
+gA-vO ha Ja-gn^i-rE
+
+tas-mA-A-t~ ।  
+
+ta-smA-A -J-JA-tA a
+
+-JA -va-ya-ha ॥11॥  
+
+tas-mAt (from that)
+
+a-sh-vA (horses)
+
+a-JA-yan-ta (were born)।  
+
+yE kE cha (also those who)
+
+u-bha-yA-da-ta-ha (with two rows of teeth)।  
+
+gA-vah (cattle)
+
+ha (elephant)
+
+Ja-gn^i-rE (come forth)
+
+tas-mAt (from that)।  
+
+tas-mAt (from that)
+
+JA-tA (were born)
+
+a-Jah (goat)
+
+a-va-ya-ha (sheep) ॥11॥  
+
+And from that yagn^ya was born horses, cattle, elephant, goats, sheep, and other animals with two rows of teeth !
+
+(Mantra 11)
+
+</details>

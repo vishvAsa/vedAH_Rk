@@ -407,3 +407,59 @@ Aus seinem Geiste entsprang der Mond, aus seinem Auge die Sonne, aus seinem Mund
 
 पदार्थान्वयभाषाः -  (मनसः-चन्द्रमाः-जातः) समष्टिपुरुषस्य मननसामर्थ्याच्चन्द्रमाः जातः (चक्षोः-सूर्यः-अजायत) तस्य ज्योतिर्मयस्वरूपात् सूर्य उत्पन्नः (मुखात्-इन्द्रः-च-अग्निः-च) मुखात् प्रमुखबलात्-खल्विन्द्रो विद्युच्चाग्निश्च जातः (प्राणात्-वायुः-अजायत) प्राणशक्तेर्वायुरुत्पन्नः ॥१३॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P23]] FOUR FOLD CLASSIFICATION OF HUMAN BEINGS (chAtur varNyam)
+
+brAh-ma-NO-O -sya mu-kha
+
+-mA-seet~ ।  
+
+bA-hU rA -Ja -nyah
+
+kR~-ta-ha ।  
+
+U-rU ta-das
+
+-ya yad-vaish-ya-ha ।  
+
+pad-bhyA-g~m shU-drO a
+
+-JA-ya-ta ॥13॥  
+
+brAh-ma-Nah (brAhmins; those ever established in brahman-the ultimate reality) a-sya (His)
+
+mu-kham (mouth or face)
+
+A-seet (became)।  
+
+bA-hU (arms)
+
+rA-Ja-nyah (kings, xatriyas)
+
+kR~ta-ha (were made)।  
+
+U-rU (thighs)
+
+tat (that)
+
+a-sya (His)
+
+yat (that were)
+
+vai-shya-ha (merchants)
+
+pad-bhyAm [prounounced as pad-bhyA-g~m] (from feet)
+
+shU-drah (laborers)
+
+a-JA-ya-ta (born) ॥13॥  
+
+The brAhmanAs (intellectuals) came from his mouth, and from his arms came the warriors. The merchants came from his thighs, and from his feet the laborers (servants) were born.
+
+[Note: Our inherent nature is governed by our genes and how they play-out is influenced by nurture (home and society). We are not clones. Each child is an experiment in life. Its inherent potential can be different from that of parents and other siblings. This biological truth is recognized in this mantra. Down the road, it lost the essence, was even misunderstood (for example, how can anyone be labeled as out-side to these four categories?) and survived in the name of “tradition.” Now, we are manipulated and exploited in the name of “fairness.” A sincerely fair society is one that enables every one to fully develop their inherent potential irrespective of race, color, religion, region, language, minority, majority, caste (out caste!), quotas, or any other consideration].
+
+(Mantra 13)
+
+</details>

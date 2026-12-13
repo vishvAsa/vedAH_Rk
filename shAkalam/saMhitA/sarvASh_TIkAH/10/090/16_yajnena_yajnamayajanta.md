@@ -433,3 +433,65 @@ SrIvatsavakshA nitya SrIrajayyaH SASvato dhruvaH ॥
 
 etam dhIram, mahAntam, Aditya varNam tamasastu pAre purusham aham veda ‐ That glorious and heroic Purushan shining like the Adityan and who is beyond the tamo guNam, Him I know.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P28]] ROOT (BASI©S) of DHARMA (dharmasya mUlam)
+
+ya-gn^yE-na ya-gn^ya-ma
+
+-ya-Jan-ta dE-vA-ha ।  
+
+tA-ni dhar-mA-Ni
+
+pra-tha- mAn-yA-sann~ ।  
+
+tE ha nA-kam ma-hi-mA-nas
+
+-sa-chan-tE ।  
+
+ya-tra pUr-vE sA-dhyAs-san-ti
+
+dE-vA-ha ॥18॥  
+
+ya-gn^yE-na (by yagn^ya)
+
+ya-gn^yam (to yagn^ya)
+
+a-ya-Jan-ta (performed yagn^ya)
+
+dE-vA-ha (celestials) ।  
+
+tA-ni (these)
+
+dhar-mA-Ni (acts of dharma)
+
+pra-tha-mAni (the first)
+
+A-san (became) ।  
+
+tE ha (these very)
+
+nA-kam (heaven, pious abode)
+
+ma-hi-mA-nah (glory of)
+
+sa-chan-tE (attain)।  
+
+ya-tra (where)
+
+pU-rvE (before)
+
+sA-dhyAh (sA-dh-yAs or achievers)
+
+san-ti (are)
+
+dE-vA-ha (celestials) ॥18॥  
+
+dEvAs (celestials) performed yagn^ya, offering the yagn^ya to yagn^ya. Those were the first acts of dharma (right conduct). Thus, they attained heaven just as the sAdhyAs and dEvAs of the lore.
+
+[Note 1: Like pouring water from a river back to the river! Any act of charity is like this. We should be humble and not claim ownership. To claim ownership, we will first have to create this universe!] [Note 2: yagn^ya here is the yagn^ya of creation of this world from the body of the puruSHa, "the one who fulfills or encompasses everything." puruSHa also refers to man. A city is called a pura, because it has many attributes]
+
+[Note 3: sAdhyAs, is perhaps, the root word for: sAdhya (possible); siddhi (accomplishment); sAdhana, (attempt to accomplish, tools for accomplishment); sAdhaka (seeker); sAdhu (the right thing to do, or one who does right things)] [Note 4: This mantra is commonly recited at the conclusion of worship] (Mantra 18)
+
+</details>

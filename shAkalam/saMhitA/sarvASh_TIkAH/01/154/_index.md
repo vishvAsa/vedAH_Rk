@@ -28,6 +28,73 @@ Viṣṇu
 </details>
 
 <details><summary>शठकोपः (En) - विष्णुसूक्तम्</summary>
+*By V.Sadagopan (`sadagopan.org`, GD066, English).*
+
+SrImate nArAyaNAya nama: dAsan, Oppiliappan Koil VaradAchAri Sadagopan [[P32]] SrI RanganAthar’s VimAna PaThakkam [[P33]] SrI VishNu Sooktham Annotated Commentary in English By: Oppiliappan Koil SrI VaradAchAri SaThakopan
+
+TITLE  
+PAGE
+
+**Introduction**
+
+1
+
+**Manthram 1**
+
+6
+
+**Manthram 2**
+
+8
+
+**Manthram 3**
+
+9
+
+**Manthram 4**
+
+10
+
+**Manthram 5**
+
+11
+
+**Manthram 6**
+
+12
+
+**Manthram 7**
+
+13
+
+**Manthram 8**
+
+14
+
+**Manthram 9**
+
+15
+
+**Manthram 10**
+
+16
+
+**Manthram 11**
+
+17
+
+**Manthram 12**
+
+18
+
+**Manthram 13**
+
+19
+
+**Nigamanam**
+
+20
+
 
 [[P1]] ॥ श्रीः॥  
 ॥ श्री विष्णुसूक्तम्॥  

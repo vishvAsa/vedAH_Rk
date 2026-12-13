@@ -179,18 +179,30 @@ _________
 
 <details><summary>रङ्गनाथः</summary>
 
-श्वशुरे सम्राज्ञी- भर्तृजनकस्वामिनी। भव। श्वश्र्वाम्- भर्तृजननीस्वामिनी। भव। ननान्दरि सम्राज्ञी  ़ भर्तृसोदरीस्वामिनी भव। देवृषु अधि सम्राज्ञी- भ़र्तृसोदरस्वामिनी भव॥४६॥
+श्वशुरे सम्राज्ञी- भर्तृजनकस्वामिनी। भव। श्वश्र्वाम्- भर्तृजननीस्वामिनी। भव। ननान्दरि सम्राज्ञी  ़ भर्तृसोदरीस्वामिनी भव। देवृषु अधि सम्राज्ञी- भर्तृसोदरस्वामिनी भव॥४६॥
 </details>
 
 <details><summary>सायण-भाष्यम्</summary>
 
-हे वधु श्वशुरादिषु त्वं **सम्राज्ञी** **भव**। **देवृषु** । देवरेष्वित्यर्थः ॥
+हे वधु श्वशुरादिषु त्वं **सम्राज्ञी भव**। **देवृषु** । देवरेष्वित्यर्थः ॥
 </details>
 
 <details><summary>हरदत्तः</summary>
 
 प्राधान्यमेव स्फुटयति-संराज्ञीति ॥ श्वशुरे संराज्ञी वल्लभा भव । श्वश्र्वां च संराज्ञी भव । ननान्दरि पत्युस्वसा नानान्दा वध्वाः तस्यां च संराज्ञी भव । तथा देवृषु देवरेषु पत्युर्भ्रातरो वध्वा देवराः तेष्वपि संराज्ञी भव । अधिशब्दः सप्तम्यर्थानुवादी ॥
 </details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+This does not say - सम्रा᳓ज्ञी प᳓त्यौ भव. So it does not cancel out the subservience to her pati-deva, who in turn is to regard his parents as if they were Gods.  
+The very previous half-verse to this is 
+
+> द᳓शास्यां पुत्रा᳓ना᳓ धेहि  
+प᳓तिमेकादशं᳓ कृधि ।
+
+Meaning - Grant her 10 children (including male), and make the husband her 11th child. Does it make sense to take such a sUkta literally as Anu has done?
+</details>
+
 
 <details><summary>Wilson</summary>
 
@@ -202,14 +214,16 @@ _________
 
 <details><summary>Jamison Brereton</summary>
 
-Become sovereign queen over your father-in-law; become sovereign  queen over your mother-in-law.  
-Become sovereign queen over your sister-in-law, sovereign queen over  your brothers-in-law.
+Become sovereign queen over your father-in-law;  
+become sovereign  queen over your mother-in-law.  
+Become sovereign queen over your sister-in-law,  
+sovereign queen over  your brothers-in-law.
 </details>
 
 <details><summary>Griffith</summary>
 
 Over thy husband's father and thy husband's mother bear full sway.  
-     Over the sister of tby lord, over his brothers rule supreme.
+Over the sister of tby lord, over his brothers rule supreme.
 </details>
 
 <details><summary>Geldner</summary>

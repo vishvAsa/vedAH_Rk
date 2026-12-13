@@ -346,3 +346,18 @@ Am Leibe wachsend über alle Maasse hast Grösse du erlangt, der keiner gleichko
 
 पदार्थान्वयभाषाः -  (मात्रया) प्रकृत्यापञ्चतन्मात्ररूपेण (तन्वा) शरीरेण (वृधानः) वृद्धिं प्राप्तं (ते) तव (महित्वम्) महिमानं (विष्णो) हे विभो ! (न) नैव (अश्नुवन्ति) प्राप्नुवन्ति, हे विभो ! (ते) तव (उभे) उभावपि लोकौ (विद्म) जानीमः यौ (पृथिव्याः) पृथिवीतः (रजसी)  अन्तरिक्षपर्यन्तौ स्तः (देव) हेदिव्यशक्तिमन् ! (त्वम्) त्वमेव (अस्य) अस्य ब्रह्माण्डस्य (परम्) पारं (वित्से) जानासि नान्यः, यतः (परः) सर्वस्मात्परोऽसि ॥१॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+**MANTRAM 5**
+
+परो मात्रया तनुवा वृधान न ते महित्वमन्वîुवन्ति।  
+उभे ते विद्म रजसी पृथिव्याः विष्णो देव त्वं परमस्य विथ्से॥  
+
+parO mAtrayA tanuvA vrudhAna na tE mahitvamanvasnuvanti ubhE tE vidma rajasI pruthivyA: vishNO dEva tvam paramasya vithsE ---Rg vedam 7.99.1
+
+**MEANING**
+
+Oh Lord ThrivikramA of many mysteries! You grew into a gigantic form never seen before to measure the universe with Your three strides! Nobody fully comprehends Your infinite glories. Therefore You are the Supreme Lord (Parama Purushan / PurushOtthaman). You measured this enchanting BhU Lokam with one of Your stride and the upper Svarga lOkam with another stride. This we know of; however, You alone know about the greatness of Your Parama Padham. You begged for three steps of land with Your small feet as Vaamanan at MahA Bali’s Yaaga Saalai. You had in mind two measures for striding over the earth and Upper lOkam. In that case, You did not then need the third measure at all. That was our understanding. You had some thing else however in mind. You wanted to place that third step of Your Thiruvadi on the head of MahA Bali, who was born in the vamsam of a great BhaagavathA like PrahlAdhan. You begged MahA Bali therefore for the third measure of land to confer Your supreme anugraham. You alone were privy to this plan. We learnt about it (your purpose) later.
+
+</details>

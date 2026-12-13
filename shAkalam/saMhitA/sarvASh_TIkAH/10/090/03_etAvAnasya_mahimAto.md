@@ -554,3 +554,57 @@ In the third mantram, the distinctions between nAma rUpa prapancam and the rest 
 
 SaayaNa’s commentary is: “tripAd svarUpam amrtam, vinASa rahitam, sat, divi‐dyotamAnAtmake svaprakASa‐rUpe'vatishThate, jagaditam brahma svarUpApekSayA –atyalpam iti vivakshitayA pAdatvopanyAsaH” [[P10]] The fourth mantram celebrates this Parama Purushan pervading the region above Prapancam and His reoccurence in the Prapancam as His one fourth form. In the fifth mantram, the creation of every thing from from BrahmANDam, Brahmaa, BhUmi and the jIva rAsis from that virAD Purushan are covered.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P13]] LORD'S TRANSCENDENCE (lOkAteetatvam)
+
+E-tA-vA-nas-ya
+
+ma-hi-mA ।  
+
+a -tO JyA-yA-g~ -shcha pU-ru
+
+-SHa-ha ।  
+
+pA-dO-O -sya vish-vA bhU -tA-ni
+
+।  
+
+tri-pA-da -syA-mR~-tan
+
+di-vi ॥3॥  
+
+E-tA-vAn (all that is)
+
+as-ya (His)
+
+ma-hi -mA (greatness; glory) ।  
+
+a-tah (and then)
+
+JyA-yAn (Elder; great)
+
+cha (also)
+
+pU-ru-SHaha (puruSHa) ।  
+
+pA-dah (one quarter)
+
+a-sya (His)
+
+vish-vA (in the world)
+
+bhU-tA-ni (entities)।  
+
+tri-pA-dah (three quarters)
+
+as-yA (His)
+
+a-mR~ -tam [pronounced as a-mR~ -tan] (eternal)
+
+di-vi (in heaven) ॥3॥  
+
+All there is, is but His glory. He is more than all of this. All of creation is just a quarter of Him, while three quarters of Him are eternally in heaven. (Mantra 3)
+
+</details>

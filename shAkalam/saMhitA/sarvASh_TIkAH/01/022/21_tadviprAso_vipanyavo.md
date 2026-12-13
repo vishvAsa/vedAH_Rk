@@ -463,4 +463,6 @@ tEjO-mayam parama sattva-mayam dhruvam yad Aanandakandam atisundaram adbhutam ya
 The ancients describe the place named as Sri VaikuNTham as your permanent abode that is saluted as the Supreme abode of VishNu; it is the same Supreme abode of the Lord and is the ParamAkAsam beyond tamas known otherwise as Moola Prakruthi; it is the place which is full of lustre and is Suddha Satthvamayam (free from any admixture of RajO or tamO guNams); it is eternal, the basis of all bliss, the most beautiful and wondrous.
 
 namO bhagavatE vaasudevAya dAsan Oppliappan Koli VaradhAchAri SaThakopan
+Sincere Thanks To: 1. Mannargudi Sri. Srinivasan Narayanan for Sanskrit Texts and proof reading 2. Sri. Narasimhan, Sri. Diwakar Kannan, Sri. Murali BhaTTar, Sri. V. C. GovindarAjan and Sri. B.S enthil for providing the beautiful images for this eBook 3. Nedumtheru Sri.Mukund Srinivasan for co-ordinating the image selection 4. Sriman Vasudevan for the YouTube link for the TiruchAnUr Thirumanjanam 5. Smt. Jayashree Muralidharan for eBook assembly
+
 </details>

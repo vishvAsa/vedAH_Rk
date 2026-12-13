@@ -559,3 +559,26 @@ Oh my Mind! You serve as the face of the Lord. You are the seat for the Lord. Yo
 
 (Thanks Sow. Chithralekha)
 </details>
+
+<details><summary>शठकोपः (En) - ४</summary>
+
+**MANTHRAM 4**
+
+प्र तद्विष्णुः स्तवते वीर्याय मृगो न भीमः कुचरो गिरिष्ठाः।  
+यस्योरुषु त्रिषु विक्रमणेषु अधिक्षियन्ति भुवनानि विश्वा॥  
+
+pra tadvishNu: stavatE veeryAya
+
+mrughO na bheema: kucarO girishThA: ।  
+
+yasyOrushu trishu vikramaNEshU
+
+adhikshayanti bhuvanAni viSvA ॥  
+
+— Rg Vedam I.154.2
+
+**MEANING**
+
+The all-pervading Thrivikraman dominates by His prowess like a powerful mountain lion. Within His three extended strides, all His creations rest (find their home). Just as an extraordinarily powerful lion strutting at the foot of the mountain jumps and reaches in a flash the top of the mountain, Our Lord extended His feet to measure the entire Universe. Every one who wishes to attain glory eulogizes the Lord in this way.
+
+</details>
