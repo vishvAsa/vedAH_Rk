@@ -72,10 +72,10 @@ maghónaḥ ← maghávan- (nominal stem)
 म॒घैर्म॒घोनो॒ अति॑ शूर दाशसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शव॑सा॒ ह्यसि॑श्रु॒तो वृ॑त्र॒हत्ये॑न वृत्र॒हा।  
-म॒घैर्म॒घोनो॒ अति॑ शूर दाशसि ॥
+श᳓वसा ह्य् अ᳓सि श्रुतो᳓ वृत्रह᳓त्येन वृत्रहा᳓ ।  
+मघै᳓र् मघो᳓नो अ᳓ति शूर दाशसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

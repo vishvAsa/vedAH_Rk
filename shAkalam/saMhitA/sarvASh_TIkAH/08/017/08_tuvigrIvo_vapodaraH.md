@@ -63,10 +63,10 @@ vr̥trā́ṇi ← vr̥trá- (nominal stem)
 इन्द्रो॑ वृ॒त्राणि॑ जिघ्नते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तु॑वि॒ग्रीवो॑ व॒पोद॑रः सुबा॒हुरन्ध॑सो॒ सदे॑।  
-इन्द्रो॑ वृ॒त्राणि॑ जिघ्नते ॥
+तुविग्री᳓वो वपो᳓दरः सुबाहु᳓र् अ᳓न्धसो स᳓दे ।  
+इ᳓न्द्रो वृत्रा᳓णि जिघ्नते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

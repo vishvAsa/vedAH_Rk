@@ -75,10 +75,10 @@ vibhú ← vibhú- (nominal stem)
 अस॒दित्ते॑ वि॒भु प्र॒भु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं चो॑दय चि॒त्रम॒र्वाग्राध॑ इन्द्र॒ वरे॑ण्यम्।  
-अस॒दित्ते॑ वि॒भु प्र॒भु ॥
+स᳓म् चोदय चित्र᳓म् अर्वा᳓ग् रा᳓ध इन्द्र व᳓रेण्यम् ।  
+अ᳓सद् इ᳓त् ते विभु᳓ प्रभु᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

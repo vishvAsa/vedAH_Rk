@@ -78,10 +78,10 @@ vardhasva ← √vr̥dh- (root)
 ममेद्व॑र्धस्व॒ सुष्टु॑तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये त्वामि॑न्द्र॒ न तु॑ष्टु॒वुरृष॑यो॒ ये च॑ तुष्टु॒वुः।  
-ममेद्व॑र्धस्व॒ सुष्टु॑तः ॥
+ये᳓ त्वा᳓म् इन्द्र न᳓ तुष्टुवु᳓र् ऋ᳓षयो ये᳓ च तुष्टुवुः᳓ ।  
+म᳓मे᳓द् वर्धस्व सु᳓ष्टुतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

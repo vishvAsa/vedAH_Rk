@@ -75,10 +75,10 @@ yáḥ ← yá- (pronoun)
 यस्ते॒ सखि॑भ्य॒ आ वर॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परे॑हि॒ विग्र॒मस्तृ॑त॒मिन्द्रं॑ पृच्छा विप॒श्चित॑म्।  
-यस्ते॒ सखि॑भ्य॒ आ वर॑म् ॥
+प᳓रेहि वि᳓ग्रम् अ᳓स्तृतम् इ᳓न्द्रं पृछा विपश्चि᳓तम् ।  
+य᳓स् ते स᳓खिभ्य आ᳓ व᳓रम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

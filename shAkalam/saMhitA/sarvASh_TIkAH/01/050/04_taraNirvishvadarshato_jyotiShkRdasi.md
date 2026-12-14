@@ -66,10 +66,10 @@ víśvam ← víśva- (nominal stem)
 विश्व॒मा भा॑सि रोच॒नम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त॒रणि॑र्वि॒श्वद॑र्शतो ज्योति॒ष्कृद॑सि सूर्य।  
-विश्व॒मा भा॑सि रोचन ॥
+तर᳓णिर् विश्व᳓दर्शतो ज्योतिष्कृ᳓द् असि सूर्य ।  
+वि᳓श्वम् आ᳓ भासि रोचन ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

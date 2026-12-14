@@ -66,10 +66,10 @@ sutā́vantaḥ ← sutā́vant- (nominal stem)
 सु॒ताव॑न्तो हवामहे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ब्र॒ह्माण॑स्त्वा व॒यं यु॒जा सो॑म॒पामि॑न्द्र सो॒मिनः॑।  
-सु॒ताव॑न्तो हवामहे ॥
+ब्रह्मा᳓णस् त्वा वयं᳓ युजा᳓ सोमपा᳓म् इन्द्र सोमि᳓नः ।  
+सुता᳓वन्तो हवामहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -75,10 +75,10 @@ sū́ryam ← sū́rya- (nominal stem)
 ज्यो᳓क् च सू᳓र्य हशे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपः॑ पृणी॒त भे॑ष॒जं वरू॑थं त॒न्वे॑३ मम॑।  
-ज्योक्च॒ सूर्यं॑ दृ॒शे ॥
+आ᳓पः पृणीत᳓ भेषजं᳓ व᳓रूथं तन्वे᳙३ म᳓म ।  
+ज्यो᳓क् च सू᳓र्यं दृशे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

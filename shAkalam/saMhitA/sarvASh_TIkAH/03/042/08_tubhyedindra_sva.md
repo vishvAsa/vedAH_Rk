@@ -75,10 +75,10 @@ te ← tvám (pronoun)
 ए॒ष रा॑रन्तु ते हृ॒दि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्येदि॑न्द्र॒ स्व ओ॒क्ये॒३॒॑ सोमं॑ चोदामि पी॒तये॑।  
-ए॒ष रा॑रन्तु ते हृ॒दि ॥
+तु᳓भ्ये᳓द् इन्द्र स्व᳓ ओक्ये᳙३ सो᳓मं चोदामि पीत᳓ये ।  
+एष᳓ रारन्तु ते हृदि᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

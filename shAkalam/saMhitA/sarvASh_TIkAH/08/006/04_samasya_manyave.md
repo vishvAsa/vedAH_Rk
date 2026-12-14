@@ -69,10 +69,10 @@ síndhavaḥ ← síndhu- (nominal stem)
 स॒मु॒द्राये॑व॒ सिन्ध॑वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॑स्य म॒न्यवे॒ विशो॒ विश्वा॑ नमन्त कृ॒ष्टयः॑।  
-स॑मु॒द्राये॑व॒ सिन्ध॑वः ॥
+स᳓म् अस्य मन्य᳓वे वि᳓शो वि᳓श्वा नमन्त कुष्ट᳓यः ।  
+समुद्रा᳓येव सि᳓न्धवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ vāvr̥dhvā́ṁsam ← √vr̥dh- (root)
 वा॒वृ॒ध्वांसं॑ चिदद्रिवो दि॒वेदि॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वार्ण त्वा॑ य॒व्याभि॒र्वर्ध॑न्ति शूर॒ ब्रह्मा॑णि।  
-वा॑वृ॒ध्वांसं॑ चिदद्रिवो दि॒वेदि॑वे ॥
+वा᳓र् ण᳓ त्वा यव्या᳓भिर् व᳓र्धन्ति शूर ब्र᳓ह्माणि ।  
+वावृध्वां᳓सं चिद् अद्रिवो दिवे᳓दिवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

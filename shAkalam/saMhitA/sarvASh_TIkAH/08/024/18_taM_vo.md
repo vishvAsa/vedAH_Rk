@@ -66,10 +66,10 @@ yajñébhiḥ ← yajñá- (nominal stem)
 अप्रा॑युभिर्य॒ज्ञेभि॑र्वावृ॒धेन्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं वो॒ वाजा॑नां॒ पति॒महू॑महि श्रव॒स्यवः॑।  
-अप्रा॑युभिर्य॒ज्ञेभि॑र्वावृ॒धेन्य॑म् ॥
+तं᳓ वो वा᳓जानां प᳓तिम् अ᳓हूमहि श्रवस्य᳓वः ।  
+अ᳓प्रायुभिर् यज्ञे᳓भिर् वावृधे᳓न्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

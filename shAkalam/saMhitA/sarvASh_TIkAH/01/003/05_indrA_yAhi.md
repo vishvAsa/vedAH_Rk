@@ -69,10 +69,10 @@ vāghátaḥ ← vāghát- (nominal stem)
 उप॒ ब्रह्मा॑णि वा॒घतः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा या॑हि धि॒येषि॒तो विप्र॑जुतः सु॒ताव॑तः।  
-उप॒ ब्रह्मा॑णि वा॒घतः॑ ॥
+इ᳓न्द्रा᳓ याहि धिये᳓षितो᳓ वि᳓प्रजुतः सुता᳓वतः ।  
+उ᳓प ब्र᳓ह्माणि वाघ᳓तः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

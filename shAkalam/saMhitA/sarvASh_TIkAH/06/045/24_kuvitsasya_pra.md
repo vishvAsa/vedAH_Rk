@@ -72,10 +72,10 @@ varat ← √vr̥- (root)
 शची॑भि॒रप॑ नो वरत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कु॒वित्स॑स्य॒ प्र हि व्र॒जं गोम॑न्तं दस्यु॒हा गम॑त्।  
-शची॑भि॒रप॑ नो वरत् ॥
+कुवि᳓त्सस्य प्र᳓ हि᳓ व्रजं᳓ गो᳓मन्तं दस्युहा᳓ ग᳓मत् ।  
+श᳓चीभिर् अ᳓प नो वरत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

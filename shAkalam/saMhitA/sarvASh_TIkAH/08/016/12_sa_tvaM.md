@@ -81,10 +81,10 @@ sumnám ← sumná- (nominal stem)
 अच्छा॑ च नः सु॒म्नं ने॑षि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स त्वं न॑ इन्द्र॒ वाजे॑भिर्दश॒स्या च॑ गातु॒या च॑।  
-अछा॑ च नः सु॒म्नं ने॑षि ॥
+स᳓ त्वं᳓ न इन्द्र वा᳓जोभिर् दशस्या᳓ च गातुया᳓ च ।  
+अ᳓छा च नः सुम्नं᳓ नेषि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

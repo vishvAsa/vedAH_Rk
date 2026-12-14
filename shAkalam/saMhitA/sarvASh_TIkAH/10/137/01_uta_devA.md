@@ -83,10 +83,10 @@ púnar ← púnar (invariable)
 उ॒ताग॑श्च॒क्रुषं॑ देवा॒ देवा॑ जी॒वय॑था॒ पुनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त दे॑वा॒ अव॑हितं॒ देवा॒ उन्न॑यथा॒ पुनः॑।  
-उ॒ताग॑श्च॒क्रुषं॑ देवा॒ देवा॑ जी॒वय॑था॒ पुनः॑ ॥
+उत᳓ देवा अ᳓वहितं दे᳓वा उ᳓न् नयथा पु᳓नः ।  
+उता᳓गश् चक्रु᳓षं देवा दे᳓वा जीव᳓यथा पु᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

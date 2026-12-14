@@ -66,10 +66,10 @@ yáśasvataḥ ← yáśasvant- (nominal stem)
 तुवि॑द्युम्न॒ यश॑स्वतः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्मान्त्सु तत्र॑ चोद॒येन्द्र॑ रा॒ये रभ॑स्वतः।  
-तुवि॑द्युम्न॒ यश॑स्वतः ॥
+अस्मा᳓न्त् सु᳓ त᳓त्र चोदये᳓न्द्र राये᳓ र᳓भस्वतः ।  
+तु᳓विद्युम्न य᳓शस्वतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

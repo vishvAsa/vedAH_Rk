@@ -75,10 +75,10 @@ sómaḥ ← sóma- (nominal stem)
 प्र सोम॑ इन्द्र सर्पतु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमु॑ त्वा विचर्षणे॒ जनी॑रिवा॒भि संवृ॑तः।  
-प्र सोम॑ इन्द्र सर्पतु ॥
+अय᳓म् उ त्वा विचर्षणे ज᳓नीर् इवाभि᳓ सं᳓वृतः ।  
+प्र᳓ सो᳓म इन्द्र सर्पतु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

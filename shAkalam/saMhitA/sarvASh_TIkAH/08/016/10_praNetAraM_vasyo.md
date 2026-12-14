@@ -66,10 +66,10 @@ yudhā́ ← yúdh- (nominal stem)
 सा॒स॒ह्वांसं॑ यु॒धामित्रा॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॑णे॒तारं॒ वस्यो॒ अच्छा॒ कर्ता॑रं॒ ज्योतिः॑ स॒मत्सु॑।  
-सा॑स॒ह्वांसं॑ यु॒धामित्रा॑न् ॥
+प्रणेता᳓रम् व᳓स्यो अ᳓छा क᳓र्तारं ज्यो᳓तिः सम᳓त्सु ।  
+सासह्वां᳓सम् युधा᳓मि᳓त्रान् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

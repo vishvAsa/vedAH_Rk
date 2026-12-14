@@ -63,10 +63,10 @@ sā́kṣva ← √sah- (root)
 इन्द्र॒ साक्ष्वा॒भिमा॑तिषु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्यु॒म्नेषु॑ पृत॒नाज्ये॑ पृत्सु॒तूर्षु॒ श्रवः॑सु च।  
-इन्द्र॒ साक्ष्वा॒भिमा॑तिषु ॥
+द्युम्ने᳓षु पृतना᳓ज्ये पृत्सुतू᳓र्षु श्र᳓वःसु च ।  
+इ᳓न्द्र सा᳓क्ष्वाभि᳓मातिषु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

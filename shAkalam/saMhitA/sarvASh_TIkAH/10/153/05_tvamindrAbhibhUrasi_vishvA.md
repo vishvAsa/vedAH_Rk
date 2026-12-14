@@ -75,10 +75,10 @@ víśvāḥ ← víśva- (nominal stem)
 स विश्वा॒ भुव॒ आभ॑वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्राभि॒भूर॑सि॒ विश्वा॑ जा॒तान्योज॑सा।  
-स विश्वा॒ भुव॒ आभ॑वः ॥
+त्व᳓म् इन्द्राभिभु᳓र् असि वि᳓श्वा जाता᳓न्य् ओ᳓जसा ।  
+स᳓ वि᳓श्वा भु᳓व आ᳓भवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

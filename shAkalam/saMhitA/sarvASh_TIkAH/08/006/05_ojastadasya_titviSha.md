@@ -72,10 +72,10 @@ ródasī ← ródasī- (nominal stem)
 इन्द्र॒श्चर्मे॑व॒ रोद॑सी ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ओज॒स्तद॑स्य तित्विष उ॒भे यत्स॒मव॑र्तयत्।  
-इन्द्र॒श्चर्मे॑व॒ रोद॑सी ॥
+ओ᳓जस् त᳓द् अस्य तित्विष उभे᳓ य᳓त् सम᳓वर्तयत् ।  
+इ᳓न्द्रश् च᳓र्मेव रो᳓दसी ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

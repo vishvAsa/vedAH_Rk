@@ -78,10 +78,10 @@ vásu ← vásu- (nominal stem)
 वसु॑ स्पा॒र्हं तदा भ॑र ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वी॒डावि॑न्द्र॒ यत्स्थि॒रे यत्पर्शा॑ने॒ परा॑भृतम्।  
-वसु॑ स्पा॒र्हं तदा भ॑र ॥
+य᳓द् वीला᳓व् इन्द्र य᳓त् स्थिरे᳓ य᳓त् प᳓र्शाने प᳓राभृतम् ।  
+व᳓सु स्पार्हं᳓ त᳓द् आ᳓ भर ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ yujā́ ← yúj- (nominal stem)
 त्वया॒ प्रति॑ ब्रुवे यु॒जा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं वर्मा॑सि स॒प्रथः॑ पुरोयो॒धश्च॑ वृत्रहन्।  
-त्वया॒ प्रति॑ ब्रुवे यु॒जा ॥
+त्वं᳓ व᳓र्मासि सप्र᳓थः पुरोयोध᳓श् च वृत्रहन् ।  
+त्व᳓या प्र᳓ति ब्रुवे युजा᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

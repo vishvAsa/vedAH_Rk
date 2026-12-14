@@ -72,10 +72,10 @@ te ← tvám (pronoun)
 शं ते॑ सन्तु॒ प्रचे॑तसे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ विशन्त्वा॒शवः॒ सोमा॑स इन्द्र गिर्वणः।  
-शं ते॑ सन्तु॒ प्रचे॑तसे ॥
+आ᳓ त्वा विशन्त्व् आश᳓वः सो᳓मास इन्द्र गिर्वणः ।  
+शं᳓ ते सन्तु प्र᳓चेतसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -60,10 +60,10 @@ juhūmási ← √hū- (root)
 जु॒हू॒मसि॒ द्यवि॑द्यवि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑रूपकृ॒त्नुमू॒तये॑ सु॒दुघा॑मिव गो॒दुहे॑।  
-जु॑हू॒मसि॒ द्यवि॑द्यवि ॥
+सुरूपकृत्नु᳓म् ऊत᳓ये सुदु᳓घाम् इव गोदु᳓हे ।  
+जुहूम᳓सि द्य᳓विद्यवि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ itthā́ ← itthā́ (invariable)
 इ॒त्था च॒न्द्रम॑सो गृ॒हे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अत्राह॒ गोर॑मन्वत॒ नाम॒ त्वष्टु॑रपी॒च्य᳡म्।  
-इ॒त्था च॒न्द्रम॑सो गृ॒हे ॥
+अ᳓त्रा᳓ह गो᳓र् अमन्वत ना᳓म त्व᳓ष्टुर् अपीच्य᳙म् ।  
+इत्था᳓ चन्द्र᳓मसो गृहे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -70,10 +70,10 @@ tám ← sá- ~ tá- (pronoun)
 येना॑ समु॒द्रमावि॑था॒ तमी॑महे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॒ दश॑ग्व॒मध्रि॑गुं वे॒पय॑न्तं॒ स्व᳡र्णरम्।  
-येना॑ समु॒द्रमावि॑था॒ तमी॑महे ॥
+ये᳓ना द᳓शग्वम् अ᳓ध्रिगुं वेप᳓यन्तं स्व᳙र्णरम् ।  
+ये᳓ना समुद्र᳓म् आ᳓विथा त᳓म् ईमहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

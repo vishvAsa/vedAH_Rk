@@ -75,10 +75,10 @@ viddhí ← √vid- 2 (root)
 वि॒द्धी त्व१॒॑स्य नो॑ वसो ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यमि॑न्द्र त्वा॒यवो॒ऽभि प्र णो॑नुमो वृषन्।  
-वि॒द्धि त्व१॒॑स्य नो॑ वसो ॥
+वय᳓म् इन्द्र त्वाय᳓वो ऽभि᳓ प्र᳓ णोनुमो वृषन् ।  
+विद्धि᳓ त्व् अ᳙स्य᳓ नो वसो ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -81,10 +81,10 @@ sthuḥ ← √sthā- (root)
 मान्तः स्थु॑र्नो॒ अरा॑तयः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा प्र गा॑म प॒थो व॒यं मा य॒ज्ञादि॑न्द्र सो॒मिनः॑।  
-मान्त स्थु॑र्नो॒ अरा॑तयः ॥
+मा᳓ प्र᳓ गाम पथो᳓ वयं᳓ मा᳓ यज्ञा᳓द् इन्द्र सोमि᳓नः ।  
+मा᳓न्त᳓ स्थुर् नो अ᳓रातयः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -66,10 +66,10 @@ kr̥ṣṭī́ḥ ← kr̥ṣṭí- (nominal stem)
 ईशा॑नो॒ अप्र॑तिष्कुतः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषा॑ यू॒थेव॒ वंस॑गः कृ॒ष्टीरि॑य॒र्त्योज॑सा।  
-ईशा॑नो॒ अप्र॑तिष्कुतः ॥
+वृ᳓षा यूथे᳓व वं᳓सगः कृष्टी᳓र् इयर्त्य् ओ᳓जसा ।  
+ई᳓शानो अ᳓प्रतिष्कुतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

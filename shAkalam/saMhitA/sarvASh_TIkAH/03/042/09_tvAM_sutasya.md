@@ -63,10 +63,10 @@ kuśikā́saḥ ← kuśiká- (nominal stem)
 कु॒शि॒कासो॑ अव॒स्यवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां सु॒तस्य॑ पी॒तये॑ प्र॒त्नमि॑न्द्र हवामहे।  
-कु॑शि॒कासो॑ अव॒स्यवः॑ ॥
+त्वां᳓ सुत᳓स्य पीत᳓ये प्रत्न᳓म् इन्द्र हवामहे ।  
+कुशिका᳓सो अवस्य᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

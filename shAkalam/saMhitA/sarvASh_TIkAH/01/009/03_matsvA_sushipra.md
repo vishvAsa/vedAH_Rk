@@ -66,10 +66,10 @@ sávaneṣu ← sávana- 1 (nominal stem)
 सचै॒षु सव॑ने॒ष्वा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मत्स्वा॑ सुशिप्र म॒न्दिभि॒ स्तोमे॑भिर्विश्वचर्षणे।  
-सचै॒षु सव॑ने॒ष्वा ॥
+म᳓त्स्वा सुशिप्र मन्दि᳓भि स्तो᳓मेभिर् विश्वचर्षणे ।  
+स᳓चैषु᳓ स᳓वनेष्व् आ᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

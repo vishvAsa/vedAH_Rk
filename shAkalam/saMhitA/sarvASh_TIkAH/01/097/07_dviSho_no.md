@@ -72,10 +72,10 @@ naḥ ← ahám (pronoun)
 अप॑ नः॒ शोशु॑चद॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द्विषो॑ नो विश्वतोमु॒खाति॑ ना॒वेव॑ पारय।  
-अप॑ नः॒ शोशु॑चद॒घम् ॥
+द्वि᳓षो नो विश्वतोमुखा᳓ति नावे᳓व पारय ।  
+अ᳓प नः शो᳓शुचद् अघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -66,10 +66,10 @@ yajñám ← yajñá- (nominal stem)
 उप॑ य॒ज्ञं सु॒राध॑सम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒मित्के॒शिना॒ हरी॑ सोम॒पेया॑य वक्षतः।  
-उप॑ य॒ज्ञं सु॒राध॑सम् ॥
+इ᳓न्द्रम् इ᳓त् केशि᳓ना ह᳓री सोमपे᳓याय वक्षतः ।  
+उ᳓प यज्ञं᳓ सुरा᳓धसम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

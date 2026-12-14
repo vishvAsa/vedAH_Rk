@@ -72,10 +72,10 @@ yám ← yá- (pronoun)
 यं ते॒ पूर्वं॑ पि॒ता हु॒वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ प्र॒त्नस्यौक॑सो हु॒वे तु॑विप्र॒तिं नर॑म्।  
-यं ते॒ पूर्वं॑ पि॒ता हु॒वे ॥
+अ᳓नु प्रत्न᳓स्यौ᳓कसो हुवे᳓ तुविप्रतिं᳓ न᳓रम् ।  
+यं᳓ ते पू᳓र्वं पिता᳓ हुवे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -63,10 +63,10 @@ kā́myaiḥ ← kā́mya- (nominal stem)
 ग॒णैरिन्द्र॑स्य॒ काम्यैः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑नव॒द्यैर॒भिद्यु॑भिर्म॒खः सह॑स्वदर्चति।  
-ग॒णैरिन्द्र॑स्य॒ काम्यैः॑ ॥
+अनवद्यै᳓र् अभि᳓द्युभिर् मखः᳓ स᳓हस्वद् अर्चति ।  
+गणै᳓र् इ᳓न्द्रस्य का᳓म्यैः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

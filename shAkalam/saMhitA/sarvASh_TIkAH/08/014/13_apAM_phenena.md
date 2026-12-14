@@ -72,10 +72,10 @@ yát ← yá- (pronoun)
 विश्वा॒ यदज॑यः॒ स्पृधः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पां फेने॑न॒ नमु॑चेः॒ शिर॑ इ॒न्द्रोद॑वर्तयः।  
-विश्वा॒ यदज॑यः॒ स्पृधः॑ ॥
+अपां᳓ फे᳓नेन न᳓मुचेः शि᳓र इन्द्रो᳓द् अवर्तयः ।  
+वि᳓श्वा य᳓द् अ᳓जय स्पृ᳓धः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

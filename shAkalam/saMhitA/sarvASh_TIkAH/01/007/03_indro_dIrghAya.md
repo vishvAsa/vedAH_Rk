@@ -78,10 +78,10 @@ ví ← ví (invariable)
 वि᳓ गो᳓भिर् अ᳓द्रिम् ऐरयत्
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ दी॒र्घाय॒ चक्ष॑स॒ आ सूर्यं॑ रोहयद्दि॒वि।  
-वि गोभि॒रद्रि॑मैरयत् ॥
+इ᳓न्द्रो दीर्घा᳓य च᳓क्षस आ᳓ सू᳓र्यं रोहयद् दिवि᳓ ।  
+वि᳓ गो᳓भिर् अ᳓द्रिम् ऐरयत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

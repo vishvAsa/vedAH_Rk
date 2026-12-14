@@ -72,10 +72,10 @@ yáśaḥ ← yáśas- (nominal stem)
 इन्द्र॒ त्वादा॑त॒मिद्यशः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गिर्व॑णः पा॒हि नः॑ सु॒तं मधो॒र्धारा॑भिरज्यसे।  
-इन्द्र॒ त्वादा॑त॒मिद्यशः॑ ॥
+गि᳓र्वणः पाहि᳓ नः सुतं᳓ म᳓धोर् धा᳓राभिर् अज्यसे ।  
+इ᳓न्द्र त्वा᳓दातम् इ᳓द् य᳓शः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -78,10 +78,10 @@ yántaḥ ← √i- 1 (root)
 उ॒देव॒ यन्त॑ उ॒दभिः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अधा॒ हीन्द्र॑ गिर्वण॒ उप॑ त्वा॒ कामा॑न्म॒हः स॑सृ॒ज्महे॑।  
-उ॒देव॒ यन्त॑ उ॒दभिः॑ ॥
+अ᳓धा ही᳓न्द्र गिर्वण उ᳓प त्वा का᳓मान् महः᳓ ससृज्म᳓हे ।  
+उदे᳓व य᳓न्त उद᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

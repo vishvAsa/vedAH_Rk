@@ -72,10 +72,10 @@ dyā́m ← dyú- ~ div- (nominal stem)
 उद्द्याम॑स्तभ्ना॒ ओज॑सा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्रासि वृत्र॒हा व्य१॒॑न्तरि॑क्ष॒मति॑रः।  
-उद्द्याम॑स्तभ्ना॒ ओज॑सा ॥
+त्व᳓म् इन्द्रासि वृत्रहा᳓ व्य् अ᳙१न्त᳓रिक्षम् अतिरः ।  
+उ᳓द् द्या᳓म् अस्तभ्ना ओ᳓जसा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ jahi ← √han- (root)
 अव॑ ब्रह्म॒द्विषो॑ जहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्त्वा॑ मन्दन्तु॒ स्तोमाः॑ कृणु॒ष्व राधो॑ अद्रिवः।  
-अव॑ ब्रह्म॒द्विषो॑ जहि ॥
+उ᳓त् त्वा मन्दन्तु स्तो᳓माः कृणुष्व᳓ रा᳓धो अद्रिवः ।  
+अ᳓व ब्रह्मद्वि᳓षो जहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

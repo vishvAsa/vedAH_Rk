@@ -69,10 +69,10 @@ sūrya ← sū́rya- (nominal stem)
 अस्ता॑रमेषि सूर्य ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उद्घेद॒भि श्रु॒ताम॑घं वृष॒भं नर्या॑पसम्।  
-अस्ता॑रमेषि सूर्य ॥
+उ᳓द् घे᳓द् अभि᳓ श्रुता᳓मघं वृषभं᳓ न᳓र्यापसम् ।  
+अ᳓स्तारम् एषि सूर्य ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

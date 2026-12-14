@@ -84,10 +84,10 @@ ráṇāya ← ráṇa- (nominal stem)
 महे᳓ र᳓णाय च᳓क्षमे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन।  
-म॒हे रणा॑य॒ चक्ष॑से ॥
+आ᳓पो हि᳓ ष्ठा᳓ मयोभु᳓वस् ता᳓ न ऊर्जे᳓ दधातन ।  
+महे᳓ र᳓णाय च᳓क्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

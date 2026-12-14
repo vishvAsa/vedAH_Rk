@@ -72,10 +72,10 @@ víśvāni ← víśva- (nominal stem)
 चक्रिं॒ विश्वा॑नि॒ चक्र॑ये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमे॑नं सृजता सु॒ते म॒न्दिमिन्द्रा॑य म॒न्दिने॑।  
-चक्रिं॒ विश्वा॑नि॒ चक्र॑ये ॥
+ए᳓म् एनं सृजता सुते᳓ मन्दि᳓म् इ᳓न्द्राय मन्दि᳓ने ।  
+च᳓क्रिं वि᳓श्वानि च᳓क्रये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

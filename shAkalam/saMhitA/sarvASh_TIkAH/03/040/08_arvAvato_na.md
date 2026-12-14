@@ -78,10 +78,10 @@ naḥ ← ahám (pronoun)
 इमा᳓ जुषस्व नो गि᳓रः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्वा॒वतो॑ न॒ आ ग॑हि परा॒वत॑श्च वृत्रहन्।  
-इ॒मा जु॑षस्व नो॒ गिरः॑ ॥
+अर्वाव᳓तो न आ᳓ गहि पराव᳓तश् च वृत्रहन् ।  
+इमा᳓ जुषस्व नो गि᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

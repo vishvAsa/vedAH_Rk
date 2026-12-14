@@ -75,10 +75,10 @@ sū́ryaḥ ← sū́rya- (nominal stem)
 अ॒हं सूर्य॑ इवाजनि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हमिद्धि पि॒तुष्परि॑ मे॒धामृ॒तस्य॑ ज॒ग्रभ॑।  
-अ॒हं सूर्य॑ इवाजनि ॥
+अह᳓म् इ᳓द् धि᳓ पितु᳓ष् प᳓रि मेधा᳓म् ऋत᳓स्य जग्र᳓भ ।  
+अहं᳓ सू᳓र्य इवाजनि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

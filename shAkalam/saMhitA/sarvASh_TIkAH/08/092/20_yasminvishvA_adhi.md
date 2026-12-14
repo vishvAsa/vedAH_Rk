@@ -69,10 +69,10 @@ suté ← √su- (root)
 इन्द्रं॑ सु॒ते ह॑वामहे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॒न्विश्वा॒ अधि॒ श्रियो॒ रण॑न्ति स॒प्त सं॒सदः॑।  
-इन्द्रं॑ सु॒ते ह॑वामहे ॥
+य᳓स्मिन् वि᳓श्वा अ᳓धि श्रि᳓यो र᳓णन्ति सप्त᳓ संस᳓दः ।  
+इ᳓न्द्रं सुते᳓ हवामहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

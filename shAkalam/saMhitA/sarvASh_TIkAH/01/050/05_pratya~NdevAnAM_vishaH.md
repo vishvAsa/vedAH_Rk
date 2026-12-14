@@ -72,10 +72,10 @@ víśvam ← víśva- (nominal stem)
 प्र॒त्यङ्विश्वं॒ स्व॑र्दृ॒शे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्यङ्दे॒वानां॒ विशः॑ प्र॒त्यङ्ङुदे॑षि॒ मानु॑षीः।  
-प्र॒त्यङ्विश्वं॒ स्व᳡र्दृ॒शे ॥
+प्रत्य᳓ङ् देवा᳓नां वि᳓शः प्रत्य᳓ङ्ङ् उ᳓द् एषि मा᳓नुषीः ।  
+प्रत्य᳓ङ् वि᳓श्वं स्व᳙र् दृशे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

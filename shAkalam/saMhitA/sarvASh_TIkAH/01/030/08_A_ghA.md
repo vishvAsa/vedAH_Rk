@@ -72,10 +72,10 @@ vā́jebhiḥ ← vā́ja- (nominal stem)
 वाजे॑भि॒रुप॑ नो॒ हव॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ घा॑ गम॒द्यदि॒ श्रव॑त्सह॒स्रिणी॑भिरू॒तिभिः॑।  
-वाजे॑भि॒रुप॑ नो॒ हव॑म् ॥
+आ᳓ घा गमद् य᳓दि श्र᳓वत् सहस्रि᳓णीभिर् ऊति᳓भिः ।  
+वा᳓जेभिर् उ᳓प नो ह᳓वम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

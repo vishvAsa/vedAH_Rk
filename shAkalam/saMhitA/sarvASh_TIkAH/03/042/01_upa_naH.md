@@ -75,10 +75,10 @@ yáḥ ← yá- (pronoun)
 हरि॑भ्यां॒ यस्ते॑ अस्म॒युः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ नः सु॒तमा ग॑हि॒ सोम॑मिन्द्र॒ गवा॑शिरम्।  
-हरि॑भ्यां॒ यस्ते॑ अस्म॒युः ॥
+उ᳓प नः सुत᳓म् आ᳓ गहि सो᳓मम् इन्द्र ग᳓वाशिरम् ।  
+ह᳓रिभ्यां य᳓स् ते अस्मयुः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

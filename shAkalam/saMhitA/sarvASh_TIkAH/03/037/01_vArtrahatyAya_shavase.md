@@ -63,10 +63,10 @@ vartayāmasi ← √vr̥t- (root)
 इन्द्र॒ त्वा व॑र्तयामसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वार्त्र॑हत्याय॒ शव॑से पृतना॒षाह्या॑य च।  
-इन्द्र॒ त्वा व॑र्तयामसि ॥
+वा᳓र्त्रहत्याय श᳓वसे पृतनाषा᳓ह्याय च ।  
+इ᳓न्द्र त्वा᳓ वर्तयामसि ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

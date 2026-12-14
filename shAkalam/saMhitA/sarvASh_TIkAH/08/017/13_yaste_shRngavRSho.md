@@ -72,10 +72,10 @@ ní ← ní (invariable)
 न्य॑स्मिन्दध्र॒ आ मनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्ते॑ शृङ्गवृषो नपा॒त्प्रण॑पात्कुण्ड॒पाय्यः॑।  
-न्य᳡स्मिन्दध्र॒ आ मनः॑ ॥
+य᳓स् ते शृङ्गवृषो नपात् प्र᳓णपात् कुण्डपा᳓य्यः ।  
+न्य् अ᳙स्मिन् दध्र आ᳓ म᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ arcati ← √r̥c- (root)
 इन्द्रा॑य शू॒षम॑र्चति ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॒तेसु॑ते॒ न्यो᳡कसे बृ॒हद्बृ॑ह॒त एद॒रिः।  
-इन्द्रा॑य शू॒षम॑र्चति ॥
+सुते᳓सुते न्यो᳙कसे बृह᳓द् बृहत᳓ ए᳓द् अरिः᳓ ।  
+इ᳓न्द्राय शूष᳓म् अर्चति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

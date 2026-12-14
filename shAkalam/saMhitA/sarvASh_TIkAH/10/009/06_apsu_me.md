@@ -69,10 +69,10 @@ viśváśambhuvam ← viśváśambhū- (nominal stem)
 अ॒ग्निं च॑ वि॒श्वश॑म्भुवम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒प्सु मे॒ सोमो॑ अब्रवीद॒न्तर्विश्वा॑नि भेष॒जा।  
-अ॒ग्निं च॑ वि॒श्वशं॑भुवम् ॥
+अप्सु᳓ मे सो᳓मो अब्रवीद् अन्त᳓र् वि᳓श्वानि भेषजा᳓ ।  
+अग्निं᳓ च विश्व᳓शंभुवम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

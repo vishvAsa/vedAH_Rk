@@ -72,10 +72,10 @@ vr̥trā́ṇi ← vr̥trá- (nominal stem)
 वृ॒त्राणि॑ वृत्रहञ्जहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ प्रेहि॑ पु॒रस्त्वं विश्व॒स्येशा॑न॒ ओज॑सा।  
-वृ॒त्राणि॑ वृत्रहं जहि ॥
+इ᳓न्द्र प्रे᳓हि पुर᳓स् त्वं᳓ वि᳓श्वस्ये᳓शान ओ᳓जसा ।  
+वृत्रा᳓णि वृत्रहं जहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

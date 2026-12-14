@@ -66,10 +66,10 @@ ukthéṣu ← ukthá- (nominal stem)
 उ॒क्थेष्वि॑न्द्र गिर्वणः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रा॑र॒न्धि सव॑नेषु ण ए॒षु स्तोमे॑षु वृत्रहन्।  
-उ॒क्थेष्वि॑न्द्र गिर्वणः ॥
+रारन्धि᳓ स᳓वनेषु ण एषु᳓ स्तो᳓मेषु वृत्रहन् ।  
+उक्थे᳓ष्व् इन्द्र गिर्वणः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

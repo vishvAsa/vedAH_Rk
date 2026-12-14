@@ -72,10 +72,10 @@ kṣáyam ← kṣáya- (nominal stem)
 क्षयं॑ च॒न्द्रास॒ इन्द॑वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ सोमाः॑ सु॒ता इ॒मे तव॒ प्र य॑न्ति सत्पते।  
-क्षयं॑ च॒न्द्रास॒ इन्द॑वः ॥
+इ᳓न्द्र सो᳓माः सुता᳓ इमे᳓ त᳓व प्र᳓ यन्ति सत्पते ।  
+क्ष᳓यं चन्द्रा᳓स इ᳓न्दवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

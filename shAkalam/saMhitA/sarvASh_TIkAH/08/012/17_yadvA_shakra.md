@@ -79,10 +79,10 @@ sám ← sám (invariable)
 अ॒स्माक॒मित्सु॒ते र॑णा॒ समिन्दु॑भिः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा॑ शक्र परा॒वति॑ समु॒द्रे अधि॒ मन्द॑से।  
-अ॒स्माक॒मित्सु॒ते र॑णा॒ समिन्दु॑भिः ॥
+य᳓द् वा शक्र पराव᳓ति समुद्रे᳓ अ᳓धि म᳓न्दसे ।  
+अस्मा᳓कम् इ᳓त् सुते᳓ रणा स᳓म् इ᳓न्दुभिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -91,10 +91,10 @@ sahá ← sahá (invariable)
 अग्ने प्रजया सह ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तुभ्य॒मग्रे॒पर्य॑वहन्त्सू॒र्यां व॑ह॒तुना॑ स॒ह।  
-स नः॒ पति॑भ्यो जा॒यां दा अ॑ग्ने प्र॒जया॑स॒ह ॥
+तु᳓भ्यम् अ᳓ग्रे प᳓र्य् अवहन्त् सूर्यां᳓ वहतु᳓ना सह᳓ ।  
+स᳓ नः प᳓तिभ्यो जायां᳓ दा᳓ अग्ने प्रज᳓या सह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

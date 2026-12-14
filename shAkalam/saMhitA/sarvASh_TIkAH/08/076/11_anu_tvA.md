@@ -69,10 +69,10 @@ yát ← yá- (pronoun)
 इन्द्र॒ यद्द॑स्यु॒हाभ॑वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ त्वा॒ रोद॑सी उ॒भे क्रक्ष॑माणमकृपेताम्।  
-इन्द्र॒ यद्द॑स्यु॒हाभ॑वः ॥
+अ᳓नु त्वा रो᳓दसी उभे᳓ क्र᳓क्षमाणम् अकृपेताम् ।  
+इ᳓न्द्र य᳓द् दस्युहा᳓भवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

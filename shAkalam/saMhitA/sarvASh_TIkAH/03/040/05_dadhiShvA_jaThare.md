@@ -66,10 +66,10 @@ táva ← tvám (pronoun)
 तव॑ द्यु॒क्षास॒ इन्द॑वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-द॑धि॒ष्वा ज॒ठरे॑ सु॒तं सोम॑मिन्द्र॒ वरे॑ण्यम्।  
-तव॑ द्यु॒क्षास॒ इन्द॑वः ॥
+दधिष्वा᳓ जठ᳓रे सुतं᳓ सो᳓मम् इन्द्र व᳓रेण्यम् ।  
+त᳓व द्युक्षा᳓स इ᳓न्दवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

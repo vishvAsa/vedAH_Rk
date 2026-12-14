@@ -73,10 +73,10 @@ yāti ← √yā- 1 (root)
 ताभि॑र्याति॒ स्वयु॑क्तिभिः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अयु॑क्त स॒प्त शु॒न्ध्युवः॒ सूरो॒ रथ॑स्य न॒प्त्यः᳡।  
-ताभि॑र्याति॒ स्वयु॑क्तिभिः ॥
+अ᳓युक्त सप्त᳓ शुन्ध्यु᳓वः सू᳓रो र᳓थस्य नप्त्यः᳙ ।  
+ता᳓भिर् याति स्व᳓युक्तिभिः ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

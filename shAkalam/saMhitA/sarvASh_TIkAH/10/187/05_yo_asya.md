@@ -75,10 +75,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो अ॒स्य पा॒रे रज॑सः शु॒क्रो अ॒ग्निरजा॑यत।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ अस्य᳓ पारे᳓ र᳓जसः शुक्रो᳓ अग्नि᳓र् अ᳓जायत ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

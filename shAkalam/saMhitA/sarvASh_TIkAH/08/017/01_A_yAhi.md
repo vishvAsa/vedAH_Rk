@@ -87,10 +87,10 @@ sadaḥ ← √sad- (root)
 ए᳓दं᳓ बर्हिः᳓ सदो म᳓म
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ या॑हि सुषु॒मा हि त॒ इन्द्र॒ सोमं॒ पिबा॑ इ॒मम्।  
-एदं ब॒र्हिः स॑दो॒ मम॑ ॥
+आ᳓ याहि सुषुमा᳓ हि᳓ त इ᳓न्द्र सो᳓मं पि᳓बा इम᳓म् ।  
+ए᳓दं᳓ बर्हिः᳓ सदो म᳓म ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

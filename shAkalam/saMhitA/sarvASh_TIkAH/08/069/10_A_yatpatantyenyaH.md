@@ -74,10 +74,10 @@ sómam ← sóma- (nominal stem)
 अ॒प॒स्फुरं॑ गृभायत॒ सोम॒मिन्द्रा॑य॒ पात॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यत्पत॑न्त्ये॒न्यः᳡ सु॒दुघा॒ अन॑पस्फुरः।  
-अ॑प॒स्फुरं॑ गृभायत॒ सोम॒मिन्द्रा॑य॒ पात॑वे ॥
+आ᳓ य᳓त् प᳓तन्त्य् एन्यः᳙ सुदु᳓घा अ᳓नपस्फुरः ।  
+अपस्फु᳓रं गृभायत सो᳓मम् इ᳓न्द्राय पा᳓तवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

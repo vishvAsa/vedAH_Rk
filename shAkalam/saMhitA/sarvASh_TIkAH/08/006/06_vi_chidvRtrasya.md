@@ -66,10 +66,10 @@ vr̥ṣṇínā ← vr̥ṣṇí- (nominal stem)
 शिरो॑ बिभेद वृ॒ष्णिना॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि चि॑द्वृ॒त्रस्य॒ दोध॑तो॒ वज्रे॑ण श॒तप॑र्वणा।  
-शिरो॑ बिभेद वृ॒ष्णिना॑ ॥
+वि᳓ चिद् वृत्र᳓स्य दो᳓धतो व᳓ज्रेण शत᳓पर्वणा ।  
+शि᳓रो बिभेद् वृष्णि᳓ना ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

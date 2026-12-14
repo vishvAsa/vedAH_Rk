@@ -72,10 +72,10 @@ sú ← sú (invariable)
 पिबा॒ सु शि॑प्रि॒न्नन्ध॑सः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नो॑ याहि सु॒ताव॑तो॒ऽस्माकं॑ सुष्टु॒तीरुप॑।  
-पिबा॒ सु शि॑प्रि॒न्रन्ध॑सः ॥
+आ᳓ नो याहि सुता᳓वतो ऽस्मा᳓कं सुष्टुती᳓र् उ᳓प ।  
+पि᳓बा सु᳓ शिप्रिन्न् अ᳓न्धसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

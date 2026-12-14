@@ -75,10 +75,10 @@ sugopā́tamaḥ ← sugopā́tama- (nominal stem)
 स सु॑गो॒पात॑मो॒ जनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मरु॑तो॒ यस्य॒ हि क्षये॑ पा॒था दि॒वो वि॑महसः।  
-स सु॑गो॒पात॑मो॒ जनः॑ ॥
+म᳓रुतो य᳓स्य हि᳓ क्ष᳓ये पाथा᳓ दिवो᳓ विमहसः ।  
+स᳓ सुगोपा᳓तमो ज᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

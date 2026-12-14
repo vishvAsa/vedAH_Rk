@@ -82,10 +82,10 @@ aṅgá ← aṅgá (invariable)
 उ॒ग्रं तत्प॑त्यते॒ शव॒ इन्द्रो॑ अ॒ङ्ग ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यश्चि॒द्धि त्वा॑ ब॒हुभ्य॒ आ सु॒तावाँ॑ आ॒विवा॑सति।  
-उ॒ग्रं तत्प॑त्यते॒ शव॒ इन्द्रो॑ अ॒ङ्ग ॥
+य᳓श् चिद् धि᳓ त्वा बहु᳓भ्य आ᳓ सुता᳓वाँ आवि᳓वासति ।  
+उग्रं᳓ त᳓त् पत्यते श᳓व इ᳓न्द्रो अङ्ग᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

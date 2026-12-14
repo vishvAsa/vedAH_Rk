@@ -72,10 +72,10 @@ yemire ← √yam- (root)
 दे॒वास्त॑ इन्द्र स॒ख्याय॑ येमिरे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒भ्राजं॒ ज्योति॑षा॒ स्व१॒॑रग॑च्छो रोच॒नं दि॒वः।  
-दे॒वास्त॑ इन्द्र स॒ख्याय॑ येमिरे ॥
+विभ्रा᳓जं ज्यो᳓तिषा स्व᳙१र् अ᳓गछो रोचनं᳓ दिवः᳓ ।  
+देवा᳓स् त इन्द्र सख्या᳓य येमिरे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

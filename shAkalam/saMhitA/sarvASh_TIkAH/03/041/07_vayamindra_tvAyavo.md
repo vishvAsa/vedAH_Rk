@@ -66,10 +66,10 @@ vaso ← vásu- (nominal stem)
 उ॒त त्वम॑स्म॒युर्व॑सो ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यमि॑न्द्र त्वा॒यवो॑ ह॒विष्म॑न्तो जरामहे।  
-उ॒त त्वम॑स्म॒युर्व॑सो ॥
+वय᳓म् इन्द्र त्वाय᳓वो हवि᳓ष्मन्तो जरामहे ।  
+उत᳓ त्व᳓म् अस्मयु᳓र् वसो ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

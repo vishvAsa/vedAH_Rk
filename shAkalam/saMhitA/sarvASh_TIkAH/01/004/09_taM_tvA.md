@@ -66,10 +66,10 @@ sātáye ← sātí- (nominal stem)
 धना॑नामिन्द्र सा॒तये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं त्वा॒ वाजे॑षु वा॒जिनं॑ वा॒जया॑मः शतक्रतो।  
-धना॑नामिन्द्र सा॒तये॑ ॥
+तं᳓ त्वा वा᳓जेषु वाजि᳓नं वाज᳓यामः शतक्रतो ।  
+ध᳓नानाम् इन्द्र सात᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

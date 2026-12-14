@@ -69,10 +69,10 @@ vr̥trahā́ ← vr̥trahán- (nominal stem)
 अहिं॑ च वृत्र॒हाव॑धीत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नव॒ यो न॑व॒तिं पुरो॑ बि॒भेद॑ बा॒ह्वो᳡जसा।  
-अहिं॑ च वृत्र॒हाव॑धीत् ॥
+न᳓व यो᳓ नवतिं᳓ पु᳓रो बिभे᳓द बाह्वो᳙जसा ।  
+अ᳓हिं च वृत्रहा᳓वधीत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

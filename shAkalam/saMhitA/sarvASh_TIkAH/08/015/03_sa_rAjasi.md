@@ -72,10 +72,10 @@ yántave ← √yam- (root)
 इन्द्र॒ जैत्रा॑ श्रव॒स्या॑ च॒ यन्त॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स रा॑जसि पुरुष्टुतँ॒ एको॑ वृ॒त्राणि॑ जिघ्नसे।  
-इन्द्र॒ जैत्रा॑ श्रवस्या᳡ च॒ यन्त॑वे ॥
+स᳓ राजसि पुरुष्टुतँ ए᳓को वृत्रा᳓णि जिघ्नसे ।  
+इ᳓न्द्र जै᳓त्रा श्रवस्य च य᳓न्तवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

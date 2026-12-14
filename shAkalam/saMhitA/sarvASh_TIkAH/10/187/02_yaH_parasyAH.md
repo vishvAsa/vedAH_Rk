@@ -79,10 +79,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः पर्षद् अति द्विषः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः पर॑स्याः परा॒वत॑स्ति॒रो धन्वा॑ति॒रोच॑ते।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यः᳓ प᳓रस्याः पराव᳓तस् तिरो᳓ ध᳓न्वातिरो᳓चते ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

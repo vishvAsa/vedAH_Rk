@@ -69,10 +69,10 @@ kāṇvásya ← kāṇvá- (nominal stem)
 ए॒वेत्का॒ण्वस्य॑ बोधतम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये वां॒ दंसां॑स्यश्विना॒ विप्रा॑सः परिमामृ॒शुः।  
-ए॒वेत्का॒ण्वस्य॑ बोधतम् ॥
+ये᳓ वाम् दं᳓सांस्य् अश्विना वि᳓प्रासः परिमामृशुः᳓ ।  
+एवे᳓त् काण्व᳓स्य बोधतम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

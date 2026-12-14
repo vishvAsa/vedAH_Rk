@@ -77,10 +77,10 @@ ayám ← ayám (pronoun)
 अ॒यं मे॑ वि॒श्वभे॑षजो॒ऽयं शि॒वाभि॑मर्शनः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं मे॒ हस्तो॒ भग॑वान॒यं मे॒ भग॑वत्तरः।  
-अ॒यं मे॑ वि॒श्वभे॑षजो॒ऽयं शि॒वाभि॑मर्शनः ॥
+अयं᳓ मे ह᳓स्तो भ᳓गवान् अयं᳓ मे भ᳓गवत्तरः ।  
+अयं᳓ मे विश्व᳓भेषजो ऽयं᳓ शिवा᳓भिमर्शनः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

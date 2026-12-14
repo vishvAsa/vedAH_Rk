@@ -77,10 +77,10 @@ suṣirā́m ← suṣirá- (nominal stem)
 अ॒नु॒क्षर॑न्ति का॒कुदं॑ सू॒र्म्यं॑ सुषि॒रामि॑व ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑दे॒वो अ॑सि वरुण॒ यस्य॑ ते स॒प्त सिन्ध॑वः।  
-अ॑नु॒क्षर॑न्ति का॒कुदं॑ सू॒र्यं᳡ सुषि॒रामि॑व ॥
+सुदेवो᳓ असि वरुण य᳓स्य ते सप्त᳓ सि᳓न्धवः ।  
+अनुक्ष᳓रन्ति काकु᳓दं सूर्यं᳙ सुषिरा᳓म् इव ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

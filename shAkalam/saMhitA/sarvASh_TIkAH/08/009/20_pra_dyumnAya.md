@@ -69,10 +69,10 @@ pracetasā ← prácetas- (nominal stem)
 प्र दक्षा॑य प्रचेतसा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र द्यु॒म्नाय॒ प्र शव॑से॒ प्र नृ॒षाह्या॑य॒ शर्म॑णे।  
-प्र दक्षा॑य प्रचेतसा ॥
+प्र᳓ द्युम्ना᳓य प्र᳓ श᳓वसे प्र᳓ नृषा᳓ह्याय श᳓र्मणे ।  
+प्र᳓ द᳓क्षाय प्रचेतसा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

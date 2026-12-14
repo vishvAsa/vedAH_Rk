@@ -72,10 +72,10 @@ tā́m ← sá- ~ tá- (pronoun)
 ताम॒स्मे रा॑साथा॒मिष॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या नः॒ पीप॑रद॒श्विना॒ ज्योति॑ष्मती॒ तम॑स्ति॒रः।  
-ताम॒स्मे रा॑सता॒मिष॑म् ॥
+या᳓ नः पी᳓परद् अश्विना ज्यो᳓तिष्मती त᳓मस् तिरः᳓ ।  
+ता᳓म् अस्मे᳓ रासताम् इ᳓षम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

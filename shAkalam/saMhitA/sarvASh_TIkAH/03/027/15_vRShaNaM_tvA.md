@@ -69,10 +69,10 @@ dī́dyatam ← √dī- 1 (root)
 अग्ने॒ दीद्य॑तं बृ॒हत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृष॑णं त्वा व॒यं वृ॑ष॒न्वृष॑णः॒ समि॑धीमहि।  
-अग्ने॒ दीद्य॑तं बृ॒हत् ॥
+वृ᳓षणं त्वा वयं᳓ वृषन् वृ᳓षणः स᳓म् इधीमहि ।  
+अ᳓ग्ने दी᳓द्यतं बृह᳓त् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

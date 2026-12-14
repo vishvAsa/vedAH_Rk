@@ -75,10 +75,10 @@ r̥ṇóḥ ← √r̥- 1 (root)
 ऋ॒णोरक्षं॒ न च॒क्र्योः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ घ॒ त्वावा॒न्त्मना॒प्त स्तो॒तृभ्यो॑ धृष्णविया॒नः।  
-ऋ॒णोरक्षं॒ न च॑क्र्योः᳡ ॥
+आ᳓ घ त्वा᳓वान् त्म᳓नाप्त᳓ स्तोतृ᳓भ्यो धृष्णव् इयानः᳓ ।  
+ऋणो᳓र् अ᳓क्षं न᳓ चक्रयोः᳙ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

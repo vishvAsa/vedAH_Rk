@@ -69,10 +69,10 @@ navatī́ḥ ← navatí- (nominal stem)
 जघान नवतीर्नव
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रो॑ दधी॒चो अ॒स्थभि॑र्वृ॒त्राण्यप्र॑तिष्कुतः।  
-ज॒घान॑ नव॒तीर्नव॑ ॥
+इ᳓न्द्रो दधीचो᳓ अस्थ᳓भिर् वृत्रा᳓ण्य् अ᳓प्रतिष्कुतः ।  
+जघा᳓न नवती᳓र् न᳓व ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

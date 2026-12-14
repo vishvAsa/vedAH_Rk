@@ -63,10 +63,10 @@ dásyūn ← dásyu- (nominal stem)
 अव॒ दस्यूँ॑रधूनुथाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा॒याभि॑रु॒त्सिसृ॑प्सत इन्द्र॒ द्यामा॒रुरु॑क्षतः।  
-अव॒ दस्यूँ॑रधूनुथाः ॥
+माया᳓भिर् उत्सि᳓सृप्सत इ᳓न्द्र द्या᳓म् आरु᳓रुक्षतः ।  
+अ᳓व द᳓स्यूँर् अधूनुथाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

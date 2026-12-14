@@ -75,10 +75,10 @@ yathā ← yathā (invariable)
 भ्राज॑न्तो अ॒ग्नयो॑ यथा ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अदृ॑श्रन्नस्य के॒तवो॒ वि र॒श्मयो॒ जनाँ॒ अनु॑।  
-भ्राज॑न्तो अ॒ग्नयो॑ यथा ॥
+अ᳓दृश्रन्न् अस्य केत᳓वो वि᳓ रश्म᳓यो ज᳓नाँ अ᳓नु ।  
+भ्रा᳓जन्तो अग्न᳓यो यथा ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

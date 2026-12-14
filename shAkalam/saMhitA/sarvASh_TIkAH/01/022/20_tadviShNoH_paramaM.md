@@ -114,10 +114,10 @@ iva ← iva (invariable)
 ह- तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः दिवीव चक्षुराततमिति ॥ १८ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्विष्णोः॑ पर॒मं प॒दं सदा॑ पश्यन्ति सू॒रयः॑।  
-दि॒वी᳡व॒ चक्षु॒रात॑तम् ॥
+त᳓द् वि᳓ष्णोः परमं᳓ पदं᳓ स᳓दा पश्यन्ति सूर᳓यः ।  
+दिवी᳓व च᳓क्षुर् आ᳓ततम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

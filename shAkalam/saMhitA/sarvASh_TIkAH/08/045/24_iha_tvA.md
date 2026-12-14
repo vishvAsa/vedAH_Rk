@@ -69,10 +69,10 @@ yáthā ← yáthā (invariable)
 सरो॑ गौ॒रो यथा॑ पिब ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ह त्वा॒ गोप॑रीणसा म॒हे म॑न्दन्तु॒ राध॑से।  
-सरो॑ गौ॒रो यथा॑ पिब ॥
+इह᳓ त्वा गो᳓परीणसा महे᳓ मन्दन्तु रा᳓धसे ।  
+स᳓रो गौरो᳓ य᳓था पिब ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

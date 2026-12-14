@@ -69,10 +69,10 @@ vardhantu ← √vr̥dh- (root)
 तमिद्व॑र्धन्तु नो॒ गिरः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रिक॑द्रुकेषु॒ चेत॑नं दे॒वासो॑ य॒ज्ञम॑त्नत।  
-तमिद्व॑र्धन्तु नो॒ गिरः॑ ॥
+त्रि᳓कद्रुकेषु चे᳓तनं देवा᳓सो यज्ञ᳓म् अत्नत ।  
+त᳓म् इ᳓द् वर्धन्तु नो गि᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

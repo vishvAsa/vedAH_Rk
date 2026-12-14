@@ -79,10 +79,10 @@ sám ← sám (invariable)
 उ॒क्थे वा॒ यस्य॒ रण्य॑सि॒ समिन्दु॑भिः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वासि॑ सुन्व॒तो वृ॒धो यज॑मानस्य सत्पते।  
-उ॒क्थे वा॒ यस्य॒ रण्य॑सि॒ समिन्दु॑भिः ॥
+य᳓द् वा᳓सि सुन्वतो᳓ वृधो᳓ य᳓जमानस्य सत्पते ।  
+उक्थे᳓ वा य᳓स्य र᳓ण्यसि स᳓म् इ᳓न्दुभिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

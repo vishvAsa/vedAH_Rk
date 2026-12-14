@@ -69,10 +69,10 @@ vājínam ← vājín- (nominal stem)
 प्रावो॒ वाजे॑षु वा॒जिन॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒स्य पी॒त्वा श॑तक्रतो घ॒नो वृ॒त्राणा॑मभवः।  
-प्रावो॒ वाजे॑षु वा॒जिन॑म् ॥
+अस्य᳓ पीत्वा᳓ शतक्रतो घनो᳓ वृत्रा᳓णाम् अभवः ।  
+प्रा᳓वो वा᳓जेषु वाजि᳓नम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

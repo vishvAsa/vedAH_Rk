@@ -83,10 +83,10 @@ nábhaḥ ← nábhas- (nominal stem)
 आ वां॒ स्तोमा॑ इ॒मे मम॒ नभो॒ न चु॑च्यवीरत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ नू॒नं र॒घुव॑र्तनिं॒ रथं॑ तिष्ठाथो अश्विना।  
-आ वां॒ स्तोमा॑ इ॒मे मम॒ नभो॒ न चु॑च्यवीरत ॥
+आ᳓ नूनं᳓ रघु᳓वर्तनिं र᳓थं तिष्ठाथो अश्विना ।  
+आ᳓ वां स्तो᳓मा इमे᳓ म᳓म न᳓भो न᳓ चुच्यवीरत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

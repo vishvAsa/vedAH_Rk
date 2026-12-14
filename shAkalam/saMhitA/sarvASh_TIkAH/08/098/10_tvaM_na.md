@@ -75,10 +75,10 @@ vīrám ← vīrá- (nominal stem)
 आ वी॒रं पृ॑तना॒षह॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं न॑ इ॒न्द्रा भ॑रँ॒ ओजो॑ नृ॒म्णं श॑तक्रतो विचर्षणे।  
-आ वी॒रं पृ॑तना॒षह॑म् ॥
+त्वं᳓ न इन्द्रा᳓ भरँ ओ᳓जो नृम्णं᳓ शतक्रतो विचर्षणे ।  
+आ᳓ वीरं᳓ पृतनाष᳓हम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

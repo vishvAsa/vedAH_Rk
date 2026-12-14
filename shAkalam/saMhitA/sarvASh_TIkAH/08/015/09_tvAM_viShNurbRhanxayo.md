@@ -75,10 +75,10 @@ tvā́m ← tvám (pronoun)
 त्वां शर्धो॑ मद॒त्यनु॒ मारु॑तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां विष्णु॑र्बृ॒हन्क्षयो॑ मि॒त्रो गृ॑णाति॒ वरु॑णः।  
-त्वां शर्धो॑ मद॒त्यनु॒ मारु॑तम् ॥
+त्वां᳓ वि᳓ष्णुर् बृह᳓न् क्ष᳓यो मित्रो᳓ गृणाति व᳓रुणः ।  
+त्वां᳓ श᳓र्धो मदत्य् अ᳓नु मा᳓रुतम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

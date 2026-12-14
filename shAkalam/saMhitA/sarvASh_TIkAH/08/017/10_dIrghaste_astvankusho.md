@@ -66,10 +66,10 @@ yájamānāya ← √yaj- (root)
 यज॑मानाय सुन्व॒ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दी॒र्घस्ते॑ अस्त्वङ्कु॒शो येना॒ वसु॑ प्र॒यच्छ॑सि।  
-यज॑मानाय सुन्व॒ते ॥
+दीर्घ᳓स् ते अस्त्व् अङ्कुशो᳓ ये᳓ना व᳓सु प्रय᳓छसि ।  
+य᳓जमानाय सुन्वते᳓ ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

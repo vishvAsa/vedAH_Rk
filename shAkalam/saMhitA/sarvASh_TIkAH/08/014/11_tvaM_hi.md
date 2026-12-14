@@ -66,10 +66,10 @@ utá ← utá (invariable)
 स्तो॒तॄ॒णामु॒त भ॑द्र॒कृत् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं हि स्तो॑म॒वर्ध॑न॒ इन्द्रास्यु॑क्थ॒वर्ध॑नः।  
-स्तो॑तॄ॒णामु॒त भ॑द्र॒कृत् ॥
+त्वं᳓ हि᳓ स्तोमव᳓र्धन इ᳓न्द्रा᳓स्य् उक्थव᳓र्धनः ।  
+स्तोतॄणा᳓म् उत᳓ भद्रकृ᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

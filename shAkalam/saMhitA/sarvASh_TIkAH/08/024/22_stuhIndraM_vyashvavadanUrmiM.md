@@ -72,10 +72,10 @@ ví ← ví (invariable)
 अ॒र्यो गयं॒ मंह॑मानं॒ वि दा॒शुषे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तु॒हीन्द्रं॑ व्यश्व॒वदनू॑र्मिं वा॒जिनं॒ यम॑म्।  
-अ॒र्यो गयं॒ मंह॑मानं॒ वि दा॒शुषे॑ ॥
+स्तुही᳓न्द्रं व्यश्वव᳓द् अ᳓नूर्मिं वाजि᳓नं य᳓मम् ।  
+अर्यो᳓ ग᳓यं मं᳓हमानं वि᳓ दाशु᳓षे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

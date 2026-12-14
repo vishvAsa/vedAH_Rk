@@ -66,10 +66,10 @@ vājinīvaso ← vājínīvasu- (nominal stem)
 ज॒ठरे॑ वाजिनीवसो ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ सोमाः॑ सु॒ता इ॒मे तान्द॑धिष्व शतक्रतो।  
-ज॒ठरे॑ वाजिनीवसो ॥
+इ᳓न्द्र सो᳓माः सुता᳓ इमे᳓ ता᳓न् दधिष्व शतक्रतो ।  
+जथ᳓रे वाजिनीवसो ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -66,10 +66,10 @@ sukrato ← sukrátu- (nominal stem)
 इन्द्र॒ ज्यैष्ठ्या॑य सुक्रतो ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं सु॒तस्य॑ पी॒तये॑ स॒द्यो वृ॒द्धो अ॑जायथाः।  
-इन्द्र॒ ज्यैष्ठ्या॑य सुक्रतो ॥
+त्वं᳓ सुत᳓स्य पीत᳓ये सद्यो᳓ वृद्धो᳓ अजायथाः ।  
+इ᳓न्द्र ज्यै᳓ष्ठ्याय सुक्रतो ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

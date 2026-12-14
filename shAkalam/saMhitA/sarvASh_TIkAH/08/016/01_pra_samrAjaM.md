@@ -69,10 +69,10 @@ nr̥ṣā́ham ← nr̥ṣáh- (nominal stem)
 नरं॑ नृ॒षाहं॒ मंहि॑ष्ठम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र स॒म्राजं॑ चर्षणी॒नामिन्द्रं॑ स्तोता॒ नव्यं॑ गीर्भिः।  
-नरं॑ नृ॒षाहं॒ मंहि॑ष्ठम् ॥
+प्र᳓ सम्रा᳓जं चर्षणीना᳓म् इ᳓न्द्रं स्तोता न᳓व्यं गीर्भिः ।  
+न᳓रं नृषा᳓हं मं᳓हिष्ठम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

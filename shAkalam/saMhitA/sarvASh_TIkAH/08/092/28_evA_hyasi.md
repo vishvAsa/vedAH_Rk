@@ -75,10 +75,10 @@ te ← tvám (pronoun)
 ए॒वा ते॒ राध्यं॒ मनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा ह्यसि॑ वीर॒युरे॒वा शूर॑ उ॒त स्थि॒रः।  
-ए॒वा ते॒ राध्यं॒ मनः॑ ॥
+एवा᳓ ह्य् अ᳓सि वीरयु᳓र् एवा᳓ शू᳓र उत᳓ स्थिरः᳓ ।  
+एवा᳓ ते रा᳓ध्यं म᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -94,10 +94,10 @@ upásthe ← upástha- (nominal stem)
 उपस्थे सोम आहितः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सोमे॑नादि॒त्याब॒लिनः॒ सोमे॑न पृथि॒वी म॒ही।  
-अथो॒ नक्ष॑त्राणामे॒षामु॒पस्थे॒ सोम॒ आहि॑तः॥
+सो᳓मेनादित्या᳓ बलि᳓नः सो᳓मेन पृथिवी᳓ मही᳓ ।  
+अ᳓थो न᳓क्षत्राणाम् एषा᳓म् उप᳓स्थे सो᳓म आ᳓हितः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

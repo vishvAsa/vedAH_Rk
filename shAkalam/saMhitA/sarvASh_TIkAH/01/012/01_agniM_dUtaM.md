@@ -63,10 +63,10 @@ yajñásya ← yajñá- (nominal stem)
 अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निं दू॒तं वृ॑णीमहे॒ होता॑रं वि॒श्ववे॑दसम्।  
-अ॒स्य य॒ज्ञस्य॑ सु॒क्रतु॑म् ॥
+अग्निं᳓ दूतं᳓ वृणीमहे हो᳓तारं विश्व᳓वेदसम् ।  
+अस्य᳓ यज्ञ᳓स्य सुक्र᳓तुम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

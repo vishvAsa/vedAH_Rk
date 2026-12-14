@@ -69,10 +69,10 @@ vardhantu ← √vr̥dh- (root)
 त्वां व॑र्धन्तु नो॒ गिरः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां स्तोमा॑ अवीवृध॒न्त्वामु॒क्था श॑तक्रतो।  
-त्वां व॑र्धन्तु नो॒ गिरः॑ ॥
+त्वां᳓ स्तो᳓मा अवीवृधन् त्वा᳓म् उक्था᳓ शतक्रतो ।  
+त्वां᳓ वर्धन्तु नो गि᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

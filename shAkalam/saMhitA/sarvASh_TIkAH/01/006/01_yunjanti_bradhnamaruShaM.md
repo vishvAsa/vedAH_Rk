@@ -72,10 +72,10 @@ rócante ← √ruc- (root)
 रोच॑न्ते रोच॒ना दि॒वि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒ञ्जन्ति॑ ब्र॒ध्नम॑रु॒षं चर॑न्तं॒ परि॑ त॒स्थुषः॑।  
-रोच॑न्ते रोच॒ना दि॒वि ॥
+युञ्ज᳓न्ति ब्रध्न᳓म् अरुषं᳓ च᳓रन्तं प᳓रि तस्थु᳓षः ।  
+रो᳓चन्ते रोचना᳓ दिवि᳓ ॥
 </details>
 
 <details><summary>मूलम् - काठकम्</summary>

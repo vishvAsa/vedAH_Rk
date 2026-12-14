@@ -80,10 +80,10 @@ yātumádbhyaḥ ← yātumánt- (nominal stem)
 रक्षो॑भ्यो व॒धम॑स्यतम॒शनिं॑ यातु॒मद्भ्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रति॑ चक्ष्व॒ वि च॒क्ष्वेन्द्र॑श्च सोम जागृतम्।  
-रक्षो॑भ्यो व॒धम॑स्यतम॒शनिं॑ यातु॒मद्भ्यः॑ ॥
+प्र᳓ति चक्ष्व वि᳓ चक्ष्वे᳓न्द्रश् च सोम जागृतम् ।  
+र᳓क्षोभ्यो वध᳓म् अस्यतम् अश᳓निं यातुम᳓द्भ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -63,10 +63,10 @@ sómāsaḥ ← sóma- (nominal stem)
 सोमा॑सो॒ दध्या॑शिरः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सु॑त॒पाव्ने॑ सु॒ता इ॒मे शुच॑यो यन्ति वी॒तये॑।  
-सोमा॑सो॒ दध्या॑शिरः ॥
+सुतपा᳓व्ने सुता᳓ इमे᳓ शु᳓चयो यन्ति वीत᳓ये ।  
+सो᳓मासो द᳓ध्याशिरः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

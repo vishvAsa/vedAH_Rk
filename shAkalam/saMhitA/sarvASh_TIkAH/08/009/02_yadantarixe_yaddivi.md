@@ -75,10 +75,10 @@ tát ← sá- ~ tá- (pronoun)
 नृ॒म्णं तद्ध॑त्तमश्विना ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒न्तरि॑क्षे॒ यद्दि॒वि यत्पञ्च॒ मानु॑षाँ॒ अनु॑।  
-नृ॒म्णं तद्ध॑त्तमश्विना ॥
+य᳓द् अन्त᳓रिक्षे य᳓द् दिवि᳓ य᳓त् प᳓ञ्च मा᳓नुषाँ अ᳓नु ।  
+नृम्नं᳓ त᳓द् धत्तम् अश्विना ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

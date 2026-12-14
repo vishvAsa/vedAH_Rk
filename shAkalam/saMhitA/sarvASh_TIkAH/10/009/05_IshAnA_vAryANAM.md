@@ -60,10 +60,10 @@ yācāmi ← √yāc- (root)
 अ॒पो या॑चामि भेष॒जम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ईशा॑ना॒ वार्या॑णां॒ क्षय॑न्तीश्चर्षणी॒नाम्।  
-अ॒पो या॑चामि भेष॒जम् ॥
+ई᳓शाना वा᳓र्याणां क्ष᳓यन्तीश् चर्षणीना᳓म् ।  
+अपो᳓ याचामि भेषज᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

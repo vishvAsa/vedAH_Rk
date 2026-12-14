@@ -66,10 +66,10 @@ patayát ← patayát(sakha-) (nominal stem)
 प॒त॒यन्म॑न्द॒यत्स॑खम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एमाशुमा॒शवे॑ भर यज्ञ॒श्रियं॑ नृ॒माद॑नम्।  
-प॑त॒यन्म॑न्द॒यत्स॑खम् ॥
+ए᳓म् आ᳓शु᳓म् आश᳓वे भर यज्ञश्रि᳓यं नृमा᳓दनम् ।  
+पतय᳓न् मन्दय᳓त्सखम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

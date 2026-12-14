@@ -69,10 +69,10 @@ sám ← sám (invariable)
 सम॒न्येषु॑ ब्रवावहै ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ऊ॒र्ध्वस्ति॑ष्ठा न ऊ॒तये॒ऽस्मिन्वाजे॑ शतक्रतो।  
-सम॒न्येषु॑ ब्रवावहै ॥
+ऊर्ध्व᳓स् तिष्ठा न ऊत᳓ये ऽस्मि᳓न् वा᳓जे शतक्रतो ।  
+स᳓म् अन्ये᳓षु ब्रवावहै ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

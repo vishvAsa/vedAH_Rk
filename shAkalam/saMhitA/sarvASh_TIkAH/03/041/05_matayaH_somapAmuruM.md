@@ -69,10 +69,10 @@ vatsám ← vatsá- (nominal stem)
 इन्द्रं॑ व॒त्सं न मा॒तरः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒तयः॑ सोम॒पामु॒रुं रि॒हन्ति॒ शव॑स॒स्पति॑म्।  
-इन्द्रं॑ व॒त्सं न मा॒तरः॑ ॥
+मत᳓यः सोमपा᳓म् उरुं᳓ रिह᳓न्ति श᳓वसस् प᳓तिम् ।  
+इ᳓न्द्रं वत्सं᳓ न᳓ मात᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

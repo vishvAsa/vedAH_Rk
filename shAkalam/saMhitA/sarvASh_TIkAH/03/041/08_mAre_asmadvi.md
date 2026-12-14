@@ -75,10 +75,10 @@ svadhāvaḥ ← svadhā́vant- (nominal stem)
 इन्द्र॑ स्वधावो॒ मत्स्वे॒ह ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मारे अ॒स्मद्वि मु॑मुचो॒ हरि॑प्रिया॒र्वाङ्या॑हि।  
-इन्द्र॑ स्वधावो॒ मत्स्वे॒ह ॥
+मा᳓रे᳓ अस्म᳓द् वि᳓ मुमुचो ह᳓रिप्रियार्वा᳓ङ् याहि ।  
+इ᳓न्द्र स्वधावो म᳓त्स्वेह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

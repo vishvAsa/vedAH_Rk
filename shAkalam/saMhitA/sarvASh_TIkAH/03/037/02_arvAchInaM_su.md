@@ -69,10 +69,10 @@ vāghátaḥ ← vāghát- (nominal stem)
 इन्द्र॑ कृ॒ण्वन्तु॑ वा॒घतः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्वा॒चीनं॒ सु ते॒ मन॑ उ॒त चक्षुः॑ शतक्रतो।  
-इन्द्र॑ कृ॒ण्वन्तु॑ वा॒घतः॑ ॥
+अर्वाची᳓नं सु᳓ ते म᳓न उत᳓ च᳓क्षुः शतक्रतो ।  
+इ᳓न्द्र कृण्व᳓न्तु वाघ᳓तः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

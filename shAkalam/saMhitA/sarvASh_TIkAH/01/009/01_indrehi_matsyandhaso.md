@@ -69,10 +69,10 @@ mahā́n ← mahā́nt- (nominal stem)
 म॒हाँ अ॑भि॒ष्टिरोज॑सा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रेहि॒ मत्स्यन्ध॑सो॒ विश्वे॑भिः सोम॒पर्व॑भिः।  
-म॒हाँ अ॑भि॒ष्टिरोज॑सा ॥
+इ᳓न्द्रे᳓हि म᳓त्स्य् अ᳓न्धसो वि᳓श्वेभिः सोमप᳓र्वभिः ।  
+महाँ᳓ अभिष्टि᳓र् ओ᳓जसा ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

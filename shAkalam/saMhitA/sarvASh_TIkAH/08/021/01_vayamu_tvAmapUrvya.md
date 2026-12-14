@@ -78,10 +78,10 @@ vā́je ← vā́ja- (nominal stem)
 वाजे॑ चि॒त्रं ह॑वामहे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यमु॒ त्वाम॑पूर्व्य स्थू॒रं न कच्चि॒द्भर॑न्तोऽव॒स्यवः॑।  
-वाजे॑ चि॒त्रं ह॑वामहे ॥
+वय᳓म् उ त्वा᳓म् अपूर्व्य स्थूरं᳓ न᳓ क᳓च् चिद् भ᳓रन्तो ऽवस्य᳓वः ।  
+वा᳓जे चित्रं᳓ हवामहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

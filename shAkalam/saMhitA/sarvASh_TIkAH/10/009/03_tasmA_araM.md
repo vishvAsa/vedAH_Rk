@@ -90,10 +90,10 @@ naḥ ← ahám (pronoun)
 आ᳓पो जन᳓यथा च नः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ।  
-आपो॑ ज॒नय॑था च नः ॥
+त᳓स्मा अ᳓रं गमाम वो य᳓स्य क्ष᳓याय जि᳓न्वथ ।  
+आ᳓पो जन᳓यथा च नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

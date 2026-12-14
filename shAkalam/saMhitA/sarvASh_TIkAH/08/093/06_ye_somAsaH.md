@@ -69,10 +69,10 @@ tā́n ← sá- ~ tá- (pronoun)
 सर्वाँ॒स्ताँ इ॑न्द्र गच्छसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ये सोमा॑सः परा॒वति॒ ये अ॑र्वा॒वति॑ सुन्वि॒रे।  
-सर्वां॒स्ताँ इ॑न्द्र गच्छसि ॥
+ये᳓ सो᳓मासः पराव᳓ति ये᳓ अर्वाव᳓ति सुन्विरे᳓ ।  
+स᳓र्वांस् ताँ᳓ इन्द्र गछसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

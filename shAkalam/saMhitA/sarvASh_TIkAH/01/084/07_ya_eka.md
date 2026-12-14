@@ -73,10 +73,10 @@ aṅgá ← aṅgá (invariable)
 ईशा॑नो॒ अप्र॑तिष्कुत॒ इन्द्रो॑ अ॒ङ्ग ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य एक॒ इद्वि॒दय॑ते॒ वसु॒ मर्ता॑य दा॒शुषे॑।  
-ईशा॑नो॒ अप्र॑तिष्कुत॒ इन्द्रो॑ अ॒ङ्ग ॥
+य᳓ ए᳓क इ᳓द् विद᳓यते व᳓सु म᳓र्ताय दाशु᳓षे ।  
+ई᳓शानो अ᳓प्रतिष्कुत इ᳓न्द्रो अङ्ग᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

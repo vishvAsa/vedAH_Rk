@@ -69,10 +69,10 @@ pipyúṣī ← √pī- 1 (root)
 गामश्वं॑ पि॒प्युषी॑ दुहे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-धे॒नुष्ट॑ इन्द्र सू॒नृता॒ यज॑मानाय सुन्व॒ते।  
-गामश्वं॑ पि॒प्युषी॑ दुहे ॥
+धेनु᳓ष् ट इन्द्र सूनृ᳓ता य᳓जमानाय सुन्वते᳓ ।  
+गा᳓म् अ᳓श्वं पिप्यु᳓षी दुहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

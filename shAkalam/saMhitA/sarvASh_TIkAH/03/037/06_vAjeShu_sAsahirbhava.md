@@ -66,10 +66,10 @@ vr̥trā́ya ← vr̥trá- (nominal stem)
 इन्द्र॑ वृ॒त्राय॒ हन्त॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाजे॑षु सास॒हिर्भ॑व॒ त्वामी॑महे शतक्रतो।  
-इन्द्र॑ वृ॒त्राय॒ हन्त॑वे ॥
+वा᳓जेषु सासहि᳓र् भव त्वा᳓म् ईमहे शतक्रतो ।  
+इ᳓न्द्र वृत्रा᳓य ह᳓न्तवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

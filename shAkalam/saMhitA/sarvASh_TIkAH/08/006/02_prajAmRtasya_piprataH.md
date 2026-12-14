@@ -69,10 +69,10 @@ víprāḥ ← vípra- (nominal stem)
 विप्रा॑ ऋ॒तस्य॒ वाह॑सा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒जामृ॒तस्य॒ पिप्र॑तः॒ प्र यद्भर॑न्त॒ वह्न॑यः।  
-विप्रा॑ ऋ॒तस्य॒ वाह॑सा ॥
+प्रजा᳓म् ऋत᳓स्य पि᳓प्रतः प्र᳓ य᳓द् भ᳓रन्त व᳓ह्नयः ।  
+वि᳓प्रा ऋत᳓स्य वा᳓हसा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

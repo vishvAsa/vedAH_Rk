@@ -75,10 +75,10 @@ stómavāhasaḥ ← stómavāhas- (nominal stem)
 सखा॑यः॒ स्तोम॑वाहसः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वेता॒ नि षी॑द॒तेन्द्र॑म॒भि प्र गा॑यत।  
-सखा॑यः॒ स्तोम॑वाहसः ॥
+आ᳓ त्व् ए᳓ता नि᳓ षीदते᳓न्द्रम् अभि᳓ प्र᳓ गायत ।  
+स᳓खाय स्तो᳓मवाहसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

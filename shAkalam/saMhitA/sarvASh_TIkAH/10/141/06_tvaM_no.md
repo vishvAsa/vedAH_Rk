@@ -83,10 +83,10 @@ rāyáḥ ← rayí- ~ rāy- (nominal stem)
 त्वं नो॑ दे॒वता॑तये रा॒यो दाना॑य चोदय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं नो॑ अग्ने अ॒ग्निभि॒र्ब्रह्म॑ य॒ज्ञं व॑र्धय।  
-त्वं नो॑ देव॒ दात॑वे र॒यिं दाना॑य चोदय ॥
+त्वं᳓ नो अग्ने अग्नि᳓भिर् ब्र᳓ह्म यज्ञं᳓ वर्धय ।  
+त्वं᳓ नो देव दा᳓तवे रयिं᳓ दा᳓नाय चोदय ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

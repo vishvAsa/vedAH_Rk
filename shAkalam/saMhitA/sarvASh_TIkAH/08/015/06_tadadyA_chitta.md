@@ -75,10 +75,10 @@ vŕ̥ṣapatnīḥ ← vŕ̥ṣapatnī- (nominal stem)
 वृष॑पत्नीर॒पो ज॑या दि॒वेदि॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद॒द्या चि॑त्त उ॒क्थिनोऽनु॑ ष्टुवन्ति पू॒र्वथा॑।  
-वृष॑पत्नीर॒पो ज॑या दि॒वेदि॑वे ॥
+त᳓द् अद्या᳓ चित् त उक्थि᳓नो᳓ ऽनु ष्टुवन्ति पूर्व᳓था ।  
+वृ᳓षपत्नीर् अपो᳓ जया दिवे᳓दिवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

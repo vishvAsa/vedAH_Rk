@@ -66,10 +66,10 @@ tám ← sá- ~ tá- (pronoun)
 तमाहु॑तं नशीमहि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो य॒ज्ञस्य॑ प्र॒साध॑न॒स्तन्तु॑र्दे॒वेष्वात॑तः।  
-तमाहु॑तमशीमहि ॥
+यो᳓ यज्ञ᳓स्य प्रसा᳓धनस् त᳓न्तुर् देवे᳓ष्व् आ᳓ततः ।  
+त᳓म् आ᳓हुतम् अशीमहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

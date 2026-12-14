@@ -75,10 +75,10 @@ téna ← sá- ~ tá- (pronoun)
 तेन॑ माविष्टमश्विना ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒प्सु यद्वन॒स्पतौ॒ यदोष॑धीषु पुरुदंससा कृ॒तम्।  
-तेन॑ माविष्टमश्विना ॥
+य᳓द् अप्सु᳓ य᳓द् व᳓नस्प᳓तौ य᳓द् ओ᳓षधीषु पुरुदंससा कृत᳓म् ।  
+ते᳓न माविष्टम् अश्विना ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

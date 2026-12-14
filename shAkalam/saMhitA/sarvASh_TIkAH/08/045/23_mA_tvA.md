@@ -72,10 +72,10 @@ vanaḥ ← √vanⁱ- (root)
 माकीं॑ ब्रह्म॒द्विषो॑ वनः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा त्वा॑ मू॒रा अ॑वि॒ष्यवो॒ मोप॒हस्वा॑न॒ आ द॑भन्।  
-माकीं॑ ब्रह्म॒द्विषो॑ वनः ॥
+मा᳓ त्वा मूरा᳓ अविष्य᳓वो मो᳓पह᳓स्वान आ᳓ दभन् ।  
+मा᳓कीं ब्रह्मद्वि᳓षो वनः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

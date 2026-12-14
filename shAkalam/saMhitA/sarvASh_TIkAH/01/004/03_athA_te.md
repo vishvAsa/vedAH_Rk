@@ -72,10 +72,10 @@ naḥ ← ahám (pronoun)
 मा नो॒ अति॑ ख्य॒ आ ग॑हि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अथा॑ ते॒ अन्त॑मानां वि॒द्याम॑ सुमती॒नाम्।  
-मा नो॒ अति॑ ख्य॒ आ ग॑हि ॥
+अ᳓था ते अ᳓न्तमानां विद्या᳓म सुमतीना᳓म् ।  
+मा᳓ नो अ᳓ति ख्य आ᳓ गहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

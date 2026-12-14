@@ -75,10 +75,10 @@ yát ← yá- (pronoun)
 शं यद्गवे॒ न शा॒किने॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तद्वो॑ गाय सु॒ते सचा॑ पुरुहू॒ताय॒ सत्व॑ने।  
-शं यद्गवे॒ न शा॒किने॑ ॥
+त᳓द् वो गाय सुते᳓ स᳓चा पुरुहूता᳓य स᳓त्वने ।  
+शं᳓ य᳓द् ग᳓वे न᳓ शाकि᳓ने ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

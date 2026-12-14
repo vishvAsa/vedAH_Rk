@@ -66,10 +66,10 @@ varuṇa ← váruṇa- (nominal stem)
 त्वं व॑रुण॒ पश्य॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येना॑ पावक॒ चक्ष॑सा भुर॒ण्यन्तं॒ जनाँ॒ अनु॑।  
-त्वं व॑रुण॒ पश्य॑सि ॥
+ये᳓ना पावक च᳓क्षसा भुरण्य᳓न्तं ज᳓नाँ अ᳓नु ।  
+त्वं᳓ वरुण प᳓श्यसि ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

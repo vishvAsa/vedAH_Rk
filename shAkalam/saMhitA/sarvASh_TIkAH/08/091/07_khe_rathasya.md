@@ -80,10 +80,10 @@ sū́ryatvacam ← sū́ryatvac- (nominal stem)
 अ॒पा॒लामि॑न्द्र॒ त्रिष्पू॒त्व्यकृ॑णोः॒ सूर्य॑त्वचम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-खे रथ॑स्य॒ खेऽन॑सः॒ खे यु॒गस्य॑ शतक्रतो।  
-अ॑पा॒लामि॑न्द्र॒ त्रिष्पू॒त्वाकृ॑णोः॒सूर्य॑त्वचम् ॥
+खे᳓ र᳓थस्य खे᳓ ऽनसः खे᳓ युग᳓स्य शतक्रतो ।  
+अपाला᳓म् इन्द्र त्रि᳓ष् पूत्वा᳓कृणोः सू᳓र्यत्वचम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

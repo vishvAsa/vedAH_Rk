@@ -63,10 +63,10 @@ suvī́ryam ← suvī́rya- (nominal stem)
 भे॒जा॒नासः॑ सु॒वीर्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒ङ्खय॑न्तीरप॒स्युव॒ इन्द्रं॑ जा॒तमुपा॑सते।  
-भे॑जा॒नासः॑ सु॒वीर्य॑म् ॥
+ईङ्ख᳓यन्तीर् अपस्यु᳓व इ᳓न्द्रं जात᳓म् उ᳓पासते ।  
+भेजाना᳓सः सुवी᳓र्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

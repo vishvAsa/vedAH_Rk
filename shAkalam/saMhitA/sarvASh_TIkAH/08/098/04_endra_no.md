@@ -78,10 +78,10 @@ viśvátas ← viśvátas (invariable)
 गि॒रिर्न वि॒श्वत॑स्पृ॒थुः पति॑र्दि॒वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन्द्र॑ नो गधि प्रि॒यः स॑त्रा॒जिदगो॑ह्यः।  
-गि॒रिर्न वि॒श्वत॑स्पृ॒थुः पति॑र्दि॒वः ॥
+ए᳓न्द्र नो गधि प्रियः᳓ सत्राजि᳓द् अ᳓गोह्यः ।  
+गिरि᳓र् न᳓ विश्व᳓तस् पृथुः᳓ प᳓तिर् दिवः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

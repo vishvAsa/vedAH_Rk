@@ -69,10 +69,10 @@ kārávaḥ ← kārú- (nominal stem)
 अ॒र्कम॑र्चन्तु का॒रवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ मद्व॑ने सु॒तं परि॑ ष्टोभन्तु नो॒ गिरः॑।  
-अ॒र्कम॑र्चन्तु का॒रवः॑ ॥
+इ᳓न्द्राय म᳓दूने सुतं᳓ प᳓रि ष्टोभन्तु नो गि᳓रः ।  
+अर्क᳓म् अर्चन्तु कार᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

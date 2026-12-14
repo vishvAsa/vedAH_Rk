@@ -66,10 +66,10 @@ vicakṣaṇa ← vicakṣaṇá- (nominal stem)
 शो॒चिष्के॑शं विचक्षण ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्त त्वा॑ ह॒रितो॒ रथे॒ वह॑न्ति देव सूर्य।  
-शो॒चिष्के॑शं विचक्ष॒णम् ॥
+सप्त᳓ त्वा हरि᳓तो र᳓थे व᳓हन्ति देव सूर्य ।  
+शोचि᳓ष्केशं विचक्षण᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -66,10 +66,10 @@ prá ← prá (invariable)
 आख॑ण्डल॒ प्र हू॑यसे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शाचि॑गो॒ शाचि॑पूजना॒यं रणा॑य ते सु॒तः।  
-आख॑ण्डल॒ प्र हू॑यसे ॥
+शा᳓चिगो शा᳓चिपूजनायं᳓ र᳓णाय ते सुतः᳓ ।  
+आ᳓खण्डल प्र᳓ हूयसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

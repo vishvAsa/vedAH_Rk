@@ -78,10 +78,10 @@ vr̥dháḥ ← vr̥dhá- (nominal stem)
 इन्द्रासि॑ सुन्व॒तो वृ॒धः पति॑र्दि॒वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि हि स॑त्य सोमपा उ॒भे ब॒भूथ॒ रोद॑सी।  
-इन्द्रासि॑ सुन्व॒तो वृ॒धः पति॑र्दि॒वः ॥
+अभि᳓ हि᳓ सत्य सोमपा उभे᳓ बभू᳓थ रो᳓दसी ।  
+इ᳓न्द्रा᳓सि सुन्वतो᳓ वृधः᳓ प᳓तिर् दिवः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

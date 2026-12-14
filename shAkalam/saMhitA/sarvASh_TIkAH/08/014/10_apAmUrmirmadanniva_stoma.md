@@ -72,10 +72,10 @@ ví ← ví (invariable)
 वि ते॒ मदा॑ अराजिषुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पामू॒र्मिर्मद॑न्निव॒ स्तोम॑ इन्द्राजिरायते।  
-वि ते॒ मदा॑ अराजिषुः ॥
+अपा᳓म् ऊर्मि᳓र् म᳓दन्न् इव स्तो᳓म इन्द्राजिरायते ।  
+वि᳓ ते म᳓दा अराजिषुः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

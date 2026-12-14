@@ -82,10 +82,10 @@ te ← tvám (pronoun)
 स्तो॒तार॑स्त इ॒ह स्म॑सि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पूष॒न्तव॑ व्र॒ते व॒यं न रि॑ष्येम क॒दा च॒न।  
-स्तो॒तार॑स्त इ॒ह स्म॑सि ॥
+पू᳓षन् त᳓व व्रते᳓ वयं᳓ न᳓ रिष्येम क᳓दा चन᳓ ।  
+स्तोता᳓रस् त इह᳓ स्मसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ vŕ̥ṣabhiḥ ← vŕ̥ṣan- (nominal stem)
 आ॒गत्या॒ वृष॑भिः सु॒तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒ममि॑न्द्र॒ गवा॑शिरं॒ यवा॑शिरं च नः पिब।  
-आ॒गत्या॒ वृष॑भिः सु॒तम् ॥
+इम᳓म् इन्द्र ग᳓वाशिरं य᳓वाशिरं च नः पिब ।  
+आग᳓त्या वृ᳓षभिः सुत᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

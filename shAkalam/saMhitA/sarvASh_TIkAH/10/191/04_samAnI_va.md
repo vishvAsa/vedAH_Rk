@@ -103,10 +103,10 @@ yáthā ← yáthā (invariable)
 समानमस्तु वो मनो यथा वस्सुसहासति
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मा॒नी व॒ आकू॑तिः समा॒ना हृद॑यानि वः।  
-स॑मा॒नम॑स्तु वो॒ मनो॒ यथा॑ वः॒ सुस॒हास॑ति ॥
+समानी᳓ व आ᳓कूतिः समाना᳓ हृ᳓दयानि वः ।  
+समान᳓म् अस्तु वो म᳓नः य᳓था वः सु᳓सहा᳓सति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -76,10 +76,10 @@ vr̥ṣabháḥ ← vr̥ṣabhá- (nominal stem)
 स वृषा॑ वृष॒भो भु॑वत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमिन्द्रं॑ वाजयामसि म॒हे वृ॒त्राय॒ हन्त॑वे।  
-स वृषा॑ वृष॒भो भु॑वत् ॥
+त᳓म् इ᳓न्द्रं वाजयामसि महे᳓ वृत्रा᳓य ह᳓न्तवे ।  
+स᳓ वृ᳓षा वृषभो᳓ भुवत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

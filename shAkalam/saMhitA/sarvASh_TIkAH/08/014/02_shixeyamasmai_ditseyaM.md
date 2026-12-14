@@ -66,10 +66,10 @@ yát ← yá- (pronoun)
 यद॒हं गोप॑तिः॒ स्याम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शिक्षे॑यमस्मै॒ दित्से॑यं॒ शची॑पते मनी॒षिणे॑।  
-यद॒हं गोप॑तिः॒ स्याम् ॥
+शि᳓क्षेयम् अस्मै दि᳓त्सेयं श᳓चीपते मनीषि᳓णे ।  
+य᳓द् अहं᳓ गो᳓पतिः स्या᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

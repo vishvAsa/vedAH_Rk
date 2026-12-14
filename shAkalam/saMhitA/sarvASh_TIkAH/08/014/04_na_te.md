@@ -78,10 +78,10 @@ yát ← yá- (pronoun)
 यद्दित्स॑सि स्तु॒तो म॒घम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न ते॑ व॒र्तास्ति॒ राध॑स॒ इन्द्र॑ दे॒वो न मर्त्यः॑।  
-यद्दित्स॑सि स्तु॒तो म॒घम् ॥
+न᳓ ते वर्ता᳓स्ति रा᳓धस इ᳓न्द्र देवो᳓ न᳓ म᳓र्त्यः ।  
+य᳓द् दि᳓त्ससि स्तुतो᳓ मघ᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ stotā́ram ← stotár- (nominal stem)
 न स्तो॒तारं॑ नि॒दे क॑रः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स म॑न्दस्वा॒ ह्यन्ध॑सो॒ राध॑से त॒न्वा᳡ म॒हे।  
-न स्तो॒तारं॑ नि॒दे क॑रः ॥
+स᳓ मन्दस्वा ह्य् अ᳓न्धसो रा᳓धसे तन्वा᳙ महे᳓ ।  
+न᳓ स्तोता᳓रं निदे᳓ करः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

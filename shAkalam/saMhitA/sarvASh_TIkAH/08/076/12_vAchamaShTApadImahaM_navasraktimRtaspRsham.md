@@ -66,10 +66,10 @@ tanvàm ← tanū́- (nominal stem)
 इन्द्रा॒त्परि॑ त॒न्वं॑ ममे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वाच॑म॒ष्टाप॑दीम॒हं नव॑स्रक्तिमृत॒स्पृश॑म्।  
-इन्द्रा॒त्परि॑ त॒न्वं᳡ ममे ॥
+वा᳓चम् अष्टा᳓पदीम् अहं᳓ न᳓वस्रक्तिम् ऋतस्पृ᳓शम् ।  
+इ᳓न्द्रात् प᳓रि तन्व᳙म् ममे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

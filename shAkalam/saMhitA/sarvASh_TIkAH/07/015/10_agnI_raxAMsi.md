@@ -63,10 +63,10 @@ pāvakáḥ ← pāvaká- (nominal stem)
 शुचिः॑ पाव॒क ईड्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्नी रक्षां॑सि सेधति शु॒क्रशो॑चि॒रम॑र्त्यः।  
-शुचिः॑ पाव॒क ईड्यः॑ ॥
+अग्नी᳓ र᳓क्षांसि सेधति शुक्र᳓शोचिर् अ᳓मर्त्यः ।  
+शु᳓चिः पावक᳓ ई᳓ड्यः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

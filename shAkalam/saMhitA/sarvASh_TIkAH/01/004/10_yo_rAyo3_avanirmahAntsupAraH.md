@@ -69,10 +69,10 @@ tásmai ← sá- ~ tá- (pronoun)
 तस्मा॒ इन्द्रा॑य गायत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो रा॒यो॒३॒॑ऽवनि॑र्म॒हान्त्सु॑पा॒रः सु॑न्व॒तः सखा॑।  
-तस्मा॒ इन्द्रा॑य गायत ॥
+यो᳓ रायो᳙३ ऽव᳓निर् महा᳓न्त् सुपारः᳓ सुन्वतः᳓ स᳓खा ।  
+त᳓स्मा इ᳓न्द्राय गायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

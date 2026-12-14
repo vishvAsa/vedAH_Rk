@@ -84,10 +84,10 @@ vā́jebhiḥ ← vā́ja- (nominal stem)
 गम॒द्वाजे॑भि॒रा स नः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स घा॑ नो॒ योग॒ आ भु॑व॒त्स रा॒ये स पुरं॑ध्याम्।  
-गम॒द्वाजे॑भि॒रा स नः॑ ॥
+स᳓ घा नो यो᳓ग आ᳓ भुवत् स᳓ राये᳓ स᳓ पु᳓रंध्याम् ।  
+ग᳓मद् वा᳓जेभिर् आ᳓ स᳓ नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

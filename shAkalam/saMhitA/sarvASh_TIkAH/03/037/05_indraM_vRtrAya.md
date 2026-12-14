@@ -63,10 +63,10 @@ vā́jasātaye ← vā́jasāti- (nominal stem)
 भरे॑षु॒ वाज॑सातये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ वृ॒त्राय॒ हन्त॑वे पुरुहू॒तमुप॑ ब्रुवे।  
-भरे॑षु॒ वाज॑सातये ॥
+इ᳓न्द्रं वृत्रा᳓य ह᳓न्तवे पुरुहूत᳓म् उ᳓प ब्रुवे ।  
+भ᳓रेषु वा᳓जसातये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

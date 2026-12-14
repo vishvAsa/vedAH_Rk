@@ -66,10 +66,10 @@ tvám ← tvám (pronoun)
 त्वं राजा॒ जना॑नाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमी॑शिषे सु॒ताना॒मिन्द्र॒ त्वमसु॑तानाम्।  
-त्वं राजा॒ जना॑नाम् ॥
+त्व᳓म् ईशिषे सुता᳓नाम् इन्द्र त्व᳓म् अ᳓सुतानाम् ।  
+त्वं᳓ रा᳓जा ज᳓नानाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

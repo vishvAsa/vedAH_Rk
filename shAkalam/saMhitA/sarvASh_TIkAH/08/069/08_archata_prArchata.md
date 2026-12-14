@@ -77,10 +77,10 @@ púram ← púr- (nominal stem)
 अर्च॑न्तु पुत्र॒का उ॒त पुरं॒ न धृ॒ष्ण्व॑र्चत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अर्च॑त॒ प्रार्च॑त॒ प्रिय॑मेधासो॒ अर्च॑त।  
-अर्च॑न्तु पुत्र॒का उ॒त पुरं॒ न धृ॒ष्ण्व᳡र्चत ॥
+अ᳓र्चत प्रा᳓र्चत प्रि᳓यमेधासो अ᳓र्चत ।  
+अ᳓र्चन्तु पुत्रका᳓ उत᳓ पु᳓रं न᳓ धृष्ण्व् अ᳙र्चत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

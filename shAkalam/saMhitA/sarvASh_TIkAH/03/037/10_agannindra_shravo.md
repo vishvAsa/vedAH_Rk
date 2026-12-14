@@ -72,10 +72,10 @@ tirāmasi ← √tr̥̄- 1 (root)
 उत्ते॒ शुष्मं॑ तिरामसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग॑न्निन्द्र॒ श्रवो॑ बृ॒हद्द्यु॒म्नं द॑धिष्व दु॒ष्टर॑म्।  
-उत्ते॒ शुष्मं॑ तिरामसि ॥
+अ᳓गन्न् इन्द्र श्र᳓वो बृह᳓द् द्युम्नं᳓ दधिष्व दुष्ट᳓रम् ।  
+उ᳓त् ते शु᳓ष्मं तिरामसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

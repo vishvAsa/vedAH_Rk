@@ -69,10 +69,10 @@ vīhí ← √vī- 1 (root)
 वी॒हि शू॑र पुरो॒ळाश॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒मा ब्रह्म॑ ब्रह्मवाहः क्रि॒यन्त॒ आ ब॒र्हिः सी॑द।  
-वी॒हि शू॑र पुरो॒डाश॑म् ॥
+इमा᳓ ब्र᳓ह्म ब्रह्मवाहः क्रिय᳓न्त आ᳓ बर्हिः᳓ सीद ।  
+वीहि᳓ शूर पुरोला᳓शम् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

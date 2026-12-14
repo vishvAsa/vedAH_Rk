@@ -76,10 +76,10 @@ yát ← yá- (pronoun)
 यत्सी॑मुपह्व॒रे वि॒दत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ गाव॑ आ॒शिरं॑ दुदु॒ह्रे व॒ज्रिणे॒ मधु॑।  
-यत्सी॑मुपह्व॒रे वि॒दत् ॥
+इ᳓न्द्राय गा᳓व आशि᳓रं दुदुह्रे᳓ वज्रि᳓णे म᳓धु ।  
+य᳓त् सीम् उपह्वरे᳓ विद᳓त् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

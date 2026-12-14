@@ -72,10 +72,10 @@ naḥ ← ahám (pronoun)
 असि॒ होता॑ न॒ ईड्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अग्ने॑ दे॒वाँ इ॒हा व॑ह जज्ञा॒नो वृ॒क्तब॑र्हिषे।  
-असि॒ होता॑ न॒ ईड्यः॑ ॥
+अ᳓ग्ने देवाँ᳓ इहा᳓ वह जज्ञानो᳓ वृक्त᳓बर्हिषे ।  
+अ᳓सि हो᳓ता न ई᳓ड्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

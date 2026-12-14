@@ -73,10 +73,10 @@ yújam ← yúj- (nominal stem)
 युजव्ँ॑ वृ॒त्रेषु॑ व॒ज्रिण॑म् ॥41॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ व॒यं म॑हाध॒न इन्द्र॒मर्भे॑ हवामहे।  
-युजं॑ वृ॒त्रेषु॑ व॒ज्रिण॑म् ॥
+इ᳓न्द्रं वयं᳓ महाधन᳓ इ᳓न्द्रम् अ᳓र्भे हवामहे ।  
+यु᳓जं वृत्रे᳓षु वज्रि᳓णम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

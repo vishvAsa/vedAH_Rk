@@ -66,10 +66,10 @@ várṣiṣṭham ← várṣiṣṭha- (nominal stem)
 वर्षि॑ष्ठमू॒तये॑ भर ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एन्द्र॑ सान॒सिं र॒यिं स॒जित्वा॑नं सदा॒सह॑म्।  
-वर्षि॑ष्ठमू॒तये॑ भर ॥
+ए᳓न्द्र सानसिं᳓ रयिं᳓ सजि᳓त्वानं सदास᳓हम् ।  
+व᳓र्षिष्ठम् ऊत᳓ये भर ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

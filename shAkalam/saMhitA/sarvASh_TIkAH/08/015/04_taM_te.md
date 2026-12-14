@@ -69,10 +69,10 @@ ulokakr̥tnúm ← ulokakr̥tnú- (nominal stem)
 उ॒ लो॒क॒कृ॒त्नुम॑द्रिवो हरि॒श्रिय॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं ते॒ मदं॑ गृणीमसि॒ वृष॑णं पृ॒त्सु सा॑स॒हिम्।  
-उ॑ लोककृ॒त्नुम॑द्रिवो हरि॒श्रिय॑म् ॥
+तं᳓ ते म᳓दं गृणीमसि वृ᳓षणं पृत्सु᳓ सासहि᳓म् ।  
+उ लोककृत्नु᳓म् अद्रिवो हरिश्रि᳓यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

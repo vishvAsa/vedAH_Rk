@@ -75,10 +75,10 @@ tvé ← tvám (pronoun)
 त्वे अपि॒ क्रतु॒र्मम॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॑ नि॒दे च॒ वक्त॑वे॒ऽर्यो र॑न्धी॒ररा॑व्णे।  
-त्वे अपि॒ क्रतु॒र्मम॑ ॥
+मा᳓ नो निदे᳓ च व᳓क्तवे ऽर्यो᳓ रन्धीर् अ᳓राव्ने ।  
+त्वे᳓ अ᳓पि क्र᳓तुर् म᳓म ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ r̥ṇóḥ ← √r̥- 1 (root)
 ऋ॒णोरक्षं॒ न शची॑भिः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ यद्दुवः॑ शतक्रत॒वा कामं॑ जरितॄ॒णाम्।  
-ऋ॒णोरक्षं॒ न शची॑भिः ॥
+आ᳓ य᳓द् दु᳓वः शतक्रतव् आ᳓ का᳓मं जरितॄणा᳓म् ।  
+ऋणो᳓र् अ᳓क्षं न᳓ श᳓चीभिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -80,10 +80,10 @@ somapā́ḥ ← somapā́- (nominal stem)
 वृषेन्द्रः॑ पु॒र ए॑तु नः सोम॒पा अ॑भयङ्क॒रः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्व॑स्ति॒दा वि॒शां पति॑र्वृत्र॒हा वि॑मृ॒धो व॒शी।  
-वृषेन्द्रः॑ पु॒र ए॑तु॒ नः सो॑म॒पा अ॑भयंक॒रः ॥
+स्वस्तिदा᳓ विशां᳓ प᳓तिर् वृत्रहा᳓ विमृधो᳓ वशी᳓ ।  
+वृ᳓षे᳓न्द्रः पुर᳓ एतु नः सोमपा᳓ अभयंकरः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

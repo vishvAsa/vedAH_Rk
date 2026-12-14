@@ -69,10 +69,10 @@ yát ← yá- (pronoun)
 इन्द्रो॒ यदभि॑नद्व॒लम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व्य१॒॑न्तरि॑क्षमतिर॒न्मदे॒ सोम॑स्य रोच॒ना।  
-इन्द्रो॒ यदभि॑नद्व॒लम् ॥
+व्य् अ᳙१न्त᳓रिक्षम् अतिरन् म᳓दे सो᳓मस्य रोचना᳓ ।  
+इ᳓न्द्रो य᳓द् अ᳓भिनद् वल᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

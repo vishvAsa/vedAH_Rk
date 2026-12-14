@@ -66,10 +66,10 @@ yásmin ← yá- (pronoun)
 यस्मि॒न्विश्वा॑नि॒ पौंस्या॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अक्षि॑तोतिः सनेदि॒मं वाज॒मिन्द्रः॑ सह॒स्रिण॑म्।  
-यस्मि॒न्विश्वा॑नि॒ पौंस्या॑ ॥
+अ᳓क्षितोतिः सनेद् इमं᳓ वा᳓जम् इ᳓न्द्रः सहस्रि᳓णम् ।  
+य᳓स्मिन् वि᳓श्वानि पौं᳓स्या ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

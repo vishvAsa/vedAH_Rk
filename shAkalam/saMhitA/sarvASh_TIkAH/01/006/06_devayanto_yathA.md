@@ -66,10 +66,10 @@ mahā́m ← máh- (nominal stem)
 म॒हाम॑नूषत श्रु॒तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-दे॑व॒यन्तो॒ यथा॑ म॒तिमच्छा॑ वि॒दद्व॑सुं॒ गिरः॑।  
-म॒हाम॑नूषत श्रु॒तम् ॥
+देवय᳓न्तो य᳓था मति᳓म् अ᳓छा विद᳓द्वसुं गि᳓रः ।  
+महा᳓म् अनूषत श्रुत᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

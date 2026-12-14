@@ -72,10 +72,10 @@ sá ← sá- ~ tá- (pronoun)
 स पा॑हि॒ मध्वो॒ अन्ध॑सः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ त्वा वृष॒भं व॒यं सु॒ते सोमे॑ हवामहे।  
-स पा॑हि॒ मध्वो॒ अन्ध॑सः ॥
+इ᳓न्द्र त्वा वृषभं᳓ वयं᳓ सुते᳓ सो᳓मे हवामहे ।  
+स᳓ पाहि म᳓ध्वो अ᳓न्धसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

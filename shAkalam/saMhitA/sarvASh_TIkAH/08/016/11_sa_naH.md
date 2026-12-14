@@ -72,10 +72,10 @@ víśvāḥ ← víśva- (nominal stem)
 इन्द्रो॒ विश्वा॒ अति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नः॒ पप्रिः॑ पारयाति स्व॒स्ति ना॒वा पु॑रुहू॒तः।  
-इन्द्रो॒ विश्वा॒ अति॒ द्विषः॑ ॥
+स᳓ नः प᳓प्रिः पारयाति स्वस्ति᳓ नावा᳓ पुरुहूतः᳓ ।  
+इ᳓न्द्रो वि᳓श्वा अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

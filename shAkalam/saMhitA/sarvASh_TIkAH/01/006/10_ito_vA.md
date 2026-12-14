@@ -75,10 +75,10 @@ vā ← vā (invariable)
 इन्द्रं॑ म॒हो वा॒ रज॑सः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒तो वा॑ सा॒तिमीम॑हे दि॒वो वा॒ पार्थि॑वा॒दधि॑।  
-इन्द्रं॑ म॒हो वा॒ रज॑सः ॥
+इतो᳓ वा साति᳓म् ई᳓महे दिवो᳓ वा पा᳓र्थिवाद् अ᳓धि ।  
+इ᳓न्द्रं महो᳓ वा र᳓जसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

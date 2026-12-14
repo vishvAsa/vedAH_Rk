@@ -66,10 +66,10 @@ hóma ← hóman- 2 (nominal stem)
 होम॒ गन्ता॑रमू॒तये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वसो॒रिन्द्रं॒ वसु॑पतिं गी॒र्भिर्गृ॒णन्त॑ ऋ॒ग्मिय॑म्।  
-होम॒ गन्ता॑रमू॒तये॑ ॥
+व᳓सोर् इ᳓न्द्रम् व᳓सुपतिं गीर्भि᳓र् गृण᳓न्त ऋग्मि᳓यम् ।  
+हो᳓म ग᳓न्तारम् ऊत᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

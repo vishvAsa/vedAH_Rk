@@ -66,10 +66,10 @@ vájram ← vájra- (nominal stem)
 वज्रं॒ शिशा॑न॒ ओज॑सा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्र स॒जोष॑सम॒र्कं बि॑भर्षि बा॒ह्वोः।  
-वज्रं॒ शिशा॑न॒ ओज॑सा ॥
+त्व᳓म् इन्द्र सजो᳓षसम् अर्कं᳓ बिभर्षि बाह्वोः᳓ ।  
+व᳓ज्रं शि᳓शान ओ᳓जसा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

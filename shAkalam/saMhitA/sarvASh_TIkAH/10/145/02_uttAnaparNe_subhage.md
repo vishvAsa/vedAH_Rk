@@ -77,10 +77,10 @@ pátim ← páti- (nominal stem)
 स॒पत्नीं॑ मे॒ परा॑ धम॒ पतिं॑ मे॒ केव॑लं कुरु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उत्ता॑नपर्णे॒ सुभ॑गे॒ देव॑जूते॒ सह॑स्वति।  
-स॒पत्नीं॑ मे॒ परा॑ णुद॒ पतिं॑ मे॒ केव॑लं कृधि ॥
+उ᳓त्तानपर्णे सु᳓भगे दे᳓वजूते स᳓हस्वति ।  
+सप᳓त्नीं मे प᳓रा णुद प᳓तिं मे के᳓वलं कृधि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

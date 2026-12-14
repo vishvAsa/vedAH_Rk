@@ -66,10 +66,10 @@ vipaścíte ← vipaścít- (nominal stem)
 ध॒र्म॒कृते॑ विप॒श्चिते॑ पन॒स्यवे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा॑य॒ साम॑ गायत॒ विप्रा॑य बृह॒ते बृ॒हत्।  
-ध॑र्म॒कृते॑ विप॒श्चिते॑ पन॒स्यवे॑ ॥
+इ᳓न्द्राय सा᳓म गायत वि᳓प्राय बृहते᳓ बृह᳓त् ।  
+धर्मकृ᳓ते विपश्चि᳓ते पनस्य᳓वे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

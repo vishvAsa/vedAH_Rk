@@ -76,10 +76,10 @@ tám ← sá- ~ tá- (pronoun)
 येना॒ हंसि॒ न्य१॒॑त्रिणं॒ तमी॑महे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य इ॑न्द्र सोम॒पात॑मो॒ मदः॑ शविष्ठ॒ चेत॑ति।  
-येना॒ हंसि॒ न्य१॒॑त्त्रिणं॒ तमी॑महे ॥
+य᳓ इन्द्र सोमपा᳓तमो म᳓दः शविष्ठ चे᳓तति ।  
+ये᳓ना हं᳓सि न्य् अ᳙१त्त्रि᳓णं त᳓म् ईमहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

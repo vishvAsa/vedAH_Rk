@@ -66,10 +66,10 @@ tvótāsaḥ ← tvóta- (nominal stem)
 त्वोता॑सो॒ न्यर्व॑ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नि येन॑ मुष्टिह॒त्यया॒ नि वृ॒त्रा रु॒णधा॑महै।  
-त्वोता॑सो॒ न्यर्व॑ता ॥
+नि᳓ ये᳓न मुष्टिहत्य᳓या नि᳓ वृत्रा᳓ रुण᳓धामहै ।  
+त्वो᳓तासो न्य् अ᳓र्वता ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

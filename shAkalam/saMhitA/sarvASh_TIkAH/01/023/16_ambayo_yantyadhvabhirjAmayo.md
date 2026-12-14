@@ -63,10 +63,10 @@ pr̥ñcatī́ḥ ← √pr̥c- (root)
 पृ॒ञ्च॒तीर्मधु॑ना॒ पयः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒म्बयो॑ य॒न्त्यध्व॑भिर्जा॒मयो॑ अध्वरीय॒ताम्।  
-पृ॑ञ्च॒तीर्मधु॑ना॒ पयः॑ ॥
+अम्ब᳓यो यन्त्य् अ᳓ध्वभिर् जाम᳓यो अध्वरीयता᳓म् ।  
+पृञ्चती᳓र् म᳓धुना प᳓यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

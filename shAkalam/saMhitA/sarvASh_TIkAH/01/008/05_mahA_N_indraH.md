@@ -75,10 +75,10 @@ prathinā́ ← prathimán- (nominal stem)
 द्यौर्न प्र॑थि॒ना शवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-म॒हाँ इन्द्रः॑ प॒रश्च॒ नु म॑हि॒त्वम॑स्तु व॒ज्रिणे॑।  
-द्यौर्न प्र॑थि॒ना शवः॑ ॥
+महाँ᳓ इ᳓न्द्रः पर᳓श् च नु᳓ महित्व᳓म् अस्तु वज्रि᳓णे ।  
+द्यौ᳓र् न᳓ प्रथिना᳓ श᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

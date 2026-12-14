@@ -85,10 +85,10 @@ ní ← ní (invariable)
 ह॒रि॒माण॒न्निद॑ध्मसि ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सुके॑षु ते हरि॒माणं॑ रोप॒णाका॑सु दध्मसि।  
-अथो॒ हारि॑द्रवेषु ते हरि॒माणं॒ नि द॑ध्मसि ॥
+शु᳓केषु ते हरिमा᳓णं रोपणा᳓कासु दध्मसि ।  
+अ᳓थो हारिद्रवे᳓षु ते हरिमा᳓णं नि᳓ दध्मसि ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

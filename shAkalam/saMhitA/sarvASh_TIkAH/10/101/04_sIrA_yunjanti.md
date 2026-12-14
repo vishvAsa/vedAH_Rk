@@ -75,10 +75,10 @@ sumnayā́ ← sumnayā́- (nominal stem)
 धीरा॑ दे॒वेषु॑ सुम्न॒या ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सीरा॑ युञ्जन्ति क॒वयो॑ यु॒गा वि त॑न्वते॒ पृथ॑क्।  
-धीरा॑ दे॒वेषु॑ सुम्न॒यौ ॥
+सी᳓रा युञ्जन्ति कव᳓यो युगा᳓ वि᳓ तन्वते पृ᳓थक् ।  
+धी᳓रा देवे᳓षु सुम्नयौ᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

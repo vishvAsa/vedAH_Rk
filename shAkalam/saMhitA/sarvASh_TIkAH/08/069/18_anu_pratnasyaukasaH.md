@@ -74,10 +74,10 @@ hitáprayasaḥ ← hitáprayas- (nominal stem)
 पूर्वा॒मनु॒ प्रय॑तिं वृ॒क्तब॑र्हिषो हि॒तप्र॑यस आशत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अनु॑ प्र॒त्नस्यौक॑सः प्रि॒यमे॑धास एषाम्।  
-पूर्वा॒मनु॒ प्रय॑तिं वृ॒क्तब॑र्हिषो हि॒तप्र॑यस आशत ॥
+अ᳓नु प्रत्न᳓स्यौ᳓कसः प्रिय᳓मेधास एषाम् ।  
+पू᳓र्वाम् अ᳓नु प्र᳓यतिं वृक्त᳓बर्हिषो हित᳓प्रयस आशत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

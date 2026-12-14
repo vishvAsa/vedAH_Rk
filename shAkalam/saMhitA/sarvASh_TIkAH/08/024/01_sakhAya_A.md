@@ -75,10 +75,10 @@ vaḥ ← tvám (pronoun)
 स्तु॒ष ऊ॒ षु वो॒ नृत॑माय धृ॒ष्णवे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सखा॑य॒ आशि॑षामहे ब्र॒ह्मेन्द्रा॑य व॒ज्रिणे॑।  
-स्तु॒ष ऊ॒ षु नृत॑माय धृ॒ष्णवे॑ ॥
+स᳓खाय आ᳓ शिषामहे ब्रह्मे᳓न्द्राय वज्रि᳓णे ।  
+स्तुष᳓ ऊ षु᳓ नृ᳓तमाय धृष्ण᳓वे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

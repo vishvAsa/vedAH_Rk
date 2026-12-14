@@ -69,10 +69,10 @@ vā́ṇīḥ ← vā́ṇī- (nominal stem)
 इन्द्रं॒ वाणी॑रनूषत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒मिद्गा॒थिनो॑ बृ॒हदिन्द्र॑म॒र्केभि॑र॒र्किणः॑।  
-इन्द्रं॒ वाणी॑रनूषत ॥
+इ᳓न्द्रम् इ᳓द् गाथि᳓नो बृह᳓द् इ᳓न्द्रम् अर्के᳓भिर् अर्कि᳓णः ।  
+इ᳓न्द्रं वा᳓णीर् अनूषत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

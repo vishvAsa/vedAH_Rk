@@ -66,10 +66,10 @@ purupriyám ← purupriyá- (nominal stem)
 ह॒व्य॒वाह॑म्पुरुप्रि॒यम् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒ग्निम॑ग्निं॒ हवी॑मभिः॒ सदा॑ हवन्त वि॒श्पति॑म्।  
-ह॑व्य॒वाहं॑ पुरुप्रि॒यम् ॥
+अग्नि᳓मग्निं ह᳓वीमभिः स᳓दा हवन्त विश्प᳓तिम् ।  
+हव्यवा᳓हं पुरुप्रिय᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -86,10 +86,10 @@ sapátnīm ← sapátnī- (nominal stem)
 उ॒भे सह॑स्वती भू॒त्वा स॒पत्नीं॑ मे सहावहै ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हम॑स्मि॒ सह॑मा॒नाथो॒ त्वम॑सि सास॒हिः।  
-उ॒भे सह॑स्वती भू॒त्वा स॒पत्नीं॑ मे सहावहै ॥
+अह᳓म् अस्मि स᳓हमाना᳓थो त्व᳓म् असि सासहिः᳓ ।  
+उभे᳓ स᳓हस्वती भूत्वा᳓ सप᳓त्नीं मे सहावहै ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

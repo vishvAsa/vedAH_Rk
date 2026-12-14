@@ -72,10 +72,10 @@ yā́bhiḥ ← yá- (pronoun)
 क्षु॒मन्तो॒ याभि॒र्मदे॑म ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-रे॒वती॑र्नः सध॒माद॒ इन्द्रे॑ सन्तु तु॒विवा॑जाः।  
-क्षु॒मन्तो॒ याभि॒र्मदे॑म ॥
+रेव᳓तीर् नः सधमा᳓द इ᳓न्द्रे सन्तु तुवि᳓वाजाः ।  
+क्षुम᳓न्तो या᳓भिर् म᳓देम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

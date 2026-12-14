@@ -79,10 +79,10 @@ aṅgá ← aṅgá (invariable)
 क॒दा नः॑ शुश्रव॒द्गिर॒ इन्द्रो॑ अ॒ङ्ग ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-क॒दा मर्त॑मरा॒धसं॑ प॒दा क्षुम्प॑मिव स्फुरत्।  
-क॒दा नः॑ शुश्रव॒द्गिर॒ इन्द्रो॑ अ॒ङ्ग ॥
+कदा᳓ म᳓र्तम् अराध᳓सं पदा᳓ क्षु᳓म्पम् इव स्फुरत् ।  
+कदा᳓ नः शुश्रवद् गि᳓र इ᳓न्द्रो अङ्ग᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

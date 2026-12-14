@@ -89,10 +89,10 @@ pitr̥̄́n ← pitár- (nominal stem)
 उश᳓न्नुशत᳓ आ᳓वह पितॄ᳓न्हवि᳓षे अ᳓त्तवे
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒शन्त॑स्त्वेधीमह्यु॒शन्तः॒ समि॑धीमहि।  
-उ॒शन्नु॑श॒त आ व॑ह पि॒तॄन्ह॒विषे॒अत्त॑वे ॥
+उश᳓न्तस् त्वेधीमह्य् उश᳓न्तः स᳓म् इधीमहि ।  
+उश᳓न्न् उशत᳓ आ᳓ वह पितॄ᳓न् हवि᳓षे अ᳓त्तवे ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

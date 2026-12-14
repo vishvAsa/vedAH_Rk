@@ -75,10 +75,10 @@ tvā ← tvám (pronoun)
 न॒हि त्वा॒ कश्च॒न प्रति॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प॒दा प॒णीँर॑रा॒धसो॒ नि बा॑धस्व म॒हाँ अ॑सि।  
-न॒हि त्वा॒ कश्च॒न प्रति॑ ॥
+पदा᳓ पणीँ᳓र् अराध᳓सो नि᳓ बाधस्व महाँ᳓ असि ।  
+नहि᳓ त्वा क᳓श् चन᳓ प्र᳓ति ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

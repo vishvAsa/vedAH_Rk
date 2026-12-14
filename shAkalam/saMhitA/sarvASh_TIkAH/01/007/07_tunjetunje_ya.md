@@ -69,10 +69,10 @@ vindhe ← √vidh- (root)
 न वि॑न्धे अस्य सुष्टु॒तिम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तु॒ञ्जेतु॑ञ्जे॒ य उत्त॑रे॒ स्तोमा॒ इन्द्र॑स्य व॒ज्रिणः॑।  
-न वि॑न्धे अस्य सुष्टु॒तिम् ॥
+तुञ्जे᳓तुञ्जे य᳓ उ᳓त्तरे स्तो᳓मा इ᳓न्द्रस्य वज्रि᳓णः ।  
+न᳓ विन्धे अस्य सुष्टुति᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

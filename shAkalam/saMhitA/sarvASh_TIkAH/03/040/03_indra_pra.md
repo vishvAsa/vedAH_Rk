@@ -69,10 +69,10 @@ viśpate ← viśpáti- (nominal stem)
 ति॒र स्त॑वान विश्पते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ प्र णो॑ धि॒तावा॑नं य॒ज्ञं विश्वे॑भिर्दे॒वेभिः॑।  
-ति॒र स्त॑वान विश्पते ॥
+इ᳓न्द्र प्र᳓ णो धिता᳓वानं यज्ञं᳓ वि᳓श्वेभिर् देवे᳓भिर् ।  
+तिर᳓ स्तवान विश्पते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

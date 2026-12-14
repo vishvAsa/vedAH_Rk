@@ -69,10 +69,10 @@ opaśám ← opaśá- (nominal stem)
 च॒क्रा॒ण ओ॑प॒शं दि॒वि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञ इन्द्र॑मवर्धय॒द्यद्भूमिं॒ व्य॑वर्तयत्।  
-च॑क्रा॒ण ओ॑प॒शं दि॒वि ॥
+यज्ञ᳓ इ᳓न्द्रम् अवर्धयद् य᳓द् भू᳓मिं व्य् अ᳙वर्तयत् ।  
+चक्राण᳓ ओपशं᳓ दिवि᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

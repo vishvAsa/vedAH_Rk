@@ -75,10 +75,10 @@ vr̥ṣan ← vŕ̥ṣan- (nominal stem)
 त्वं वृ॑ष॒न्वृषेद॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्र॒ बला॒दधि॒ सह॑सो जा॒त ओज॑सः।  
-त्वं वृ॑ष॒न्वृषेद॑सि ॥
+त्व᳓म् इन्द्र ब᳓लाद् अ᳓धि स᳓हसो जात᳓ ओ᳓जसः ।  
+त्वं᳓ वृषन् वृ᳓षे᳓द् असि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

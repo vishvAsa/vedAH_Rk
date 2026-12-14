@@ -66,10 +66,10 @@ ukthébhiḥ ← ukthá- (nominal stem)
 उ॒क्थेभिः॑ कु॒विदा॒गम॑त् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॒ सोम॑स्य पी॒तये॒ स्तोमै॑रि॒ह ह॑वामहे।  
-उ॒क्थेभिः॑ कु॒विदा॒गम॑त् ॥
+इ᳓न्द्रं सो᳓मस्य पीत᳓ये स्तो᳓मैर् इह᳓ हवामहे ।  
+उक्थे᳓भिः कुवि᳓द् आग᳓मत् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

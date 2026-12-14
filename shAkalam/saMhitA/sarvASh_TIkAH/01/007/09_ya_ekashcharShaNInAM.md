@@ -63,10 +63,10 @@ páñca ← páñca- (nominal stem)
 इन्द्रः॒ पञ्च॑ क्षिती॒नाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य एक॑श्चर्षणी॒नां वसू॑नामिर॒ज्यति॑।  
-इन्द्रः॒ पञ्च॑ क्षिती॒नाम् ॥
+य᳓ ए᳓कश् चर्षणीनां᳓ व᳓सूनाम् इरज्य᳓ति ।  
+इ᳓न्द्रः प᳓ञ्च क्षितीना᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -74,10 +74,10 @@ tapojā́n ← tapojā́- (nominal stem)
 ऋषी॒न्तप॑स्वतो यम तपो॒जाँ अपि॑ गच्छतात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑णीथाःक॒वयो॒ ये गो॑पा॒यन्ति॒ सूर्य॑म्।  
-ऋषी॒न्तप॑स्वतो यम तपो॒जाँ अपि॑ गच्छतात्॥
+सह᳓स्रणीथाः कव᳓यो ये᳓ गोपाय᳓न्ति सू᳓र्यम् ।  
+ऋ᳓षीन् त᳓पस्वतो यम तपोजाँ᳓ अ᳓पि गछतात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

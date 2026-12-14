@@ -69,10 +69,10 @@ yāhi ← √yā- 1 (root)
 हरि॑भ्यां याह्यद्रिवः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ तू न॑ इन्द्र म॒द्र्य᳡ग्घुवा॒नः सोम॑पीतये।  
-हरि॑भ्यां याह्यद्रिवः ॥
+आ᳓ तू᳓ न इन्द्र मद्र्य᳙ग् घुवानः᳓ सो᳓मपीतये ।  
+ह᳓रिभ्यां याह्य् अद्रिवः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ yavaya ← √yu- 2 (root)
 ईशा॑नो यवया व॒धम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मा नो॒ मर्ता॑ अ॒भि द्रु॑हन्त॒नूना॑मिन्द्र गिर्वणः।  
-ईशा॑नो यवया व॒धम् ॥
+मा᳓ नो म᳓र्ता अभि᳓ द्रुहन् तनू᳓नाम् इन्द्र गिर्वणः ।  
+ई᳓शानो यवया वध᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

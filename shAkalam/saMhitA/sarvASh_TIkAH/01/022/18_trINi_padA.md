@@ -76,10 +76,10 @@ dhármāṇi ← dhárman- (nominal stem)
 अतो॒ धर्मा॑णि धा॒रय॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्रीणि॑ प॒दा वि च॑क्रमे॒ विष्णु॑र्गो॒पा अदा॑भ्यः।  
-इ॒तो धर्मा॑णि धा॒रय॑न् ॥
+त्री᳓णि पदा᳓ वि᳓ चक्रमे वि᳓ष्णुर् गोपा᳓ अ᳓दाभ्यः ।  
+इतो᳓ ध᳓र्माणि धार᳓यन् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -66,10 +66,10 @@ nr̥vā́hasā ← nr̥vā́has- (nominal stem)
 शोणा॑ धृ॒ष्णू नृ॒वाह॑सा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒ञ्जन्त्य॑स्य॒ काम्या॒ हरी॒ विप॑क्षसा॒ रथे॑।  
-शोणा॑ धृ॒ष्णू नृ॒वाह॑सा ॥
+युञ्ज᳓न्त्य् अस्य का᳓म्या ह᳓री वि᳓पक्षसा र᳓थे ।  
+शो᳓णा धृष्णू᳓ नृवा᳓हसा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -83,10 +83,10 @@ yavaya ← √yu- 2 (root)
 वि म॒न्योः शर्म॑ यच्छ॒ वरी॑यो यवया व॒धम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॑न्द्र द्विष॒तो मनो॑ ऽप॒ जिज्या॑सतो व॒धम्।  
-वि म॒हच्छर्म॑ यच्छ॒ वरी॑यो यावया व॒धम् ॥
+अ᳓पेन्द्र द्विषतो᳓ म᳓नो ऽप जि᳓ज्यासतो वध᳓म् ।  
+वि᳓ मह᳓च् छ᳓र्म यछ व᳓रीयो यावया वध᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -75,10 +75,10 @@ tr̥pṇávaḥ ← √tr̥p- (root)
 कु॒विन्न्व॑स्य तृ॒प्णवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तमि॑न्द्र॒ मद॒मा ग॑हि बर्हि॒ष्ठां ग्राव॑भिः सु॒तम्।  
-कु॒विन्न्व᳡स्य तृ॒प्णवः॑ ॥
+त᳓म् इन्द्र म᳓दम् आ᳓ गहि बर्हिष्ठां᳓ ग्रा᳓वभिः सुत᳓म् ।  
+कुवि᳓न् न्व् अ᳙स्य तृप्ण᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

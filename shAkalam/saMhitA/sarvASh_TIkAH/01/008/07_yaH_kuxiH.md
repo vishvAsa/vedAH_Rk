@@ -69,10 +69,10 @@ urvī́ḥ ← urú- (nominal stem)
 उ॒र्वीरापो॒ न का॒कुदः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यः कु॒क्षिः सो॑म॒पात॑मः समु॒द्र इ॑व॒ पिन्व॑ते।  
-उ॒र्वीरापो॒ न का॒कुदः॑ ॥
+यः᳓ कुक्षिः᳓ सोमपा᳓तमः समुद्र᳓ इव पि᳓न्वते ।  
+उर्वी᳓र् आ᳓पो न᳓ काकु᳓दः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

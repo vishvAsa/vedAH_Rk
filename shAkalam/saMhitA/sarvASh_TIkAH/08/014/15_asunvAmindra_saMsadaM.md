@@ -66,10 +66,10 @@ somapā́ḥ ← somapā́- (nominal stem)
 सो॒म॒पा उत्त॑रो॒ भव॑न् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑सु॒न्वामि॑न्द्र सं॒सदं॒ विषू॑चीं॒ व्य᳡नाशयः।  
-सो॑म॒पा उत्त॑रो॒ भव॑न् ॥
+असुन्वा᳓म् इन्द्र संस᳓दं वि᳓षूचीं व्य् अ᳙नाशयः ।  
+सोमपा᳓ उ᳓त्तरो भ᳓वन् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

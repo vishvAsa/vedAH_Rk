@@ -72,10 +72,10 @@ ugráḥ ← ugrá- (nominal stem)
 उग्र उग्राभिरूतिभिः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ वाजे॑षु नोऽव स॒हस्र॑प्रधनेषु च।  
-उ॒ग्र उ॒ग्राभि॑रू॒तिभिः॑ ॥
+इ᳓न्द्र वा᳓जेषु नो ऽव सह᳓स्रप्रधनेषु च ।  
+उग्र᳓ उग्रा᳓भिर् ऊति᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

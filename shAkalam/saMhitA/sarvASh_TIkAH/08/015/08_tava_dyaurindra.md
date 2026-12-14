@@ -75,10 +75,10 @@ tvā́m ← tvám (pronoun)
 त्वामापः॒ पर्व॑तासश्च हिन्विरे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॒ द्यौरि॑न्द्र॒ पौंस्यं॑ पृथि॒वी व॑र्धति॒ श्रवः॑।  
-त्वामापः॒ पर्व॑तासश्च हिन्विरे ॥
+त᳓व द्यौ᳓र् इन्द्र पौं᳓स्यं पृथिवी᳓ वर्धति श्र᳓वः ।  
+त्वा᳓म् आ᳓पः प᳓र्वतासश् च हिन्विरे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -75,10 +75,10 @@ dúvaḥ ← dúvas- (nominal stem)
 दधा॑ना॒ इन्द्र॒ इद्दुवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त ब्रु॑वन्तु नो॒ निदो॒ निर॒न्यत॑श्चिदारत।  
-दधा॑ना॒ इन्द्र॒ इद्दुवः॑ ॥
+उत᳓ ब्रुवन्तु नो नि᳓दो नि᳓र् अन्य᳓तश् चिद् आरत ।  
+द᳓धाना इ᳓न्द्र इ᳓द् दु᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

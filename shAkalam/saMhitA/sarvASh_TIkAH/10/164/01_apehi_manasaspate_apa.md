@@ -86,10 +86,10 @@ mánaḥ ← mánas- (nominal stem)
 प॒रो निरृ॑त्या॒ आ च॑क्ष्व बहु॒धा जीव॑तो॒ मनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अपे॑हि मनसस्प॒तेऽप॑ क्राम प॒रश्च॑र।  
-प॒रो निरृ॑त्या॒ आ च॑क्ष्व बहु॒धा जीव॑तो॒ मनः॑ ॥
+अ᳓पेहि मनसस् पते᳓ ऽप काम पर᳓श् चर ।  
+परो᳓ नि᳓रृत्या आ᳓ चक्ष्व बहुधा᳓ जी᳓वतो म᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

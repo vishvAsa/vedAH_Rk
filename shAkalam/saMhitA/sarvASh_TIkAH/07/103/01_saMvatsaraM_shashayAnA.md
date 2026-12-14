@@ -76,10 +76,10 @@ prá ← prá (invariable)
 प्र मण्डूका अवादिषुः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं॑वत्स॒रं श॑शया॒ना ब्रा॑ह्म॒णा व्र॑तचा॒रिणः॑।  
-वाचं॑ प॒र्जन्य॑जिन्वितां॒ प्र म॒ण्डूका॑ अवादिषुः ॥
+संवत्सरं᳓ शशयाना᳓ ब्राह्मणा᳓ व्रतचारि᳓णः ।  
+वा᳓चम् पर्ज᳓न्यजिन्वितां प्र᳓ मण्दू᳓का अवादिषुः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

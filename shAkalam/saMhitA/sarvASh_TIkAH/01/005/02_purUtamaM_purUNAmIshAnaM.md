@@ -63,10 +63,10 @@ suté ← √su- (root)
 इन्द्रं॒ सोमे॒ सचा॑ सु॒ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॑रू॒तमं॑ पुरू॒णामीशा॑नं॒ वार्या॑णाम्।  
-इन्द्रं॒ सोमे॒ सचा॑ सु॒ते ॥
+पुरूत᳓मं पुरूणा᳓म् ई᳓शानं वा᳓र्याणाम् ।  
+इ᳓न्द्रं सो᳓मे स᳓चा सुते᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

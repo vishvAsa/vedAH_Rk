@@ -72,10 +72,10 @@ yát ← yá- (pronoun)
 यद्वा॑ सु॒म्नेभि॑रुक्थ्या ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यन्नू॒नं धी॒भिर॑श्विना पि॒तुर्योना॑ नि॒षीद॑थः।  
-यद्वा॑ सु॒म्नेभि॑रुक्थ्या ॥
+य᳓न् नूनं᳓ धीभि᳓र् अश्विना पितु᳓र् यो᳓ना निषी᳓दथः ।  
+य᳓द् वा सुम्ने᳓भिर् उक्थ्या ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

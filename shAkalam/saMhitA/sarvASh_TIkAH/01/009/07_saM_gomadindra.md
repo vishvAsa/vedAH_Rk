@@ -72,10 +72,10 @@ viśvā́yuḥ ← viśvā́yu- (nominal stem)
 वि॒श्वायु॑र्धे॒ह्यक्षि॑तम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सं गोम॑दिन्द्र॒ वाज॑वद॒स्मे पृ॒थु श्रवो॑ बृ॒हत्।  
-वि॒श्वायु॑र्धे॒ह्यक्षि॑तम् ॥
+सं᳓ गो᳓मद् इन्द्र वा᳓जवद् अस्मे᳓ पृथु᳓ श्र᳓वो बृह᳓त् ।  
+विश्वा᳓युर् धेह्य् अ᳓क्षितम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

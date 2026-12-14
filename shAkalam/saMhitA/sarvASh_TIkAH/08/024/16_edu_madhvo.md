@@ -81,10 +81,10 @@ vīráḥ ← vīrá- (nominal stem)
 ए॒वा हि वी॒रः स्तव॑ते स॒दावृ॑धः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-एदु॒ मध्वो॑ म॒दिन्त॑रं सि॒ञ्च वा॑ध्वर्यो॒ अन्ध॑सः।  
-ए॒वा हि वी॒र स्तव॑ते स॒दावृ॑धः ॥
+ए᳓द् उ म᳓ध्वो मदि᳓न्तरं सिञ्च᳓ वाध्वर्यो अ᳓न्धसः ।  
+एवा᳓ हि᳓ वीर᳓ स्त᳓वते सदा᳓वृधः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

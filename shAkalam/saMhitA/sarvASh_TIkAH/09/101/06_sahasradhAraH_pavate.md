@@ -71,10 +71,10 @@ sákhā ← sákhi- (nominal stem)
 सोमः॒ पती॑ रयी॒णां सखेन्द्र॑स्य दि॒वेदि॑वे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒हस्र॑धारः पवते समु॒द्रो वा॑चमीङ्ख॒यः।  
-सोमः॒ पती॑ रयी॒णां सखेन्द्र॑स्य दि॒वेदि॑वे ॥
+सह᳓स्रधारः पवते समुद्रो᳓ वाचमीङ्खयः᳓ ।  
+सो᳓मः प᳓ती रयीणां᳓ स᳓खे᳓न्द्रस्य दिवे᳓दिवे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

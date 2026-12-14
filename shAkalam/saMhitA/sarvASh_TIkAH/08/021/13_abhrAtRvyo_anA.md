@@ -75,10 +75,10 @@ yudhā́ ← yúdh- (nominal stem)
 यु॒धेदा॑पि॒त्वमि॑च्छसे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑भ्रातृ॒व्योऽअ॒ना त्वमना॑पिरिन्द्र ज॒नुषा॑ स॒नाद॑सि।  
-यु॒धेदा॑पि॒त्वमि॑च्छसे ॥
+अभ्रातृव्यो᳓ऽअना᳓ त्व᳓म् अ᳓नापिर् इन्द्र जनु᳓षा सना᳓द् असि ।  
+युधे᳓द् आपित्व᳓म् इछसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

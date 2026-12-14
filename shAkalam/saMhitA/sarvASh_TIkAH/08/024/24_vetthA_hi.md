@@ -66,10 +66,10 @@ paripádām ← paripád- (nominal stem)
 अह॑रहः शु॒न्ध्युः प॑रि॒पदा॑मिव ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वेत्था॒ हि निरृ॑तीनां॒ वज्र॑हस्त परि॒वृज॑म्।  
-अह॑रहः शु॒न्ध्युः प॑रि॒पदा॑मिव ॥
+वे᳓त्था हि᳓ नि᳓रृतीनां व᳓ज्रहस्त परिवृ᳓जम् ।  
+अ᳓हरहः शुन्ध्युः᳓ परिप᳓दाम् इव ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

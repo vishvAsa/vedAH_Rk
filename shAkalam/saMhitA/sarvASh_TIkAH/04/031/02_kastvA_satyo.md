@@ -72,10 +72,10 @@ vásu ← vásu- (nominal stem)
 दृ॒ळ्हा चि॑दा॒रुजे॒ वसु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कस्त्वा॑ स॒त्यो मदा॑नां॒ मंहि॑ष्ठो मत्स॒दन्ध॑सः।  
-दृ॒ढा चि॑दा॒रुजे॒ वसु॑ ॥
+क᳓स् त्वा सत्यो᳓ म᳓दानां मं᳓हिष्ठो मत्सद् अ᳓न्धसः ।  
+दृल्हा᳓ चिद् आरु᳓जे व᳓सु ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>

@@ -72,10 +72,10 @@ syā́ma ← √as- 1 (root)
 स्यामेदिन्द्र॑स्य॒ शर्म॑णि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒त नः॑ सु॒भगाँ॑ अ॒रिर्वो॒चेयु॑र्दस्म कृ॒ष्टयः॑।  
-स्यामेदिन्द्र॑स्य॒ शर्म॑णि ॥
+उत᳓ नः सुभ᳓गाँ अरि᳓र् वोचे᳓युर् दस्म कृष्ट᳓यः ।  
+स्या᳓मे᳓द् इ᳓न्द्रस्य श᳓र्मणि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

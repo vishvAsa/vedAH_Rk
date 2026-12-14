@@ -66,10 +66,10 @@ viśvácakṣase ← viśvácakṣas- (nominal stem)
 सूरा॑य वि॒श्वच॑क्षसे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अप॒ त्ये ता॒यवो॑ यथा॒ नक्ष॑त्रा यन्त्य॒क्तुभिः॑।  
-सूरा॑य वि॒श्वच॑क्षसे ॥
+अ᳓प त्ये᳓ ताय᳓वो यथा न᳓क्षत्रा यन्त्य् अक्तु᳓भिः ।  
+सू᳓राय विश्व᳓चक्षसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

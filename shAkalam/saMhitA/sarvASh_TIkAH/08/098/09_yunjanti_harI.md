@@ -66,10 +66,10 @@ vacoyújā ← vacoyúj- (nominal stem)
 इ॒न्द्र॒वाहा॑ वचो॒युजा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यु॒ञ्जन्ति॒ हरी॑ इषि॒रस्य॒ गाथ॑यो॒रौ रथ॑ उ॒रुयु॑गे।  
-इ॑न्द्र॒वाहा॑ वचो॒युजा॑ ॥
+युञ्ज᳓न्ति ह᳓री इषिर᳓स्य गा᳓थयोरौ᳓ र᳓थ उरु᳓युगे ।  
+इन्द्रवा᳓हा वचोयु᳓जा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

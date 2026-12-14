@@ -66,10 +66,10 @@ kévalaḥ ← kévala- (nominal stem)
 अ॒स्माक॑मस्तु॒ केव॑लः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रं॑ वो वि॒श्वत॒स्परि॒ हवा॑महे॒ जने॑भ्यः।  
-अ॒स्माक॑मस्तु॒ केव॑लः ॥
+इ᳓न्द्रं वो विश्व᳓तस् प᳓रि ह᳓वामहे ज᳓नेभ्यः ।  
+अस्मा᳓कम् अस्तु के᳓वलः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

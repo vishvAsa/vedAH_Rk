@@ -75,10 +75,10 @@ tā́ḥ ← sá- ~ tá- (pronoun)
 ता नो॑ हिन्वन्त्वध्व॒रम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒मूर्या उप॒ सूर्ये॒ याभि॑र्वा॒ सूर्यः॑ स॒ह।  
-ता नो॑ हिन्वन्त्वध्व॒रम् ॥
+अमू᳓र् या᳓ उ᳓प सू᳓र्ये या᳓भिर् वा सू᳓र्यः सह᳓ ।  
+ता᳓ नो हिन्वन्त्व् अध्वर᳓म् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

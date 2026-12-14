@@ -75,10 +75,10 @@ te ← tvám (pronoun)
 सोमः॒ शम॑स्तु ते हृ॒दे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्वा॒दुष्टे॑ अस्तु सं॒सुदे॒ मधु॑मान्त॒न्वे॒३॒॑ तव॑।  
-सोमः॒ शम॑स्तु ते हृ॒दे ॥
+स्वादु᳓ष् टे अस्तु संसु᳓दे म᳓धुमान् तन्वे᳙३ त᳓व ।  
+सो᳓मः श᳓म् अस्तु ते हृदे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

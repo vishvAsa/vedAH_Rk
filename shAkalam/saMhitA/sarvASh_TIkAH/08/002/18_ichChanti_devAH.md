@@ -66,10 +66,10 @@ yánti ← √i- 1 (root)
 यन्ति॑ प्र॒माद॒मत॑न्द्राः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒च्छन्ति॑ दे॒वाः सु॒न्वन्तं॒ न स्वप्ना॑य स्पृहयन्ति।  
-यन्ति॑ प्र॒माद॒मत॑न्द्राः ॥
+इछ᳓न्ति देवाः᳓ सुन्व᳓न्तं न᳓ स्व᳓प्नाय स्पृहयन्ति ।  
+य᳓न्ति प्रमा᳓दम् अ᳓तन्द्राः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

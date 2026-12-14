@@ -72,10 +72,10 @@ pakvā́ ← pakvá- (nominal stem)
 प॒क्वा शाखा॒ न दा॒शुषे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा ह्य॑स्य सू॒नृता॑ विर॒प्शी गोम॑ती म॒ही।  
-प॒क्वा शाखा॒ न दा॒शुषे॑ ॥
+एवा᳓ ह्य् अ᳙स्य सूनृ᳓ता विरप्शी᳓ गो᳓मती मही᳓ ।  
+पक्वा᳓ शा᳓खा न᳓ दाशु᳓षे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

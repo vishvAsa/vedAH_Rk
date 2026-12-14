@@ -66,10 +66,10 @@ yújyaḥ ← yújya- (nominal stem)
 इन्द्र॑स्य॒ युज्यः॒ सखा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-विष्णोः॒ कर्मा॑णि पश्यत॒ यतो॑ व्र॒तानि॑ पस्प॒शे।  
-इन्द्र॑स्य॒ युज्यः॒ सखा॑ ॥
+वि᳓ष्णोः क᳓र्माणि पश्यत य᳓तो व्रता᳓नि पस्पशे᳓ ।  
+इ᳓न्द्रस्य यु᳓ज्यः स᳓खा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

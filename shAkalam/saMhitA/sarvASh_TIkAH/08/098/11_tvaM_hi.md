@@ -78,10 +78,10 @@ te ← tvám (pronoun)
 अधा॑ ते सु॒म्नमी॑महे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं हि नः॑ पि॒ता व॑सो॒ त्वं मा॒ता श॑तक्रतो ब॒भूवि॑थ।  
-अधा॑ ते सु॒म्नमी॑महे ॥
+त्वं᳓ हि᳓ नः पिता᳓ वसो त्वं᳓ माता᳓ शतक्रतो बभू᳓विथ ।  
+अ᳓धा ते सुम्न᳓म् ईमहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

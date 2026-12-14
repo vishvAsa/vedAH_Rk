@@ -78,10 +78,10 @@ uśatī́ḥ ← √vaś- (root)
 उ॒श॒तीरि॑व मा॒तरः॑ ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑।  
-उ॑श॒तीरि॑व मा॒तरः॑ ॥
+यो᳓ वः शिव᳓तमो र᳓सस् त᳓स्य भाजयतेह᳓ नः ।  
+उशती᳓र् इव मात᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

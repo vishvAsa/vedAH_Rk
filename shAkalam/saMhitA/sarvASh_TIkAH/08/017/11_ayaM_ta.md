@@ -78,10 +78,10 @@ píba ← √pā- 2 (root)
 एही॑म॒स्य द्रवा॒ पिब॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यं त॑ इन्द्र॒ सोमो॒ निपू॑तो॒ अधि॑ ब॒र्हिषि॑।  
-एही॑म॒स्य द्रवा॒ पिब॑ ॥
+अयं᳓ त इन्द्र सो᳓मो नि᳓पूतो अ᳓धि बर्हि᳓षि ।  
+ए᳓हीम् अस्य᳓ द्र᳓वा पि᳓ब ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

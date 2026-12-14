@@ -69,10 +69,10 @@ tánā ← tán- (nominal stem)
 अण्वी॑भि॒स्तना॑ पू॒तासः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा या॑हि चित्रभानो सु॒ता इ॒मे त्वा॒यवः॑।  
-अण्वी॑भि॒स्तना॑ पू॒तासः॑ ॥
+इ᳓न्द्रा᳓ याहि चित्रभानो सुता᳓ इमे᳓ त्वाय᳓वः ।  
+अ᳓ण्वीभिस् त᳓ना पूता᳓सः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

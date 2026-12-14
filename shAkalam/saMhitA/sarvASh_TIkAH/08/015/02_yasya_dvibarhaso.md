@@ -72,10 +72,10 @@ vr̥ṣatvanā́ ← vr̥ṣatvaná- (nominal stem)
 गि॒रीँरज्राँ॑ अ॒पः स्व॑र्वृषत्व॒ना ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्य॑ द्वि॒बर्ह॑सो बृ॒हत्सहो॑ दा॒धार॒ रोद॑सी।  
-गि॒रीँरज्राँ॑ अ॒पः स्व᳡र्वृषत्व॒ना ॥
+य᳓स्य द्विब᳓र्हसो बृह᳓त् स᳓हो दाधा᳓र रो᳓दसी ।  
+गिरीँ᳓र् अ᳓ज्राँ अपः᳓ स्व᳙र् वृषत्वना᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

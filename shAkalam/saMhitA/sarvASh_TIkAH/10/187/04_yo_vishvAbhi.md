@@ -78,10 +78,10 @@ sá ← sá- ~ tá- (pronoun)
 स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो विश्वा॒भि वि॒पश्य॑ति॒ भुव॑ना॒ सं च॒ पश्य॑ति।  
-स नः॑ पर्ष॒दति॒ द्विषः॑ ॥
+यो᳓ वि᳓श्वाभि᳓ विप᳓श्यति भु᳓वना सं᳓ च प᳓श्यति ।  
+स᳓ नः पर्षद् अ᳓ति द्वि᳓षः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

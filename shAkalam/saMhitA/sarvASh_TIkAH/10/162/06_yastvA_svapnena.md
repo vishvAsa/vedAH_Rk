@@ -88,10 +88,10 @@ tám ← sá- ~ tá- (pronoun)
 तम् (…) ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्त्वा॒ स्वप्ने॑न॒ तम॑सा मोहयि॒त्वा नि॒पद्य॑ते।  
-प्र॒जां यस्ते॒ जिघां॑सति॒ तमि॒तो ना॑शयामसि ॥
+य᳓स् त्वा स्व᳓प्नेन त᳓मसा मोहयित्वा᳓ निप᳓द्यते ।  
+प्रजां᳓ य᳓स् ते जि᳓घांसति त᳓म् इतो᳓ नाशयामसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

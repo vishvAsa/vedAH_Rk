@@ -66,10 +66,10 @@ vāvr̥dhe ← √vr̥dh- (root)
 पी॒त्वी सोम॑स्य वावृधे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि द्यु॒म्नानि॑ व॒निन॒ इन्द्रं॑ सचन्ते॒ अक्षि॑ता।  
-पी॒त्वी सोम॑स्य वावृधे ॥
+अभि᳓ द्युम्ना᳓नि वनि᳓न इ᳓न्द्रं सचन्ते अ᳓क्षिता ।  
+पीत्वी᳓ सो᳓मस्य वावृधे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

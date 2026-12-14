@@ -69,10 +69,10 @@ jāmí ← jāmí- (nominal stem)
 जा॒मि ब्रु॑वत॒ आयु॑धम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कण्वाः॒ इन्द्रं॒ यदक्र॑त॒ स्तोमै॑र्य॒ज्ञस्य॒ साध॑नम्।  
-जा॒मि ब्रु॑वत॒ आयु॑धम् ॥
+क᳓ण्वाः इ᳓न्द्रं य᳓द् अ᳓क्रत स्तो᳓मैर् यज्ञ᳓स्य सा᳓धनम् ।  
+जामि᳓ ब्रुवत आ᳓युधम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

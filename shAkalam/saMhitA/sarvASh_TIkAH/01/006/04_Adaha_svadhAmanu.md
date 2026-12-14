@@ -69,10 +69,10 @@ yajñíyam ← yajñíya- (nominal stem)
 दधा॑ना॒ नाम॑ य॒ज्ञिय॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आदह॑ स्व॒धामनु॒ पुन॑र्गर्भ॒त्वमे॑रि॒रे।  
-दधा॑ना॒ नाम॑ य॒ज्ञिय॑म् ॥
+आ᳓द् अ᳓ह स्वधा᳓म् अ᳓नु पु᳓नर् गर्भत्व᳓म् एरिरे᳓ ।  
+द᳓धाना ना᳓म यज्ञि᳓यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ tám ← sá- ~ tá- (pronoun)
 तं ह॒विष्म॑न्त ईळते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वृषो॑ अ॒ग्निः समि॑ध्य॒तेऽश्वो॒ न दे॑व॒वाह॑नः।  
-तं ह॒विष्म॑न्त ईडते ॥
+वृ᳓षो अग्निः᳓ स᳓म् इध्यते᳓ ऽश्वो न᳓ देववा᳓हनः ।  
+तं᳓ हवि᳓ष्मन्तः ईलते ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

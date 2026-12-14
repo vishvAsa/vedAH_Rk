@@ -72,10 +72,10 @@ mádhu ← mádhu- (nominal stem)
 गृ॒भा॒य जि॒ह्वया॒ मधु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ ते॑ सिञ्चामि कु॒क्ष्योरनु॒ गात्रा॒ वि धा॑वतु।  
-गृ॑भा॒य जि॒ह्वया॒ मधु॑ ॥
+आ᳓ ते सिञ्चामि कुक्ष्यो᳓र् अ᳓नु गा᳓त्रा वि᳓ धावतु ।  
+गृभाय᳓ जिह्व᳓या म᳓धु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

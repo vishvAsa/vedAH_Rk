@@ -72,10 +72,10 @@ ví ← ví (invariable)
 म॒न्दा॒नो अ॒स्य ब॒र्हिषो॒ वि रा॑जसि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ ज्योतीं॑ष्या॒यवे॒ मन॑वे च वि॒वेदि॑थ।  
-म॑न्दा॒नो अ॒स्य ब॒र्हिषो॒ वि रा॑जसि ॥
+ये᳓न ज्यो᳓तीम्ष्य् आय᳓वे म᳓नवे च विवे᳓दिथ ।  
+मन्दानो᳓ अस्य᳓ बर्हि᳓षो वि᳓ राजसि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

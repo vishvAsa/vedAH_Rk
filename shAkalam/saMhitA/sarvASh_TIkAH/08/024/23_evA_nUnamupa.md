@@ -69,10 +69,10 @@ súvidvāṁsam ← súvidvaṁs- (nominal stem)
 सुवि॑द्वांसं च॒र्कृत्यं॑ च॒रणी॑नाम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा नू॒नमुप॑ स्तुहि॒ वैय॑श्व दश॒मं नव॑म्।  
-सुवि॑द्वांसं च॒र्कृत्यं॑ च॒रणी॑नाम् ॥
+एवा᳓ नून᳓म् उ᳓प स्तुहि वै᳓यश्व दशमं᳓ न᳓वम् ।  
+सु᳓विद्वांसं चर्कृ᳓त्यं चर᳓णीनाम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

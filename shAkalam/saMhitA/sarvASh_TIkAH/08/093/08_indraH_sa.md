@@ -75,10 +75,10 @@ somyáḥ ← somyá- (nominal stem)
 द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रः॒ स दाम॑ने कृ॒त ओजि॑ष्ठः॒ स मदे॑ हि॒तः।  
-द्यु॒म्नी श्लो॒की स सो॒म्यः ॥
+इ᳓न्द्रः स᳓ दा᳓मने कृत᳓ ओ᳓जिष्ठः स᳓ म᳓दे हितः᳓ ।  
+द्युम्नी᳓ श्लोकी᳓ स᳓ सोम्यः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

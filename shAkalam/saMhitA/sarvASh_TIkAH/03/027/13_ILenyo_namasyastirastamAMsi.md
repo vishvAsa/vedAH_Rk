@@ -66,10 +66,10 @@ vŕ̥ṣā ← vŕ̥ṣan- (nominal stem)
 सम॒ग्निरि॑ध्यते॒ वृषा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ई॒लेन्यो॑ नम॒स्य᳡स्ति॒रस्तमां॑सि दर्श॒तः।  
-सम॒ग्निरि॑ध्यते॒ वृषा॑ ॥
+ईले᳓न्यो नमस्य᳙स् तिर᳓स् त᳓मांसि दर्शतः᳓ ।  
+स᳓म् अग्नि᳓र् इध्यते वृ᳓षा ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>

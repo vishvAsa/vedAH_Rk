@@ -84,10 +84,10 @@ bhavāsi ← √bhū- (root)
 शतं᳓ भवास्य् ऊति᳓भिः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भी षु णः॒ सखी॑नामवि॒ता ज॑रितॄ॒णाम्।  
-श॒तं भ॑वास्यू॒तिभिः॑ ॥
+अभी᳓ षु᳓ नः स᳓खीनाम् अविता᳓ जरितॄणा᳓म् ।  
+शतं᳓ भवास्य् ऊति᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

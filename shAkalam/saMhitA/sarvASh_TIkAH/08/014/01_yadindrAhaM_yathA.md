@@ -78,10 +78,10 @@ syāt ← √as- 1 (root)
 स्तो॒ता मे॒ गोष॑खा स्यात् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यदि॑न्द्रा॒हं यथा॒ त्वमीशी॑य॒ वस्व॒ एक॒ इत्।  
-स्तो॒ता मे॒ गोष॑खा स्यात् ॥
+य᳓द् इन्द्राहं᳓ य᳓था त्व᳓म् ई᳓शीय व᳓स्व ए᳓क इ᳓त् ।  
+स्तोता᳓ मे गो᳓षखा स्यात् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

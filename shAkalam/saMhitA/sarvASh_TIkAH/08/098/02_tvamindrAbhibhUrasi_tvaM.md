@@ -72,10 +72,10 @@ viśvákarmā ← viśvákarman- (nominal stem)
 वि॒श्वक॑र्मा वि॒श्वदे॑वो म॒हाँ अ॑सि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वमि॑न्द्राभि॒भूर॑सि॒ त्वं सूर्य॑मरोचयः।  
-वि॒श्वक॑र्मा वि॒श्वदे॑वो म॒हाँ अ॑सि ॥
+त्व᳓म् इन्द्राभिभू᳓र् असि त्वं᳓ सू᳓र्यम् अरोचयः ।  
+विश्व᳓कर्मा विश्व᳓देवो महाँ᳓ असि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

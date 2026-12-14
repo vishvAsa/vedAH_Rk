@@ -78,10 +78,10 @@ yát ← yá- (pronoun)
 यत्सी॒मुप॒ श्रव॒द्गिरः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न घा॒ वसु॒र्नि य॑मते दा॒नं वाज॑स्य॒ गोम॑तः।  
-यत्सी॒मुप॒ श्रव॒द्गिरः॑ ॥
+न᳓ घा व᳓सुर् नि᳓ यमते दानं᳓ वा᳓जस्य गो᳓मतः ।  
+य᳓त् सीम् उ᳓प श्र᳓वद् गि᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ víprāsaḥ ← vípra- (nominal stem)
 विप्रा॑सो वा धिया॒यवः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॑मो॒हे वा॒ य आश॑त॒ नर॑स्तो॒कस्य॒ सनि॑तौ।  
-विप्रा॑सो वा धिया॒यवः॑ ॥
+समोहे᳓ वा य᳓ आ᳓शत न᳓रस् तोक᳓स्य स᳓नितौ ।  
+वि᳓प्रासो वा धियाय᳓वः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

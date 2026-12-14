@@ -72,10 +72,10 @@ yéna ← yá- (pronoun)
 येनेन्द्रः॒ शुष्म॒मिद्द॒धे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒हं प्र॒त्नेन॒ मन्म॑ना॒ गिरः॑ शुम्भामि कण्व॒वत्।  
-येनेन्द्रः॒ शुष्म॒मिद्द॒धे ॥
+अहं᳓ प्रत्ने᳓न म᳓न्मना गि᳓रः शुम्भामि कण्वव᳓त् ।  
+ये᳓ने᳓न्द्रः शु᳓ष्मम् इ᳓द् दधे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

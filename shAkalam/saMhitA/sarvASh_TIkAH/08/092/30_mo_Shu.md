@@ -75,10 +75,10 @@ sutásya ← √su- (root)
 मत्स्वा॑ सु॒तस्य॒ गोम॑तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-मो षु ब्र॒ह्मेव॑ तन्द्र॒युर्भुवो॑ वाजानां पते।  
-मत्स्वा॑ सु॒तस्य॒ गोम॑तः ॥
+मो᳓ षु᳓ ब्रह्मे᳓व तन्द्रयु᳓र् भु᳓वो वाजानां पते ।  
+म᳓त्स्वा सुत᳓स्य गो᳓मतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

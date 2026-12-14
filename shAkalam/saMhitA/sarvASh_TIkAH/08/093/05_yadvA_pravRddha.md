@@ -81,10 +81,10 @@ utá ← utá (invariable)
 उ॒तो तत्स॒त्यमित्तव॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद्वा॑ प्रवृद्ध सत्पते॒ न म॑रा॒ इति॒ मन्य॑से।  
-उ॒तो तत्स॒त्यमित्तव॑ ॥
+य᳓द् वा प्रवृद्ध सत्पते न᳓ मरा इ᳓ति म᳓न्यसे ।  
+उतो᳓ त᳓त् सत्य᳓म् इ᳓त् त᳓व ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

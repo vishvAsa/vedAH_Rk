@@ -66,10 +66,10 @@ sómam ← sóma- (nominal stem)
 इन्द्र॒ सोमं॑ शतक्रतो ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शु॒ष्मिन्त॑मं न ऊ॒तये॑ द्यु॒म्निनं॑ पाहि॒ जागृ॑विम्।  
-इन्द्र॒ सोमं॑ शतक्रतो ॥
+शुष्मि᳓न्तमं न ऊत᳓ये द्युम्नि᳓नं पाहि जा᳓गृविम् ।  
+इ᳓न्द्र सो᳓मं शतक्रतो ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

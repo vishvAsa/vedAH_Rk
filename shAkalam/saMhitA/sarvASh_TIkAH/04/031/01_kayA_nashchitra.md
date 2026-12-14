@@ -72,10 +72,10 @@ vr̥tā́ ← vŕ̥t- (nominal stem)
 कया॒ शचि॑ष्ठया वृ॒ता ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-कया॑ नश्चि॒त्र आ भु॑वदू॒ती स॒दावृ॑धः॒ सखा॑।  
-कया॒ शचि॑ष्ठया वृ॒ता ॥
+क᳓या नश् चित्र᳓ आ᳓ भुवद् ऊती᳓ सदा᳓वृधः स᳓खा ।  
+क᳓या श᳓चिष्ठया वृता᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -78,10 +78,10 @@ yuṣmā́ka ← tvám (pronoun)
 युष्माकोती रिशादसः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सांत॑पना इ॒दं ह॒विर्मरु॑त॒स्तज्जु॑जुष्टन।  
-अ॒स्माको॒ती रि॑शादसः ॥
+सां᳓तपना इदं᳓ हवि᳓र् म᳓रुतस् त᳓ज् जुजुष्टन ।  
+अस्मा᳓कोती᳓ रिशादसः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

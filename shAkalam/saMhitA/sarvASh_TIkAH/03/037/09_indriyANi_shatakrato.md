@@ -72,10 +72,10 @@ vr̥ṇe ← √vr̥- ~ vr̥̄- (root)
 इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॑न्द्रि॒याणि॑ शतक्रतो॒ या ते॒ जने॑षु प॒ञ्चसु॑।  
-इन्द्र॒ तानि॑ त॒ आ वृ॑णे ॥
+इन्द्रिया᳓णि शतक्रतो या᳓ ते ज᳓नेषु पञ्च᳓सु ।  
+इ᳓न्द्र ता᳓नि त आ᳓ वृणे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

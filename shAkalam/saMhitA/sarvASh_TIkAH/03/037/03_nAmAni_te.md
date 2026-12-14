@@ -63,10 +63,10 @@ abhimātiṣā́hye ← abhimātiṣā́hya- (nominal stem)
 इन्द्रा॑भिमाति॒षाह्ये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नामा॑नि ते शतक्रतो॒ विश्वा॑भिर्गी॒र्भिरी॑महे।  
-इन्द्रा॑भिमाति॒षाह्ये॑ ॥
+ना᳓मानि ते शतक्रतो वि᳓श्वाभिर् गीर्भि᳓र् ईमहे ।  
+इ᳓न्द्राभिमातिषा᳓ह्ये ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

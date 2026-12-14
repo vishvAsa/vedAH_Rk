@@ -69,10 +69,10 @@ samudré ← samudrá- (nominal stem)
 अ॒पामवो॒ न स॑मु॒द्रे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्मि॑न्नु॒क्थानि॒ रण्य॑न्ति॒ विश्वा॑नि च श्रवस्या᳡।  
-अ॒पामवो॒ न स॑मु॒द्रे ॥
+य᳓स्मिन्न् उक्था᳓नि र᳓ण्यन्ति वि᳓श्वानि च श्रवस्य ।  
+अपा᳓म् अ᳓वो न᳓ समुद्रे᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ víbhūtiḥ ← víbhūti- (nominal stem)
 विभू॑तिरस्तु सू॒नृता॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तो॒त्रं रा॑धानां पते॒ गिर्वा॑हो वीर॒ यस्य॑ ते।  
-विभू॑तिरस्तु सू॒नृता॑ ॥
+स्तोत्रं᳓ राधानां पते गि᳓र्वाहो वीर य᳓स्य ते ।  
+वि᳓भूतिर् अस्तु सूनृ᳓ता ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

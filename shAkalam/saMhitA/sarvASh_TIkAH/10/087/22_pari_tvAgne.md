@@ -103,10 +103,10 @@ hantā́ram ← hantár- (nominal stem)
 हन्तारं भङ्गुरावताम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-परि॑ त्वाग्ने॒ पुरं॑ व॒यं विप्रं॑ सहस्य धीमहि।  
-धृ॒षद्व॑र्णं दि॒वेदि॑वे ह॒न्तारं॑ भङ्गु॒राव॑तः ॥
+प᳓रि त्वाग्ने पु᳓रं वयं᳓ वि᳓प्रं सहस्य धीमहि ।  
+धृष᳓द्वर्णं दिवे᳓दिवे हन्ता᳓रं भङ्गुरा᳓वतः ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>

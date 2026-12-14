@@ -72,10 +72,10 @@ vr̥ṣabhám ← vr̥ṣabhá- (nominal stem)
 अजो॑षा वृष॒भं पति॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-असृ॑ग्रमिन्द्र ते॒ गिरः॒ प्रति॒ त्वामुद॑हासत।  
-अजो॑षा वृष॒भं पति॑म् ॥
+अ᳓सृग्रम् इन्द्र ते गि᳓रः प्र᳓ति त्वा᳓म् उ᳓द् अहासत ।  
+अ᳓जोषा वृषभं᳓ प᳓तिम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

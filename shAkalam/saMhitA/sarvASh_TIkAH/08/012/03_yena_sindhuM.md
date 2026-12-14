@@ -76,10 +76,10 @@ tám ← sá- ~ tá- (pronoun)
 पन्था॑मृ॒तस्य॒ यात॑वे॒ तमी॑महे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-येन॒ सिन्धुं॑ म॒हीर॒पो रथाँ॑ इव प्रचो॒दयः॑।  
-पन्था॑मृ॒तस्य॒ यात॑वे॒ तमी॑महे ॥
+ये᳓न सि᳓न्धुं मही᳓र् अपो᳓ र᳓थाँ इव प्रचोद᳓यः ।  
+प᳓न्थाम् ऋत᳓स्य या᳓तवे त᳓म् ईमहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

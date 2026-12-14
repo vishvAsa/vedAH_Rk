@@ -71,10 +71,10 @@ uṣádbhiḥ ← uṣás- (nominal stem)
 के॒तुङ् कृ॒ण्वन्न् अ॑के॒तवे॒ पेशो॑ मर्या अपे॒शसे॑ । समु॒षद्भि॑र् अजायथाः ॥ [51]
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-के॒तुं कृ॒ण्वन्न॑के॒तवे॒ पेशो॑ मर्या अपे॒शसे॑।  
-समु॒षद्भि॑रजायथाः ॥
+केतुं᳓ कृण्व᳓न्न् अकेत᳓वे पे᳓शो मर्या अपेश᳓से ।  
+स᳓म् उष᳓द्भिर् अजायथाः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

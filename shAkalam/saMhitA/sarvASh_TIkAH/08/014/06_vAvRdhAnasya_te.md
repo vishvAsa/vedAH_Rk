@@ -69,10 +69,10 @@ vr̥ṇīmahe ← √vr̥- ~ vr̥̄- (root)
 ऊ॒तिमि॒न्द्रा वृ॑णीमहे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वा॑वृधा॒नस्य॑ ते व॒यं विश्वा॒ धना॑नि जि॒ग्युषः॑।  
-ऊ॒तिमि॒न्द्रा वृ॑णीमहे ॥
+वावृधान᳓स्य ते वयं᳓ वि᳓श्वा ध᳓नानि जिग्यु᳓षः ।  
+ऊति᳓म् इन्द्रा᳓ वृणीमहे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -69,10 +69,10 @@ ukthébhiḥ ← ukthá- (nominal stem)
 कण्वा॑ उ॒क्थेभि॑र्जरन्ते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यमु॑ त्वा त॒दिद॑र्था॒ इन्द्र॑ त्वा॒यन्तः॒ सखा॑यः।  
-कण्वा॑ उ॒क्थेभि॑र्जरन्ते ॥
+वय᳓म् उ त्वा तदि᳓तर्था इ᳓न्द्र त्वाय᳓न्तः स᳓खायः ।  
+क᳓ण्वा उक्थे᳓भिर् जरन्ते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

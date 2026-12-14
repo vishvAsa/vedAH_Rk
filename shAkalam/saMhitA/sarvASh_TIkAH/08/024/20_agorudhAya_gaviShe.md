@@ -69,10 +69,10 @@ vocata ← √vac- (root)
 घृ॒तात्स्वादी॑यो॒ मधु॑नश्च वोचत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अगो॑रुधाय ग॒विषे॑ द्यु॒क्षाय॒ दस्म्यं॒ वचः॑।  
-घृ॒तात्स्वादी॑यो॒ मधु॑नश्च वोचत ॥
+अ᳓गोरुधाय गवि᳓षे द्युक्षा᳓य द᳓स्म्यं व᳓चः ।  
+घृता᳓त् स्वा᳓दीयो म᳓धुनश् च वोचत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -75,10 +75,10 @@ víśvam ← víśva- (nominal stem)
 ज्योति॒र्न विश्व॑म॒भ्यस्ति॒ दक्षि॑णा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यस्यामि॑तानि वी॒र्या॒३॒॑ न राधः॒ पर्ये॑तवे।  
-ज्योति॒र्न विश्व॑म॒भ्यस्ति॒ दक्षि॑णा ॥
+य᳓स्या᳓मितानि वीर्या᳙३ न᳓ रा᳓धः प᳓र्येतवे ।  
+ज्यो᳓तिर् न᳓ वि᳓श्वम् अभ्य् अ᳓स्ति द᳓क्षिणा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

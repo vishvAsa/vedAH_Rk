@@ -74,10 +74,10 @@ tápuragrābhiḥ ← tápuragra- (nominal stem)
 अग्ने॑ ति॒ग्मेन॑ शो॒चिषा॒ तपु॑रग्राभिरृ॒ष्टिभिः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वि॒षेण॑ भङ्गु॒राव॑तः॒ प्रति॑ स्म र॒क्षसो॑ जहि।  
-अग्ने॑ ति॒ग्मेन॑ शो॒चिषा॒ तपु॑रग्राभिर॒र्चिभिः॑ ॥
+विषे᳓ण भङ्गुरा᳓वतः प्र᳓ति स्म रक्ष᳓सो जहि ।  
+अ᳓ग्ने तिग्मे᳓न शोचि᳓षा त᳓पुरग्राभिर् अर्चि᳓भिः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

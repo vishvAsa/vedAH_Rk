@@ -69,10 +69,10 @@ sómapītaye ← sómapīti- (nominal stem)
 इन्द्रा॑य॒ सोम॑पीतये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा ह्य॑स्य॒ काम्या॒ स्तोम॑ उ॒क्थं च॒ शंस्या॑।  
-इन्द्रा॑य॒ सोम॑पीतये ॥
+एवा᳓ ह्य् अ᳙स्य का᳓म्या स्तो᳓म उक्थं᳓ च शं᳓स्या ।  
+इ᳓न्द्राय सो᳓मपीतये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

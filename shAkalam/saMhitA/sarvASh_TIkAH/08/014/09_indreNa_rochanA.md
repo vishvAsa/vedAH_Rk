@@ -66,10 +66,10 @@ sthirā́ṇi ← sthirá- (nominal stem)
 स्थि॒राणि॒ न प॑रा॒णुदे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रे॑ण रोच॒ना दि॒वो दृ॒ढानि॑ दृंहि॒तानि॑ च।  
-स्थि॒राणि॒ न प॑रा॒णुदे॑ ॥
+इ᳓न्द्रेण रोचना᳓ दिवो᳓ दृल्हा᳓नि दृंहिता᳓नि च ।  
+स्थिरा᳓णि न᳓ पराणु᳓दे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

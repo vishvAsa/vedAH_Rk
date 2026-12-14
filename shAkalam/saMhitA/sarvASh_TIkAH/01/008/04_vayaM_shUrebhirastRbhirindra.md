@@ -66,10 +66,10 @@ sāsahyā́ma ← √sah- (root)
 सा॒स॒ह्याम॑ पृतन्य॒तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-व॒यं शूरे॑भि॒रस्तृ॑भि॒रिन्द्र॒ त्वया॑ यु॒जा व॒यम्।  
-सा॑स॒ह्याम॑ पृतन्य॒तः ॥
+वयं᳓ शू᳓रेभिर् अ᳓स्तृभिर् इ᳓न्द्र त्व᳓या युजा᳓ वय᳓म् ।  
+सासह्या᳓म पृतन्यतः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

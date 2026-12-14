@@ -72,10 +72,10 @@ ná ← ná (invariable)
 उदा॑नंश॒ शव॑सा॒ न भ॒न्दना॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑ स्थातर्हरीणां॒ नकि॑ष्टे पू॒र्व्यस्तु॑तिम्।  
-उदा॑नंश॒ शव॑सा॒ न भ॒न्दना॑ ॥
+इ᳓न्द्र स्थातर् हरीणां न᳓किष् ते पूर्व्य᳓स्तुतिम् ।  
+उ᳓द् आनंश श᳓वसा न᳓ भन्द᳓ना ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ urúdhārā ← urúdhāra- (nominal stem)
 उ॒रुधा॑रेव दोहते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स न॒ इन्द्रः॑ शि॒वः सखाश्वा॑व॒द्गोम॒द्यव॑मत्।  
-उ॒रुधा॑रेव दोहते ॥
+स᳓ न इ᳓न्द्रः शिवः᳓ स᳓खा᳓श्वावद् गो᳓मद् य᳓वमत् ।  
+उरु᳓धारेव दोहते ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

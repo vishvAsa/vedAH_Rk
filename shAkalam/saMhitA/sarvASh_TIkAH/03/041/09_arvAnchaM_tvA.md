@@ -69,10 +69,10 @@ ghr̥tásnū ← ghr̥tásnu- (nominal stem)
 घृ॒तस्नू॑ ब॒र्हिरा॒सदे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒र्वाञ्चं॑ त्वा सु॒खे रथे॒ वह॑तामिन्द्र के॒शिना॑।  
-घृ॒तस्नू॑ ब॒र्हिरा॒सदे॑ ॥
+अर्वा᳓ञ्चं त्वा सुखे᳓ र᳓थे व᳓हताम् इन्द्र केशि᳓ना ।  
+घृत᳓स्नू बर्हि᳓र् आस᳓दे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

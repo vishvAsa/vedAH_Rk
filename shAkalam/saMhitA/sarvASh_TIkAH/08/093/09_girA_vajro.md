@@ -66,10 +66,10 @@ vavakṣé ← √vakṣ- (root)
 व॒व॒क्ष ऋ॒ष्वो अस्तृ॑तः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-गि॒रा वज्रो॒ न संभृ॑तः॒ सब॑लो॒ अन॑पच्युतः।  
-व॑व॒क्ष ऋ॒ष्वो अस्तृ॑तः ॥
+गिरा᳓ व᳓ज्रो न᳓ सं᳓भृतः स᳓बलो अ᳓नपच्युतः ।  
+ववक्ष᳓ ऋष्वो᳓ अ᳓स्तृतः ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

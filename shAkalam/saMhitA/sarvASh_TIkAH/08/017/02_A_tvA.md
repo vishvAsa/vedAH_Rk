@@ -72,10 +72,10 @@ naḥ ← ahám (pronoun)
 उप॒ ब्रह्मा॑णि नः शृणु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑ ब्रह्म॒युजा॒ हरी॒ वह॑तामिन्द्र के॒शिना॑।  
-उप॒ ब्रह्मा॑णि नः शृणु ॥
+आ᳓ त्वा ब्रह्मयु᳓जा ह᳓री व᳓हताम् इन्द्र केशि᳓ना ।  
+उ᳓प ब्र᳓ह्माणि नः शृणु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -72,10 +72,10 @@ suté ← √su- (root)
 सु॒ते द॑धिष्व न॒श्चनः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्रा या॑हि॒ तूतु॑जान॒ उप॒ ब्रह्मा॑णि हरिवः।  
-सु॒ते द॑धिष्व न॒श्चनः॑ ॥
+इ᳓न्द्रा᳓ याहि तू᳓तुजान उ᳓प ब्र᳓ह्माणि हरिवः ।  
+सुते᳓ दधिष्व नश् च᳓नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -63,10 +63,10 @@ carṣaṇīdhŕ̥taḥ ← carṣaṇīdhŕ̥t- (nominal stem)
 इ᳓न्द्रस्य चर्षणीस᳓हः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पु॑रुष्टु॒तस्य॒ धाम॑भिः श॒तेन॑ महयामसि।  
-इन्द्र॑स्य चर्षणी॒धृतः॑ ॥
+पुरुष्टुत᳓स्य धा᳓मभिः शते᳓न महयामसि ।  
+इ᳓न्द्रस्य चर्षणीधृ᳓तः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

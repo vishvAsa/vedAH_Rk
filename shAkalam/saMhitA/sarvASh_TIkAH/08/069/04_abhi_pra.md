@@ -72,10 +72,10 @@ sūnúm ← sūnú- (nominal stem)
 सू॒नुं स॒त्यस्य॒ सत्प॑तिम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि प्र गोप॑तिं गि॒रेन्द्र॑मर्च॒ यथा॑ वि॒दे।  
-सू॒नुं स॒त्यस्य॒ सत्प॑तिम् ॥
+अभि᳓ प्र᳓ गो᳓पतिं गिरे᳓न्द्रम् अर्च य᳓था विदे᳓ ।  
+सूनुं᳓ सत्य᳓स्य स᳓त्पतिम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -86,10 +86,10 @@ parás ← parás (invariable)
 भि॒नत्क॒नीन॑ ओद॒नं प॒च्यमा॑नं प॒रो गि॒रा ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अतीदु॑ श॒क्र ओ॑हत॒ इन्द्रो॒ विश्वा॒ अति॒ द्विषः॑।  
-भि॒नत्क॒नीन॑ ओद॒नं प॒च्यमा॑नं प॒रो गि॒रा ॥
+अ᳓ती᳓द् उ शक्र᳓ ओहत इ᳓न्द्रो वि᳓श्वा अ᳓ति द्वि᳓षः ।  
+भिन᳓त् कनी᳓न ओदनं᳓ पच्य᳓मानं परो᳓ गिरा᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

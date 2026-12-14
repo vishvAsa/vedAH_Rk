@@ -72,10 +72,10 @@ síndhubhyaḥ ← síndhu- (nominal stem)
 सिन्धु॑भ्यः॒ कर्त्वं॑ ह॒विः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒पो दे॒वीरुप॑ ह्वये॒ यत्र॒ गावः॒ पिब॑न्ति नः।  
-सिन्धु॑भ्यः॒ कर्त्वं॑ ह॒विः ॥
+अपो᳓ देवी᳓र् उ᳓प ह्वये य᳓त्र गा᳓वः पि᳓बन्ति नः ।  
+सि᳓न्धुभ्यः क᳓र्त्वं हविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

@@ -69,10 +69,10 @@ prātár ← prātár (invariable)
 अयु॑ज्रन्प्रा॒तरद्र॑यः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒त्तो होता॑ न ऋ॒त्विय॑स्तिस्ति॒रे ब॒र्हिरा॑नु॒षक्।  
-अयु॑ज्रन्प्रा॒तरद्र॑यः ॥
+सत्तो᳓ हो᳓ता न ऋत्वि᳓यस् तिस्तिरे᳓ बर्हि᳓र् आनुष᳓क् ।  
+अ᳓युज्रन् प्रात᳓र् अ᳓द्रयः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

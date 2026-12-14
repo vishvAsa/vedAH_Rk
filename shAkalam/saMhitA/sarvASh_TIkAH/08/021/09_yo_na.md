@@ -81,10 +81,10 @@ sákhāyaḥ ← sákhi- (nominal stem)
 सखा॑य॒ इन्द्र॑मू॒तये॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यो न॑ इ॒दमि॑दं पु॒रा प्र वस्य॑ आनि॒नाय॒ तमु॑ व स्तुषे।  
-सखा॑य॒ इन्द्र॑मू॒तये॑ ॥
+यो᳓ न इद᳓मिदं पुरा᳓ प्र᳓ व᳓स्य आनिना᳓य त᳓म् उ व स्तुषे ।  
+स᳓खाय इ᳓न्द्रम् ऊत᳓ये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

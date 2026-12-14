@@ -78,10 +78,10 @@ váśe ← váśa- (nominal stem)
 सर्वं॒ तदि॑न्द्र ते॒ वशे॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॒द्य कच्च॑ वृत्रहन्नु॒दगा॑ अ॒भि सू॑र्य।  
-सर्वं॒ तदि॑न्द्र ते॒ वशे॑ ॥
+य᳓द् अद्य᳓ क᳓च् च वृत्रहन्न् उद᳓गा अभि᳓ सूर्य ।  
+स᳓र्वं त᳓द् इन्द्र ते व᳓शे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

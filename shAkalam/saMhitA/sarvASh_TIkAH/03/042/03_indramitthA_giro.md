@@ -69,10 +69,10 @@ sómapītaye ← sómapīti- (nominal stem)
 आ॒वृते॒ सोम॑पीतये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॑मि॒त्था गिरो॒ ममाच्छा॑गुरिषि॒ता इ॒तः।  
-आ॒वृते॒ सोम॑पीतये ॥
+इ᳓न्द्रम् इत्था᳓ गि᳓रो म᳓मा᳓छागुर् इषिता᳓ इतः᳓ ।  
+आवृ᳓ते सो᳓मपीतये ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

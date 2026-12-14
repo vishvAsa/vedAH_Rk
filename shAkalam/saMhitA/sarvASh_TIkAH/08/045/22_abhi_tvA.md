@@ -72,10 +72,10 @@ ví ← ví (invariable)
 तृ॒म्पा व्य॑श्नुही॒ मद॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒भि त्वा॑ वृषभा सु॒ते सु॒तं सृ॑जामि पी॒तये॑।  
-तृ॒म्पा व्य᳡श्नुही॒ मद॑म् ॥
+अभि᳓ त्वा वृषभा सुते᳓ सुतं᳓ सृजामि पीत᳓ये ।  
+तृम्पा᳓ व्य् अ᳙श्नुही म᳓दम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -75,10 +75,10 @@ revátaḥ ← revánt- (nominal stem)
 गो॒दा इद्रे॒वतो॒ मदः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उप॑ नः॒ सव॒ना ग॑हि॒ सोम॑स्य सोमपाः पिब।  
-गो॒दा इद्रे॒वतो॒ मदः॑ ॥
+उ᳓प नः स᳓वना᳓ गहि सो᳓मस्य सोमपाः पिब ।  
+गोदा᳓ इ᳓द् रेव᳓तो म᳓दः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

@@ -77,10 +77,10 @@ purogaváḥ ← purogavá- (nominal stem)
 सू॒र्याया॑ अ॒श्विना॑ व॒राग्निरा॑सीत्पुरोग॒वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स्तोमा॑आसन्प्रति॒धयः॑ कु॒रीरं॒ छन्द॑ ओप॒शः।  
-सू॒र्याया॑ अ॒श्विना॑व॒राग्निरा॑सीत्पुरोग॒वः ॥
+स्तो᳓मा आसन् प्रतिध᳓यः कुरी᳓रं छ᳓न्द ओपशः᳓ ।  
+सूर्या᳓या अश्वि᳓ना वरा᳓ग्नि᳓र् आसीत् पुरोगवः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

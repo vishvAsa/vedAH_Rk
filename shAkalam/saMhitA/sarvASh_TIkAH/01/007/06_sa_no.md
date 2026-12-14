@@ -69,10 +69,10 @@ asmábhyam ← ahám (pronoun)
 अ॒स्मभ्य॒मप्र॑तिष्कुतः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स नो॑ वृषन्न॒मुं च॒रुं सत्रा॑दाव॒न्नपा॑ वृधि।  
-अ॒स्मभ्य॒मप्र॑तिष्कुतः ॥
+स᳓ नो वृषन्न् अमुं᳓ चरुं᳓ स᳓त्रादावन्न् अ᳓पा वृधि ।  
+अस्म᳓भ्यम् अ᳓प्रतिष्कुतः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

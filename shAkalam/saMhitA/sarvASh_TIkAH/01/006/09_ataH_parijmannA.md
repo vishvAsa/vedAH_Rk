@@ -75,10 +75,10 @@ sám ← sám (invariable)
 सम॑स्मिन्नृञ्जते॒ गिरः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अतः॑ परिज्म॒न्ना ग॑हि दि॒वो वा॑ रोच॒नादधि॑।  
-सम॑स्मिन्नृञ्जते॒ गिरः॑ ॥
+अ᳓तः परिज्मन्न् आ᳓ गहि दिवो᳓ वा रोचना᳓द् अ᳓धि ।  
+स᳓म् अस्मिन्न् ऋञ्जते गि᳓रः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

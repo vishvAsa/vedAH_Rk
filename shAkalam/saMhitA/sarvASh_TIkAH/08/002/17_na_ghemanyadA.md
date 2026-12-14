@@ -81,10 +81,10 @@ u ← u (invariable)
 तवेदु॒ स्तोमं॑ चिकेत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-न घे॑म॒न्यदा प॑पन॒ वज्रि॑न्न॒पसो॒ नवि॑ष्टौ।  
-तवेदु॒ स्तोमं॑ चिकेत ॥
+न᳓ घेम् अन्य᳓द् आ᳓ पपन व᳓ज्रिन्न् अप᳓सो न᳓विष्टौ ।  
+त᳓वे᳓द् उ स्तो᳓मं चिकेत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

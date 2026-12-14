@@ -78,10 +78,10 @@ tátas ← tátas (invariable)
 इ᳓न्द्रेह᳓ त᳓ता आ᳓गहि
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यद॑न्त॒रा प॑रा॒वत॑मर्वा॒वतं॑ च हू॒यसे॑।  
-इन्द्रे॒ह तत॒ आ ग॑हि ॥
+य᳓द् अन्तरा᳓ पराव᳓तम् अर्वाव᳓तं च हूय᳓से ।  
+इ᳓न्द्रेह᳓ त᳓त आ᳓ गहि ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

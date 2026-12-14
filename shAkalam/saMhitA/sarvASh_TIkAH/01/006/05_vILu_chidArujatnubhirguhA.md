@@ -69,10 +69,10 @@ usríyāḥ ← usríya- (nominal stem)
 अवि॑न्द उ॒स्रिया॒ अनु॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-वी॒डु चि॑दारुज॒त्नुभि॒र्गुहा॑ चिदिन्द्र॒ वह्नि॑भिः।  
-अवि॑न्द उ॒स्रिया॒ अनु॑ ॥
+वीलु᳓ चिद् आरुजत्नु᳓भिर् गु᳓हा चिद् इन्द्र व᳓ह्निभिः ।  
+अ᳓विन्द उस्रि᳓या अ᳓नु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

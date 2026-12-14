@@ -78,10 +78,10 @@ vr̥dháḥ ← vr̥dhá- (nominal stem)
 ह॒न्ता दस्यो॒र्मनो॑र्वृ॒धः पति॑र्दि॒वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वं हि शश्व॑तीना॒मिन्द्र॑ द॒र्ता पु॒रामसि॑।  
-ह॒न्ता दस्यो॒र्मनो॑र्वृ॒धः पति॑र्दि॒वः ॥
+त्वं᳓ हि᳓ श᳓श्वतीनाम् इ᳓न्द्र दर्ता᳓ पुरा᳓म् अ᳓सि ।  
+हन्ता᳓ द᳓स्योर् म᳓नोर् वृधः᳓ प᳓तिर् दिवः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

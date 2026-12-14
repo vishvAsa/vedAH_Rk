@@ -83,10 +83,10 @@ vibhukrátum ← vibhukrátu- (nominal stem)
 स प॑क्षन्महि॒षं मृ॒गं पि॒त्रे मा॒त्रे वि॑भु॒क्रतु॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॑र्भ॒को न कु॑मार॒कोऽधि॑ तिष्ठ॒न्नवं॒ रथ॑म्।  
-स प॑क्षन्महि॒षं मृ॒गं पि॒त्रे मा॒त्रे वि॑भु॒क्रतु॑म् ॥
+अर्भको᳓ न᳓ कुमारको᳓ ऽधि तिष्ठन्न् अ᳓वं र᳓थम् ।  
+स᳓ पक्षन् महिषं᳓ मृगं᳓ पित्रे᳓ मात्रे᳓ विभुक्र᳓तुम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

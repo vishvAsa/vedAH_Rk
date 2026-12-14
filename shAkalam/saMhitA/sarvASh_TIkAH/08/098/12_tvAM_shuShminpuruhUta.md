@@ -72,10 +72,10 @@ suvī́ryam ← suvī́rya- (nominal stem)
 स नो॑ रास्व सु॒वीर्य॑म् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-त्वां शु॑ष्मिन्पुरुहूत वाज॒यन्त॒मुप॑ ब्रुवे शतक्रतो।  
-स नो॑ रास्व सु॒वीर्य॑म् ॥
+त्वां᳓ शुष्मिन् पुरुहूत वाजय᳓न्तम् उ᳓प ब्रुवे शतक्रतो ।  
+स᳓ नो रास्व सुवी᳓र्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

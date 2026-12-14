@@ -87,10 +87,10 @@ vīryàm ← vīryà- (nominal stem)
 न वी॒र्य॑मिन्द्र ते॒ न राधः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नू चि॒न्नु ते॒ मन्य॑मानस्य द॒स्मोद॑श्नुवन्ति महि॒मान॑मुग्र।  
-न वी॒र्य᳡मिन्द्र ते॒ न राधः॑ ॥
+नू᳓ चिन् नु᳓ ते म᳓न्यमानस्य दस्मो᳓द् अश्नुवन्ति महिमा᳓नम् उग्र ।  
+न᳓ वीर्य᳙म् इन्द्र ते न᳓ रा᳓धः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

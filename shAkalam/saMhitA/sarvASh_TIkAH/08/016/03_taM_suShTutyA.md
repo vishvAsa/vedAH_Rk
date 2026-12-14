@@ -69,10 +69,10 @@ vājínam ← vājín- (nominal stem)
 म॒हो वा॒जिनं॑ स॒निभ्यः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तं सु॑ष्टु॒त्या वि॑वासे ज्येष्ठ॒राजं॒ भरे॑ कृ॒त्नुम्।  
-म॒हो वा॒जिनं॑ स॒निभ्यः॑ ॥
+तं᳓ सुष्टुत्या᳓ विवासे ज्येष्ठरा᳓जं भ᳓रे कृत्नु᳓म् ।  
+महो᳓ वाजि᳓नं सनि᳓भ्यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

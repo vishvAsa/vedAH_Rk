@@ -75,10 +75,10 @@ váreṇyam ← váreṇya- (nominal stem)
 वज्रं॑ शिशाति धि॒षणा॒ वरे॑ण्यम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तव॒ त्यदि॑न्द्रि॒यं बृ॒हत्तव॒ शुष्म॑मु॒त क्रतु॑म्।  
-वज्रं॑ शिशाति धि॒षणा॒ वरे॑ण्यम् ॥
+त᳓व त्य᳓द् इन्द्रियं᳓ बृह᳓त् त᳓व शु᳓ष्मम् उत᳓ क्र᳓तुम् ।  
+व᳓ज्रं शिशाति धिष᳓णा व᳓रेण्यम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

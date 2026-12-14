@@ -78,10 +78,10 @@ vácaḥ ← vácas- (nominal stem)
 वच॒स्तच्चि॑न्न ओहसे ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-अ॒यमु॑ ते॒ सम॑तसि क॒पोत॑ इव गर्भ॒धिम्।  
-वच॒स्तच्चि॑न्न ओहसे ॥
+अय᳓म् उ ते स᳓म् अतसि कपो᳓त इव गर्भधि᳓म् ।  
+व᳓चस् त᳓च् चिन् न ओहसे ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

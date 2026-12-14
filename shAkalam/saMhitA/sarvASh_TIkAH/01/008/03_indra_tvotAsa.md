@@ -72,10 +72,10 @@ yudhí ← yúdh- (nominal stem)
 जये॑म॒ सं यु॒धि स्पृधः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इन्द्र॒ त्वोता॑स॒ आ व॒यं वज्रं॑ घ॒ना द॑दीमहि।  
-जये॑म॒ सं यु॒धि स्पृधः॑ ॥
+इ᳓न्द्र त्वो᳓तासो आ᳓ वयं᳓ व᳓ज्रं घना᳓ ददीमहि ।  
+ज᳓येम सं᳓ युधि᳓ स्पृ᳓धः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

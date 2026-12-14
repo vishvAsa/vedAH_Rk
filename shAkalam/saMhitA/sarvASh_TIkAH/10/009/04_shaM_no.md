@@ -94,10 +94,10 @@ yós ← yós (invariable)
 शय्ँयोर् अ॒भि स्र॑वन्तु नः ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-शं नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑।  
-शं योर॒भि स्र॑वन्तु नः ॥
+शं᳓ नो देवी᳓र् अभि᳓ष्टय आ᳓पो भवन्तु पीत᳓ये ।  
+शं᳓ यो᳓र् अभि᳓ स्रवन्तु नः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

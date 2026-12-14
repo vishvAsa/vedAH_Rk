@@ -72,10 +72,10 @@ sácā ← sácā (invariable)
 अधा॑ चिदिन्द्र मे॒ सचा॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ए॒वा रा॒तिस्तु॑वीमघ॒ विश्वे॑भिर्धायि धा॒तृभिः॑।  
-अधा॑ चिदिन्द्र मे॒ सचा॑ ॥
+एवा᳓ राति᳓स् तुवीमघ वि᳓श्वेभिर् धायि धातृ᳓भिः ।  
+अ᳓घा चिद् इन्द्र मे स᳓चा ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

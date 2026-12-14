@@ -103,10 +103,10 @@ te ← tvám (pronoun)
 सर्वम् आयुश् च ते ऽविदम् ॥ +++(Bhatt. tevidan)+++
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आहा॑र्ष॒मवि॑दं त्वा॒ पुन॒रागाः॒ पुन॑र्णवः।  
-सर्वा॑ङ्ग॒ सर्वं॑ ते॒ चक्षुः॒ सर्व॒मायु॑श्च तेऽविदम् ॥
+आ᳓हार्षम् अ᳓विदं त्वा पु᳓नर् आ᳓गाः पु᳓नर्णवः ।  
+स᳓र्वाङ्ग स᳓र्वं ते च᳓क्षुः स᳓र्वम् आ᳓युश् च ते ऽविदम् ॥
 </details>
 
 <details><summary>पद-पाठः</summary>

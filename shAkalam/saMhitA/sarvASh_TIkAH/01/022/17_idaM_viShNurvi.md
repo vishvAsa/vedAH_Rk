@@ -78,10 +78,10 @@ sámūḷham ← √vah- (root)
 स᳓मूढमस्य पाँसुरे᳓
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒दं विष्णु॒र्वि च॑क्रमे त्रे॒धा नि द॑धे प॒दा।  
-समू॑ढमस्य पांसु॒रे ॥
+इदं᳓ वि᳓ष्णुर् वि᳓ चक्रमे त्रेधा᳓ नि᳓ दधे पदा᳓ ।  
+स᳓मूढम् अस्य पंसुरे᳓ ॥
 </details>
 
 <details><summary>मूलम् - मैत्रायणीयम्</summary>

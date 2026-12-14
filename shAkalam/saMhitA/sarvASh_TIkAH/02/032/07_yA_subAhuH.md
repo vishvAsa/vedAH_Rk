@@ -85,10 +85,10 @@ sinīvālyaí ← sinīvālī́- (nominal stem)
 सिनीवाल्यै जुहोतन ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-या सु॑बा॒हुः स्व॑ङ्गु॒रिः सु॒षूमा॑ बहु॒सूव॑री।  
-तस्यै॑ वि॒श्पत्न्यै॑ ह॒विः सि॑नीवा॒ल्यै जु॑होतन ॥
+या᳓ सुबाहुः᳓ स्वङ्गुरिः᳓ सुषू᳓मा बहुसू᳓वरी ।  
+त᳓स्यै विश्प᳓त्न्यै हविः᳓ सिनीवाल्यै᳓ जुहोतन ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयम्</summary>
