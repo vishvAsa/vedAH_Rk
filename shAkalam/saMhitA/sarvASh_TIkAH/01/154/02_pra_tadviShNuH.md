@@ -548,20 +548,6 @@ Gerühmt wird Vischnu wegen dieser Grossthat, gleich wildem Löwen, der durch Be
 
 <details><summary>शठकोपः (En)</summary>
 
-[[P8]] विष्णो रराटमसि विष्णोः पृष्टमसि विष्णोः îप्त्रेस्थो।  
-विष्णोः स्यूरसि विष्णोर्ध्रुवमसि वैष्णवमसि विष्णवे त्वा॥  
-vishNO: rarATamasi vishNO: prushTamasi vishNO: snaptrEsthO ।  
-vishNO: syUrasi vishNOrdhruvamasi vaishnavamasi VishNavE tvA ॥  
-
-**MEANING**
-
-Oh my Mind! You serve as the face of the Lord. You are the seat for the Lord. You have become the instrument to know our Lord. You serve as the firm seat made up of the stitching of nerves on both sides to hold Him firm. You have become the permanent place of residence of the Lord of infinite glories. Oh my mind! You are the property of the Lord. adiyEn presents you to Your Swami, the Owner. “adiyEn presents you to Your Swami, the Owner”
-
-(Thanks Sow. Chithralekha)
-</details>
-
-<details><summary>शठकोपः (En) - ४</summary>
-
 **MANTHRAM 4**
 
 प्र तद्विष्णुः स्तवते वीर्याय मृगो न भीमः कुचरो गिरिष्ठाः।  
