@@ -143,12 +143,13 @@ svàr ← svàr- (nominal stem)
 पितरं च प्रयंत्स्वः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः॑ ॥  
-आयं गौः पृश्नि॑रक्रमी॒दस॑दन्मा॒तरं॑ पु॒रः।  
-पि॒तरं॑ च प्र॒यन्त्स्वः᳡ ॥
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रम् पुरः᳓ ।  
+पित᳓रम् च प्रय᳓न्त् स्वः᳙ ॥
+
+आ᳓यं᳓ गौः᳓ पृ᳓श्निर् अक्रमीद् अ᳓सदन् मात᳓रं पुरः᳓ ।  
+पित᳓रं च प्रय᳓न्त् स्वः᳙ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -523,11 +524,11 @@ Dieser bunte Stier ist hergeschritten und hat sich vor Mutter Erde und Vater Him
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Hither hath stridden this spotted steer, hath sat upon his mother in  
 the east, and going forward to his father, the heaven (*svàr*).
 
-###### Notes
+**Notes**
 All the texts agree in this verse, except that TS. has *ásanat* and  
 *púnaḥ* in **b**, while Ppp. has *prayat* in **c**. It seems to be a  
 description of the rising of a heavenly body,—the comm. and the  
