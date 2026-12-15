@@ -1,0 +1,482 @@
++++
+title = "002"
+devataa = "ओषधीस्तुतिः"
+RShiH = "भिषगाथर्वः"
+ChandaH = "अनुष्टुप्"
++++
+
+<details><summary>अधिमन्त्रम् - sa</summary>
+
+- देवता - ओषधीस्तुतिः
+- ऋषिः - भिषगाथर्वः
+- छन्दः - अनुष्टुप्
+</details>
+
+<details><summary>Thomson & Solcum</summary>
+
+शतं᳓ वो अम्ब धा᳓मानि  
+सह᳓स्रम् उत᳓ वो रु᳓हः  
+अ᳓धा शतक्रत्वो यूय᳓म्  
+इम᳓म् मे अगदं᳓ कृत
+</details>
+
+<details><summary>Vedaweb annotation</summary>
+
+_________
+**Strata**  
+Popular for linguistic reasons, and possibly also for non-linguistic reasons
+
+_________
+**Pāda-label**  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)  
+popular;; epic anuṣṭubh (292)
+_________
+**Morph**  
+amba ← amba (nominal stem)  
+{case:VOC, gender:F, number:SG}
+
+dhā́māni ← dhā́man- (nominal stem)  
+{case:NOM, gender:N, number:PL}
+
+śatám ← śatá- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+rúhaḥ ← rúh- (nominal stem)  
+{case:NOM, gender:F, number:PL}
+
+sahásram ← sahásra- (nominal stem)  
+{case:NOM, gender:N, number:SG}
+
+utá ← utá (invariable)  
+{}
+
+vaḥ ← tvám (pronoun)  
+{case:ACC, number:PL}
+
+ádha ← ádha (invariable)  
+{}
+
+śatakratvaḥ ← śatákratu- (nominal stem)  
+{case:VOC, gender:F, number:PL}
+
+yūyám ← tvám (pronoun)  
+{case:NOM, number:PL}
+
+agadám ← agadá- (nominal stem)  
+{case:ACC, gender:M, number:SG}
+
+imám ← ayám (pronoun)  
+{case:ACC, gender:M, number:SG}
+
+kr̥ta ← √kr̥- (root)  
+{number:PL, person:2, mood:IMP, tense:AOR, voice:ACT}
+
+me ← ahám (pronoun)  
+{case:DAT, number:SG}
+</details>
+
+<details><summary>मूलम् - शाकलम्</summary>
+
+श॒तं वो॑ अम्ब॒ धामा॑नि स॒हस्र॑मु॒त वो॒ रुहः॑ ।  
+अधा॑ शतक्रत्वो यू॒यमि॒मं मे॑ अग॒दं कृ॑त ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+श॒तव्ँवो॑ अम्ब॒ धामा॑नि स॒हस्र॑मु॒त वो॒ रुहः॑ ।  
+अथा॑ शतक्रत्वो यू॒यमि॒मम्मे॑ अग॒दङ्कृ॑त ।
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+शतं᳓ वो अम्ब धा᳓मानि सह᳓स्रमुत᳓ वो रु᳓हः।  
+अं᳓धा शतक्रतवो यूय᳓मिमं᳓ मे अगदं᳓ कृत
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+शतं वो अम्ब धामानि  
+सहस्रम् उत वो रुहः ।  
+अधा शतकृत्वो यूयम्  
+इमं मे अगदं कृत ॥
+</details>
+
+<details><summary>पद-पाठः</summary>
+
+श॒तम् । वः॒ । अ॒म्ब॒ । धामा॑नि । स॒हस्र॑म् । उ॒त । वः॒ । रुहः॑ ।  
+अध॑ । श॒त॒ऽक्र॒त्वः॒ । यू॒यम् । इ॒मम् । मे॒ । अ॒ग॒दम् । कृ॒त॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- शत᳓म्
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- अम्ब (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- धा᳓मानि (उणा॰ ४.१४४ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- सह᳓स्रम्
+- उत᳓ (क्तः प्रत्ययस्वरः पा॰ ३.१.३)
+- वः (अनुदात्तम्, पा॰ ८.१.२१)
+- रु᳓हः
+- अ᳓ध (निपाता आद्युदात्ताः फि॰ ४.१२)
+- शत-क्रत्वः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- यूय᳓म्
+- इम᳓म्
+- मे (अनुदात्तम्, पा॰ ८.१.२२)
+- अगद᳓म्
+- कृत (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+श॒तम्। वः॒। अ॒म्ब॒। धामा॑नि। स॒हस्र॑म्। उ॒त। वः॒। रुहः॑। अध॑। श॒त॒क्र॒त्व॒ इति॑ शतऽक्रत्वः। यू॒यम्। इ॒मम्। मे॒। अ॒ग॒द॒म्। कृ॒त॒। ७६।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- अगदम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+श॒तम्। वः॒। अ॒म्ब॒। धामा॑नि। स॒हस्र॑म्। उ॒त। वः॒। रुहः॑। अध॑। श॒त॒क्र॒त्व॒ इति॑ शतऽक्रत्वः। यू॒यम्। इ॒मम्। मे॒। अ॒ग॒द॒म्। कृ॒त॒। २।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
+
+- अगदम् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+श॒तम् । वः॒ । अ॒म्ब॒ । धामा॑नि । स॒हस्र॑म् । उ॒त । वः॒ । रुहः॑ ॥ अथ॑ । श॒त॒क्र॒त्व॒ इति॑ शत-क्र॒त्वः॒ । यू॒यम् । इ॒मम् । मे॒ । अ॒ग॒दम् । कृ॒त॒ ॥
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- अ᳓थ (पादादावनिघातः पा॰ ८.१.२८)
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.97.2)
+
+- शत᳓म्
+- वः
+- अम्ब
+- धा᳓मानि
+- सह᳓स्रम्
+- उत᳓
+- वः
+- रु᳓हः
+- अन्᳓धा (*RV*-2, *TB*-1, *SB-M*-1, *SB-K*-1)
+- शत-क्रतवः (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- यूय᳓म्
+- इम᳓म्
+- मे
+- अगद᳓म्
+- कृत
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-10.97.2)
+
+- शत᳓म्
+- वः
+- अम्ब
+- धा᳓मानि
+- सह᳓स्रम्
+- उत᳓
+- वः
+- रु᳓हः
+- अ᳓धा (*TS*-2, *RV*-1, *TB*-1, *TK*-1, *SB-M*-4, *SB-K*-5, *VS-K*-4, *KS*-1, *MS*-9)
+- श᳓तकृत्वः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- यूय᳓म्
+- इम᳓म्
+- मे
+- अगद᳓म्
+- कृत
+</details>
+
+<details><summary>Hellwig Grammar</summary>
+
+-   *śataṃ* ← *śatam* ← *śata*
+- \[noun\], nominative, singular, neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *vo* ← *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *amba* ← *ambā*
+- \[noun\], vocative, singular
+- “mother; Devi; Ambā; ambā \[word\]; Ambā.”
+
+_________
+
+- *dhāmāni* ← *dhāman*
+- \[noun\], nominative, plural, neuter
+- “domain; dwelling; law; appearance; light; race; agreement; color;
+    location.”
+
+_________
+
+- *sahasram* ← *sahasra*
+- \[noun\], nominative, singular, neuter
+- “thousand; one-thousandth; sahasra \[word\].”
+
+_________
+
+- *uta*
+- \[adverb\]
+- “and; besides; uta \[indecl.\]; similarly; alike; even.”
+
+_________
+
+- *vo* ← *vaḥ* ← *tvad*
+- \[noun\], genitive, plural
+- “you.”
+
+_________
+
+- *ruhaḥ* ← *ruh*
+- \[noun\], nominative, plural, feminine
+
+_________
+
+- *adhā* ← *adha*
+- \[adverb\]
+- “then; and; therefore; now.”
+
+_________
+
+- *śatakratvo* ← *śata*
+- \[noun\], neuter
+- “hundred; one-hundredth; śata \[word\].”
+
+_________
+
+- *śatakratvo* ← *kratvaḥ* ← *kratu*
+- \[noun\], nominative, plural, feminine
+- “yajña; decision; plan; deliberation; intelligence; Kratu; will;
+    kratu \[word\]; desire; resoluteness; ritual.”
+
+_________
+
+- *yūyam* ← *tvad*
+- \[noun\], nominative, plural
+- “you.”
+
+_________
+
+- *imam* ← *idam*
+- \[noun\], accusative, singular, masculine
+- “this; he,she,it (pers. pron.); here.”
+
+_________
+
+- *me* ← *mad*
+- \[noun\], dative, singular
+- “I; mine.”
+
+_________
+
+- *agadaṃ* ← *agadam* ← *agada*
+- \[noun\], accusative, singular, masculine
+- “healthy.”
+
+_________
+
+- *kṛta* ← *kṛ*
+- \[verb\], plural, Aorist imperative
+- “make; perform; cause; produce; shape; construct; do; put; fill
+    into; use; fuel; transform; bore; act; write; create; prepare;
+    administer; dig; prepare; treat; take effect; add; trace; put on;
+    process; treat; heed; hire; act; produce; assume; eat; ignite; chop;
+    treat; obey; manufacture; appoint; evacuate; choose; understand;
+    insert; happen; envelop; weigh; observe; practice; lend; bring;
+    duplicate; plant; kṛ; concentrate; mix; knot; join; take; provide;
+    utter; compose.”
+
+_________
+</details>
+
+<details><summary>रङ्गनाथः</summary>
+
+अम्ब- हे जनन्य ओषधयः। वः- युष्माकम्। धामानि। शतम्- प्रभूतानि। उत- अपि च। वः-  युष्माकम्। रुहः- प्ररोहः। सहस्रम्- इतोपि प्रभूतः। अध- अपि च। शतक्रत्वः- हे  प्रभूतकर्मयुक्ताः। मे- मम सम्बन्धिनम्। इमम्- एनम्। अगदम्- अरोगम्। कृत- कुरुत॥२॥
+</details>
+
+<details><summary>सायण-भाष्यम्</summary>
+
+हे **अम्ब** मातर ओषधयः **वः** युष्माकं **धामानि** स्थानानि जन्मानि वा **शतम्** अपरिमितानि । **उत** अपि च **वः** युष्माकं **रुहः** प्ररोहः प्रोद्गमः **सहस्रम्** अपरिमितः। **अध** अपि च हे **शतक्रत्वः** शतकर्माणः **यूयमिमं** **मे** मां मदीयं वा जनमामयग्रस्तम् **अगदम्** । गदो रोगः । तद्रहितं **कृत** कुरुत ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+शतं वः हे ओषधयः अश्व-मातरः, शतं वः युष्माकं धामानि जन्मानि।  
+सहस्रम् उत वो रुहः अपि च सहस्रं युष्माकं विरोहणानि सन्ति।  
+अधा शत-क्रत्वः।  
+अथैवं सति हे शत-क्रत्वः बहु-कर्माणः, यूयं प्रजापतिं इमं वा यजमानं मे मम संबन्धिनम् अगदम् गदो व्याधिः अव्याधिं कृत कुरुत॥ ७६॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे अम्ब, मातृ-स्थाना ओषधयः वो युष्माकं धामानि जाति-भेदाः क्षेत्राणि वा जन्मानि वा शतं सन्ति।  
+उत अपि च वो युष्माकं रुहः रोहन्तीति रुहः प्ररोहा अङ्कुराः सहस्रं सन्ति।  
+शत-सहस्र-पदाभ्याम् अपरिमितत्वम् उच्यते।  
+अध अथ ‘निपातस्य च’ (पा॰ ६.३। १३६) इति संहितायां दीर्घः।  
+शतं क्रत्वः कर्माणि याभिस् ताः शत-क्रतवः ‘जसि च’ (पा॰ ७। ३। १०९) प्राप्त-गुणस्याभावे छान्दसो यण्-आदेशः।  
+अथैवं सति हे शत-क्रत्व, यूयं मे मम इमं यजमानम् अगदं क्षुत्-पिपासादि-षड्-ऊर्मि-रोग-रहितं कृत कुरुत।  
+करोतेः शपो लुक्॥ ७६॥
+</details>
+
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+अथ द्वितीया - 'शतं वो अम्ब धामानि सहस्रम् उत वो रुहः । अधा शतक्रत्वो यूयम् इमं मे अगदं कृता' इति ।  
+हे 'अम्ब, मातृ-स्थाना ओषधयः वः युष्माकं धामानि जाति-भेदाः क्षेत्राणि वा शतं सन्ति ।  
+उत अपि च वः युष्माकं रुहः प्ररोहाः अङ्कुराश् च सहस्रं सन्ति ।  
+शतं [[सहस्त्रम्|सहस्रम्]] इत्य् आभ्याम् अपरिमितत्वम् उपलक्ष्यते ।  
+[['अव अथैवं बहुभेदोपेतत्वे अध|'अध]] अथैवं बहु-भेदोपेतत्वे सति शत-संख्याकाः क्रतवो [[यानिर्युष्माभिर्|याभिर् युष्माभिर्]] निष्पाद्यन्ते तादृश्यः शतक्रत्वः यूयं मे मदीयम् "इमं यजमानम्" अगदं कृत क्षुत्-पिपासादि-रोग-रहितं कुरुत ॥२॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+' शतं वः' इति ।  
+हे ओषधयः हे 'अम्ब हे मातः, हे मातरः, 'वः युष्माकं शतं धामानि जन्मानि ।  
+' सहस्रम् उत वो रुहः ' ।  
+'वः युष्माकम् । रुह बीज-जन्मनि । रुहः रोहणानि, सहस्रम् अपरिमितं सन्ति । ' [[अघा|अधा]] शत-क्रत्वः ।  
+[[अ अथ|अथ]] एवं सति हे शत-क्रत्वः बहु-कर्माणः, यूयम् इमं प्रजापतिम् इमं यजमानं वा मे मम संबन्धिनम् अगदं कृत ।  
+गदो व्याधिः, तद्-रहितो ऽगदः ।  
+तम् अगदं कृत कुरुध्वम् ॥ २ ॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हेऽम्ब मातृस्थानीया ओषधयो वो युष्माकं धामानि जातिभेदाः क्षेत्राणि वा शतं सन्ति ।  
+उतापि च वो युष्माकं रुहः प्ररोहा अङ्कुराश्च सहस्रं सन्ति ।  
+सहस्रमित्यासामपरिमितत्वमुपलक्ष्यते ।  
+अथैवं बहुभेदोपेतत्वे सति शतसंख्याकाः क्रतवो याभिर्युष्माभिर्निष्पाद्यन्ते तादृश्यः शतक्रत्वे यूयं मे मदीयमिमं यजमानमगदं कृत क्षुत्पिपासादिरोगरहितं कुरूत ।
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - विषयः</summary>
+
+मनुष्य क्या करके किस को सिद्ध करें, यह विषय अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (शतक्रत्वः) सैकड़ों प्रकार की बुद्धि वा क्रियाओं से युक्त मनुष्यो ! (यूयम्) तुम लोग जिन के (शतम्) सैकड़ों (उत) वा (सहस्रम्) हजारहों (रुहः) नाड़ियों के अंकुर हैं, उन ओषधियों से (मे) मेरे (इमम्) इस शरीर को (अगदम्) नीरोग (कृत) करो। (अधा) इसके पश्चात् (वः) आप अपने शरीरों को भी रोगरहित करो, जो (वः) तुम्हारे असंख्य (धामानि) मर्म्म स्थान हैं, उनको प्राप्त होओ। हे (अम्ब) माता ! तू भी ऐसा ही आचरण कर ॥७६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिये कि सबसे पहिले ओषधियों का सेवन, पथ्य का आचरण और नियमपूर्वक व्यवहार करके शरीर को रोगरहित करें, क्योंकि इसके विना धर्म्म, अर्थ, काम और मोक्षों का अनुष्ठान करने को कोई भी समर्थ नहीं हो सकता ॥७६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+मनुष्याः किं कृत्वा किं साधयेयुरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे शतक्रत्वः ! यूयं यासां शतमुत सहस्रं रुहः सन्ति, ताभिर्मे ममेमं देहमगदं कृत। अध स्वयं वो देहानगदान् कुरुत। यानि वोऽसंख्यानि धामानि तानि प्राप्नुत। हे अम्ब ! त्वमप्येवमाचर ॥७६ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्याणामिदमादिमं कर्त्तव्यं कर्म्मास्ति यदोषधिसेवनं पथ्याचरणं सुनियमव्यवहरणं च कृत्वा शरीरारोग्यसम्पादनम्। नह्येतेन विना धर्मार्थकाममोक्षाणामनुष्ठानं कर्त्तुं कश्चिदपि शक्नोति ॥७६ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  माणसांनी सर्व प्रथम औषधांचे सेवन, पथ्याचे आचरण व नियमपूर्वक व्यवहार करून शरीर निरोगी बनवावे. कारण त्याशिवाय धर्म, अर्थ, काम, मोक्ष यांचे अनुष्ठान कोणीही समर्थपणे करू शकत नाही.
+</details>
+
+<details><summary>Wilson</summary>
+
+_________
+**English translation:**  
+
+“Mothers (of mankind) a hundred are your applications, a thousandfold is your growth; do you who fulfila hundred functions, make this my (people) free from disease.”
+</details>
+
+<details><summary>Jamison Brereton</summary>
+
+One hundred are the forms of you all, o mother, and a thousand are  your shoots.  
+So then, o you all who possess a hundred strategies, make this (man)  here to be free of disease for me.
+</details>
+
+<details><summary>Griffith</summary>
+
+Ye, Mothers, have a hundred homes, yea, and a thousand are your growths.  
+     Do ye who have a thousand powers free this my patient from disease.
+</details>
+
+<details><summary>Keith</summary>
+
+A hundred, O mother, are your abodes, A thousand too your shoots,  
+Therefore do ye, with a hundred powers,  
+Make him whole for me.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+A hundred are your stations, o mother, and a thousand your shoots;  
+so, o you of a hundred powers, make this [man] free from disease for me!
+</details>
+
+<details><summary>Geldner</summary>
+
+Hundert, o Mütterchen, zählen eure Arten und tausend eure Gewächse. So machet ihr, hundertfachen Rat wissend, mir diesen Mann gesund!
+</details>
+
+<details><summary>Grassmann</summary>
+
+Ja hundertfach ist eure Art und tausendfach ist euer Wuchs; Mit hundert Kräften wohlbegabt, macht diesen Kranken mir gesund.
+</details>
+
+<details><summary>Elizarenkova</summary>
+
+Сотни видов вас, матушка,  
+А также тысяча ваших побегов.  
+Так вы, стоумные,  
+Сделайте мне этого (человека) здоровым!
+</details>
+
+<details><summary>अधिमन्त्रम् (VC)</summary>
+
+- औषधीस्तुतिः
+- भिषगाथर्वणः
+- अनुष्टुप्
+- गान्धारः
+
+- वैद्यो देवता
+- भिषगृषिः
+- अनुष्टुप्
+- गान्धारः
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अम्ब) हे माता के समान निर्माण करनेवाली सेवन करने योग्य आश्रयरूपओषधियो ! (वः) तुम्हारे (शतम्) बहुत (धामानि) प्रयोगस्थान हैं (उत) और (वः) तुम्हारे (सहस्रम्) बहुत से (रुहः) रोहण-उत्पत्तिक्रम हैं (अध) और (यूयम्) तुम (शतक्रत्वः) बहुत कर्मवाली बहुत उपयोगवाली हो (मे) मेरे (इमम्) इस रोगी को (अगदम्) रोगरहित (कृत) करो ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - भावार्थः</summary>
+
+भावार्थभाषाः -  ओषधियाँ जीवन का निर्माण करनेवाली होती हैं, इनके उत्पत्तिस्थानों तथा उगने के प्रकारों को जानकर रोगी को स्वस्थ करना चाहिये ॥२॥
+</details>
+
+<details><summary>ब्रह्ममुनि - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (अम्ब वः शतं धामानि) हे मातृवत् सम्भजनीया आश्रयणीयाः ! युष्माकं शतं बहूनि प्रयोगस्थानानि (उत) अपि (वः सहस्रं रुहः) युष्माकं बहवः प्रादुर्भावाः-उद्गमभेदा वा (अध) अथ च (यूयं शतक्रत्वः) यूयं बहुकर्माणो बहूपयोग्याः (मे-इमम्-अगदं कृत) मम खल्वेतं रुग्णं जनं रोगरहितं कुरुत ॥२॥
+</details>
