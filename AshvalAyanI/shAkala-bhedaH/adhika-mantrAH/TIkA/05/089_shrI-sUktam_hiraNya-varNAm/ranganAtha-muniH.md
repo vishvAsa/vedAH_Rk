@@ -829,7 +829,7 @@ A. SRINIVASA RAGHAVAN
 <div class="js_include" includetitle="false" newlevelforh1="5" quote="1" unfilled detailsPattern="^विश्वास-प्रस्तुतिः.*" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA">
 
 > <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/01_shraddhayA-gnissamidhyate.md">
-> <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 >
 > श्रद्ध᳓याऽग्नि᳓स्स᳓मिध्यते ।  
 > श्रद्ध᳓या विन्दते हविः᳓ ।   
@@ -839,7 +839,7 @@ A. SRINIVASA RAGHAVAN
 > </div>
 >
 > <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/02_priyaM_shraddhe.md">
-> <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 >
 > प्रियं᳓ श्रद्धे द᳓दतः  
 > प्रियं᳓ श्रद्धे दि᳓दासतः  
@@ -848,8 +848,16 @@ A. SRINIVASA RAGHAVAN
 > </details>
 > </div>
 >
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+>
+> प्रियं᳓ श्रद्धे द᳓दतः  
+> प्रियं᳓ श्रद्धे दि᳓दासतः  
+> प्रिय᳓म् भोजे᳓षु य᳓ज्वसु  
+> इद᳓म् म उदितं᳓ कृधि
+> </details>
+>
 > <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/03_yathA_devA.md">
-> <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 >
 > य᳓था देवा᳓ अ᳓सुरेषु  
 > श्रद्धा᳓म् उग्रे᳓षु चक्रिरे᳓  
@@ -857,6 +865,14 @@ A. SRINIVASA RAGHAVAN
 > अस्मा᳓कम् उदितं᳓ कृधि
 > </details>
 > </div>
+>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+>
+> य᳓था देवा᳓ अ᳓सुरेषु  
+> श्रद्धा᳓म् उग्रे᳓षु चक्रिरे᳓  
+> एव᳓म् भोजे᳓षु य᳓ज्वसु  
+> अस्मा᳓कम् उदितं᳓ कृधि
+> </details>
 >
 > <details open><summary>विश्वास-प्रस्तुतिः - ०१ श्रद्धां देवा</summary>
 >
@@ -867,7 +883,7 @@ A. SRINIVASA RAGHAVAN
 > </details>
 >
 > <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/05_shraddhAM_prAtarhavAmahe.md">
-> <details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 >
 > श्रद्धां᳓ प्रात᳓र् **हवामहे**  
 > श्रद्धां᳓ मध्य᳓न्दिनं **प᳓रि** ।  
@@ -877,8 +893,17 @@ A. SRINIVASA RAGHAVAN
 > </details>
 > </div>
 >
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+>
+> श्रद्धां᳓ प्रात᳓र् **हवामहे**  
+> श्रद्धां᳓ मध्य᳓न्दिनं **प᳓रि** ।  
+> श्रद्धां᳓ सू᳓र्यस्य निम्रु᳓चि+++(=निमज्जने)+++  
+> श्र᳓द्धे **श्र᳓द्धापयेह᳓** नः ॥
+>
+> </details>
+>
 > <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
-> <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 >
 > श्रद्धा᳓ देवा᳓न᳓धि **वस्ते** ।  
 > श्रद्धा᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।   
@@ -887,6 +912,15 @@ A. SRINIVASA RAGHAVAN
 >
 > </details>
 > </div>
+>
+> <details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
+>
+> श्रद्धा᳓ देवा᳓न᳓धि **वस्ते** ।  
+> श्रद्धा᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।   
+> श्रद्धा᳓ङ् का᳓मस्य मात᳓रम् ।   
+> हवि᳓षा **वर्धयामसि** ।
+>
+> </details>
 
 </div>
 
